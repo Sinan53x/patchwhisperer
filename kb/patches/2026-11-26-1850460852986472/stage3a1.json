@@ -1,0 +1,58 @@
+{
+ "fixes": [
+  {
+   "hero": "Infernus",
+   "issue": "The entry marks him as not in the notes and gives him no rows, but Napalm's initial radius 0.5m->0.75m is a real fix line, and the one-liner cites an 'amp rework and per-boon gun growth' that appears nowhere in the notes.",
+   "change_kind": "adjusted",
+   "change_size": "minor",
+   "verdict": null,
+   "one_liner": "Napalm's initial radius goes 0.5m->0.75m so the throw connects more often; nothing else moved, still C.",
+   "rows": [
+    {
+     "label": "Initial radius",
+     "old": "0.5m",
+     "new": "0.75m",
+     "text": null,
+     "effect": "good",
+     "ability": "Napalm"
+    }
+   ]
+  },
+  {
+   "hero": "Abrams",
+   "issue": "The one-liner invents a 'Dispel nerf' that is not in his note lines, which are all fixes.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Fixes only: Shoulder Charge now slows what it stuns and no longer gets pulled off by Snap Trap, and the slam no longer fires mid-air off Carbine or Grapple Arm. Abrams holds A.",
+   "rows": null
+  },
+  {
+   "hero": "Wraith",
+   "issue": "The one-liner claims she lost a 'cleanse window'; no cleanse exists in her notes, and Telekinesis only got a tooltip change.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Move speed, sprint, health regen, card generation and Full Auto T3 scaling all cut in one patch - Wraith is benched.",
+   "rows": null
+  },
+  {
+   "hero": "McGinnis",
+   "issue": "The one-liner credits an 'amp rework' helping her spirit line, which is not in her notes (only the Medicinal Specter bullet-block fix).",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Medicinal Specter's bullet-blocking regression is fixed; no power change, she stays B.",
+   "rows": null
+  },
+  {
+   "hero": "Bebop",
+   "issue": "The one-liner cites a 'closer orb range' that is not in his notes; the only line is the Grapple Arm light-melee fix.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Grapple Arm now counts as Light Melee for Spirit Strike, Spirit Snatch, Melee Lifesteal and Lifestrike instead of paying full Heavy Melee value, thinning the hook combo's item procs.",
+   "rows": null
+  }
+ ]
+}

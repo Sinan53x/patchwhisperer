@@ -1,0 +1,754 @@
+{
+ "items": [
+  {
+   "item": "Express Shot",
+   "direction": "nerf",
+   "magnitude": "moderate",
+   "summary": "Second straight cut to the per-boon growth on secondary fire, so this is a late-scaling loss on a pick-damage item, not a lane loss. Paradox's carbine crit line already lost to her ability-burst line on 10-30; this widens that gap, and Viscous's hybrid shell loses its late poke scaling while his Splatter numbers were the thing that got buffed.",
+   "affected_heroes": [
+    {
+     "hero": "Paradox",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Express Shot sits in her primary carbine-sniper core, which the KB already says is outranked by Slowing Hex/Compress Cooldown ability burst."
+    },
+    {
+     "hero": "Viscous",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Express Shot is in his primary spirit-hybrid shell; the growth cut trims the weapon half while Splatter carries the kit."
+    },
+    {
+     "hero": "Deadman Danny",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Only in his secondary hybrid charged-shot line, which is already the weaker of his two builds."
+    }
+   ],
+   "build_shift": "Growth-stat cuts push the item later in the buy order or out entirely; on Paradox the freed slot goes to the ability-burst line.",
+   "rows": [
+    {
+     "label": "Growth per boon",
+     "old": null,
+     "new": null,
+     "text": "Secondary fire weapon damage growth -10%",
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Sharpshooter",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "Two points of falloff range is cosmetic alone, but it lands on the same patch that cut orb drop to 42m and pickup range 7% — the max-range poke archetype loses damage at the edge and the safe farm that funded it at the same time.",
+   "affected_heroes": [
+    {
+     "hero": "Vindicta",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Sharpshooter is her late gun-poke capstone and her whole identity is damage at max range."
+    },
+    {
+     "hero": "Grey Talon",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Primary hybrid-owl build ends on Sharpshooter; he has no camp or crate route to replace the lost poke value."
+    },
+    {
+     "hero": "Paradox",
+     "relationship": "core",
+     "effect": "down",
+     "why": "In her carbine-sniper core, which is already the weaker of her two lines."
+    },
+    {
+     "hero": "Lash",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Only in the Gun Lash variant, which the KB already calls nerfed for him."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Falloff range",
+     "old": "+20%",
+     "new": "+18%",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Capacitor",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "Roughly a 14% shock-damage cut on a T3 weapon item that already lives in the weak T4 gun tier the reader flagged — the damage was never why you bought it, so this mostly confirms it as a utility slot. The tooltip is the real change: knowing which dash it disables turns a blind buy into a targeted one against specific mobile heroes.",
+   "affected_heroes": [
+    {
+     "hero": "Ivy",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Capacitor is the late utility spike in her primary gun core; the stun/utility is the point, so the damage cut is survivable."
+    },
+    {
+     "hero": "Haze",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Only in her Ricochet/late pivot, which the KB says lives on weak T4 gun items and is a fallback, not a win condition."
+    },
+    {
+     "hero": "Wraith",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "KB notes Capacitor appears in none of her top-15 slots, so her real fire-rate build is untouched."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Shock damage",
+     "old": "43",
+     "new": "37",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Shows which movement abilities it disables",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Spiritual Overflow",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "summary": "Pure readability — a build-up icon on the target. No power change, so it does not rescue an item whose on-hit identity was gutted on 09-16 and whose spirit-power floor was patched on 10-30.",
+   "affected_heroes": [
+    {
+     "hero": "Infernus",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Already dropped from his gun build for Swift Striker/Titanic Magazine; a UI icon does not bring it back."
+    },
+    {
+     "hero": "Baba",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Spirit power buys her less healing than it used to per the KB; the icon changes nothing about that."
+    },
+    {
+     "hero": "Warden",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "No stat change."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Build-up icon on the target",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Majestic Leap",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "Removes an out while Cursed — and Curse is exactly the CC that ends a low-HP caster's engage. Small, but it is a lost option on the hero who buys it as his engage/escape.",
+   "affected_heroes": [
+    {
+     "hero": "Pocket",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Majestic Leap is his engage/escape in the cloak-skirmish shell; losing the slam reactivation under Curse trims his bail-out."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Cursed",
+     "old": null,
+     "new": null,
+     "text": "Can no longer reactivate the slam",
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Healing Nova",
+   "direction": "buff",
+   "magnitude": "minor",
+   "summary": "Spirit scaling up rewards the spirit-stacking healer and does nothing for the gun-support build that already left the item on 10-30. It widens the split the KB already describes rather than reversing it.",
+   "affected_heroes": [
+    {
+     "hero": "Kelvin",
+     "relationship": "core",
+     "effect": "up",
+     "why": "Spirit-support healer; the scaling bump is throughput on his actual stat line."
+    },
+    {
+     "hero": "Rem",
+     "relationship": "core",
+     "effect": "up",
+     "why": "Same spirit-support shell, same scaling gain."
+    },
+    {
+     "hero": "Ivy",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "KB says her gun-first build should skip it; a spirit-scaling buff does not change that."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Spirit scaling",
+     "old": "1.1",
+     "new": "1.25",
+     "text": null,
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Dispel Magic",
+   "direction": "nerf",
+   "magnitude": "moderate",
+   "summary": "+7s is the largest single-item hit in the patch to a near-mandatory slot: seven heroes run it, and the second cleanse inside one fight cycle is now gone. That lands in the same patch the amp rework raised burst ceilings and 8% base HP came off, so the answer to CC-plus-burst is both more needed and less available.",
+   "affected_heroes": [
+    {
+     "hero": "Wraith",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Dispel Magic is 85% of her sustain-gun build and her only answer to being focused; longer cooldown means one cleanse per fight."
+    },
+    {
+     "hero": "Mina",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Near-universal dispel backbone (~96-100% share) that clears the CC which otherwise ends her dive."
+    },
+    {
+     "hero": "Pocket",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Cloak-skirmish shell leans on it to bail out of the all-in; the cooldown is the whole point."
+    },
+    {
+     "hero": "Abrams",
+     "relationship": "core",
+     "effect": "down",
+     "why": "CC/sustain tank layer; he eats the longer cooldown on every engage."
+    },
+    {
+     "hero": "Apollo",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Spirit support/utility package pairs Locket with Dispel; the cleanse window is thinner."
+    },
+    {
+     "hero": "Mirage",
+     "relationship": "core",
+     "effect": "down",
+     "why": "In his near-universal 80-96% core; he already loses to silence-lock comps."
+    },
+    {
+     "hero": "Lash",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Bruiser-flex defensive layer only, so the hit is smaller for him."
+    }
+   ],
+   "build_shift": "At 52s it competes harder with cheaper defensive slots (Witchmail, Spirit Shielding) for the same anti-CC job.",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "45s",
+     "new": "52s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Witchmail",
+   "direction": "buff",
+   "magnitude": "minor",
+   "summary": "A pure fix, but it converts Witchmail from a non-buy into a live option on two heroes whose damage-lock windows were eating the cooldown reduction. It does not touch the heroes who already buy it as their fat-tank slot.",
+   "affected_heroes": [
+    {
+     "hero": "Ivy",
+     "relationship": "new_option",
+     "effect": "up",
+     "why": "Air Drop's damage-lock no longer wastes the CDR, so the item finally pays on her."
+    },
+    {
+     "hero": "Calico",
+     "relationship": "new_option",
+     "effect": "up",
+     "why": "Same fix through Ava; Witchmail becomes a real buy rather than a wasted slot."
+    },
+    {
+     "hero": "Celeste",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Her highest-WR item (60.6%) is untouched — the fix names only Air Drop and Ava."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Air Drop",
+     "old": null,
+     "new": null,
+     "text": "CDR no longer wasted while damage-locked",
+     "effect": "good",
+     "ability": "Air Drop"
+    },
+    {
+     "label": "Ava",
+     "old": null,
+     "new": null,
+     "text": "CDR no longer wasted while damage-locked",
+     "effect": "good",
+     "ability": "Ava"
+    }
+   ]
+  },
+  {
+   "item": "Indomitable",
+   "direction": "buff",
+   "magnitude": "minor",
+   "summary": "Narrow but real: a defensive item now hard-blocks one specific transformation, which is the kind of hard counter that gets bought in a targeted slot rather than as a stat item.",
+   "affected_heroes": [
+    {
+     "hero": "Deadman Danny",
+     "relationship": "core",
+     "effect": "up",
+     "why": "His only KB-listed buyer; the item now answers a transformation it previously ignored."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Feed The Birds",
+     "old": null,
+     "new": null,
+     "text": "Now blocks the pigeon transformation",
+     "effect": "good",
+     "ability": "Feed The Birds"
+    }
+   ]
+  },
+  {
+   "item": "Rebuttal",
+   "direction": "buff",
+   "magnitude": "minor",
+   "summary": "Restores intended behavior — a blocked ability now actually grants the damage buff. KB has it in no build, so treat the direction as real but the meta impact as unproven.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Counterspell",
+     "old": null,
+     "new": null,
+     "text": "Blocking now grants the damage buff",
+     "effect": "good",
+     "ability": "Counterspell"
+    }
+   ]
+  },
+  {
+   "item": "Cheat Death",
+   "direction": "nerf",
+   "magnitude": "moderate",
+   "summary": "A 17% cooldown increase on the anti-burst reset, in the patch that made damage amps apply to flat ability and item damage and cut base HP 8%. The defensive answer to burst got worse exactly when burst got better — that is a real shift in the burst-caster matchup, not a rounding error.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "90s",
+     "new": "105s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Phantom Strike",
+   "direction": "rework",
+   "magnitude": "minor",
+   "summary": "Tooltip clarity on which flying abilities it interrupts. No numbers moved, but it makes the anti-flyer slot legible — relevant in a patch where flyers already pay the air-drag and bola tax.",
+   "affected_heroes": [
+    {
+     "hero": "Abrams",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "His CC/sustain tank layer; the tooltip helps him pick the right target, the item is unchanged."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Shows which flying abilities it interrupts",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Slowing Hex",
+   "direction": "rework",
+   "magnitude": "minor",
+   "summary": "Tooltip only. It is a near-every-game pick tool on seven heroes, and knowing exactly which dash it disables makes it easier to justify against specific mobile kits rather than as a default.",
+   "affected_heroes": [
+    {
+     "hero": "Paige",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Core tempo-support pick tool; no numbers changed."
+    },
+    {
+     "hero": "Paradox",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Her ability-burst line's pick setup; unchanged."
+    },
+    {
+     "hero": "Bebop",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Hook-combo follow-up; unchanged."
+    },
+    {
+     "hero": "Billy",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Spirit shred/slow variant only."
+    },
+    {
+     "hero": "Silver",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Utility/anti-CC bruiser splash."
+    },
+    {
+     "hero": "The Doorman",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "KB flags it as one of his worst-WR buys (45.3%); a tooltip does not fix that."
+    },
+    {
+     "hero": "Wraith",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Not in her top-15 slots per KB."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Shows which movement abilities it disables",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Spirit Burn",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "A 12.5% cut to DoT duration on a single-target item that already lost its AoE on 07-28. It trims the late slot on two spirit carries without removing it.",
+   "affected_heroes": [
+    {
+     "hero": "Pocket",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Late buy in his Affliction build (after Tankbuster); shorter burn is less Affliction-adjacent pressure."
+    },
+    {
+     "hero": "Mina",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Only in her minority gun-weave shred path, which already loses the tank matchup."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Debuff duration",
+     "old": "8s",
+     "new": "7s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Mystic Reverb",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "Only bites against Spellbreaker holders, but it is a genuine damage loss where it applies — the reverb no longer launders the reduction. Small, situational, and it slightly devalues the burst capstone on the heroes who buy it.",
+   "affected_heroes": [
+    {
+     "hero": "Yamato",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Mystic Reverb is her post-20m burst capstone; Spellbreaker now correctly cuts the reverb."
+    },
+    {
+     "hero": "Lady Geist",
+     "relationship": "core",
+     "effect": "down",
+     "why": "Same capstone slot, same interaction."
+    },
+    {
+     "hero": "Mina",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Only if she reaches the Reverb line."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Spellbreaker",
+     "old": null,
+     "new": null,
+     "text": "Reverb now counts the ability's reduction",
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Scourge",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "summary": "Target indicator only. No change to the max-health AoE that makes it the tanky-AoE enabler.",
+   "affected_heroes": [
+    {
+     "hero": "Mo & Krill",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Best enabler on tanky AoE heroes; unchanged."
+    },
+    {
+     "hero": "Mirage",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Only in the historical Echo Shard tornado line."
+    },
+    {
+     "hero": "Billy",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Not in his top-15 buys per KB."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Instant cast indicator on the targeted ally",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Vortex Web",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "summary": "Tooltip only, on an item the KB already flags as the Doorman's worst-WR buy. Clarity does not fix a 45.1% item.",
+   "affected_heroes": [
+    {
+     "hero": "The Doorman",
+     "relationship": "situational",
+     "effect": "neutral",
+     "why": "Kidnap-build staple with a 45.1% WR; the tooltip does not change its value."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Shows which movement abilities it disables",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Restorative Locket",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "summary": "Interaction fixes with unnamed abilities. No throughput change, so the 09-16 heal-per-boon and stack-range trims still stand.",
+   "affected_heroes": [
+    {
+     "hero": "Apollo",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "Carries his sustain now that Healing Booster is out of the shell; unchanged numbers."
+    },
+    {
+     "hero": "Celeste",
+     "relationship": "core",
+     "effect": "neutral",
+     "why": "In her sustain-burst shell; unchanged numbers."
+    }
+   ],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Fixes",
+     "old": null,
+     "new": null,
+     "text": "Fixed interactions with listed abilities",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Spellslinger / Radiant Regeneration",
+   "direction": "rework",
+   "magnitude": "moderate",
+   "summary": "Charge-granting items now pay the right abilities: Danny, Mina, Solomon, Venator and Violet gain a charge they were not getting, while Doorman and Nurse Harrow lose one. This is a quiet redistribution of value on two items that were already gated by the 10-30 Radiant Regeneration gutting — the heroes on the good side of the list get a real reason to buy them back.",
+   "affected_heroes": [
+    {
+     "hero": "Deadman Danny",
+     "relationship": "new_option",
+     "effect": "up",
+     "why": "Jettison Fuel and Strix Salvo both now grant charges, so charge items finally cycle on his dive rotation."
+    },
+    {
+     "hero": "Mina",
+     "relationship": "core",
+     "effect": "up",
+     "why": "Sanguine Retreat recast now grants charges, feeding the Quicksilver Reload/ability-cycle backbone she already runs."
+    },
+    {
+     "hero": "The Doorman",
+     "relationship": "situational",
+     "effect": "down",
+     "why": "Door Recall no longer grants a charge, cutting charge uptime on his Bell-carry spam."
+    },
+    {
+     "hero": "Venator",
+     "relationship": "new_option",
+     "effect": "up",
+     "why": "Ira Domini now grants a charge."
+    }
+   ],
+   "build_shift": "Charge items become a Danny/Mina consideration and a Doorman de-prioritisation; Radiant Regeneration's 10-30 gutting still caps the ceiling.",
+   "rows": [
+    {
+     "label": "Jettison Fuel",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Jettison Fuel"
+    },
+    {
+     "label": "Strix Salvo",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Strix Salvo"
+    },
+    {
+     "label": "Door Recall",
+     "old": null,
+     "new": null,
+     "text": "No longer grants a charge",
+     "effect": "bad",
+     "ability": "Door Recall"
+    },
+    {
+     "label": "Sanguine Retreat",
+     "old": null,
+     "new": null,
+     "text": "Recast now grants charges",
+     "effect": "good",
+     "ability": "Sanguine Retreat"
+    },
+    {
+     "label": "Healing Needles",
+     "old": null,
+     "new": null,
+     "text": "No longer grants a charge",
+     "effect": "bad",
+     "ability": "Healing Needles"
+    },
+    {
+     "label": "Move King",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Move King"
+    },
+    {
+     "label": "Move Piece",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Move Piece"
+    },
+    {
+     "label": "Ira Domini",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Ira Domini"
+    },
+    {
+     "label": "Living Ink",
+     "old": null,
+     "new": null,
+     "text": "Now grants a charge",
+     "effect": "good",
+     "ability": "Living Ink"
+    }
+   ]
+  }
+ ],
+ "notable_item_stories": [
+  "The anti-burst and anti-CC slots got worse in the same patch that raised burst ceilings: Dispel Magic +7s and Cheat Death +15s land right as the amp rework makes amps apply to flat ability and item damage. Expect burst casters to convert more of their windows.",
+  "The max-range poke package lost on both axes at once — Sharpshooter falloff, Express Shot growth, Capacitor shock, plus the 42m orb drop and 7% pickup cut. Vindicta, Grey Talon and Paradox are being squeezed from the item side as well as the systems side.",
+  "Charge-granting items (Spellslinger, Radiant Regeneration) were quietly re-pointed: Danny, Mina, Solomon, Venator and Violet now cycle them, Doorman and Nurse Harrow do not. Check whether the buyers actually exist before pricing it."
+ ]
+}

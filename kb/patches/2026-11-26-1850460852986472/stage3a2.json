@@ -1,0 +1,332 @@
+{
+ "fixes": [
+  {
+   "hero": "Ivy",
+   "issue": "The health-per-boon row is tagged neutral even though a 6% cut is a straight loss, and the one_liner cites Witchmail, which appears nowhere in the notes.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Health per boon down 6% and Air Drop's 300 barrier pushed from T1 to T2, while Stone Form's -25s cooldown moves to T3.",
+   "rows": [
+    {
+     "label": "Stone Form T2",
+     "old": "-25s Cooldown",
+     "new": "+0.75s Stun Duration",
+     "text": null,
+     "effect": "good",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "Stone Form T3",
+     "old": "+0.75s Stun + spirit scaling",
+     "new": "-25s Cooldown + spirit scaling",
+     "text": null,
+     "effect": "neutral",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "T3 scaling",
+     "old": "+1.5",
+     "new": "+1.2",
+     "text": null,
+     "effect": "bad",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "Air Drop T1",
+     "old": "300 Barrier to Ivy",
+     "new": "+32% Slow for 3s on enemies hit",
+     "text": null,
+     "effect": "bad",
+     "ability": "Air Drop"
+    },
+    {
+     "label": "Air Drop T2",
+     "old": "+32% Slow for 3s",
+     "new": "300 Barrier to Ivy",
+     "text": null,
+     "effect": "good",
+     "ability": "Air Drop"
+    },
+    {
+     "label": "Health per boon",
+     "old": null,
+     "new": null,
+     "text": "Reduced by 6%",
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "hero": "Warden",
+   "issue": "The +8% health-per-boon row is tagged neutral when it is a direct buff, and the one_liner claims he is excluded from a 'new bullet growth' that the notes never mention.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "+8% health per boon, +50 barrier on Willpower T1, and Last Stand lifesteal up to 90% hero / 15% non-hero.",
+   "rows": [
+    {
+     "label": "Willpower T1",
+     "old": null,
+     "new": null,
+     "text": "Now also increases the barrier by +50",
+     "effect": "good",
+     "ability": "Willpower"
+    },
+    {
+     "label": "Hero lifesteal",
+     "old": "75%",
+     "new": "90%",
+     "text": null,
+     "effect": "good",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Non-hero lifesteal",
+     "old": "10%",
+     "new": "15%",
+     "text": null,
+     "effect": "good",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Health per boon",
+     "old": null,
+     "new": null,
+     "text": "Increased by 8%",
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "hero": "Yamato",
+   "issue": "The one_liner asserts 'four nerfed counters' and a Mystic Reverb/Spellbreaker interaction, neither of which is in the notes.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Two Shadow Transformation fixes: transforming no longer wastes stamina and an air dash, and her other abilities no longer break as it ends.",
+   "rows": [
+    {
+     "label": "Stamina",
+     "old": null,
+     "new": null,
+     "text": "No longer wastes stamina or an air dash",
+     "effect": "good",
+     "ability": "Shadow Transformation"
+    },
+    {
+     "label": "Casting",
+     "old": null,
+     "new": null,
+     "text": "Fixed abilities breaking as it ends",
+     "effect": "good",
+     "ability": "Shadow Transformation"
+    }
+   ]
+  },
+  {
+   "hero": "Lash",
+   "issue": "The one_liner's 'four listed losses got nerfed' is not in the notes; the entry's own lines are all fixes.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Death Slam now lifts enemies on bridges and ledges cleanly, Flog hits Steam Vent campers, and he sees which latches lose line of sight.",
+   "rows": [
+    {
+     "label": "Geometry",
+     "old": null,
+     "new": null,
+     "text": "Lifts enemies on bridges and ledges cleanly",
+     "effect": "good",
+     "ability": "Death Slam"
+    },
+    {
+     "label": "Vent hits",
+     "old": null,
+     "new": null,
+     "text": "Now hits enemies hidden in Steam Vents",
+     "effect": "good",
+     "ability": "Flog"
+    },
+    {
+     "label": "LOS readout",
+     "old": null,
+     "new": null,
+     "text": "Shows which latches lose line of sight",
+     "effect": "good",
+     "ability": "Death Slam"
+    }
+   ]
+  },
+  {
+   "hero": "Viscous",
+   "issue": "The one_liner cites a 'weaker Express Shot' that the notes never mention.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "10% headshot resist and Puddle Punch now hitting under low ceilings and in Steam Vents, offset by one fewer alt-fire shot.",
+   "rows": [
+    {
+     "label": "Headshot resist",
+     "old": null,
+     "new": null,
+     "text": "Now has 10% headshot resist",
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Alt fire ammo",
+     "old": "5",
+     "new": "4",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Puddle Punch",
+     "old": null,
+     "new": null,
+     "text": "Hits under low ceilings and in Steam Vents",
+     "effect": "good",
+     "ability": "Puddle Punch"
+    },
+    {
+     "label": "Goo Ball",
+     "old": null,
+     "new": null,
+     "text": "No longer bounces off curbs like a wall",
+     "effect": "good",
+     "ability": "Goo Ball"
+    },
+    {
+     "label": "Splatter",
+     "old": null,
+     "new": null,
+     "text": "No longer bounces off small ledges",
+     "effect": "neutral",
+     "ability": "Splatter"
+    }
+   ]
+  },
+  {
+   "hero": "Mirage",
+   "issue": "change_kind is buff/direction down while every note line is a fix, and the one_liner invents a longer Dispel cooldown that drives the bench verdict.",
+   "change_kind": "adjusted",
+   "change_size": null,
+   "verdict": "keep",
+   "one_liner": "Dust Devil's cooldown now starts immediately and resumes after Kinetic Carbine, and Traveler's alt-cast targets his healing area.",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": null,
+     "new": null,
+     "text": "Starts immediately, resumes after time-stop",
+     "effect": "good",
+     "ability": "Dust Devil"
+    },
+    {
+     "label": "Alt-cast",
+     "old": null,
+     "new": null,
+     "text": "Targets your healing area",
+     "effect": "good",
+     "ability": "Traveler"
+    }
+   ]
+  },
+  {
+   "hero": "Mina",
+   "issue": "The one_liner cites a 'Dispel' cooldown that is not in the notes and says regen was halved when it went 2 -> 1.5.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Love Bites scaling 1.85->1.5 cuts her burst, base regen drops 2->1.5, and Sanguine Retreat's T3 range 4m->3m.",
+   "rows": [
+    {
+     "label": "Scaling",
+     "old": "1.85",
+     "new": "1.5",
+     "text": null,
+     "effect": "bad",
+     "ability": "Love Bites"
+    },
+    {
+     "label": "T2",
+     "old": null,
+     "new": null,
+     "text": "Also +0.35 spirit scaling",
+     "effect": "good",
+     "ability": "Love Bites"
+    },
+    {
+     "label": "Base regen",
+     "old": "2",
+     "new": "1.5",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "T3 range",
+     "old": "+4m",
+     "new": "+3m",
+     "text": null,
+     "effect": "bad",
+     "ability": "Sanguine Retreat"
+    },
+    {
+     "label": "Reload",
+     "old": null,
+     "new": null,
+     "text": "Can reload while holding bonus bullets",
+     "effect": "good",
+     "ability": "Sanguine Retreat"
+    },
+    {
+     "label": "Recast delay",
+     "old": null,
+     "new": null,
+     "text": "2nd to 3rd cast now has delay",
+     "effect": "bad",
+     "ability": "Sanguine Retreat"
+    },
+    {
+     "label": "Rake heal",
+     "old": null,
+     "new": null,
+     "text": "Heal on kill scales with Heal Amp",
+     "effect": "good",
+     "ability": "Rake"
+    }
+   ]
+  },
+  {
+   "hero": "The Doorman",
+   "issue": "The 'Door Recall no longer grants a charge' row and the one_liner's lost charge are invented; the notes only touch Doorway's outline and the Luggage Cart Time Wall fix.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Doorway's second-door outline now stays visible while the first door waits, and Luggage Cart no longer vanishes on a Paradox Time Wall.",
+   "rows": [
+    {
+     "label": "Doorway",
+     "old": null,
+     "new": null,
+     "text": "Second-door outline always visible",
+     "effect": "good",
+     "ability": "Doorway"
+    },
+    {
+     "label": "Time Wall",
+     "old": null,
+     "new": null,
+     "text": "Cart survives Paradox Time Wall",
+     "effect": "neutral",
+     "ability": "Luggage Cart"
+    }
+   ]
+  }
+ ]
+}

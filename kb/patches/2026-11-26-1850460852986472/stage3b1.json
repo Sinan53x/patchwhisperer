@@ -1,0 +1,524 @@
+{
+ "heroes": [
+  {
+   "hero": "Infernus",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Bullet damage growth per boon +5% applies to him (not on the excluded gun-carry list), lifting the burn-gun line's late curve.",
+    "Damage-amp rework makes Escalating Exposure/Mystic Vulnerability amps apply to flat burn and item damage, raising his DoT ceiling.",
+    "Enemy Dispel Magic cooldown 45->52s means his burn sticks longer before a cleanse.",
+    "Haunt spirit resist +10% and bounty -5% trim his one-cycle camp clear slightly, and 8% lower base HP hurts his low-HP kiting early."
+   ],
+   "build_changes": [
+    "Escalating Exposure gains relative value over raw spirit stacking now that amps hit flat damage.",
+    "Faster health-snack respawns (180->120s) make his jungle route more forgiving; lean on them instead of early regen buys."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Burn carry quietly gains from the amp rework and per-boon gun growth; still a C-tier kiter.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Seven",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Haunts hit 30% harder and gain 10% spirit resist, so the fastest one-cycle clearer now bleeds HP and clears slower on the exact camps his identity is built on.",
+    "Haunt bounty -5% and comeback souls -5% cut both his income and his catch-up lever.",
+    "8% lower base HP makes his pre-AoE dive deaths more frequent.",
+    "Damage-amp rework helps his Escalating Exposure/Mystic Vulnerability stacking, partially offsetting."
+   ],
+   "build_changes": [
+    "Spirit Lifesteal and sustain become more load-bearing against the harder camps; consider taking it before the second damage item.",
+    "Monster Rounds/Cultist Sacrifice farm line is worth less per camp now — do not over-invest."
+   ],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Jungle got meaner and pays less — Seven's farm engine is taxed, not broken.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vindicta",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.62,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Sharpshooter falloff +20%->+18% nerfs her late gun-poke capstone.",
+    "Orb drop 45m->42m and 7% pickup cut remove the safe max-range farm that funds her.",
+    "She is excluded from the +5% bullet growth per boon every other hero got — a relative loss.",
+    "8% lower base HP and the Cheat Death cooldown 90->105s nerf both hurt a squishy flyer's anti-burst plan."
+   ],
+   "build_changes": [
+    "Sharpshooter is a weaker capstone; weigh Burst Fire or a defensive slot earlier.",
+    "Counterspell stays mandatory — the anti-burst items around her got worse, not better."
+   ],
+   "tier_before": "B",
+   "tier_after": "C",
+   "one_liner": "Range poke lost its item and its farm in the same patch; Vindicta slides.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lady Geist",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.62,
+   "direct_reasons": [
+    "Essence Bomb damage 90->85 and spirit scaling 1.35->1.3 cut her main nuke.",
+    "Essence Bomb self damage 30%->50% raises the HP cost of her own poke.",
+    "Arm time 0.65s->0.8s makes the bomb easier to walk out of, and T2 +50->+45 trims the talent."
+   ],
+   "indirect_reasons": [
+    "Mystic Reverb now counts Spellbreaker's reduction — a small hit to her post-20m burst capstone.",
+    "8% lower base HP hurts a frontline bruiser's early trades, though her regen core and faster health snacks offset.",
+    "Damage-amp rework raises her spirit burst ceiling."
+   ],
+   "build_changes": [
+    "Essence Bomb is a weaker opener — lean harder on the Soul Exchange finisher and regen shell.",
+    "Mystic Reverb loses value into Spellbreaker buyers; consider Tankbuster in that slot."
+   ],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Bomb nerfed on every axis, but the 56.5% win rate and regen shell survive.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Damage",
+     "old": "90",
+     "new": "85",
+     "text": null,
+     "effect": "bad",
+     "ability": "Essence Bomb"
+    },
+    {
+     "label": "Spirit scaling",
+     "old": "1.35",
+     "new": "1.3",
+     "text": null,
+     "effect": "bad",
+     "ability": "Essence Bomb"
+    },
+    {
+     "label": "Arm time",
+     "old": "0.65s",
+     "new": "0.8s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Essence Bomb"
+    },
+    {
+     "label": "Self damage",
+     "old": "30%",
+     "new": "50%",
+     "text": null,
+     "effect": "bad",
+     "ability": "Essence Bomb"
+    },
+    {
+     "label": "T2",
+     "old": "+50 Damage",
+     "new": "+45 Damage",
+     "text": null,
+     "effect": "bad",
+     "ability": "Essence Bomb"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Abrams",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Shoulder Charge now actually slows the enemies it stuns — a real fix to his engage.",
+    "Seismic Impact no longer fires mid-air off Paradox's Kinetic Carbine or Bebop's Grapple Arm."
+   ],
+   "indirect_reasons": [
+    "Dispel Magic cooldown 45->52s hits his CC/sustain tank layer on every engage.",
+    "Haunt damage +30% is a relative gain for his Siphon-sustain clear versus squishy clearers.",
+    "8% lower base HP hurts his early brawl; faster health snacks and his regen core offset."
+   ],
+   "build_changes": [
+    "Dispel Magic at 52s competes harder with Witchmail/Spirit Shielding for the anti-CC slot."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Fixes only, and the Dispel nerf is the one real cost — Abrams holds A.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Stun slow",
+     "old": null,
+     "new": null,
+     "text": "Stunned targets now slowed",
+     "effect": "good",
+     "ability": "Shoulder Charge"
+    },
+    {
+     "label": "Snap Trap",
+     "old": null,
+     "new": null,
+     "text": "No longer pulled out of charge",
+     "effect": "good",
+     "ability": "Shoulder Charge"
+    },
+    {
+     "label": "Mid-air slam",
+     "old": null,
+     "new": null,
+     "text": "Fixed Carbine/Grapple mid-air slam",
+     "effect": "good",
+     "ability": "Seismic Impact"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Wraith",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "major",
+   "confidence": 0.68,
+   "direct_reasons": [
+    "Move speed 7.2m->6.8m and sprint 1.6m->1.2m gut the kiting her fire-rate gun plan runs on.",
+    "Health regen 2->1 removes her lane sustain.",
+    "Card Trick card generation -20% cuts her signature damage uptime.",
+    "Full Auto T3 spirit scaling 0.045->0.03 trims her late scaling."
+   ],
+   "indirect_reasons": [
+    "Dispel Magic 45->52s hits her 85%-buy sustain-gun build — one cleanse per fight now.",
+    "She is excluded from the +5% bullet growth per boon, a relative loss to every other gun hero.",
+    "Orb pickup range -7% and 8% lower base HP hurt her farm and her early trades."
+   ],
+   "build_changes": [
+    "Dispel Magic is less reliable; consider Spirit Lifesteal or a cheaper defensive slot for the second anti-focus item.",
+    "Card generation nerf makes Quicksilver Reload/Rapid Rounds uptime more important."
+   ],
+   "tier_before": "B",
+   "tier_after": "C",
+   "one_liner": "Lost move speed, regen, card gen and her cleanse window in one patch — Wraith is benched.",
+   "verdict": "bench",
+   "rows": [
+    {
+     "label": "Move speed",
+     "old": "7.2m",
+     "new": "6.8m",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Sprint speed",
+     "old": "1.6m",
+     "new": "1.2m",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Health regen",
+     "old": "2",
+     "new": "1",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Card generation",
+     "old": null,
+     "new": null,
+     "text": "Reduced by 20%",
+     "effect": "bad",
+     "ability": "Card Trick"
+    },
+    {
+     "label": "Full Auto T3",
+     "old": "+0.045 spirit",
+     "new": "+0.03 spirit",
+     "text": null,
+     "effect": "bad",
+     "ability": "Full Auto"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "major"
+  },
+  {
+   "hero": "McGinnis",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Medicinal Specter bullet-blocking regression fixed — a pure fix, no power change."
+   ],
+   "indirect_reasons": [
+    "Bullet damage growth +5% per boon lifts her gun-turret primary build.",
+    "Damage-amp rework makes Mystic Vulnerability/Escalating Exposure amps apply to turret and flat damage, helping the spirit-turret line.",
+    "Haunt damage +30% barely touches her — turrets clear grouped camps from cover without taking the hits.",
+    "8% lower base HP hurts her early lane trades."
+   ],
+   "build_changes": [
+    "Spirit-turret line gains a bit from the amp rework; Escalating Exposure is a better mid-game buy now."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Turret zoning untouched, and the amp rework quietly helps her spirit line.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Bullet block",
+     "old": null,
+     "new": null,
+     "text": "Fixed regression blocking bullets",
+     "effect": "neutral",
+     "ability": "Medicinal Specter"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Paradox",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Kinetic Carbine max damage 125%->110% and T3 +55%->+40% cut the burst her picks convert."
+   ],
+   "indirect_reasons": [
+    "Express Shot growth nerf and Sharpshooter falloff +20%->+18% hit her carbine-sniper core, already the weaker of her two lines.",
+    "Orb drop 42m and 7% pickup cut remove her safe max-range farm.",
+    "Damage-amp rework raises her ability-burst line (Mystic Burst/Tankbuster flat damage), the offset.",
+    "She is excluded from the +5% bullet growth per boon."
+   ],
+   "build_changes": [
+    "Commit to the ability-burst line (Slowing Hex/Compress Cooldown/Tankbuster) over the HVR/Express Shot crit line.",
+    "Sharpshooter and Express Shot are weaker slots — do not buy both."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Carbine burst trimmed on top of her item nerfs; ability-burst is the only line left.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Max damage",
+     "old": "125%",
+     "new": "110%",
+     "text": null,
+     "effect": "bad",
+     "ability": "Kinetic Carbine"
+    },
+    {
+     "label": "T3",
+     "old": "+55% max damage",
+     "new": "+40% max damage",
+     "text": null,
+     "effect": "bad",
+     "ability": "Kinetic Carbine"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Dynamo",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Midboss HP down and damage up pushes it toward a coordinated team take — good for a setup initiator who converts it into a Rejuv push.",
+    "Rejuv crystal now dispels non-ult debuffs, making the post-Midboss push safer for his team.",
+    "Damage-amp rework raises his spirit burst ceiling; 8% lower base HP hurts his early engage."
+   ],
+   "build_changes": [
+    "Unstoppable/Refresher on the Singularity channel gain value as Midboss becomes a team commitment."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Nothing moved on him, and the Midboss/Rejuv changes suit his teamfight conversion.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Kelvin",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Arctic Beam spirit scaling 0.38->0.32, T2 +0.6->+0.5, cooldown 28->29s and slower max debuff (2->2.5s) all trim his damage/slow tool.",
+    "Ice Path T3 35%->30% spirit is a small nerf; the adjacent-piece break is a wash."
+   ],
+   "indirect_reasons": [
+    "Healing Nova spirit scaling 1.1->1.25 is a real throughput buff on his spirit-support shell.",
+    "Haunt damage +30% is a relative gain for a dome/sustain healer; faster health snacks help too.",
+    "8% lower base HP hurts his early lane."
+   ],
+   "build_changes": [
+    "Healing Nova is a better buy now; Arctic Beam is a utility slow, not a damage line."
+   ],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Arctic Beam trimmed, but Healing Nova and the sustain meta keep him strong.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Spirit scaling",
+     "old": "0.38",
+     "new": "0.32",
+     "text": null,
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "T2",
+     "old": "+0.6 spirit",
+     "new": "+0.5 spirit",
+     "text": null,
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "Cooldown",
+     "old": "28s",
+     "new": "29s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "Max debuff",
+     "old": "2s",
+     "new": "2.5s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "Ice Path T3",
+     "old": "35% Spirit",
+     "new": "30% Spirit",
+     "text": null,
+     "effect": "bad",
+     "ability": "Ice Path"
+    },
+    {
+     "label": "Ice Path",
+     "old": null,
+     "new": null,
+     "text": "Adjacent pieces break together",
+     "effect": "neutral",
+     "ability": "Ice Path"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Haze",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She is excluded from the +5% bullet growth per boon — a relative loss to every other gun hero.",
+    "Orb drop 42m and 7% pickup cut hurt her farm-carry line.",
+    "Capacitor shock damage 43->37 trims her Ricochet late pivot.",
+    "8% lower base HP and the Cheat Death cooldown nerf hurt her survivability; richer first blood helps her roamer/ganker mode."
+   ],
+   "build_changes": [
+    "Ricochet/Capacitor pivot is weaker — stay on the Fixation single-target core longer.",
+    "Faster health snacks help her farm route more than the orb cut hurts it."
+   ],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Fixation untouched, but she misses the per-boon gun growth everyone else got.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Holliday",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Ammo 10->8 is roughly a 20% magazine cut on a gun-hybrid.",
+    "Bullet damage per boon 1.144->1.05 lowers her sustained gun damage.",
+    "Crackshot spirit scaling 1.116->0.9 trims her pick burst."
+   ],
+   "indirect_reasons": [
+    "She is excluded from the +5% bullet growth per boon.",
+    "Richer first blood (125->175) rewards her pick-off playstyle.",
+    "Damage-amp rework raises her Mystic Burst spirit burst; 8% lower base HP hurts her commit-heavy entry."
+   ],
+   "build_changes": [
+    "Ammo cut makes reload/charge items (Extra Charge, Rapid Recharge) more important than raw damage.",
+    "Crackshot scaling nerf pushes value toward the spirit-pick line over gun hybrid."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Magazine and per-boon gun damage both cut; her pick burst is thinner.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Ammo",
+     "old": "10",
+     "new": "8",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Bullet per boon",
+     "old": "1.144",
+     "new": "1.05",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Crackshot scaling",
+     "old": "1.116",
+     "new": "0.9",
+     "text": null,
+     "effect": "bad",
+     "ability": "Crackshot"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  }
+ ]
+}

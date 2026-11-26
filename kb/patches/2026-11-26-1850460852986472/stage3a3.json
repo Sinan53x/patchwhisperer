@@ -1,0 +1,130 @@
+{
+ "fixes": [
+  {
+   "hero": "Apollo",
+   "issue": "Riposte T1 is a cooldown reduction, so -8s to -9s gives Apollo a shorter cooldown, not a bad effect; the row follows the parser's [nerf] guess.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": null,
+   "rows": [
+    {
+     "label": "Bullets",
+     "old": null,
+     "new": null,
+     "text": "No longer triggers off bullets",
+     "effect": "bad",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Reflect",
+     "old": null,
+     "new": null,
+     "text": "Reflects all bullets during window",
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Deflect",
+     "old": null,
+     "new": null,
+     "text": "Deflects ability damage and returns Pommel Hit",
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Pommel CC",
+     "old": null,
+     "new": null,
+     "text": "Knockup and 50% slow, no immobilize",
+     "effect": "bad",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Pommel damage",
+     "old": null,
+     "new": null,
+     "text": "100 + 1.5 spirit on impact",
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "T1",
+     "old": "-8s cooldown",
+     "new": "-9s cooldown",
+     "text": null,
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "T2",
+     "old": "-25% melee resist, +0.7s immobilize",
+     "new": "+100 damage, +1s debuff",
+     "text": null,
+     "effect": "neutral",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Cooldown",
+     "old": "26s",
+     "new": "30s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Flawless Advance"
+    },
+    {
+     "label": "Cooldown",
+     "old": "12s",
+     "new": "11s",
+     "text": null,
+     "effect": "good",
+     "ability": "Disengaging Sigil"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Apollo: Disengaging Sigil - Fixed the cooldown not starting until the T3 recast was used or expired",
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "hero": "Silver",
+   "issue": "The one_liner cites a +5% bullet growth and lane nerfs that no Silver line (or any line in this patch) contains.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Fix-only notes: Lycan Claws and Go For The Throat now connect on invisible targets, Tail Whack hits Steam Vents, and Boot Kick resumes after Kinetic Carbine.",
+   "rows": null
+  },
+  {
+   "hero": "Celeste",
+   "issue": "The one_liner's \"everyone is squishier\" has no source in the notes, and fix-only lines should read as adjusted rather than buff.",
+   "change_kind": "adjusted",
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Radiant Daggers' amp now applies to flat spirit damage (Stalker etc.) and Light Eater hits targets inside Steam Vents - two fixes, no numbers moved.",
+   "rows": null
+  },
+  {
+   "hero": "Rat King",
+   "issue": "The one_liner invents a crate-route payout cut before 25 minutes; no Rat King line or system line this patch touches crates.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Longer knockup and a faster banner on the ult he uses to force hub fights; Pestments T2 bullet return up to 20% plus the >250-damage shotgun fix.",
+   "rows": null
+  },
+  {
+   "hero": "Solomon",
+   "issue": "The one_liner invents charge items cycling on Move King and Move Piece; Solomon's lines only cover Setup Bishop's recast window and Rook durability.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Rooks survive Time Wall, Living Ink and heavy crates, and Setup Bishop T2 opens the second-bishop recast without a recall - fix-driven, no numbers moved.",
+   "rows": null
+  }
+ ]
+}

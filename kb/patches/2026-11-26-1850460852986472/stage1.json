@@ -1,0 +1,199 @@
+{
+ "systems_changed": [
+  {
+   "system": "Health curve and per-boon power",
+   "change_summary": "Base HP cut 8% and moved into boons, so everyone is squishier early and roughly whole at max boons; simultaneously bullet damage growth per boon rises 5% for every hero except the dedicated gun carries (Haze, Holliday, Venator, Vindicta, Warden, Wraith).",
+   "driving_changes": [
+    "Hero base health reduced by 8%. The health is redistributed into boons, so total health at max boons is roughly the same.",
+    "Bullet damage growth per boon increased for all heroes by 5% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith)"
+   ],
+   "magnitude": "major",
+   "effect_on_play": "Lane phase is more lethal and early all-ins pay off, while the late-game gun curve rises for everyone except the pure gun carries — narrowing the gap between dedicated shooters and hybrid/bruiser kits."
+  },
+  {
+   "system": "Early-kill and comeback economy",
+   "change_summary": "First blood is worth more, comeback souls are trimmed ~5%, and the redistribution of a leading player's comeback souls now scales from 0% at team average to 80% at 20% above it instead of a flat 70%.",
+   "driving_changes": [
+    "First kill bonus for each player increased from 125 to 175 souls",
+    "Comeback souls from all sources reduced by ~5%",
+    "Players above their own team's average net worth have a portion of their comeback souls redirected... scales from 0% at the team average up to 80% at 20% above it (previously a flat 70%...)"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Snowballing is cheaper and the trailing team's catch-up is slower; the one buff is that a fed player on a losing team keeps more of their own comeback souls, so the carry recovers rather than the two poorest."
+  },
+  {
+   "system": "Soul orb and healing orb pickup",
+   "change_summary": "Troopers drop orbs from 42m instead of 45m and all ground orbs have 7% less pickup range.",
+   "driving_changes": [
+    "Range for troopers to drop a soul orb reduced from 45m to 42m",
+    "Soul orb and healing orbs on the ground now have a 7% reduced pickup range"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Safe max-range farming and last-hit-from-afar are worse; you must stand closer to the wave, which rewards in-wave bruisers and punishes poke/siege farmers and anyone kiting at the edge."
+  },
+  {
+   "system": "Trooper threat",
+   "change_summary": "Troopers deal 10% more damage to heroes.",
+   "driving_changes": [
+    "Trooper damage against heroes increased by 10%"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Diving under a wave and extended trades in lane cost more HP, so wave management and clearing before an all-in matter more; it blunts reckless early dives even as early kills got richer."
+  },
+  {
+   "system": "Crates",
+   "change_summary": "Crate souls rescaled to a lower base with a steeper per-minute growth; the crossover is around 25 minutes, so crates pay less early and more late.",
+   "driving_changes": [
+    "Basic crates souls value rescaled from 23 + 1.8/minute to 18 + 2.0/minute",
+    "Heavy crates souls value rescaled from 46 + 3.6/minute to 36 + 4.0/minute"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Early crate-farming routes are worth less, so lane and Haunt income dominate the opening; late-game crate sweeps (Heavy Melee access) become a real income line."
+  },
+  {
+   "system": "Health snacks",
+   "change_summary": "Floating health snacks respawn 60s faster and have a slightly larger pickup radius.",
+   "driving_changes": [
+    "Floating health snacks respawn time reduced from 180s to 120s",
+    "Floating health snacks pickup range increased from 3m to 3.5m"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Lane and jungle sustain is more forgiving, softening the new early lethality for heroes who route through snack spawns."
+  },
+  {
+   "system": "Haunts (jungle)",
+   "change_summary": "Haunts pay 5% less but hit 30% harder, gain 5% bullet and 10% spirit resist, and contested Haunt souls secure up to 75% faster when trailing; Sinner's Sacrifice adds 1% max HP damage per hit.",
+   "driving_changes": [
+    "Haunts bounty reduced by 5%",
+    "Haunts abilities now do 30% more damage",
+    "Haunts Bullet Resist increased by 5%",
+    "Haunts Spirit Resist increased by 10%",
+    "Haunted Souls secure rate when trailing increased from up to 50% faster to 75% faster",
+    "Sinner's Sacrifice damage per hit increased from 80 to 80 + 1% Max HP"
+   ],
+   "magnitude": "major",
+   "effect_on_play": "Jungle is more dangerous and slightly less rewarding, so squishy one-cycle clearers bleed more HP and sustain/lifesteal clearers gain relative; the trailing secure buff keeps contested camps a comeback lever."
+  },
+  {
+   "system": "Midboss",
+   "change_summary": "Midboss HP drops sharply early (15600+234/min to 12500+250/min) but it hits 30% harder, roars at 30%, and fire-rate reductions are half as effective against it.",
+   "driving_changes": [
+    "Midboss health reduced from 15600 + 234/minute to 12500 + 250/minute",
+    "Midboss damage increased by 30%",
+    "Midboss global roar threshold increased from 25% to 30%",
+    "Midboss Fire Rate reductions now have 50% reduced effectiveness against midboss"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Midboss is takeable earlier by a coordinated group but is far less soloable and harder to cheese with fire-rate slows, pushing it toward a team objective that converts a lead into a Rejuv push sooner."
+  },
+  {
+   "system": "Damage amp and penalty stacking",
+   "change_summary": "Amps and penalties (Rebuttal, Inhibitor, Cheat Death, Curse, Eldritch Shot, etc.) now apply to all Weapon, Melee and Spirit damage including flat item/ability damage and weapon-scaling abilities, stack diminishingly across all damage types, and summons inherit the owner's current amps.",
+   "driving_changes": [
+    "Damage amps and damage penalties on the attacker... now apply to all of their Weapon, Melee and Spirit damage",
+    "Multiple damage amps now stack diminishingly for all damage types",
+    "Summons now use their owner's current damage amps and penalties rather than the ones active when they were spawned",
+    "Outgoing Spirit Damage Reductions... now apply to all Spirit Damage, including flat damage from items"
+   ],
+   "magnitude": "major",
+   "effect_on_play": "Damage-amp items and abilities are stronger and more universal, raising burst ceilings for casters and assassins; stacking multiple amps is less efficient, so one big amp beats two small ones."
+  },
+  {
+   "system": "Permanent buffs (Buff Containers)",
+   "change_summary": "Resist, ability range and move-speed tiers from permanent buffs all rise, and the ability-radius bug on tiers 2-3 is fixed.",
+   "driving_changes": [
+    "Permanent Buffs: Bullet Resist increased from 0.5/0.75/1% to 0.5/1/1.5%",
+    "Permanent Buffs: Spirit Resist increased from 0.5/0.75/1% to 0.5/1/1.5%",
+    "Permanent Buffs: Ability Range increased from 0.25/0.5/0.75% to 0.5/0.75/1%",
+    "Permanent Buffs: Move Speed increased from 0.1/0.2/0.3m to 0.1/0.2/0.4m"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Contesting Buff Containers compounds into a bigger late-game stat edge, rewarding map control and scaling heroes who can afford to detour for them."
+  },
+  {
+   "system": "Unstable Rift",
+   "change_summary": "Trailing bonuses now max at a 20% net-worth deficit instead of 15%, so the Rift gives less help at small gaps.",
+   "driving_changes": [
+    "Unstable Rift: Trailing bonuses (resists, capture speed and trooper count) now reach their max at a 20% net worth deficit instead of 15%"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "A modestly-behind team gets a weaker Rift swing, so the objective is less of a free comeback button for small deficits."
+  },
+  {
+   "system": "Movement tech",
+   "change_summary": "Failed air jumps add escalating air drag to the next ground jump, and heavy melee now resolves immediately when you are immobilized or knocked up mid-swing.",
+   "driving_changes": [
+    "Failed air jumps will make your next ground jump have increasing air drag for each consecutive failed jump",
+    "Heavy Melee: Becoming immobilized during the attack now resolves the punch immediately",
+    "Heavy Melee: Being knocked up during the attack now resolves the punch immediately"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Bunnyhop macro tech is taxed, and heavy melee (crate access, melee trades) is more reliable under CC."
+  },
+  {
+   "system": "Rejuv crystal",
+   "change_summary": "Claiming a rejuv crystal now dispels non-ult debuffs before the heal.",
+   "driving_changes": [
+    "Claiming a rejuv crystal now also dispels non-ult debuffs on your hero (before the heal)"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Rejuv is a stronger reset for a debuffed team, making the post-Midboss push safer."
+  }
+ ],
+ "tempo_shift": {
+  "direction": "toward_tempo",
+  "confidence": 0.58,
+  "why": "First-kill bonus up, comeback souls down ~5%, weaker Rift trailing bonuses and squishier early HP all reward converting an early lead; the counter-currents (per-boon bullet growth, late crate value, stronger permanent buffs) push power later but don't restore the comeback levers."
+ },
+ "archetype_effects": [
+  {
+   "archetype": "gun carry",
+   "direction": "down",
+   "magnitude": "moderate",
+   "why": "The +5% bullet damage growth per boon explicitly excludes Haze, Holliday, Venator, Vindicta, Warden and Wraith, and the 7% orb pickup cut punishes their safe ranged farm."
+  },
+  {
+   "archetype": "burst caster",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "The damage-amp rework makes amps apply to flat ability and item damage, and 8% lower base HP means burst kills earlier."
+  },
+  {
+   "archetype": "mobile assassin",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Richer first blood (175) plus the amp rework raise pick-off value, though the air-jump drag nerf trims escape tech."
+  },
+  {
+   "archetype": "poke/siege",
+   "direction": "down",
+   "magnitude": "moderate",
+   "why": "Reduced orb drop (42m) and pickup range force closer positioning, undoing the safe max-range farm these kits rely on."
+  },
+  {
+   "archetype": "late scaler",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Per-boon bullet growth, higher crate value after ~25 min and stronger permanent buffs compound, even as comeback souls were trimmed."
+  },
+  {
+   "archetype": "tank/frontline",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "why": "8% lower base HP hurts early, but Haunt damage +30% makes their safer jungle clear and the resist permanent-buff buffs offset it."
+  },
+  {
+   "archetype": "lane bully",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "First-kill bonus and squishier early HP reward early pressure, though +10% trooper damage makes dives riskier."
+  },
+  {
+   "archetype": "support/healer",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "why": "Faster health-snack respawns help sustain, but nothing in the systems layer moves heal throughput."
+  }
+ ],
+ "intent_read": "Valve is tightening the early game: squishier bases, richer first blood and trimmed comeback levers push teams to convert leads before the trailing side recovers, while the per-boon bullet growth and stronger permanent buffs keep the late game from flattening. The Haunt and Midboss changes read as making jungle and the central objective riskier, team-oriented commitments rather than solo-farm or solo-cheese lines."
+}

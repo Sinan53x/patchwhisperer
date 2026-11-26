@@ -1,0 +1,582 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Lycan Claws and Go For The Throat now hit invisible enemies and Tail Whack hits targets inside Steam Vents — fix-driven, but they remove real whiffs on her two damage tools.",
+    "Boot Kick resumes after Paradox's Kinetic Carbine Time-Stop instead of dying in place."
+   ],
+   "indirect_reasons": [
+    "She is not on the excluded gun-carry list, so she receives the +5% bullet damage growth per boon on the Stalker/Point Blank/Grit gun-tank shell.",
+    "Three of her five listed losing lanes got direct nerfs: Lady Geist (Essence Bomb 90->85, scaling 1.35->1.3), Holliday (ammo 10->8, bullet damage per boon 1.144->1.05) and Mina (Love Bites 1.85->1.5, regen 2->1.5).",
+    "Bebop's Grapple Arm now counts as a Light Melee for item procs instead of full heavy value, trimming the burst of another listed loss.",
+    "The 8% base HP cut lands on a frontline that trades early, but her Restorative Shot/Melee Lifesteal sustain core is untouched and faster health snacks cover the lane."
+   ],
+   "build_changes": [
+    "No swap forced: none of her slots moved. Just note her late gun curve now improves per boon where the pure carries' does not, so extend fights rather than rush them."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Fix-only notes, but she gets the +5% bullet growth and three of her losing lanes got nerfed.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Invis targets",
+     "old": null,
+     "new": null,
+     "text": "Lycan Claws now hits invisible enemies",
+     "effect": "good",
+     "ability": "Lycan Claws"
+    },
+    {
+     "label": "Invis targets",
+     "old": null,
+     "new": null,
+     "text": "Go For The Throat now hits invisible enemies",
+     "effect": "good",
+     "ability": "Go For The Throat"
+    },
+    {
+     "label": "Steam Vents",
+     "old": null,
+     "new": null,
+     "text": "Tail Whack now hits enemies in vents",
+     "effect": "good",
+     "ability": "Tail Whack"
+    },
+    {
+     "label": "Time-Stop",
+     "old": null,
+     "new": null,
+     "text": "Boot Kick resumes after Kinetic Carbine",
+     "effect": "good",
+     "ability": "Boot Kick"
+    },
+    {
+     "label": "Tooltip",
+     "old": null,
+     "new": null,
+     "text": "Bola lists disabled and interrupted abilities",
+     "effect": "neutral",
+     "ability": "Entangling Bola"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Radiant Daggers' spirit amp now applies to flat Spirit Damage (Stalker and similar), a genuine damage fix on the ability her whole burst window runs through.",
+    "Light Eater now hits enemies hidden in Steam Vents."
+   ],
+   "indirect_reasons": [
+    "The amp rework makes amps apply to all weapon, melee and spirit damage including flat item/ability damage, and 8% base HP off every hero raises her one-rotation kill ceiling.",
+    "Cheat Death 90->105s and Dispel Magic 45->52s remove anti-burst and anti-CC answers from the targets she dives.",
+    "Her highest-WR item, Witchmail (60.6%), is untouched — the Air Drop/Ava CDR fix does not change her but nothing takes the slot away.",
+    "Harder Haunts (30% more ability damage, 5% less bounty) keep the jungle closed to a low-HP caster with no camp route."
+   ],
+   "build_changes": [
+    "Keep Spirit Lifesteal + Torment Pulse as the sustain layer; the amp fix means spirit-side item damage now scales with her amp, so spirit buys are slightly better than raw regen."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Amp now counts flat item spirit damage and everyone is squishier, but she still has no farm route or escape.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Amp fix",
+     "old": null,
+     "new": null,
+     "text": "Spirit amp now applies to flat spirit damage",
+     "effect": "good",
+     "ability": "Radiant Daggers"
+    },
+    {
+     "label": "Steam Vents",
+     "old": null,
+     "new": null,
+     "text": "Now hits enemies hidden in vents",
+     "effect": "good",
+     "ability": "Light Eater"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Rule, Ratannia! knockup duration +35% and banner move speed 4m->5m — the ult he uses to force hub fights gets longer lockdown and faster engage.",
+    "Royal Pestments T2 bullet return 15%->20%, plus the T3 fix so it works against >250-damage shotgun hits."
+   ],
+   "indirect_reasons": [
+    "He is not on the excluded list, so his Monster Rounds/High-Velocity Rounds/Opening Rounds gun-bruiser shell gets the +5% bullet damage growth per boon.",
+    "Heavy crates drop from 46+3.6/minute to 36+4.0/minute — his 116-heavy-melee route of guaranteed ~58-soul crates pays about 12% less until the ~25-minute crossover.",
+    "Kelvin, one of the sustain supports that blanks his damage window, lost Arctic Beam spirit scaling (0.38->0.32, T2 0.6->0.5) and a second of cooldown.",
+    "Haunts hit 30% harder, which a 800-HP regen frontline absorbs better than the squishy clearers he contests camps against."
+   ],
+   "build_changes": [
+    "Stop opening with crate sweeps: value the lane and Haunt income first and treat heavy crates as a post-25-minute income line.",
+    "Fill a vitality/heal slot (Extra Health/Fortitude) sooner than before — the base-HP cut thins the opening he used to win outright."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Bigger knockup and faster banner on a top frontline, but his crate route pays less before 25 minutes.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Ult move speed",
+     "old": "4m",
+     "new": "5m",
+     "text": null,
+     "effect": "good",
+     "ability": "Rule, Ratannia!"
+    },
+    {
+     "label": "Knockup",
+     "old": null,
+     "new": null,
+     "text": "Duration increased by 35%",
+     "effect": "good",
+     "ability": "Rule, Ratannia!"
+    },
+    {
+     "label": "T2",
+     "old": "15%",
+     "new": "20%",
+     "text": null,
+     "effect": "good",
+     "ability": "Royal Pestments"
+    },
+    {
+     "label": "T3 fix",
+     "old": null,
+     "new": null,
+     "text": "Now works vs >250-damage shotgun hits",
+     "effect": "good",
+     "ability": "Royal Pestments"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.45,
+   "direct_reasons": [
+    "Spirit resist scaling 0.05->0.02 is the third straight cut to the resist wall that carries her bruiser play.",
+    "Threadsap duration 16s->10s with T2 +8s->+6s costs most of her sustained window; the 8->12 spirit damage per bullet only partly repays it.",
+    "Granny Long Legs got worse where it matters — getting parried now stuns her, heavy melee no longer hits through walls, and melee cooldowns match normal melees (heavy only 0.1s faster).",
+    "Feed The Birds is the offset: max damage 450->650 and range 18m->20m, but time-to-max 3.5s->4s and the pigeon is blocked by invulnerable/unstoppable targets."
+   ],
+   "indirect_reasons": [
+    "Two of her listed counters were nerfed directly: Kelvin (Arctic Beam scaling 0.38->0.32, cooldown 28->29s) and Holliday (ammo 10->8, bullet damage per boon 1.144->1.05, Crackshot scaling 1.116->0.9).",
+    "Her whole core is untouched by the item patch — Spiritual Overflow is tooltip-only, so nothing she buys moved.",
+    "8% base HP off everyone thins her early brawl, but 30%-harder Haunts are survivable for a regen-melee clearer, unlike the squishy one-cycle clearers."
+   ],
+   "build_changes": [
+    "Buy duration/cooldown uptime (Duration Extender, Compress Cooldown) over more spirit — your damage window is shorter, not smaller.",
+    "Watch the brew icons now that segments are always colored and hold the cast for the brew you need; do not open blind."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Ult now hits for 650, but her resist wall and Threadsap duration got cut again — weaker, still the top win rate.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Spirit resist",
+     "old": "0.05",
+     "new": "0.02",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Move speed",
+     "old": "6.5m",
+     "new": "6.4m",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Duration",
+     "old": "16s",
+     "new": "10s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Threadsap"
+    },
+    {
+     "label": "Duration T2",
+     "old": "+8s",
+     "new": "+6s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Threadsap"
+    },
+    {
+     "label": "Damage per bullet",
+     "old": "8",
+     "new": "12",
+     "text": null,
+     "effect": "good",
+     "ability": "Threadsap"
+    },
+    {
+     "label": "Parried",
+     "old": null,
+     "new": null,
+     "text": "Getting parried now stuns you",
+     "effect": "bad",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Wall hits",
+     "old": null,
+     "new": null,
+     "text": "Heavy melee no longer hits through walls",
+     "effect": "bad",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Melee timing",
+     "old": null,
+     "new": null,
+     "text": "Heavy melee 0.1s faster, cooldowns match normal",
+     "effect": "neutral",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Range",
+     "old": "18m",
+     "new": "20m",
+     "text": null,
+     "effect": "good",
+     "ability": "Feed The Birds"
+    },
+    {
+     "label": "Max damage",
+     "old": "450",
+     "new": "650",
+     "text": null,
+     "effect": "good",
+     "ability": "Feed The Birds"
+    },
+    {
+     "label": "Time to max",
+     "old": "3.5s",
+     "new": "4s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Feed The Birds"
+    },
+    {
+     "label": "Pigeon",
+     "old": null,
+     "new": null,
+     "text": "Blocked by invulnerable or unstoppable targets",
+     "effect": "bad",
+     "ability": "Feed The Birds"
+    },
+    {
+     "label": "Channel UI",
+     "old": null,
+     "new": null,
+     "text": "Shows lost lock-ons and range",
+     "effect": "good",
+     "ability": "Feed The Birds"
+    },
+    {
+     "label": "Zipline",
+     "old": null,
+     "new": null,
+     "text": "Brew can be started on a zipline",
+     "effect": "good",
+     "ability": "Baba's Brew"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [
+    "Setup Bishop T2 now opens the second-bishop recast window without a recall — more double-bishop uptime on the ability that is now his damage.",
+    "Rook Battery no longer disappears on Paradox Time Wall or Violet's Living Ink, and rooks reflect off heavy crates instead of being destroyed."
+   ],
+   "indirect_reasons": [
+    "Move King and Move Piece now grant Spellslinger/Radiant Regeneration charges, a charge-item line his kit could not cycle before.",
+    "Both of his listed losing lanes got stronger, not weaker: Rat King (+35% knockup, 4m->5m banner speed) and Celeste (amp now hits flat spirit damage).",
+    "The amp rework pushing amps onto flat ability and item damage helps a caster whose damage is ability-flat, but 8% base HP off and +10% trooper damage make his HVR/Opening Rounds lane crutch worse."
+   ],
+   "build_changes": [
+    "If you were skipping charge items, Spellslinger is now testable off Move King/Move Piece — but keep Superior Cooldown/Greater Expansion as the backbone and skip the gun-lane path."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Rooks stop dying to Time Wall and crates, and charge items finally cycle on Move King and Move Piece.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "T2 recast",
+     "old": null,
+     "new": null,
+     "text": "Second bishop without recalling",
+     "effect": "good",
+     "ability": "Setup Bishop"
+    },
+    {
+     "label": "Rook durability",
+     "old": null,
+     "new": null,
+     "text": "Survives Time Wall/Ink, reflects off crates",
+     "effect": "good",
+     "ability": "Rook Battery"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Solomon: Setup Bishop - Upgrading to T2 with a bishop already deployed now opens the recast window for the second bishop instead of requiring a recall",
+     "effect": "neutral",
+     "ability": null
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Strix Salvo cooldown 25s->26s and spirit scaling 0.681->0.62 is a third consecutive cut to his main mark damage.",
+    "Chimera Mk1 explosion radius 8m->6.5m shrinks the overheat-dive AoE by roughly a fifth on a kit that dives into groups.",
+    "Jetpack keeps momentum slightly better but switches direction less in air; the Jettison Fuel fix lets it actually trigger Spellslinger/Radiant Regeneration."
+   ],
+   "indirect_reasons": [
+    "8% base HP off every hero is worst for a 730-HP flyer who has to commit to land his marks, and a whiffed dive still costs the 35s+ respawn.",
+    "Charge items are now a real line (both Jettison Fuel and Strix Salvo grant charges), but Radiant Regeneration's 10-30 gutting caps how much that pays.",
+    "Express Shot's secondary-fire growth cut trims his hybrid charged-shot variant; Indomitable now blocks Baba's pigeon transformation and he is its only listed buyer — niche upside."
+   ],
+   "build_changes": [
+    "Lean into the spirit mark build with Spellslinger charges rather than the Express Shot hybrid.",
+    "Aim Chimera Mk1 as a single-target overheat hit — 6.5m no longer clips a stacked team."
+   ],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Third straight Strix scaling cut plus a 6.5m Chimera radius — the dive still marks, it just finishes less.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "25s",
+     "new": "26s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Strix Salvo"
+    },
+    {
+     "label": "Spirit scaling",
+     "old": "0.681",
+     "new": "0.62",
+     "text": null,
+     "effect": "bad",
+     "ability": "Strix Salvo"
+    },
+    {
+     "label": "Radius",
+     "old": "8m",
+     "new": "6.5m",
+     "text": null,
+     "effect": "bad",
+     "ability": "Chimera Mk1"
+    },
+    {
+     "label": "Overheat",
+     "old": null,
+     "new": null,
+     "text": "Shorter air return after impact",
+     "effect": "neutral",
+     "ability": "Chimera Mk1"
+    },
+    {
+     "label": "Jetpack",
+     "old": null,
+     "new": null,
+     "text": "Slightly more momentum preserved",
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Jetpack",
+     "old": null,
+     "new": null,
+     "text": "Less mid-air direction switching",
+     "effect": "neutral",
+     "ability": null
+    },
+    {
+     "label": "Charges",
+     "old": null,
+     "new": null,
+     "text": "Jettison Fuel now triggers charge items",
+     "effect": "good",
+     "ability": "Jettison Fuel"
+    },
+    {
+     "label": "Indicator",
+     "old": null,
+     "new": null,
+     "text": "Low-HP enemies show a health bar",
+     "effect": "good",
+     "ability": "Close The Deal"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Deadman Danny: Chimera Mk1 - Reduced distance that Danny returns to the air after impacting an enemy while overheating",
+     "effect": "neutral",
+     "ability": null
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [
+    "Living Ink T3 bullet damage +30%->+45% and its bullet damage no longer has falloff — buffs pointed at the gun line her own usage data stopped buying.",
+    "Melee troopers now swing at a drawing and break it in ~5 hits (~5.7s), so path-blocking zoner value drops."
+   ],
+   "indirect_reasons": [
+    "Living Ink now grants a Spellslinger/Radiant Regeneration charge, a new option for a cooldown-gated caster whose only above-baseline buys are Superior Cooldown and Boundless Spirit.",
+    "8% base HP off everyone is bad for a ~710-HP caster with no dash; harder Haunts (30% more damage) keep her off camps she never cleared anyway.",
+    "Frontline HP stacks she struggles against moved apart: Rat King got buffed (+35% knockup, 4m->5m banner speed) while Baba's resist scaling was cut 0.05->0.02."
+   ],
+   "build_changes": [
+    "Stay on the spirit caster path; the Living Ink T3 buffs only matter if you were still on the gun line, which the data says almost nobody is."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Bullet buffs land on a gun line nobody plays; troopers now break her drawings in about six seconds.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "T3",
+     "old": "+30%",
+     "new": "+45%",
+     "text": null,
+     "effect": "good",
+     "ability": "Living Ink"
+    },
+    {
+     "label": "Falloff",
+     "old": null,
+     "new": null,
+     "text": "Bullet damage no longer has falloff",
+     "effect": "good",
+     "ability": "Living Ink"
+    },
+    {
+     "label": "Troopers",
+     "old": null,
+     "new": null,
+     "text": "Melee troopers break a drawing in ~5.7s",
+     "effect": "bad",
+     "ability": "Living Ink"
+    },
+    {
+     "label": "Cancelled",
+     "old": null,
+     "new": null,
+     "text": "Drawing cancels if the stroke breaks",
+     "effect": "neutral",
+     "ability": "Living Ink"
+    },
+    {
+     "label": "Mid-Boss fix",
+     "old": null,
+     "new": null,
+     "text": "Draw no longer spawns Mid-Boss underground",
+     "effect": "neutral",
+     "ability": "Living Ink"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Bullet velocity -30% with a steeper long-range falloff (tagged neutral, but it is a hit for a marksman who stacks gun damage into charges).",
+    "Leech Therapy projectile speed -15% makes her heal/damage leech easier to sidestep."
+   ],
+   "indirect_reasons": [
+    "Healing Needles no longer grants a Spellslinger/Radiant Regeneration charge, removing a charge cycle from her ability uptime.",
+    "She is not on the excluded list, so she does get the +5% bullet damage growth per boon — a partial offset that keeps the Titanic mag-dump close-range build live.",
+    "8% base HP off everyone is worst for her 0-regen, 730-HP frame, though health snacks respawning 180s->120s blunts the lane tax."
+   ],
+   "build_changes": [
+    "Play closer: the velocity cut pushes the Titanic Magazine mag-dump over long-range poke, and don't value Ricochet for reach any more.",
+    "Lean on Superior Cooldown/Duration ability uptime instead of the charge-item cycle Healing Needles can no longer feed."
+   ],
+   "tier_before": "A",
+   "tier_after": "B",
+   "one_liner": "-30% bullet velocity is the real note: a marksman-healer who now has to fight closer to land anything.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Bullet velocity",
+     "old": null,
+     "new": null,
+     "text": "-30%, steeper long-range falloff",
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Projectile speed",
+     "old": null,
+     "new": null,
+     "text": "-15% projectile speed",
+     "effect": "bad",
+     "ability": "Leech Therapy"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  }
+ ]
+}

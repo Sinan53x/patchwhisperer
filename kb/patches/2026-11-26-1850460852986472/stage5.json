@@ -1,0 +1,152 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "keep",
+   "one_liner": "Traps can't be shot before arming — his Graves counter is gone and the buff is real.",
+   "direct": "Snap Trap is immune to weapon damage until armed, Melee Resist now counts boon bullet resist, and Gutshot drops 23s->20s.",
+   "indirect": "Graves lost fire rate and move speed, and Vindicta's Sharpshooter/orb nerfs soften his worst lane; the Rejuv bounty split is a small personal income cut.",
+   "build_adjustments": [
+    "Pre-place traps into Graves and weapon-damage abilities again — stop holding them for fight setup.",
+    "Keep Battle Vest/Bullet Lifesteal; the Melee Resist fix finally pays the bullet resist you already buy."
+   ],
+   "confidence": 0.65
+  },
+  {
+   "hero": "Haze",
+   "verdict": "keep",
+   "one_liner": "Fixation untouched, but she's one of six carries who miss the new per-boon gun growth.",
+   "direct": "No direct changes.",
+   "indirect": "Excluded from the +5% bullet growth per boon, orb drop 42m with 7% less pickup, Capacitor 43->37 and 8% lower base HP — a relative slide from S to A, not a collapse.",
+   "build_adjustments": [
+    "Stay on the Fixation single-target core longer; the Ricochet/Capacitor pivot is weaker now.",
+    "Skip Capacitor as a damage slot — buy it only for the dash-disable utility."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "bench",
+   "one_liner": "Move speed, sprint, regen, card generation and Full Auto scaling all cut in one patch.",
+   "direct": "Move speed 7.2m->6.8m, sprint 1.6m->1.2m, regen 2->1, Card Trick generation -20%, Full Auto T3 0.045->0.03 spirit.",
+   "indirect": "Dispel Magic 45->52s hits her 85%-buy sustain build, she is excluded from the per-boon bullet growth, and the orb/pickup cut trims her farm.",
+   "build_adjustments": [
+    "Replace Dispel Magic with Spirit Shielding or Witchmail as the second anti-focus slot.",
+    "Lean harder on Quicksilver Reload/Rapid Rounds uptime now that card generation is thinner."
+   ],
+   "confidence": 0.68
+  },
+  {
+   "hero": "Warden",
+   "verdict": "keep",
+   "one_liner": "+8% health per boon cancels the global HP shift; Last Stand is now a fight-winner.",
+   "direct": "Health per boon +8%, Willpower T1 adds +50 barrier, Last Stand hero lifesteal 75->90% and non-hero 10->15%.",
+   "indirect": "He is on the excluded list so he misses the +5% bullet growth, and the tempo shift still punishes a late gun scaler — but Lady Geist, a listed loss, took Essence Bomb nerfs.",
+   "build_adjustments": [
+    "Pair Last Stand with Battle Vest/Bullet Lifesteal, which never turn off, rather than pure gun stats."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "watch",
+   "one_liner": "Tighter execute, but a Bloodletting fix and four nerfed counters hold him level.",
+   "direct": "Killing Blow T3 threshold 10%->8%, Bloodletting no longer defers blocked damage, Slice and Dice T2/T3 swapped.",
+   "indirect": "Four of his five listed losses were nerfed (Baba, Holliday, Lady Geist, Yamato), but 8% lower base HP and 30% harder Haunts tax a regen-shell bruiser.",
+   "build_adjustments": [
+    "Plated Armor or Spellbreaker now genuinely pay off with the Bloodletting fix — buy one."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "watch",
+   "one_liner": "Two clean Shadow Transformation fixes, but her Reverb capstone now loses to Spellbreaker.",
+   "direct": "Shadow Transformation no longer wastes stamina or an air dash, and her other abilities no longer break as it ends.",
+   "indirect": "Mystic Reverb now counts Spellbreaker's reduction, cutting her post-20m finisher; four listed losses (Vindicta, Lady Geist, Ivy, Holliday) were nerfed.",
+   "build_adjustments": [
+    "Against Spellbreaker buyers, move Reverb gold into Tankbuster and raw spirit burst."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Mina",
+   "verdict": "bench",
+   "one_liner": "Love Bites scaling cut a fifth, regen and dive range trimmed, cleanse cooldown up.",
+   "direct": "Love Bites spirit scaling 1.85->1.5, base regen 2->1.5, Sanguine Retreat T3 range 4m->3m, and the 2nd->3rd cast now has a delay.",
+   "indirect": "Dispel Magic 45->52s hits her ~96-100% backbone, Spirit Burn 8->7s trims the gun-weave path, and Reverb is now cut by Spellbreaker.",
+   "build_adjustments": [
+    "Level Love Bites T2 (+0.35 scaling) first to claw back the cut.",
+    "Buy charge items (Spellslinger/Radiant Regeneration) now that Sanguine Retreat recast grants charges."
+   ],
+   "confidence": 0.7
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "watch",
+   "one_liner": "Carbine burst trimmed on top of her item nerfs; ability-burst is the only line left.",
+   "direct": "Kinetic Carbine max damage 125%->110% and T3 +55%->+40% cut the burst her picks convert.",
+   "indirect": "Express Shot growth cut, Sharpshooter falloff 20->18%, orb drop 42m, and she misses the per-boon bullet growth — the amp rework is her only tailwind.",
+   "build_adjustments": [
+    "Commit to Slowing Hex/Mystic Burst/Tankbuster/Compress Cooldown over the HVR crit line.",
+    "Do not buy both Sharpshooter and Express Shot."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "keep",
+   "one_liner": "Two quality-of-life fixes, but the meta and the Dispel cooldown still work against him.",
+   "direct": "Dust Devil's cooldown now starts immediately and resumes after Kinetic Carbine; Traveler's alt-cast targets his healing area.",
+   "indirect": "Dispel Magic 45->52s hits his 80-96% core, 8% lower base HP plus 10% stronger troopers worsen his thin lane, and Mo & Krill got better.",
+   "build_adjustments": [
+    "Treat Dispel Magic as a single-use slot at 52s; consider Spirit Shielding for the second anti-CC need."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "Napalm connects more often and the amp rework feeds his burn; still C.",
+   "direct": "Napalm initial radius 0.5m->0.75m.",
+   "indirect": "He gets the +5% per-boon bullet growth, amps now boost flat burn and item damage, and Dispel at 52s lets burn stick — offset by Haunt spirit resist and 8% less base HP.",
+   "build_adjustments": [
+    "Value Escalating Exposure over raw spirit stacking now that amps hit flat damage.",
+    "Use the faster health-snack respawn (180->120s) instead of early regen buys on your jungle route."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "watch",
+   "one_liner": "Magazine and per-boon gun damage both cut; her pick burst is thinner.",
+   "direct": "Ammo 10->8, bullet damage per boon 1.144->1.05, Crackshot spirit scaling 1.116->0.9.",
+   "indirect": "She is excluded from the +5% bullet growth, but richer first blood (125->175) and the amp rework on Mystic Burst reward her pick playstyle.",
+   "build_adjustments": [
+    "Buy Extra Charge/Rapid Recharge over raw damage — the magazine cut makes reload uptime the constraint.",
+    "Shift value toward the spirit-pick line over the gun hybrid."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "keep",
+   "one_liner": "Nothing direct, but his two worst lanes got trimmed and the jungle got harder in his favour.",
+   "direct": "No direct changes.",
+   "indirect": "Kelvin (39% lane) and Ivy (42%) both took nerfs, the 30% harder Haunts are a sustain check his melee-lifesteal shell passes, and heavy melee resolving when immobilized protects his crate access.",
+   "build_adjustments": [
+    "Keep the spirit-melee core; one Healbane source is still enough, skip the anti-heal variant."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Billy",
+   "verdict": "keep",
+   "one_liner": "Blasted's bullet amp now actually works on every bullet and against barriers.",
+   "direct": "Blasted's amp applies vs barriers and no longer skips bullets at low weapon damage; Bashdown resolves faster when immobilized; Rising Ram resumes after Time-Stop.",
+   "indirect": "He gains the +5% per-boon bullet growth, Holliday (a listed loss) lost ammo and gun growth, and harder Haunts favour a frontline that trades HP.",
+   "build_adjustments": [],
+   "confidence": 0.5
+  }
+ ]
+}

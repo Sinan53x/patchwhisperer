@@ -1,0 +1,600 @@
+{
+ "heroes": [
+  {
+   "hero": "Bebop",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Grapple Arm now counts as a Light Melee for Spirit Strike, Spirit Snatch, Melee Lifesteal and Lifestrike instead of granting their full Heavy Melee value, so the hook combo's item procs lose damage."
+   ],
+   "indirect_reasons": [
+    "Orb drop range 45m->42m plus 7% smaller ground pickup range push laners closer to the wave, which is exactly the range his hook punishes.",
+    "Cheat Death cooldown 90s->105s makes the anti-burst reset rarer on the carries his hook combo kills.",
+    "Lady Geist and Kelvin, both listed Bebop losses, took direct nerfs (Essence Bomb 1.35->1.3 scaling and 90->85 damage; Arctic Beam 28s->29s and 0.38->0.32 scaling).",
+    "Mo & Krill, who Bebop beats, gained ammo 20->25 and a Scorn barrier-heal fix."
+   ],
+   "build_changes": [
+    "Delay Spirit Strike/Spirit Snatch relative to Headshot Booster/Headhunter; they no longer get heavy-melee value off Grapple."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Hook procs drop to light-melee value, though the closer orb range feeds him targets.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Grapple melee",
+     "old": null,
+     "new": null,
+     "text": "Grapple counts as Light Melee for items",
+     "effect": "bad",
+     "ability": "Grapple Arm"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Calico",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Leaping Slash now slashes on contact with the first hero in its path instead of after passing them, so the burst hit lands reliably.",
+    "Leaping Slash T3 +90->+100 damage and 50->60% cooldown reduction on hero hit sharpen both the burst and the reset."
+   ],
+   "indirect_reasons": [
+    "Witchmail's CDR is no longer wasted while Ava damage-locks her, turning a dead slot into a real buy.",
+    "The amp rework pushes spirit-damage reductions onto flat item and ability damage, which suits her spirit-melee burst, and 8% lower base HP shortens her kill window.",
+    "Three of her listed losses took direct nerfs: Lady Geist (Essence Bomb), Wraith (move speed 7.2->6.8m, Card Trick generation -20%), Paradox (Kinetic Carbine 125->110%).",
+    "Tempo shift toward early conversion rewards her dive timing; Haunts hitting 30% harder punishes squishier one-cycle clearers more than her."
+   ],
+   "build_changes": [
+    "Witchmail is now a live option through Ava instead of a wasted slot."
+   ],
+   "tier_before": "C",
+   "tier_after": "B",
+   "one_liner": "Leaping Slash lands on contact and hits harder, and three of her worst lanes got nerfed.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Hit timing",
+     "old": null,
+     "new": null,
+     "text": "Slashes on contact with the first hero hit",
+     "effect": "good",
+     "ability": "Leaping Slash"
+    },
+    {
+     "label": "T3 damage",
+     "old": "+90",
+     "new": "+100",
+     "text": null,
+     "effect": "good",
+     "ability": "Leaping Slash"
+    },
+    {
+     "label": "T3 CDR",
+     "old": "50%",
+     "new": "60%",
+     "text": null,
+     "effect": "good",
+     "ability": "Leaping Slash"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Grey Talon",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Sharpshooter falloff 20->18% trims his gun-poke capstone in the same patch orb drop fell 45m->42m and ground pickup range lost 7%.",
+    "8% lower base HP hurts an immobile flyer's lane, and the poke/siege archetype is down moderate across the systems layer.",
+    "Offsetting: he is not on the excluded list, so he does get the +5% bullet damage growth per boon that Vindicta and Warden miss.",
+    "Four of his listed losses were nerfed this patch: Lady Geist, Ivy, Holliday and Kelvin."
+   ],
+   "build_changes": [
+    "Take the hybrid owl weapon half further into per-boon growth and fight at mid range instead of max range; max-range last-hitting is no longer safe."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Sharpshooter and the orb-range cut squeeze his poke, but he still gains the per-boon bullet growth.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mo & Krill",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Ammo 20->25 extends his gun cycle by a fifth.",
+    "Scorn now counts barrier-absorbed damage when converting bonus damage into healing.",
+    "Combo no longer flings him away from tethered or roped targets, and Burrow passes under the Luggage Cart."
+   ],
+   "indirect_reasons": [
+    "Holliday, a listed Mo & Krill loss, took ammo 10->8, bullet damage per boon 1.144->1.05 and Crackshot spirit scaling 1.116->0.9.",
+    "Lady Geist, another listed loss, lost Essence Bomb damage 90->85 and spirit scaling 1.35->1.3.",
+    "Lash, who beats him, had Death Slam's ledge and bridge geometry fixed so the slam lands more often.",
+    "8% lower base HP thins his early frontline body, and Haunts hitting 30% harder taxes his jungle path."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Free ammo, a Scorn heal fix and two nerfed counters — small but all in the right direction.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Ammo",
+     "old": "20",
+     "new": "25",
+     "text": null,
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Scorn healing",
+     "old": null,
+     "new": null,
+     "text": "Counts damage absorbed by barriers",
+     "effect": "good",
+     "ability": "Scorn"
+    },
+    {
+     "label": "Combo",
+     "old": null,
+     "new": null,
+     "text": "No longer flung off tethered or roped targets",
+     "effect": "good",
+     "ability": "Combo"
+    },
+    {
+     "label": "Burrow",
+     "old": null,
+     "new": null,
+     "text": "Passes under Doorman's Luggage Cart",
+     "effect": "good",
+     "ability": "Burrow"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Shiv",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Killing Blow T3 enemy health threshold 10%->8% narrows his execute.",
+    "Bloodletting no longer adds Plated Armor/Spellbreaker-blocked damage to deferred damage, a real survivability fix.",
+    "Slice and Dice's T2 spirit resist shred and T3 impact damage swapped tiers."
+   ],
+   "indirect_reasons": [
+    "Four of his five listed losses were nerfed this patch: Baba (spirit resist scaling 0.05->0.02, move speed 6.5->6.4m), Holliday (ammo and bullet growth), Lady Geist (Essence Bomb) and Yamato (fixes only).",
+    "8% lower base HP early hurts a bruiser who fights from a regen shell, and Haunts hit 30% harder while paying 5% less.",
+    "Cheat Death 90s->105s and Dispel Magic 45s->52s make burst easier to survive, but he buys neither."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "A tighter execute, but a Bloodletting fix and four nerfed counters keep him roughly where he was.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "T3 threshold",
+     "old": "10%",
+     "new": "8%",
+     "text": null,
+     "effect": "bad",
+     "ability": "Killing Blow"
+    },
+    {
+     "label": "Blocked damage",
+     "old": null,
+     "new": null,
+     "text": "Blocked damage no longer added to deferred damage",
+     "effect": "good",
+     "ability": "Bloodletting"
+    },
+    {
+     "label": "Talent swap",
+     "old": null,
+     "new": null,
+     "text": "T2 and T3 effects swapped",
+     "effect": "neutral",
+     "ability": "Slice and Dice"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Ivy",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Health per boon cut 6% on top of the global shift of base HP into boons, so she is smaller at every boon level.",
+    "Stone Form's -25s cooldown moves from T2 to T3 while the +0.75s stun moves to T2, and T3 spirit scaling drops 1.5->1.2.",
+    "Air Drop's 300 barrier moves from T1 to T2 while the +32% slow moves to T1, delaying her engage protection by an upgrade."
+   ],
+   "indirect_reasons": [
+    "Witchmail's CDR is no longer wasted while Air Drop damage-locks her, so it finally pays on her.",
+    "Capacitor shock damage 43->37 lands on the late utility slot in her gun core.",
+    "Health Nova spirit scaling 1.1->1.25 rewards the spirit-support line her gun-first build skips, so it widens the split rather than closing it."
+   ],
+   "build_changes": [
+    "Take Stone Form's stun at T2 and the cooldown at T3 — the peel window arrives earlier, the uptime later.",
+    "Witchmail is worth a slot now that Air Drop no longer wastes its CDR."
+   ],
+   "tier_before": "A",
+   "tier_after": "B",
+   "one_liner": "Health per boon down 6% and Air Drop's barrier pushed to T2, though Witchmail finally works on her.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Stone Form T2",
+     "old": "-25s Cooldown",
+     "new": "+0.75s Stun Duration",
+     "text": null,
+     "effect": "good",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "Stone Form T3",
+     "old": "+0.75s Stun + spirit scaling",
+     "new": "-25s Cooldown + spirit scaling",
+     "text": null,
+     "effect": "neutral",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "T3 scaling",
+     "old": "+1.5",
+     "new": "+1.2",
+     "text": null,
+     "effect": "bad",
+     "ability": "Stone Form"
+    },
+    {
+     "label": "Air Drop T1",
+     "old": "300 Barrier to Ivy",
+     "new": "+32% Slow for 3s on enemies hit",
+     "text": null,
+     "effect": "bad",
+     "ability": "Air Drop"
+    },
+    {
+     "label": "Air Drop T2",
+     "old": "+32% Slow for 3s",
+     "new": "300 Barrier to Ivy",
+     "text": null,
+     "effect": "good",
+     "ability": "Air Drop"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Ivy: Health per boon reduced by 6%",
+     "effect": "neutral",
+     "ability": null
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Warden",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [
+    "Health per boon +8% directly offsets the global shift of base HP into boons.",
+    "Willpower T1 now adds +50 barrier on top of its existing effect.",
+    "Last Stand hero lifesteal 75%->90% and non-hero lifesteal 10%->15%."
+   ],
+   "indirect_reasons": [
+    "He is on the excluded list, so he does not receive the +5% bullet damage growth per boon every other hero got — a relative loss on a gun carry.",
+    "The tempo shift toward early conversion works against a late gun scaler who wants the game to reach his spike.",
+    "Lady Geist, a listed Warden loss, took Essence Bomb nerfs (90->85 damage, 1.35->1.3 scaling)."
+   ],
+   "build_changes": [
+    "Last Stand at 90% hero lifesteal is now a real fight-swinging ultimate; pair it with Battle Vest/Bullet Lifesteal, which never turn off, rather than leaning pure gun stats."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "+8% health per boon and a 90% lifesteal Last Stand, but he's excluded from the new bullet growth.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Willpower T1",
+     "old": null,
+     "new": null,
+     "text": "Now also increases the barrier by +50",
+     "effect": "good",
+     "ability": "Willpower"
+    },
+    {
+     "label": "Hero lifesteal",
+     "old": "75%",
+     "new": "90%",
+     "text": null,
+     "effect": "good",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Non-hero lifesteal",
+     "old": "10%",
+     "new": "15%",
+     "text": null,
+     "effect": "good",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Warden: Health per boon increased by 8%",
+     "effect": "neutral",
+     "ability": null
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Yamato",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Shadow Transformation no longer wastes stamina and an air dash while transforming.",
+    "Shadow Transformation no longer causes issues casting her other abilities as the transformation ends."
+   ],
+   "indirect_reasons": [
+    "Mystic Reverb now counts Spellbreaker's reduction, cutting the post-20m Tankbuster/Reverb capstone in her spirit-burst line.",
+    "Four of her listed losses were nerfed: Vindicta (Sharpshooter 20->18%), Lady Geist (Essence Bomb), Ivy (health per boon -6%) and Holliday (ammo 10->8, bullet growth 1.144->1.05).",
+    "8% lower base HP early cuts both ways for a dive assassin but favours whoever lands the opener, which her kit does."
+   ],
+   "build_changes": [
+    "Against Spellbreaker buyers the Reverb finisher is less reliable; shift that gold toward raw spirit burst and Tankbuster."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Two free fixes and four nerfed counters, but Mystic Reverb no longer pierces Spellbreaker.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Stamina",
+     "old": null,
+     "new": null,
+     "text": "No longer wastes stamina or an air dash",
+     "effect": "good",
+     "ability": "Shadow Transformation"
+    },
+    {
+     "label": "Casting",
+     "old": null,
+     "new": null,
+     "text": "Fixed abilities breaking as it ends",
+     "effect": "good",
+     "ability": "Shadow Transformation"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Lash",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.65,
+   "direct_reasons": [
+    "Death Slam now lifts enemies on surfaces like the Patron-base bridge and no longer snags on ledges, signs and cliff edges.",
+    "Flog now hits enemies hidden in Steam Vents, which still grant invisibility.",
+    "He now sees which individual Death Slam latches lose line of sight during the channel."
+   ],
+   "indirect_reasons": [
+    "Sharpshooter falloff 20->18% cuts the Gun Lash variant's capstone.",
+    "Dispel Magic 45s->52s hits his situational bruiser-flex defensive slot only.",
+    "Four of his five listed losses took direct nerfs: Lady Geist (Essence Bomb), Kelvin (Arctic Beam cooldown and scaling), Ivy (health per boon) and Bebop (Grapple melee value); Venator, whom he beats, got buffed.",
+    "The tempo shift toward early conversion suits an initiator who wants fights now."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Death Slam lands on ledges and bridges, Flog hits vent campers, and four listed losses got nerfed.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Geometry",
+     "old": null,
+     "new": null,
+     "text": "Lifts enemies on bridges and ledges cleanly",
+     "effect": "good",
+     "ability": "Death Slam"
+    },
+    {
+     "label": "Vent hits",
+     "old": null,
+     "new": null,
+     "text": "Now hits enemies hidden in Steam Vents",
+     "effect": "good",
+     "ability": "Flog"
+    },
+    {
+     "label": "LOS readout",
+     "old": null,
+     "new": null,
+     "text": "Shows which latches lose line of sight",
+     "effect": "good",
+     "ability": "Death Slam"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Viscous",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Alt Fire ammo reduced 5->4.",
+    "Now has 10% headshot resist, and Puddle Punch now hits enemies under low ceilings and inside Steam Vents.",
+    "Goo Ball and Splatter no longer bounce off small ledges like curbs and stairs."
+   ],
+   "indirect_reasons": [
+    "Express Shot secondary-fire growth -10% trims the weapon half of his spirit-hybrid primary shell.",
+    "Mo & Krill, a listed loss, gained ammo 20->25 and a Scorn heal fix; Lash, another listed loss, got Death Slam and Flog fixes.",
+    "8% lower base HP early thins a frontline tank, and Haunts hitting 30% harder cost his non-sustain clear more than a regen kit."
+   ],
+   "build_changes": [
+    "Splatter is now the payload; do not count on Express Shot to scale the hybrid line."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Headshot resist and Puddle Punch fixes, offset by one fewer alt-fire shot and a weaker Express Shot.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Headshot resist",
+     "old": null,
+     "new": null,
+     "text": "Now has 10% headshot resist",
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Alt fire ammo",
+     "old": "5",
+     "new": "4",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Puddle Punch",
+     "old": null,
+     "new": null,
+     "text": "Hits under low ceilings and in Steam Vents",
+     "effect": "good",
+     "ability": "Puddle Punch"
+    },
+    {
+     "label": "Goo Ball",
+     "old": null,
+     "new": null,
+     "text": "No longer bounces off curbs like a wall",
+     "effect": "good",
+     "ability": "Goo Ball"
+    },
+    {
+     "label": "Splatter",
+     "old": null,
+     "new": null,
+     "text": "No longer bounces off small ledges",
+     "effect": "neutral",
+     "ability": "Splatter"
+    }
+   ],
+   "change_kind": "adjusted",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Pocket",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Dispel Magic 45s->52s removes the second cleanse from the cloak-skirmish shell that bails him out of an all-in.",
+    "Majestic Leap can no longer be reactivated while Cursed, cutting his escape exactly when the CC lands.",
+    "Spirit Burn debuff duration 8s->7s trims his Affliction build's late slot.",
+    "Comeback souls cut ~5% with a richer first kill erodes the slow-economy ramp that had him rising, even as the amp rework and 8% lower base HP favour his burst.",
+    "Venator, who beats him, gained Gutshot 23s->20s and a T3 pure damage amp."
+   ],
+   "build_changes": [
+    "Treat Dispel Magic as a one-per-fight tool and add a second defensive slot (Witchmail or Spirit Shielding) instead of relying on the cleanse."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Three of his four bail-out tools got worse in the patch that also trimmed comeback souls.",
+   "verdict": "bench",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mirage",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Dust Devil's cooldown now starts immediately instead of waiting for the T3 recast, and it resumes after Paradox's Kinetic Carbine rather than freezing.",
+    "Traveler's alt-cast now targets his healing area."
+   ],
+   "indirect_reasons": [
+    "Dispel Magic 45s->52s hits an item in his 80-96% core, and his only listed anti-CC answer is now one per fight.",
+    "Tempo shift toward early conversion and souls sitting off lanes keep punishing a slow split-pusher.",
+    "8% lower base HP plus 10% stronger troopers make his thin lane worse.",
+    "Mo & Krill, the silence-lock tank he already loses to, gained ammo 20->25 and a Scorn barrier-heal fix."
+   ],
+   "build_changes": [
+    "Treat Dispel Magic as a single-use slot at 52s; consider Spirit Shielding for the second anti-CC need."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Small Dust Devil and Traveler fixes don't offset a longer Dispel cooldown on his near-universal core.",
+   "verdict": "bench",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": null,
+     "new": null,
+     "text": "Starts immediately, resumes after time-stop",
+     "effect": "good",
+     "ability": "Dust Devil"
+    },
+    {
+     "label": "Alt-cast",
+     "old": null,
+     "new": null,
+     "text": "Targets your healing area",
+     "effect": "good",
+     "ability": "Traveler"
+    },
+    {
+     "label": "Change",
+     "old": null,
+     "new": null,
+     "text": "Mirage: Dust Devil - Fixed the cooldown not starting until the T3 recast was used or expired",
+     "effect": "neutral",
+     "ability": null
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  }
+ ]
+}
