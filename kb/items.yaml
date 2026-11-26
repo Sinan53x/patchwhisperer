@@ -172,19 +172,25 @@ Mystic Reverb:
   - Mina
   slot: Spirit
   tier: 3
-  notes: No recent change.
+  notes: '11-26: the reverb now correctly counts Spellbreaker''s damage reduction
+    instead of laundering it. Only bites against Spellbreaker holders, but it is a
+    genuine loss on the burst capstone slot.'
 Witchmail:
   name: Witchmail
   role: tank vitality item
   bought_by:
   - Abrams
   - Billy
+  - Calico
   - Celeste
+  - Ivy
   - Rat King
   - Shiv
   slot: Vitality
   tier: 3
-  notes: Core late-game survivability buy that makes fat tanks unkillable.
+  notes: '11-26: CDR is no longer wasted while damage-locked by Air Drop or Ava, converting
+    it from a non-buy into a live option on Ivy and Calico. Untouched for the fat-tank
+    buyers who already run it.'
 Ethereal Shift:
   name: Ethereal Shift
   role: defensive active
@@ -202,8 +208,10 @@ Capacitor:
   - Wraith
   slot: Weapon
   tier: 3
-  notes: 09-16 Plated Armor fix means its on-hit spirit damage is now actually blocked
-    — a small indirect nerf.
+  notes: '11-26: shock damage 43->37 (~14% cut) plus a tooltip showing which movement
+    abilities it disables. Damage was never the reason to buy it; it is confirmed
+    as a utility slot, and the tooltip makes it a targeted buy against specific mobile
+    kits.'
 Slowing Hex:
   name: Slowing Hex
   role: CC active
@@ -217,8 +225,9 @@ Slowing Hex:
   - Wraith
   slot: Spirit
   tier: 3
-  notes: '09-16: cooldown 27->29s. Slightly worse uptime, but its slow now bites airborne
-    heroes, so it stays a near-every-game pick tool.'
+  notes: '11-26: tooltip shows which movement abilities it disables. No numbers changed;
+    still a near-every-game pick tool, now easier to justify against specific mobile
+    kits rather than as a default.'
 Lucky Shot:
   name: Lucky Shot
   role: on-hit weapon item
@@ -350,9 +359,9 @@ Healing Nova:
   - Rem
   slot: Vitality
   tier: 3
-  notes: '10-30 rework: spirit scaling replaces boon scaling (1.1), so it is now a
-    spirit-support item and quietly leaves gun-support builds. Ivy''s gun-first build
-    should skip it.'
+  notes: '11-26: spirit scaling 1.1->1.25. Throughput on the spirit-stacking healer
+    and nothing for the gun-support build that already left the item on 10-30 — it
+    widens the split rather than reversing it.'
 Healbane:
   name: Healbane
   role: anti-heal vitality item
@@ -484,7 +493,9 @@ Sharpshooter:
   - Vindicta
   slot: Weapon
   tier: 3
-  notes: No recent change.
+  notes: '11-26: falloff range +20%->+18%. Cosmetic alone, but it lands with the 42m
+    orb drop and 7% pickup cut, so the max-range poke archetype loses damage at the
+    edge and the safe farm that funded it.'
 Mystic Shot:
   name: Mystic Shot
   role: spirit proc weapon item
@@ -506,8 +517,8 @@ Scourge:
   - Billy
   slot: Spirit
   tier: 3
-  notes: '07-28: lost innate debuff resist, active now grants +20%; max-health/s 2.5->2.3%.
-    Still the best enabler on tanky AoE heroes and the item ''Scrooge'' refers to.'
+  notes: '11-26: instant-cast indicator on the targeted ally. No change to the max-health
+    AoE that makes it the tanky-AoE enabler.'
 Tankbuster:
   name: Tankbuster
   role: anti-tank weapon item
@@ -561,9 +572,8 @@ Spiritual Overflow:
   - Warden
   slot: Spirit
   tier: 3
-  notes: '10-30: component spirit power 6->8. A stat-floor patch on an item whose
-    on-hit identity was gutted 09-16; does not restore the proc line, and spirit power
-    buys Baba less healing than it used to.'
+  notes: '11-26: build-up icon on the target only. No power change; does not restore
+    the on-hit identity gutted 09-16 or the spirit-power floor patched 10-30.'
 Spirit Snatch:
   name: Spirit Snatch
   role: spirit steal item
@@ -658,7 +668,10 @@ Dispel Magic:
   - Wraith
   slot: Vitality
   tier: 3
-  notes: No recent change; near-mandatory sustain/cleanse.
+  notes: '11-26: cooldown 45->52s. The largest single-item hit of the patch on a near-mandatory
+    slot — the second cleanse inside one fight cycle is gone, in the patch that raised
+    burst ceilings and cut base HP 8%. Now competes harder with cheaper defensive
+    slots (Witchmail, Spirit Shielding).'
 Restorative Locket:
   name: Restorative Locket
   role: sustain utility item
@@ -667,8 +680,8 @@ Restorative Locket:
   - Celeste
   slot: Vitality
   tier: 3
-  notes: '09-16: heal per boon 0.5->0.45, stack range 35->32m (08-22: spirit resist
-    10->8%). Sustain-supports lose throughput alongside the Radiant Regeneration cut.'
+  notes: '11-26: interaction fixes with listed abilities. No throughput change; the
+    09-16 heal-per-boon and stack-range trims still stand.'
 Divine Barrier:
   name: Divine Barrier
   role: cleanse shield item
@@ -823,7 +836,8 @@ Spirit Burn:
   - Pocket
   slot: Spirit
   tier: 3
-  notes: '07-28: no longer AoE (single target), target-based cooldown, explosion 110->50.'
+  notes: '11-26: debuff duration 8s->7s (12.5% cut) on an item that already lost its
+    AoE on 07-28. Trims the late slot on two spirit carries without removing it.'
 Suppressor:
   name: Suppressor
   role: debuff item
@@ -1185,7 +1199,9 @@ Phantom Strike:
   - Abrams
   slot: null
   tier: null
-  notes: ''
+  notes: '11-26: tooltip shows which flying abilities it interrupts. No numbers moved;
+    makes the anti-flyer slot legible in a patch where flyers already pay the air-drag
+    tax.'
 Quicksilver Reload:
   name: Quicksilver Reload
   role: ''
@@ -1268,8 +1284,10 @@ Express Shot:
   - Viscous
   slot: Weapon
   tier: null
-  notes: '10-30: secondary-fire damage -5% and growth trimmed. A pick-damage cut,
-    not a DPS cut — hurts carbine crit burst (Paradox) most.'
+  notes: 10-30 and 11-26 both cut secondary-fire growth (-10% this patch). A late-scaling
+    pick-damage loss, not a lane loss; Paradox's carbine crit line falls further behind
+    her ability-burst line, and Viscous's hybrid shell loses its poke scaling while
+    Splatter carries the kit.
 Compress Cooldown:
   name: Compress Cooldown
   role: ''
@@ -1482,7 +1500,8 @@ Majestic Leap:
   - Pocket
   slot: null
   tier: null
-  notes: ''
+  notes: '11-26: can no longer be reactivated while Cursed. Removes an out on the
+    CC that ends a low-HP caster''s engage; Pocket''s bail-out is thinner.'
 Split Shot:
   name: Split Shot
   role: ''
@@ -1545,7 +1564,8 @@ Vortex Web:
   - The Doorman
   slot: null
   tier: null
-  notes: ''
+  notes: '11-26: tooltip shows which movement abilities it disables. Clarity only;
+    still the Doorman''s worst-WR buy (45.1%).'
 Guardian Ward:
   name: Guardian Ward
   role: ''
@@ -1580,7 +1600,9 @@ Indomitable:
   - Deadman Danny
   slot: null
   tier: null
-  notes: ''
+  notes: '11-26: now blocks Baba''s Feed The Birds pigeon transformation. Narrow but
+    real hard-counter value on a targeted defensive slot; Deadman Danny is its only
+    listed buyer.'
 Living Ink (T3):
   name: Living Ink (T3)
   role: ''
@@ -1629,8 +1651,9 @@ Rebuttal:
   bought_by: []
   slot: null
   tier: null
-  notes: '10-30: parry cooldown line reads as 1.75->1.25s but is tagged a buff, so
-    direction is unresolved. Appears in no KB build; do not price it.'
+  notes: '11-26: blocking an ability with Counterspell now actually grants the damage
+    buff (restores intended behavior). Appears in no KB build; direction real, meta
+    impact unproven.'
 Return Fire:
   name: Return Fire
   role: defensive reflect item
@@ -1711,3 +1734,28 @@ Crippling Headshot:
   notes: '10-30: anti-heal 35%->40%, adding another stacking source to the patch''s
     defining answer on a headshot weapon item — poke carries who buy it now contribute
     to composed multi-source anti-heal instead of a redundant debuff.'
+Cheat Death:
+  name: Cheat Death
+  role: anti-burst defensive item
+  bought_by: []
+  slot: Vitality
+  tier: null
+  notes: '11-26: cooldown 90->105s (+17%). The defensive answer to burst got worse
+    exactly when the amp rework raised burst ceilings and base HP fell 8% — a real
+    shift in the burst-caster matchup.'
+Spellslinger / Radiant Regeneration:
+  name: Spellslinger / Radiant Regeneration
+  role: charge-granting ability-cycle items
+  bought_by:
+  - Deadman Danny
+  - Mina
+  - Solomon
+  - Venator
+  - Violet
+  slot: Spirit
+  tier: null
+  notes: '11-26: charge grants re-pointed — Jettison Fuel, Strix Salvo, Sanguine Retreat
+    recast, Move King, Move Piece, Ira Domini and Living Ink now grant charges; Door
+    Recall and Healing Needles no longer do. Danny, Mina, Solomon, Venator and Violet
+    gain a real reason to buy back in; Doorman and Nurse Harrow lose a cycle. Radiant
+    Regeneration''s 10-30 gutting still caps the ceiling.'

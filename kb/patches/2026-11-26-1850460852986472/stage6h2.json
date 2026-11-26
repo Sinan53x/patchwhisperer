@@ -1,0 +1,67 @@
+{
+ "hero_updates": {
+  "Bebop": {
+   "why": "Single-target hook initiator whose one job — punishing a body standing in lane — is worth less every patch: souls sit in spread corridors, Steam Vents hand hooked targets a disengage his combo cannot chase, and Paradox owns the roamer slot. Grapple Arm now counts as Light Melee for Spirit Strike, Spirit Snatch, Melee Lifesteal and Lifestrike, so the hook combo's item procs pay less than they did.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Grapple Arm counts as Light Melee for Spirit Strike/Spirit Snatch/Melee Lifesteal/Lifestrike instead of full Heavy Melee value, thinning the hook combo's item damage; orb drop 45m->42m and 7% smaller pickup range push laners into hook range, a partial offset.\nShh... This Won't Hurt a Bit. (10-20, indirect): Steam Vents give every hooked target a free disengage he cannot chase, and a spread corridor farm offers a single-target hook nothing to punish.\nPaint the Town (10-16, indirect): a single-target hook cannot punish Haunt/crate routing, contested Soul Bags only partly extend his fights, and the roamer slot has tilted to Paradox."
+  },
+  "Calico": {
+   "why": "Melee-spirit assassin whose burst window keeps growing — Leaping Slash now slashes on contact with the first hero hit and T3 is +100 damage / 60% CDR — and three of her worst lanes (Lady Geist, Wraith, Paradox) were directly nerfed in the same patch. Stacked-HP frontlines still cap her.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Leaping Slash hits on contact with the first hero instead of after passing them, T3 +90->+100 damage and 50->60% CDR; Witchmail's CDR is no longer wasted while Ava damage-locks her, turning a dead slot into a real buy. Lady Geist, Wraith and Paradox all took direct nerfs.\nHalloween 2026 + Gameplay Update (10-30, direct): Leaping Slash T3 +60->+90 damage and Ava T3 6->8s sharpen her melee-spirit burst and second pick; the raised non-hero comeback gold + tick souls punish a snowball that stalls.\nShh... This Won't Hurt a Bit. (10-20, indirect): districts and vent invisibility extend her roam; cat form still can't heavy-melee Tough Crates, and the frontline meta gives her more unburstable bodies."
+  },
+  "Grey Talon": {
+   "why": "Sub-50% poke carry with no camp or crate route: Sharpshooter falloff 20->18% plus the 42m orb drop and 7% smaller pickup range squeeze the max-range last-hit game he converts into leads, and Steam Vents still give divers free invisibility onto an immobile flyer. He does keep the +5% per-boon bullet growth the six dedicated gun carries lost.",
+   "notes": "Minor Update - 11-26-2026 (indirect): Sharpshooter falloff 20->18% trims his gun-poke capstone in the same patch orb drop fell 45m->42m with 7% less pickup range; he is not on the excluded list, so he still gets the +5% per-boon bullet growth.\nShh... This Won't Hurt a Bit. (10-20, indirect): Steam Vents give roamers a free approach on an immobile flyer, and Healing Snacks blunt the poke he turns into lane leads; no camp or crate route suits him.\nPaint the Town (10-16, indirect): flyer tax unchanged (air-drag slows, Silver's Weighted Bola) and rising Lash (36% for Grey Talon) is his worst lane — stays C."
+  },
+  "Mo & Krill": {
+   "why": "Default sustained front line — Scorn/Burrow, Torment Pulse melee resist and Combo lockdown — now with 25 ammo and a Scorn heal that counts barrier-absorbed damage, so his sustain is real rather than nominal. Spirit per boon 0.6 still means he holds targets without threatening them.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Ammo 20->25, Scorn counts barrier-absorbed damage toward its heal, Combo no longer flings him off tethered/roped targets, Burrow passes under the Luggage Cart; two listed losses (Holliday ammo 10->8, Lady Geist Essence Bomb 90->85) took direct hits.\nMinor Update - 11-04-2026 (direct): Scorn heal from heroes 1.2x->1.3x, Burrow damage radius +0.5m, Combo HP per kill 40->50; Sand Blast T2 slow/dash retuned to -28% (from -24%/-26%), a small buff on both axes. Healbane stack ceiling 82.2%->72% indirectly helps Scorn sustain.\nHalloween 2026: spirit per boon 1.1->0.6 and -10% spirit damage on every ability; Combo untouched, bullet per boon +4% — move one slot to gun (Bullet Lifesteal/Battle Vest). Torment Pulse +4% melee resist up; Decay's deeper self-heal penalty and Healbane heal-on-kill 275->170 down."
+  },
+  "Ivy": {
+   "trend": "falling",
+   "why": "Still the best peel in the game (Stone Form i-frame/stun) and a 53.7% WR support, but health per boon -6% and Air Drop's 300 barrier pushed from T1 to T2 delay the engage protection her dive partners rely on. The gun core is still the build to fund; Witchmail finally pays through Air Drop.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Health per boon -6% on top of the global base-HP shift; Stone Form's -25s cooldown moves T2->T3 while the +0.75s stun moves to T2 and T3 spirit scaling drops 1.5->1.2; Air Drop's 300 barrier moves T1->T2. Witchmail's CDR no longer wasted while Air Drop damage-locks her; Capacitor shock 43->37 hits her late gun slot.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% and 2-stack 57.8%->54.7% partially reverse the 10-30 tether-heal crush; one Healbane on the team is now the right amount. Mo & Krill's Scorn/Burrow buffs make his displacement harder to heal through.\nHalloween 2026 (indirect, item-driven): Healbane now stacks across sources — the worst system change for tether healing — Healing Booster lost its Extra Regen upgrade and +3 flat regen, and Healing Nova moved to spirit scaling off her gun-first build. Skip the heal package."
+  },
+  "Warden": {
+   "trend": "rising",
+   "why": "Gun carry whose kit got real — flask travel, Willpower speed, Last Stand at 90% hero lifesteal — and +8% health per boon makes him the one frontline that gained body in a patch that cut base HP 8%. He is on the excluded list for the +5% per-boon bullet growth, so his gun scaling falls a level behind every other carry.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Health per boon +8% offsets the global base-HP shift, Willpower T1 adds +50 barrier, Last Stand hero lifesteal 75%->90% and non-hero 10%->15%; excluded from the +5% per-boon bullet growth, a relative loss on a gun carry.\nHalloween 2026: flask 40% faster travel (weapon damage -30% from -25%), Willpower +15->+20% speed, Last Stand T2 +40.5->50 DPS with -40s cooldown; Shadow Weave reworked into a 6s pre-stealth ambush item and HVR velocity 60->45% — kit up, items down, tier holds C.\nShh... This Won't Hurt a Bit. (10-20, indirect): Steam Vents give every hero the invis-engage he pays Shadow Weave for, flattening his one unique tool while tempo still ends games before his late gun spike."
+  },
+  "Yamato": {
+   "why": "Camp-clear and objective-path champion whose engage reach is still capped by Flying Slash 26->23m and Shadow Transformation at T2/160s; the Shadow Transformation fixes stop her wasting stamina and breaking abilities, but Mystic Reverb now counts Spellbreaker's reduction, trimming her post-20m finisher.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Shadow Transformation no longer wastes stamina or an air dash and no longer breaks her other abilities as it ends; Mystic Reverb now counts Spellbreaker's reduction, cutting the post-20m Tankbuster/Reverb capstone against Spellbreaker buyers.\n11-04: no direct change; Celeste's silence/range/ult nerfs soften her worst lane, but Mo & Krill's Scorn/Burrow buffs keep the sustain tank that outlasts her burst.\nHalloween 2026: Flying Slash 26->23m (T3 +15->+8m) with the mark visible on cast, Shadow Transformation 150->160s and moved to T2, Power Slash +6% spirit scaling. Hunter's Aura LOS gate and Healbane kill-heal 275->170 trim her late spirit line; Torment Pulse +4% melee resist helps her commit."
+  },
+  "Lash": {
+   "why": "Highest-pick S-tier initiator whose spirit stomp core is untouched and whose Death Slam now lifts enemies cleanly off bridges and ledges instead of snagging; Flog also hits Steam Vent campers. Silver and air-drag slows remain the counter.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Death Slam lifts enemies on surfaces like the Patron-base bridge and no longer snags on ledges/signs/cliff edges, Flog hits enemies hidden in Steam Vents, and he sees which latches lose line of sight; Sharpshooter falloff 20->18% trims the Gun Lash variant and Dispel Magic 45->52s hits his flex defensive slot.\nHalloween 2026: Grapple T3 adds +4m jump velocity; Steam Vents now add +150% stamina regen, which feeds his dash-and-re-enter pattern. Spirit stomp core untouched.\nShh... This Won't Hurt a Bit. (10-20, indirect): districts and Steam Vents extend his dive routes beyond three lanes, and hub fights at Bell Tower/Sunken Plaza concentrate teams into Ground Strike; objective parries no longer reset."
+  },
+  "Viscous": {
+   "why": "Tank/enabler with a real lane poke (Splatter T1, alt-fire growth) and Cube rescue value in scheduled hub fights, but he lost an alt-fire shot and Express Shot's growth was cut again, so the hybrid shell's weapon half is thinner. Mo & Krill's sustain frontline still outlasts him.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): 10% headshot resist, Puddle Punch hits under low ceilings and in Steam Vents, Goo Ball/Splatter no longer bounce off curbs and small ledges; alt-fire ammo 5->4 and Express Shot secondary-fire growth -10% trim the weapon half of his hybrid shell.\n11-04: no direct change; Mo & Krill's Scorn 1.2x->1.3x, Burrow radius +0.5m and Combo HP 40->50 harden the frontline he already loses to.\nHalloween 2026: Splatter T1 +36->+45 damage and +5% alt-fire damage growth per boon, Goo Ball melee/Ethereal Shift exploit during cast delay fixed; Express Shot secondary-fire -5% sits in his core. Tier holds B."
+  },
+  "Pocket": {
+   "trend": "falling",
+   "why": "Spirit carry whose slow Affliction ramp is funded by comeback souls, but three of his four bail-out tools got worse at once — Dispel Magic 45->52s, Majestic Leap no longer reactivates under Curse, Spirit Burn 8->7s — and the comeback levers were trimmed. He still folds to anything that out-ranges or sticks to a low-HP caster.",
+   "notes": "Minor Update - 11-26-2026 (indirect): Dispel Magic 45->52s removes the second cleanse from the cloak-skirmish shell, Majestic Leap can no longer be reactivated while Cursed, Spirit Burn 8->7s trims the Affliction late slot, and comeback souls -5% with a richer first kill erodes the slow-economy ramp.\n11-04: no direct change; Celeste's silence T3 +1.25->+0.75s, Radiant Daggers 30->25m and Shining Wonder 160->170s soften his worst lane.\nHalloween 2026 (indirect): the comeback levers (non-hero comeback cap 26->30%, tick souls to the two poorest, deficit-scaled secure speed) reverse the premise of his B-falling read — the farm bail-out now arrives before his Affliction spike. No core item moved."
+  }
+ },
+ "change_log": [
+  "Bebop: why + notes updated, last_changed_patch set (Grapple Arm now Light Melee for Spirit Strike/Spirit Snatch/Lifesteal procs)",
+  "Calico: why + notes updated, last_changed_patch set (Leaping Slash contact hit, T3 +100/60% CDR, Witchmail fix)",
+  "Grey Talon: why + notes updated (Sharpshooter 20->18% + orb/pickup range squeeze; keeps per-boon bullet growth)",
+  "Mo & Krill: why + notes updated, last_changed_patch set (ammo 20->25, Scorn barrier heal, Combo/Burrow fixes)",
+  "Ivy: trend stable -> falling; why + notes updated, last_changed_patch set (health per boon -6%, Air Drop barrier T1->T2, Stone Form talent swap)",
+  "Warden: trend stable -> rising; why + notes updated, last_changed_patch set (+8% health per boon, Willpower +50 barrier, Last Stand 90% lifesteal, excluded from per-boon bullet growth)",
+  "Yamato: why + notes updated, last_changed_patch set (Shadow Transformation stamina/cast fixes; Reverb now counts Spellbreaker)",
+  "Lash: why + notes updated, last_changed_patch set (Death Slam geometry, Flog hits Steam Vents, LOS readout)",
+  "Viscous: why + notes updated, last_changed_patch set (10% headshot resist, alt-fire ammo 5->4, Express Shot growth -10%)",
+  "Pocket: trend rising -> falling; why + notes updated (Dispel Magic 52s, Majestic Leap under Curse, Spirit Burn 7s, trimmed comeback souls)"
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "hero_updates": {
+  "Rem": {
+   "why": "Coin-flip support whose percent-max-HP heal is the one thing the harsher jungle rewards — Haunts hit 30% harder — and Healing Nova's spirit scaling 1.1->1.25 is throughput on the stat line he actually stacks; still loses the heal-slot duel to Ivy and the tempo meta ends fights before his sustain pays.",
+   "notes": "11-26 Minor: no direct change; Healing Nova spirit scaling 1.1->1.25 is throughput on his spirit-heal shell and 30%-harder Haunts raise the value of his percent-max-HP heal, though health snacks 180->120s cheapen part of the job — held D/rising.\n\n11-04 Minor: no direct change; Healbane's stacked heal-cut ceiling 82.2->72% protects his percent-HP heal from multi-source anti-heal, but Mo & Krill's Scorn/Burrow buffs sharpen a listed loss — held D/rising.\n\n10-20 Shh...: no direct change; harder corridor camps raise the value of his percent-max-HP heal on the farm route, but Healing Snacks do part of his job for free and he still loses the heal-slot duel to Ivy — held B/rising."
+  },
+  "Silver": {
+   "trend": "rising",
+   "why": "Front-line gun tank whose fix-only patch removed real whiffs — Lycan Claws and Go For The Throat now connect on invisible targets, Tail Whack hits Steam Vents — and who is not on the excluded list, so she keeps the +5% per-boon bullet growth the pure carries lost; still loses the attrition lane to Lady Geist and Haze.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible enemies, Tail Whack hits targets in Steam Vents, Boot Kick resumes after Kinetic Carbine. She is not on the excluded gun-carry list, so she gets the +5% bullet damage growth per boon, and three listed losing lanes (Lady Geist, Holliday, Mina) took direct nerfs — held D, trend stable -> rising.\n\n10-30 Halloween + Gameplay Update: S -> A. Hunter's Aura now requires line of sight (no through-wall shred) and Spirit Shielding 18->15% trim her core slots; anti-heal stacking attacks her Melee Lifesteal/Restorative Shot. Offsets: Go For The Throat now counts Point Blank/Opening Rounds, Point Blank slow 2->2.5s, Bola grounding fixes, and Rat King's nerf eases her worst matchup.\n\n10-16 Paint the Town: no direct change; the contested, earlier soul economy rewards her front-line tempo and Weighted Bola anti-air, so tier S holds."
+  },
+  "Celeste": {
+   "trend": "stable",
+   "why": "Flying spirit burster whose pick tools are still shrunken, but Radiant Daggers' spirit amp now applies to flat spirit damage and the two anti-burst slots (Cheat Death 90->105s, Dispel Magic 45->52s) got worse in the same patch that raised amp ceilings — her one-rotation kill window rose even though her range did not.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: Radiant Daggers' spirit amp now applies to flat spirit damage (Stalker etc.) and Light Eater hits enemies inside Steam Vents — two fixes, no numbers moved. The amp rework plus 8% base HP off raises her burst ceiling while Cheat Death/Dispel Magic cooldowns lengthen; harder Haunts keep the jungle closed to her — held D, trend falling -> stable.\n\n11-04 Minor: measured C -> B post-patch. Dazzling Trick T3 silence +1.25->+0.75s, Radiant Daggers 30->25m and 7->6% spirit amp, Shining Wonder slow -32->-28%, cooldown 160->170s, bounce 15.5->15m, T2 +90->+80 — every pick tool shrank at once.\n\n10-30 Halloween + Gameplay Update: B -> C. Shining Wonder 140->125 is the note; the real hit is Radiant Regeneration (0.35->0.25 spirit regen scaling, heal-on-cast 65->40, in-combat only) plus Healing Booster losing Extra Regen and +3 flat regen, into buffed Decay/Toxic Bullets/stacking Healbane. Spirit Shielding 18->15%, HVR 60->45% velocity and Metal Skin's +20% gravity compound it; pivot to Spirit Lifesteal + Torment Pulse."
+  },
+  "Rat King": {
+   "why": "Still the 116-heavy-melee frontline who forces hub fights, and the ult that does it got longer lockdown (+35% knockup) and a faster banner (4m->5m); the crate route that funded him pays ~12% less until the ~25-minute crossover, so lane and Haunt income come first now.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: Rule, Ratannia! knockup +35% and banner move speed 4m->5m, Royal Pestments T2 bullet return 15->20% plus the >250-damage shotgun fix. He is not on the excluded list, so he gets the +5% bullet damage growth per boon; heavy crates 46+3.6/min -> 36+4.0/min cuts his crate route ~12% until the ~25-minute crossover — held S/rising.\n\n11-04 Minor: measured S -> A post-patch. Bullet damage 5.7->5.8, ammo 24->26, Rule, Ratannia! move speed +3->+4m and T1 now -25s cooldown; Scrap Grenade fuse-extension 0.4->0.25s makes the melee-fuse trick less reliable.\n\n10-30 Halloween + Gameplay Update: S -> A. Scrap Grenade 70->60 (T2 +70->+60, T3 300->275), fuse +0.1s; Rule, Ratannia! knockup halved, 160->180s and now goes on cooldown if he is stunned before placing; base bullet -5% and growth -20%. Haunt camps +10% HP finish the one-button clear. Offsets: Heavy-Melee Cauldrons, Healing Snacks 10->14%.",
+   "builds": [
+    {
+     "name": "Gun bruiser",
+     "damage": "gun",
+     "core_items": [
+      "Monster Rounds",
+      "High-Velocity Rounds",
+      "Opening Rounds",
+      "Cultist Sacrifice",
+      "Fleetfoot",
+      "Berserker",
+      "Ballistic Enchantment"
+     ],
+     "popularity": "primary",
+     "notes": "Near-universal core — Monster Rounds + HVR at ~3 min into Opening Rounds; Rat Swarm strips bullet resist so the Spreadshot/grenade window does the work. Heavy crates now pay 36+4.0/min instead of 46+3.6/min (crossover ~25 min), so value lane and Haunt income first and treat crate sweeps as a post-25-minute line. Scrap Grenade is still not a one-button camp clear: pull camps with melee, then grenade the clump."
+    },
+    {
+     "name": "Vitality frontline",
+     "damage": "hybrid",
+     "core_items": [
+      "Extra Health",
+      "Sprint Boots",
+      "Enduring Speed",
+      "Fortitude",
+      "Compress Cooldown",
+      "Superior Cooldown"
+     ],
+     "popularity": "secondary",
+     "notes": "Extra Health (91%) and Fortitude (90%) anchor the lead-the-charge build; Superior/Compress Cooldown (57.9%/57.7% WR) are mandatory rather than optional to cover the banner ult's cooldown. With 8% base HP moved into boons, buy the vitality slot earlier than before."
+    },
+    {
+     "name": "Swarm shred",
+     "damage": "spirit",
+     "core_items": [
+      "Mystic Expansion"
+     ],
+     "popularity": "niche",
+     "notes": "Leans on Rat Swarm T3 shred plus Mystic Expansion AoE, but no dedicated shred item shows in usage — under-built and data-thin."
+    }
+   ]
+  },
+  "Baba": {
+   "why": "Grounded regen bruiser whose resist wall (spirit resist scaling 0.05->0.02) and Threadsap window (16s->10s) were cut for the third patch running; Feed The Birds 450->650 and 18->20m is the offset, but the pigeon is now blocked by invulnerable/unstoppable targets and getting parried stuns her.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap 16->10s (T2 +8->+6s) but 8->12 damage per bullet; Granny Long Legs now stuns her when parried and heavy melee no longer hits through walls; Feed The Birds 450->650 max damage, 18->20m, time-to-max 3.5->4s and blocked by invulnerable/unstoppable targets. Kelvin and Holliday nerfs offset — held S, trend falling.\n\n11-04 Minor: S held (measured). Spirit Resistance scaling 0.7->0.5, melee damage -10% per boon, Granny Long Legs melee/debuff resist 30->25%, Baba's Brew cooldown 27->28s, cycle 1.5->1.6s and burn scaling 0.15->0.13 — the resist wall and crate-clear both thinner.\n\n10-30 Halloween + Gameplay Update: C -> D. Baba's Brew order is random each cast on a 1->1.5s cycle (silence 3->2.75s), spirit-resist scaling 0.1->0.07, Threadsap 22->16s and cleanse now wipes stolen spirit, Granny heavy-melee slow 4->2s; Radiant Regeneration (94% buy) and Healing Booster both gutted into an anti-heal patch. Offsets: Heavy-Melee Cauldrons, Healing Snacks 10->14%."
+  },
+  "Solomon": {
+   "why": "Zone-control support whose Bishop is the damage; Setup Bishop T2 now opens the second-bishop recast without a recall and rooks survive Time Wall/Ink and reflect off crates, but both of his listed losing lanes (Rat King, Celeste) got stronger this patch, so the floor does not move.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: Setup Bishop T2 opens the second-bishop recast without a recall, Rook Battery survives Paradox Time Wall and Violet's Living Ink and reflects off heavy crates; Move King and Move Piece now grant Spellslinger/Radiant Regeneration charges, making a charge item testable. Rat King and Celeste both got stronger — held C/stable.\n\n11-04 Minor: no direct change; Baba (spirit-resist scaling 0.7->0.5, melee -10%) and Celeste (silence/cast range/ult) were nerfed, but Rat King — his other listed loss — was buffed, so the floor rises without a tier move — held D/stable.\n\n10-30 Halloween + Gameplay Update: base bullet 30->25 and -20% headshot gut the HVR/Opening Rounds lane crutch, Rook Battery 1.3->0.9 scaling is a real damage cut, Develop Queen 210->240s; Setup Bishop is now the damage (0.64->0.85 on-square, T1 slow +25%, T3 shred -5%/stack on impact) and checkmate is base kit. Max Bishop over Rook Battery. Three losing matchups (Rat King, Baba, Celeste) ate major nerfs. C held."
+  },
+  "Deadman Danny": {
+   "why": "Spirit mark-burster taking a third straight Strix Salvo cut (26s, 0.62 scaling) plus Chimera Mk1 radius 8m->6.5m, so the overheat dive no longer clips a stacked team; the charge-item fix (Jettison Fuel and Strix Salvo now grant charges) is the one new line, and 8% less base HP hurts a 730-HP flyer most.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: Strix Salvo cooldown 25->26s and spirit scaling 0.681->0.62, Chimera Mk1 radius 8m->6.5m with a shorter air return after impact; Jettison Fuel and Strix Salvo now grant Spellslinger/Radiant Regeneration charges, and Close The Deal shows a health bar on low-HP enemies. Express Shot's growth cut trims the hybrid line — S -> A, trend falling.\n\n11-04 Minor: measured B -> S post-patch. Close The Deal execute +75->+55%, Strix Salvo spirit scaling -8%, Chimera Mk1 T2 heal 150->125 and heal scaling 2.0->1.7 — the dive-pick pays less and the mark no longer finishes targets above half HP.\n\n10-30 Halloween + Gameplay Update: Chimera Mk1 nerfed across the board — jetpack unusable while cursed, slows now cut jetpack impulse harder (worse under movement-ability silence), grounding pulls land more reliably. HVR 60->45% velocity hits his lone weapon staple; the Close The Deal damage fix is the only gain. C held, trend rising -> stable.",
+   "builds": [
+    {
+     "name": "Spirit mark burst",
+     "damage": "spirit",
+     "core_items": [
+      "High-Velocity Rounds",
+      "Extra Spirit",
+      "Mystic Burst",
+      "Improved Spirit",
+      "Mystic Expansion",
+      "Reactive Barrier",
+      "Tankbuster",
+      "Greater Expansion",
+      "Boundless Spirit"
+     ],
+     "popularity": "primary",
+     "notes": "Spirit stacking amplifies Strix Salvo marks and the Close The Deal execute while Mystic Burst/Expansion give the overheat-dive AoE. Jettison Fuel and Strix Salvo now grant Spellslinger/Radiant Regeneration charges, so a charge item is a live line — but Radiant Regeneration's 10-30 gutting caps the ceiling. Chimera Mk1 at 6.5m is a single-target overheat hit, not a team clipper."
+    },
+    {
+     "name": "Hybrid charged-shot",
+     "damage": "hybrid",
+     "core_items": [
+      "High-Velocity Rounds",
+      "Opening Rounds",
+      "Grit",
+      "Extra Health",
+      "Express Shot"
+     ],
+     "popularity": "secondary",
+     "notes": "The surviving gun skeleton — HV Rounds into Opening Rounds keeps lane poke and the mark-consume hit relevant while spirit items carry the burst; Grit, Extra Health and Reactive Barrier are near-universal defensive glue across both builds. Express Shot's secondary-fire growth cut trims this variant further, so it is now clearly the weaker line."
+    }
+   ]
+  },
+  "Nurse Harrow": {
+   "trend": "falling",
+   "why": "Marksman-healer whose -30% bullet velocity and steeper long-range falloff push her out of the poke lane and into the Titanic Magazine mag-dump; Healing Needles no longer feeds charge items, and 8% less base HP is worst on a 0-regen 730-HP frame.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26 Minor: bullet velocity -30% with steeper long-range falloff and Leech Therapy projectile speed -15%; Healing Needles no longer grants a Spellslinger/Radiant Regeneration charge. She is not on the excluded list, so she keeps the +5% bullet damage growth per boon, and health snacks 180->120s blunt the lane tax — A -> B, trend stable -> falling.\n\n11-04 Minor: B held. Bullet damage +8%, Lurking Terrors fear buildup 2->1.75s and vertical angle 50->65% — faster, wider lockdown steadies a falling A-tier; single-source anti-heal still answers her healing-based sustain.\n\n10-30 Halloween + Gameplay Update: Lurking Terrors fear buildup 1.3->2s, T3 immunity -> 50% damage reduction, no fear from >50° above/below the target's view; base gun damage -10%, Healing Needles 25->22 (T2 +20->+16) but spirit scaling 0.2->0.24; Leech Therapy ground leeches 180s -> 120s + 3s/min and cleared on round reset. Anti-heal buffs land on a dedicated healer. B held, trend stable -> falling.",
+   "builds": [
+    {
+     "name": "Mag-dump sustain",
+     "damage": "gun",
+     "core_items": [
+      "Extra Regen",
+      "Extended Magazine",
+      "Titanic Magazine",
+      "Extra Stamina",
+      "Kinetic Dash"
+     ],
+     "popularity": "primary",
+     "notes": "The build lands before 10 minutes and buys uptime, not damage: Titanic Magazine (98%) is her fire-rate package and Kinetic Dash plus Extra Stamina buy the dash her kit lacks. The -30% bullet velocity makes this the default over any long-range poke — play closer to land shots. Healing Booster is out now that it lost Extra Regen and +3 flat regen, so Extra Regen carries the lane alone."
+    },
+    {
+     "name": "Cooldown/Duration spirit",
+     "damage": "spirit",
+     "core_items": [
+      "Extra Spirit",
+      "Arcane Surge",
+      "Improved Spirit",
+      "Duration Extender",
+      "Superior Cooldown",
+      "Superior Duration"
+     ],
+     "popularity": "secondary",
+     "notes": "Every item she buys after ~18 minutes in these games is spirit, and Superior Cooldown (52.7%) and Superior Duration (52.0%) are her two best non-luxury win rates — ability uptime, not raw spirit, is the payload. Healing Needles no longer grants a charge, so the charge-item cycle is gone; lean on uptime and its 0.2->0.24 spirit scaling instead."
+    },
+    {
+     "name": "Ricochet gun carry",
+     "damage": "gun",
+     "core_items": [
+      "Titanic Magazine",
+      "Extended Magazine",
+      "Healing Booster",
+      "Kinetic Dash",
+      "Ricochet"
+     ],
+     "popularity": "niche",
+     "notes": "Ricochet's 59.1% is the sample's biggest outlier and the natural T4 for a charge economy fed by gun damage, but a 27-minute buy time means part of that win rate is 'already winning'. With -30% bullet velocity, buy it as a stacked-fight multiplier, not for reach."
+    }
+   ]
+  }
+ },
+ "change_log": [
+  "Rem: why/notes updated — Healing Nova spirit scaling 1.1->1.25 and 30%-harder Haunts raise his sustain value; no direct change, held D/rising",
+  "Silver: trend stable -> rising; why/notes updated — invis/Steam Vent fixes plus per-boon bullet growth (not on excluded list) and three losing lanes nerfed",
+  "Celeste: trend falling -> stable; why/notes updated — Radiant Daggers amp now hits flat spirit damage, anti-burst items got worse, jungle still closed",
+  "Rat King: why/notes updated — ult knockup +35% and banner 4m->5m, Pestments T2 15->20%; Gun bruiser build notes rewritten for heavy crates 46+3.6 -> 36+4.0/min",
+  "Baba: why/notes updated — spirit resist scaling 0.05->0.02, Threadsap 16->10s, parry stun and no wall hits, Feed The Birds 450->650 offset",
+  "Solomon: why/notes updated — Setup Bishop T2 recast and rook durability fixes, but Rat King and Celeste both got stronger; held C/stable",
+  "Deadman Danny: why/notes updated — third Strix Salvo cut plus Chimera Mk1 8m->6.5m; builds updated (charge line on spirit mark burst, hybrid charged-shot demoted)",
+  "Nurse Harrow: trend stable -> falling; why/notes updated — -30% bullet velocity, Healing Needles loses its charge; builds updated to play closer and drop the charge cycle"
+ ]
+}

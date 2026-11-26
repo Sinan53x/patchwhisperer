@@ -1,0 +1,113 @@
+{
+ "meta_md": "# Meta state\nLast patch: Minor Update - 11-26-2026 (2026-11-26)\n\n## Thesis\nGames are won by whoever opens the fight: damage amps now feed every damage type, base HP fell 8%, and the two items that answered burst and CC both got longer cooldowns. The jungle is a sustain grind rather than a one-cycle farm, and the six dedicated gun carries lost their private per-boon growth, so hybrid bruisers and burst casters convert the lead a thinner comeback economy no longer refunds.\n\n## Economy and systems\n- Comeback: non-hero comeback gold capped at 30%, tick souls to the two lowest-econ players, deficit-scaled secure up to 50% faster. But comeback souls are down ~5% and first kill pays 125->175 — richer opening, thinner catch-up. Unstable Rift trailing max now sits at a 20% deficit.\n- Kill income: Soul Bag must be last-hit. Guardian +10%, Walker +5%, objective share 25%. Rejuvenator bounty now splits evenly across the team instead of to the crystal puncher.\n- Objective parries no longer reset the parry cooldown — Guardian/Shrine dives are one-shot.\n- Respawn 38s at 20m.\n- Damage amps and penalties apply to weapon, melee and spirit damage including flat item and ability damage, stacking diminishingly — burst ceilings up across the board.\n- Health: base HP -8%, moved into boons. Bullet damage growth per boon +5% for everyone except Haze, Holliday, Venator, Vindicta, Warden and Wraith.\n- Anti-burst/anti-CC: Cheat Death 90->105s, Dispel Magic 45->52s.\n- Movement: global slows -20%, air drag 0.5 — airborne exits slower, ground kiting stronger.\n- Anti-heal: Healbane's first source unchanged, stacking trimmed (2 sources 54.7%, 4 sources 72%, stacks decay 20% faster).\n- Midboss: 12500 +250/min HP (was 15600+234), +30% damage, fire-rate reductions half as effective.\n- Troopers hit heroes 10% harder; Healing Snacks respawn 180->120s.\n\n## Map\nLanes renamed; four districts plus off-lane corridors. All neutrals are one of nine Haunt types that group and chase — now +30% ability damage, +5% bullet and +10% spirit resist, -5% bounty, so fast one-cycle clearing costs real HP. Tough Crates (Heavy Melee only) drop 36+4.0/minute, down from 46+3.6 — the crate route pays ~12% less until ~25 minutes. Orb drop 45m->42m with 7% smaller ground pickup range. Barrel Mimics, Sinner's Sacrifice variants, Buff Containers rolling permanent Move Speed, Bullet/Spirit Resist (bullet resist tiers now 0.5/1/1.5%) and ability range. Steam Vents keep invisibility and +150% stamina regen. Hubs: Sunken Plaza (~5-8 min, stamina strip) and Bell Tower (8+, ~280 souls, one rope, three vaults, map-wide bell). Green lane holds a roof/tree above the bridge; Arch Mother's side owns Sunken Plaza plus the theater.\n\n## Archetype standing\n- Burst casters/assassins: up — amps hit flat ability and item damage while base HP fell 8% and Cheat Death/Dispel Magic got worse (Celeste, Sinclair, Mina, Lady Geist).\n- In-fight lifesteal bruisers: up — Warden's Last Stand 90% hero lifesteal and the sustain shell pass the harder Haunt check (Warden, Drifter, Infernus).\n- AoE one-cycle camp clearers: down — Haunts hit 30% harder with +10% spirit resist; spirit clearers pay most (Seven, McGinnis, Infernus).\n- Dedicated healers: stable — Healing Nova scaling 1.1->1.25 and faster snacks offset the HP cut (Kelvin, Rem, Ivy).\n- Heavy-melee frontline/tanks: up — Melee Resist now counts boon bullet resist and heavy melee resolves when immobilized, though heavy crates pay less (Abrams, Mo & Krill, Billy, Baba).\n- Max-range poke/gun carries: down — Sharpshooter falloff, Express Shot growth, orb range and the per-boon exclusion all bite (Vindicta, Grey Talon, Paradox, Haze).\n- Roamers/pick assassins: up — richer first blood and worse anti-burst on their targets (Holliday, Lash, Calico, Venator).\n- Late scalers: down — comeback souls -5% and a faster tempo (Pocket, Mirage, Warden).\n- Flyers: down — 8% base HP hurts low-HP flyers most (Deadman Danny, Vindicta, Grey Talon).\n\n## Watchlist\n- Dispel Magic purchase rate and win delta — if it holds ~85% on Wraith and Mina, the cooldown hit is cosmetic.\n- Venator's pick rate specifically into Graves, to confirm the trap utility was the matchup.\n- Warden's win rate — the cleanest test of the new HP-per-boon curve.\n- Whether Haze and Vindicta pivot to ability-side lines now that per-boon gun growth skips them.\n- Midboss timing: 12-15 minute team objective or still a 20-minute one.\n- Graves snapshot 57.5% WR still conflicts with the KB's 48.5% / 21% — recheck.\n\n## Recent history\n- Minor Update - 11-26-2026: damage amps apply to all damage types, base HP -8% into boons with six gun carries excluded from per-boon growth, Haunts 30% harder, Cheat Death and Dispel Magic cooldowns up.\n- Minor Update - 11-04-2026: hero-kit cleanup only — Baba, Celeste and Deadman Danny trimmed, Rat King, Apollo and Mo & Krill fed, Healbane's stacking curve cut.\n- Halloween 2026 + Gameplay Update (2026-10-30): comeback levers, Haunt bounty/growth and HP/damage +10%, Steam Vents add +150% stamina regen, ~30 item moves.\n- Shh... This Won't Hurt a Bit (2026-10-20): off-lane corridors and hub fights priced in; Haunt behaviors, Barrel Mimics, Steam Vents, Healing Snacks, instant casts; Graves gun destroys Venator traps.\n- Paint the Town (2026-10-16): nine Haunt camp types replace all neutrals, contested Soul Bags, objective-parry cooldown reset removed, permanent-stat Buff Containers, six vote-gated new heroes.",
+ "hero_updates": {},
+ "item_updates": {
+  "Express Shot": {
+   "notes": "10-30 and 11-26 both cut secondary-fire growth (-10% this patch). A late-scaling pick-damage loss, not a lane loss; Paradox's carbine crit line falls further behind her ability-burst line, and Viscous's hybrid shell loses its poke scaling while Splatter carries the kit."
+  },
+  "Sharpshooter": {
+   "notes": "11-26: falloff range +20%->+18%. Cosmetic alone, but it lands with the 42m orb drop and 7% pickup cut, so the max-range poke archetype loses damage at the edge and the safe farm that funded it."
+  },
+  "Capacitor": {
+   "notes": "11-26: shock damage 43->37 (~14% cut) plus a tooltip showing which movement abilities it disables. Damage was never the reason to buy it; it is confirmed as a utility slot, and the tooltip makes it a targeted buy against specific mobile kits."
+  },
+  "Spiritual Overflow": {
+   "notes": "11-26: build-up icon on the target only. No power change; does not restore the on-hit identity gutted 09-16 or the spirit-power floor patched 10-30."
+  },
+  "Majestic Leap": {
+   "notes": "11-26: can no longer be reactivated while Cursed. Removes an out on the CC that ends a low-HP caster's engage; Pocket's bail-out is thinner."
+  },
+  "Healing Nova": {
+   "notes": "11-26: spirit scaling 1.1->1.25. Throughput on the spirit-stacking healer and nothing for the gun-support build that already left the item on 10-30 — it widens the split rather than reversing it."
+  },
+  "Dispel Magic": {
+   "notes": "11-26: cooldown 45->52s. The largest single-item hit of the patch on a near-mandatory slot — the second cleanse inside one fight cycle is gone, in the patch that raised burst ceilings and cut base HP 8%. Now competes harder with cheaper defensive slots (Witchmail, Spirit Shielding)."
+  },
+  "Witchmail": {
+   "bought_by": [
+    "Abrams",
+    "Billy",
+    "Calico",
+    "Celeste",
+    "Ivy",
+    "Rat King",
+    "Shiv"
+   ],
+   "notes": "11-26: CDR is no longer wasted while damage-locked by Air Drop or Ava, converting it from a non-buy into a live option on Ivy and Calico. Untouched for the fat-tank buyers who already run it."
+  },
+  "Indomitable": {
+   "notes": "11-26: now blocks Baba's Feed The Birds pigeon transformation. Narrow but real hard-counter value on a targeted defensive slot; Deadman Danny is its only listed buyer."
+  },
+  "Rebuttal": {
+   "notes": "11-26: blocking an ability with Counterspell now actually grants the damage buff (restores intended behavior). Appears in no KB build; direction real, meta impact unproven."
+  },
+  "Cheat Death": {
+   "role": "anti-burst defensive item",
+   "bought_by": [],
+   "slot": "Vitality",
+   "tier": null,
+   "notes": "11-26: cooldown 90->105s (+17%). The defensive answer to burst got worse exactly when the amp rework raised burst ceilings and base HP fell 8% — a real shift in the burst-caster matchup."
+  },
+  "Phantom Strike": {
+   "notes": "11-26: tooltip shows which flying abilities it interrupts. No numbers moved; makes the anti-flyer slot legible in a patch where flyers already pay the air-drag tax."
+  },
+  "Slowing Hex": {
+   "notes": "11-26: tooltip shows which movement abilities it disables. No numbers changed; still a near-every-game pick tool, now easier to justify against specific mobile kits rather than as a default."
+  },
+  "Spirit Burn": {
+   "notes": "11-26: debuff duration 8s->7s (12.5% cut) on an item that already lost its AoE on 07-28. Trims the late slot on two spirit carries without removing it."
+  },
+  "Mystic Reverb": {
+   "notes": "11-26: the reverb now correctly counts Spellbreaker's damage reduction instead of laundering it. Only bites against Spellbreaker holders, but it is a genuine loss on the burst capstone slot."
+  },
+  "Scourge": {
+   "notes": "11-26: instant-cast indicator on the targeted ally. No change to the max-health AoE that makes it the tanky-AoE enabler."
+  },
+  "Vortex Web": {
+   "notes": "11-26: tooltip shows which movement abilities it disables. Clarity only; still the Doorman's worst-WR buy (45.1%)."
+  },
+  "Restorative Locket": {
+   "notes": "11-26: interaction fixes with listed abilities. No throughput change; the 09-16 heal-per-boon and stack-range trims still stand."
+  },
+  "Spellslinger / Radiant Regeneration": {
+   "role": "charge-granting ability-cycle items",
+   "bought_by": [
+    "Deadman Danny",
+    "Mina",
+    "Solomon",
+    "Venator",
+    "Violet"
+   ],
+   "slot": "Spirit",
+   "tier": null,
+   "notes": "11-26: charge grants re-pointed — Jettison Fuel, Strix Salvo, Sanguine Retreat recast, Move King, Move Piece, Ira Domini and Living Ink now grant charges; Door Recall and Healing Needles no longer do. Danny, Mina, Solomon, Venator and Violet gain a real reason to buy back in; Doorman and Nurse Harrow lose a cycle. Radiant Regeneration's 10-30 gutting still caps the ceiling."
+  }
+ },
+ "change_log": [
+  "meta.md: rewrote thesis around the amp rework, the 8% base-HP shift and the anti-burst item nerfs replacing the 11-04 longer-mid-fight story.",
+  "meta.md: Economy and systems — added amp-stacking rule, per-boon bullet growth with the six-hero exclusion, Cheat Death 105s / Dispel Magic 52s, Midboss 12500+250/min, richer first kill 125->175 with comeback souls -5%, Rejuvenator split, trooper damage +10%, snack respawn 120s.",
+  "meta.md: Map — Haunts now +30% ability damage / +5% bullet / +10% spirit resist at -5% bounty; heavy crates 36+4.0/min; orb drop 42m with -7% pickup; Buff Container bullet resist tiers 0.5/1/1.5%.",
+  "meta.md: Archetype standing — added burst casters (up), flipped AoE one-cycle clearers to down, moved max-range poke and late scalers down, heavy-melee frontline up on the Melee Resist fix.",
+  "meta.md: Watchlist — replaced with Dispel Magic share, Venator-into-Graves, Warden HP curve, Haze/Vindicta pivot, Midboss timing, Graves WR conflict.",
+  "meta.md: Recent history — prepended the 11-26 bullet and dropped the 10-14 entry to hold five.",
+  "Express Shot: notes updated for the second straight growth cut and the Paradox/Viscous build implication.",
+  "Sharpshooter: notes updated — falloff 20->18% compounds with the orb-range cut.",
+  "Capacitor: notes updated — shock 43->37 plus the disable tooltip.",
+  "Spiritual Overflow: notes updated — icon only, no power change.",
+  "Majestic Leap: notes updated — no reactivation while Cursed.",
+  "Healing Nova: notes updated — spirit scaling 1.1->1.25 widens the gun/spirit split.",
+  "Dispel Magic: notes updated — 45->52s, largest single-item hit, now competes with Witchmail/Spirit Shielding.",
+  "Witchmail: bought_by +Ivy +Calico (Air Drop/Ava CDR fix makes it a live buy); notes updated.",
+  "Indomitable: notes updated — blocks Feed The Birds transformation.",
+  "Rebuttal: notes updated — Counterspell block now grants the damage buff.",
+  "Cheat Death: new KB entry — anti-burst Vitality item, cooldown 90->105s.",
+  "Phantom Strike: notes updated — flying-ability interrupt tooltip.",
+  "Slowing Hex: notes updated — disable tooltip, no numbers changed.",
+  "Spirit Burn: notes updated — debuff duration 8s->7s.",
+  "Mystic Reverb: notes updated — now correctly cut by Spellbreaker.",
+  "Scourge: notes updated — ally cast indicator only.",
+  "Vortex Web: notes updated — disable tooltip, still Doorman's worst buy.",
+  "Restorative Locket: notes updated — interaction fixes only.",
+  "Spellslinger / Radiant Regeneration: new KB entry — charge-grant re-pointing, buyers Danny/Mina/Solomon/Venator/Violet in, Doorman/Nurse Harrow out."
+ ]
+}

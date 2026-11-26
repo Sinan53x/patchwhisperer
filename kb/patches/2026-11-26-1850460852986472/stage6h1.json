@@ -1,0 +1,106 @@
+{
+ "hero_updates": {
+  "Infernus": {
+   "why": "Burn carry whose DoT is a direct beneficiary of the amp rework — Escalating Exposure and Mystic Vulnerability now amplify flat burn and item damage — and who sits outside the excluded gun list, so his per-boon bullet growth rose 5%. Still folds to displacement-plus-burst that negates low-HP kiting (Dynamo, Bebop), and the harder Haunt camps tax his one-cycle clear.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Napalm initial radius 0.5->0.75m makes the throw connect more often; the amp rework raises his flat burn/item damage ceiling and he is not on the excluded gun list (+5% bullet growth per boon), while Haunt spirit resist +10% and 8% lower base HP trim his one-cycle clear and early kiting.\nHalloween 2026 + Gameplay Update (10-30, direct): Napalm T2 lifesteal 15->20 and Concussive Combustion T3 +0.4 spirit scaling lift the Dashfernus line; Spirit Lifesteal +2 spirit/+2% lifesteal and Toxic Bullets' 40% heal-cut pay his camp route, and Haunt bounty/growth +10% is nearly free for a one-cycle burn clear.\nShh... This Won't Hurt a Bit. (10-20, indirect): Healing Snacks heal through burn and Buff-Container Spirit Resist is permanent and unstrippable, so the camp-AoE gain no longer nets out positive; Barrel Mimics punish the crate walks he has no heavy melee for.\nPaint the Town (10-16, indirect): grouped Haunt camps suit his burn AoE and Buff Containers roll Ability Range/Move Speed for his spirit build; the tempo shift still ends games before his late spike."
+  },
+  "Seven": {
+   "trend": "falling",
+   "why": "Jungle-payout carry whose farm engine got taxed rather than broken: Haunts hit 30% harder with +10% spirit resist and pay 5% less, so the fastest one-cycle clearer now bleeds HP and clears slower on the exact camps his identity is built on. The amp rework helps his Escalating Exposure stacking, but 8% lower base HP makes his pre-AoE dive deaths more frequent.",
+   "notes": "Minor Update - 11-26-2026 (indirect): Haunt abilities +30% damage with +5% bullet/+10% spirit resist and -5% bounty tax his one-cycle clear; Spirit Lifesteal becomes load-bearing earlier and Monster Rounds/Cultist Sacrifice pay less per camp. Comeback souls -5% and 8% lower base HP cut both his catch-up lever and his pre-AoE survivability.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% and 2-stack 57.8%->54.7% make his anti-heal counter-build less of a hard counter when a teammate already runs one; one Healbane remains core. Ivy — a listed Seven loss — rebounds from the same cap.\nHalloween 2026 + Gameplay Update (10-30, direct): Static Charge T3 stun 0.9->1.1s; Spirit Lifesteal +2/+2% and Healbane's multi-source anti-heal stacking are both core, and Haunt bounty/growth +10% is pure profit for the fastest one-cycle clearer — the new comeback levers also drop the 'farm a lead only' cap on a behind Seven.\nShh... This Won't Hurt a Bit. (10-20, indirect): nine behavior-varied Haunt types (grouped/chasing) make the fastest camp clear the biggest income lever in the game; he has no crate or Barrel Mimic route and does not need one."
+  },
+  "Vindicta": {
+   "why": "Max-range poke carry squeezed from both sides: Sharpshooter falloff +20->+18% and the 45->42m orb drop with 7% less pickup remove damage at the edge and the safe farm that funded it, and she is one of six heroes excluded from the +5% per-boon bullet growth. Her gun core is intact, so she is a weaker version of the same hero rather than a dead one.",
+   "notes": "Minor Update - 11-26-2026 (indirect): Sharpshooter falloff +20->+18%, orb drop 45->42m with 7% less pickup range, exclusion from the +5% per-boon bullet growth, and a cheaper Cheat Death (90->105s) for everyone else cost her poke, farm and her anti-burst plan at once.\nHalloween 2026 + Gameplay Update (10-30, indirect): High-Velocity Rounds velocity 60->45% removes the max-range guarantee her gun core buys first and air drag 0.35->0.5 taxes every airborne exit; the roofs and hub-fight value are unchanged, the range is not.\nCity Never Sleeps (09-29, indirect): new roofs/high ground and telegraphed Plaza/Bell Tower hub fights favor her max-range poke; flyer tax unchanged.\n09-16 (indirect): global slows now bite air drag and Silver's Weighted Bola grounds Flight — anti-flyer tax offsets her tempo gains, so she held A."
+  },
+  "Lady Geist": {
+   "why": "Regen frontline whose nuke no longer opens the trade: Essence Bomb lost damage, scaling, arm time and T2 in one patch and now costs 50% self damage, so the Soul Exchange finisher and the Extra Regen/Mystic Regeneration shell carry the kit. The 56.5% win rate and the 11-04 anti-heal cap keep her alive; silence-plus-burst before Soul Exchange still ends her.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Essence Bomb 90->85 damage, 1.35->1.3 spirit scaling, arm time 0.65->0.8s, self damage 30->50% and T2 +50->+45 — the bomb is now a follow-up, not an opener. Mystic Reverb no longer launders Spellbreaker's reduction, so Tankbuster is the better post-20m slot into Spellbreaker buyers.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20% faster decay makes her Extra Regen/Mystic Regeneration/Radiant Regeneration core harder to fully suppress; she buys no Healbane, so the trim is pure upside, and Drifter's anti-heal bruiser variant is hit.\nHalloween 2026 + Gameplay Update (10-30, direct): Essence Bomb 1.22->1.35 spirit scaling only pays the Soul-Exchange line; Radiant Regeneration becomes in-combat-only at 65->40/1.7->1.4/0.35->0.25 on a 98%-buy slot, and Decay's incoming-heal penalty deepens -50->-55% on a core slot she fights out of.\nShh... This Won't Hurt a Bit. (10-20, indirect): harder camps plus Barrel Mimic fights make farm a sustain check her regen stack passes, and container Bullet/Spirit Resist rolls add free frontline stats; the same dive heroes still eat her."
+  },
+  "Wraith": {
+   "why": "Fire-rate gun carry whose kiting is gone: move speed 7.2->6.8m, sprint 1.6->1.2m, regen 2->1 and Card Trick generation -20% remove the spacing and sustain her M1 plan runs on, and she is excluded from the +5% per-boon bullet growth every other gun hero got. Dispel Magic at 52s gives her one cleanse per fight instead of two.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): move speed 7.2m->6.8m, sprint 1.6m->1.2m, health regen 2->1, Card Trick generation -20% and Full Auto T3 spirit 0.045->0.03 in one patch; she is also excluded from the +5% per-boon bullet growth and Dispel Magic 45->52s cuts her 85%-buy sustain slot to one cleanse per fight.\nHalloween 2026 + Gameplay Update (10-30, direct): Card Trick heal 60->45 and Project Mind 46->50s with a slower 0.75->1s initial cast trim the only sustain and the repositioning her survival plan runs on; her fire-rate gun core (Monster Rounds/Quicksilver Reload/Rapid Rounds/Swift Striker/Ricochet) is untouched.\n09-16: Card Trick heal 75->60, heal scaling 0.75->0.5, resist shred -8->-7% (T3 -5->-4%), T3 slow +20->+15%; Mercurial Magnum + Spiritual Overflow gutted and Plated Armor now blanks Full Auto spirit damage — on-hit-spirit core weakened, lean pure gun.\nCreator-cited Capacitor/Slowing Hex appear in none of the top-15 item slots; usage says the real core was spirit on-hit (Quicksilver Reload 100%, Mercurial Magnum 93%) — Magnum now weakened."
+  },
+  "McGinnis": {
+   "why": "Turret zone controller who clears camps from cover and therefore barely pays the Haunt damage increase, while the +5% per-boon bullet growth lifts her gun-turret line and the amp rework makes Mystic Vulnerability/Escalating Exposure amplify turret and flat damage. Her hub-fight zoning is unchanged; mobile burst divers that jump the wall still delete her turrets.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Medicinal Specter's bullet-blocking regression is fixed — a pure fix, no power change. Indirectly the +5% per-boon bullet growth lifts the gun-turret line and the amp rework makes Escalating Exposure a better mid-game buy for the spirit-turret line; turrets still clear grouped Haunts from cover without eating the +30% Haunt damage.\nHalloween 2026 + Gameplay Update (10-30, direct): Mini Turret damage vs troopers 50->65% and health per boon 9->10 speed her lane farm and turret uptime, and Haunt bounty/growth +10% rewards a kit that clears grouped camps from cover without eating the +10% Haunt damage.\nShh... This Won't Hurt a Bit. (10-20, indirect): the map's four off-lane corridors spread fights away from her turret/wall setup, flattening the hub-fight gain; turrets still clear grouped Haunt camps and Barrel Mimics from cover.\nPaint the Town (10-16, indirect): turrets clear the new grouped Haunt camps and zone the telegraphed Plaza/Bell Tower hubs, while the objective-parry change punishes dives into her wall."
+  },
+  "Paradox": {
+   "trend": "falling",
+   "why": "Pick/sniper initiator whose carbine burst was trimmed on top of her item nerfs: Kinetic Carbine 125->110% max damage and T3 +55->+40% cut what a pick converts, and Express Shot growth plus Sharpshooter falloff weaken the crit line further. The ability-burst line (Slowing Hex/Compress Cooldown/Tankbuster) is now the only line worth committing to; anything that closes distance still kills her.",
+   "builds": [
+    {
+     "name": "Carbine sniper",
+     "damage": "gun",
+     "core_items": [
+      "Restorative Shot",
+      "Headshot Booster",
+      "High-Velocity Rounds",
+      "Headhunter",
+      "Long Range",
+      "Sharpshooter",
+      "Express Shot"
+     ],
+     "popularity": "secondary",
+     "notes": "Stack weapon range and headshot damage and farm picks off Kinetic Carbine at max range. Demoted: Kinetic Carbine 125->110% max damage and T3 +55->+40% plus Express Shot growth and Sharpshooter falloff +20->+18% cut the burst a pick converts — do not buy both Sharpshooter and Express Shot."
+    },
+    {
+     "name": "Ability burst",
+     "damage": "spirit",
+     "core_items": [
+      "Slowing Hex",
+      "Mystic Burst",
+      "Tankbuster",
+      "Compress Cooldown"
+     ],
+     "popularity": "primary",
+     "notes": "Pulse Grenade + carbine spirit burst, Compress Cooldown to cycle Time Wall/Swap, Tankbuster for %HP damage into tanks; Slowing Hex sets up picks and peels dives. Now the primary path — the amp rework raises its flat Mystic Burst/Tankbuster damage while the crit line lost carbine burst."
+    },
+    {
+     "name": "Echo Shard bomb",
+     "damage": "hybrid",
+     "core_items": [
+      "Echo Shard"
+     ],
+     "popularity": "niche",
+     "notes": "The old double-bomb/swap combo build; usage data no longer shows Echo Shard in the top 15, so treat this as a personal-choice line, not the mainstream path."
+    }
+   ],
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Kinetic Carbine max damage 125->110% and T3 +55->+40% cut the burst her picks convert, on top of Express Shot growth and Sharpshooter falloff +20->+18% on the crit line; the amp rework raises the ability-burst line's flat damage, so Slowing Hex/Compress Cooldown/Tankbuster is now the primary path.\nHalloween 2026 + Gameplay Update (10-30, direct): Paradoxical Swap 110->95s adds a pick per fight cycle; Express Shot -5% secondary-fire damage and HVR velocity 60->45% cut the carbine crit burst — ability burst (Slowing Hex/Compress Cooldown/Tankbuster) now outranks the HVR/Express Shot crit line.\nShh... This Won't Hurt a Bit. (10-20, indirect): instant casts tighten her carbine->swap combo, and Barrel Mimics leave squishy crate clearers stationary for picks; mobile divers still close on her.\nPaint the Town (10-16, indirect): new districts, more hiding spots and Steam-Vent invisibility sharpen her roamer pick setups and keep her ahead of Bebop in that slot; the sniper line still folds to mobile divers."
+  },
+  "Kelvin": {
+   "trend": "stable",
+   "why": "Support/healer whose dome is still the best objective-fight tool at Bell Tower/Sunken Plaza, and whose Healing Nova spirit scaling 1.1->1.25 is a real throughput gain on the spirit-support shell. Arctic Beam lost scaling, T2 and a second of cooldown, so his damage/slow tool is a utility slow now; mobile dive and silence still end him.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): Arctic Beam spirit 0.38->0.32, T2 +0.6->+0.5, cooldown 28->29s and max debuff 2->2.5s plus Ice Path T3 35->30% spirit trim his damage/slow tool; Healing Nova spirit scaling 1.1->1.25 is the offset, and the harder Haunt camps raise dome/sustain value.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20% faster decay means multi-source anti-heal can't fully shut off Frozen Shelter/Healing Booster; Drifter's anti-heal bruiser variant is also hit.\nShh... This Won't Hurt a Bit. (10-20, indirect): harder camps and Barrel Mimic fights raise dome/sustain value while cheap Healing Snacks cap the between-fight healing he used to sell; his dome is worth most at the announced hub contests, not in lane.\n10-14: Radiant Regeneration spirit scaling 0.04->0.035 trims rival sustain (Baba, Lady Geist, Shiv, Celeste) while his Extra Regen/Healing Booster core is untouched - small relative gain."
+  },
+  "Haze": {
+   "trend": "falling",
+   "why": "Tempo gun carry whose Fixation damage is untouched but who is one of six heroes excluded from the +5% per-boon bullet growth — a relative loss to every other gun hero — while the 45->42m orb drop and 7% pickup cut trim her farm-carry line. Capacitor 43->37 and the Cheat Death cooldown nerf weaken the Ricochet late pivot and her anti-burst plan.",
+   "notes": "Minor Update - 11-26-2026 (indirect): excluded from the +5% per-boon bullet growth, orb drop 45->42m with 7% less pickup range, Capacitor shock 43->37 and Cheat Death 90->105s — stay on the Fixation single-target core longer instead of pivoting to Ricochet/Capacitor.\nHalloween 2026 + Gameplay Update (10-30, direct): Smoke Bomb T3 no longer dispels undispellable debuffs (e.g. Specter Crash), and Return Fire now returns Fixation damage plus shows its 10% bullet resist on the tooltip, handing frontline tanks the anti-Haze slot they were already buying; Bullet Resilience 30->35% adds a second cheap answer.\n09-16 (indirect): Plated Armor's on-hit fix now blanks Tesla Bullets spirit damage, weakening her Ricochet/Tesla late pivot.\nRole reframed per reader: farm-carry is meta-dependent, not her identity — historically a Smoke Bomb roamer/ganker on isolated targets, and T4 weakness gates the late-scaler label."
+  },
+  "Holliday": {
+   "trend": "stable",
+   "why": "Mobile lasso assassin whose pick burst is thinner: ammo 10->8 is a 20% magazine cut, per-boon bullet damage 1.144->1.05 and Crackshot spirit 1.116->0.9 lower her sustained and pick damage, and she is excluded from the +5% per-boon bullet growth. Richer first blood (125->175) still pays her pick-off style, so reload/charge items matter more than raw damage.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "Minor Update - 11-26-2026 (direct): ammo 10->8, bullet damage per boon 1.144->1.05 and Crackshot spirit scaling 1.116->0.9 thin her pick burst; she is also excluded from the +5% per-boon bullet growth, so Extra Charge/Rapid Recharge reload uptime outranks raw damage. Richer first blood (125->175) still rewards her pick playstyle.\nMinor Update - 11-04-2026 (indirect): Mo & Krill — a matchup she currently wins (~52%) — got Sand Blast T2 to -28% slow/-28% dash distance (from -24%/-26%), Burrow radius +0.5m and Combo HP per kill 40->50, so the point-blank lockdown she plays into often got stronger. She buys no Healbane, so the item change does nothing for her.\nShh... This Won't Hurt a Bit. (10-20, indirect): behavior-varied camps and Barrel Mimics leave farmers stationary at predictable spots — more lasso targets — and the Bell Tower payout is a scheduled map-wide announcement she can pre-place bounce pads around.\nPaint the Town (10-16, indirect): new districts and Steam-Vent invisibility expand her roam routes and Bell Tower hub fights reward Spirit Lasso picks; point-blank lockdown still punishes her commit."
+  }
+ },
+ "change_log": [
+  "Infernus: why/notes refreshed (Napalm radius 0.5->0.75m; amp rework lifts flat burn, +5% per-boon bullet growth, Haunt spirit resist taxes clear); last_changed_patch set",
+  "Seven: trend rising -> falling (Haunt +30% damage/+10% spirit resist/-5% bounty tax his one-cycle clear; 8% lower base HP); notes refreshed",
+  "Vindicta: why/notes refreshed (Sharpshooter falloff 20->18%, orb 45->42m, excluded from per-boon bullet growth, Cheat Death 90->105s)",
+  "Lady Geist: why/notes refreshed (Essence Bomb 90->85, 1.35->1.3, arm 0.65->0.8s, self damage 30->50%, T2 +50->+45; Mystic Reverb vs Spellbreaker); last_changed_patch set",
+  "Wraith: why/notes refreshed (move 7.2->6.8m, sprint 1.6->1.2m, regen 2->1, Card Trick -20%, Full Auto T3 0.045->0.03, Dispel 45->52s); last_changed_patch set",
+  "McGinnis: why/notes refreshed (Medicinal Specter bullet-block fix; +5% per-boon bullet growth and amp rework lift both turret lines); last_changed_patch set",
+  "Paradox: trend stable -> falling; builds reordered — Ability burst promoted to primary, Carbine sniper demoted to secondary (Kinetic Carbine 125->110%, T3 +55->+40%, Express Shot/Sharpshooter cuts); notes refreshed",
+  "Kelvin: trend rising -> stable (Arctic Beam 0.38->0.32, T2 +0.6->+0.5, CD 28->29s, Ice Path T3 35->30%; Healing Nova 1.1->1.25 offsets); notes refreshed",
+  "Haze: trend stable -> falling (excluded from +5% per-boon bullet growth, orb 45->42m, Capacitor 43->37, Cheat Death 90->105s); notes refreshed",
+  "Holliday: trend rising -> stable (ammo 10->8, bullet per boon 1.144->1.05, Crackshot 1.116->0.9, excluded from per-boon bullet growth); notes refreshed"
+ ]
+}

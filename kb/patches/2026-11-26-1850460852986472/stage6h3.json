@@ -1,0 +1,95 @@
+{
+ "hero_updates": {
+  "Mirage": {
+   "why": "Split-push hybrid still buried by the corridor economy: souls off lanes convert his sidelane pressure into less income, 8% lower base HP thins his lane, and Dispel Magic at 52s leaves his 80-96% core with one cleanse per fight. Dust Devil now cycles without waiting on the T3 recast and Traveler's alt-cast targets his heal area, so his farm and bail-out uptime is genuinely better even if the tier does not move.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Dust Devil cooldown now starts immediately and resumes after Kinetic Carbine, Traveler alt-cast targets his healing area (uptime QoL); Dispel Magic 45->52s costs his near-universal core a cleanse, and base HP -8% hurts a thin body.\n11-04: no direct change; Mo & Krill's Scorn/Burrow/Combo buffs strengthen the silence-lock tank he already loses to; keep one Healbane, not two.\nShh... This Won't Hurt a Bit. (10-20, indirect): souls moved off the lanes into corridors and shared objectives, so split-push converts to less income; Steam Vents give roamers a free approach on his map-play."
+  },
+  "Vyper": {
+   "trend": "rising",
+   "why": "Pure-gun carry who is not on the per-boon bullet-growth exclusion list, so she closes the late gun curve on the six carries the patch skipped, and Apollo losing Riposte's bullet trigger and disarm removes the punish on her close-range brawl. Her spirit-amp splice stays gutted and permanent Buff Container Bullet Resist still taxes her damage type, so this is a curve shift, not a tier jump.",
+   "notes": "11-26: no direct change; +5% bullet damage growth per boon (she is not on the exclusion list) plus Apollo's Riposte bullet-trigger loss help her, while 8% less base HP and 10% harder troopers raise the cost of her early dives.\n11-04: no direct change; Mo & Krill's Scorn 1.2x->1.3x and Burrow radius +0.5m make the lift/combo dive on her cleaner.\n10-20 Shh...: no direct change; Bullet Resist container rolls tax her gun all game and Barrel Mimics punish crate chains she cannot disengage from."
+  },
+  "Sinclair": {
+   "trend": "stable",
+   "why": "Burst caster whose Vexing Bolt does full objective damage again, restoring the structure pressure the 10-05 trim removed, and whose burst ceiling rises twice over from amps now applying to flat ability/item damage and 8% lower base HP on his targets. The copy-duration 12->9s and copied-kit CD 40%->60% nerfs still cap him, and none of his diver counters (Lash, Yamato, Calico) lost anything.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Vexing Bolt no longer does reduced damage to objectives (his only structure pressure is back); the amp rework and base HP -8% raise his burst, but Dispel Magic 45->52s thins the CC answer he needs and his counters were untouched.\n10-05: broad trim — HP regen 2->1, gun falloff 25-61->20-60 (also on Spectral Assistant), bullet 17.76->16.5, Rabbit Hex radius 6.5->6m / T3 +3->+2m, Audience Participation copy 12->9s and copied-kit CD 40%->60%, Vexing Bolt halved vs objectives.\n\nChangelog: 09-16 - no Sinclair line; divers that beat him gained from the tempo push, his winning matchups (Wraith, Paradox) shrink, and no spirit/duration item moved. Net flat."
+  },
+  "Mina": {
+   "trend": "falling",
+   "why": "Mobile burst assassin whose nuke got smaller: Love Bites spirit scaling 1.85->1.5 takes roughly a fifth off her burst (T2's +0.35 repays part), base regen 2->1.5 and Sanguine Retreat T3 4m->3m thin the sustain and reach her dive needs. Dispel Magic at 52s strips the second cleanse from her ~96-100% backbone in the patch that raised burst ceilings; Sanguine Retreat recast paying charge items is her one real gain.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Love Bites scaling 1.85->1.5 with T2 now +0.35, base regen 2->1.5, Sanguine Retreat T3 4m->3m plus a new 2nd->3rd cast delay; Dispel Magic 45->52s cuts her dispel backbone to one per fight. Sanguine Retreat recast now grants charges on Spellslinger/Radiant Regeneration.\n11-04: no direct change; Mo & Krill's Scorn/Burrow buffs and Ivy's rebound from the anti-heal stack cut harden her two worst matchups.\n10-20 Shh...: no direct change; grouped Haunt camps and new districts suit her AoE clear and dive routes, but the tank frontline she cannot kill got better."
+  },
+  "Drifter": {
+   "trend": "rising",
+   "why": "Blind-pickable spirit-melee bruiser whose case improved with no line in the notes: Kelvin (39%) and Ivy (42%) — two of his worst lanes — both took direct trims, and 30% harder Haunts reward his Melee Lifesteal sustain where they punish squishier one-cycle clearers. Still no hard CC or closing mobility, so lane bullies keep him off the top tiers.",
+   "notes": "11-26: no direct change; Kelvin (Arctic Beam 0.38->0.32, T2 0.6->0.5, +1s cd) and Ivy (-6% HP per boon) both trimmed, harder Haunts favour his lifesteal sustain, and heavy melee now resolves when immobilised (crate access protected).\n11-04: Healbane 2-source cut 57.8->54.7% devalues the anti-heal bruiser variant; Apollo's Riposte disarm and Mo & Krill's Scorn 1.2x->1.3x harden two losing lanes.\nHalloween 2026: base gun damage +3%, Bloodscent T3 +11%->+12% amp, Eternal Night T3 +2.5->2.75s; Haunt bounty/growth +10% raises his crate/vent roam income and multi-source anti-heal now composes with his built-in heal cut."
+  },
+  "Venator": {
+   "trend": "rising",
+   "why": "Gun-bruiser whose Hex-Lined Snap Trap can no longer be destroyed before arming or by weapon-damage abilities, deleting the Graves counter that cost him his last tier, and whose Melee Resist now counts boon Bullet Resist so the Battle Vest/Bullet Lifesteal shell finally pays. Gutshot 23s->20s and the grenade/trap collision fixes sharpen the zone; long-range poke (Vindicta, and the Sharpshooter nerf did not help her enough) still out-ranges him.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Snap Trap not destructible before arming and immune to weapon-damage abilities (the Graves counter is gone), T3 amplifies pure damage, Melee Resist now includes boon Bullet Resist, Gutshot 23->20s, grenade/trap no longer snag on curbs; Rejuv bounty now splits team-wide (personal income cut).\n10-20 Shh...: Graves' gun destroys his traps — the pre-placed lane-vision/zoning habit now has a popular counter; tier A->B. Against a Graves, hold traps for fight setup instead of pre-placing them.\n09-16: Ira Domini now works with Ricochet/Split Shot (3 bolts); Weakening Headshot -13->-12% nudges his lane shred relative to buffed Hollow Point."
+  },
+  "The Doorman": {
+   "why": "Setup initiator whose engage still arrives late for the tempo meta, and whose charge economy got thinner: Door Recall no longer grants charges on Spellslinger/Radiant Regeneration, so the Bell-spam rotation cycles slower. Doorway's persistent second-door outline and the Luggage Cart Time Wall fix are usability, not power, and his two worst-WR buys (Vortex Web 45.1%, Slowing Hex 45.3%) were only given tooltips.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Doorway second-door outline now stays visible and Luggage Cart survives Paradox Time Wall; Door Recall no longer grants charges, cutting Bell-spam charge uptime — stop valuing charge items for that rotation.\n10-30 Halloween + Gameplay Update: Luggage Cart T2 wall impact 75->90 is a real engage buff (T3 is tagged nerf while the number moves -15s->-18s — direction unclear, treat as neutral); Shadow Weave's 6s pre-stealth wind-up slows the invis-kidnap line and does not help his setup.\n10-20 Shh...: no direct change; Bell Tower's single rope + ~280 souls keeps the Doorway kidnap real — pre-place the door at the base before roping up."
+  },
+  "Billy": {
+   "trend": "rising",
+   "why": "Lane-bully frontline whose Blasted amp now actually lands on every bullet and against barriers — a straight restore of the gun half of his all-in — backed by the Rising Ram max-HP window and the 25s Blasted cooldown. He still bleeds to the ranged-kite lanes (Seven, Lash, Paige, Holliday at 46-47%) and to stacking anti-heal, and the harder troopers make his early dive costlier.",
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Blasted bullet amp now applies vs barriers and no longer skips every other bullet at low weapon damage, Bashdown resolves faster when immobilised, Rising Ram resumes after Kinetic Carbine Time-Stop; he also gains the +5% per-boon bullet growth (not on the exclusion list) against Buff Container Bullet Resist rises.\n10-30 Halloween + Gameplay Update: Rising Ram T3 +10%->+15% max HP for 16s->20s and Blasted 27->25s; Torment Pulse +4% melee resist plus the Radiant Regeneration/Healbane trims on Shiv help, but tick souls to the two poorest blunt the lane lead he converts.\n10-20 Shh...: no direct change; harder Haunt camps reward sustained frontline presence, but Mo & Krill still owns the front-line slot and ranged corridor clear beats his all-in."
+  },
+  "Graves": {
+   "trend": "falling",
+   "why": "Still the best gun-summoner split pusher, but 5% less cycle rate, 6.7m->6.5m move speed and ghouls doing 25% less to objectives trim both the kiting to her ~25-minute window and the split-push that funds it, and her trap-clearing utility into Venator is gone now that his traps are immune to weapon damage. She does take the +5% per-boon bullet growth the six dedicated carries were excluded from, which partly repays the fire-rate cut.",
+   "enabled_by": [
+    "Jar of Dead buffs",
+    "health/boon buffs (33->35)",
+    "stall supports (Kelvin, Ivy)",
+    "late-game scaling",
+    "+5% bullet damage growth per boon (she is not on the exclusion list)"
+   ],
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: 5% slower cycle rate, move speed 6.7->6.5m, ghouls -25% damage to objectives, Split Shot multi-hero bonus now actually applies; trap-clearing into Venator is dead (traps immune to weapon damage before arming), and the snapshot's 57.5% WR still conflicts with the KB's 48.5%/21% — recheck before re-tiering.\n10-30 Halloween + Gameplay Update: move speed 7->6.7, bullet damage per boon -4%, Grasping Hands deploy 0.6->0.8s and easier to double-jump, Borrowed Decree spawn-time cut moved T2->T3; Echo Shard post-cast 0.5->0.2s offsets for the summoner core.\n10-20 Shh...: tier C->B, trend rising — trap-clearing into Venator is a real draft lever, but Barrel Mimics punish her low-HP, two-stamina crate chains."
+  },
+  "Apollo": {
+   "trend": "stable",
+   "why": "Lane-bully initiator pushed from parry-punish toward spirit burst: Riposte now deflects ability damage and the Pommel Hit carries 100 + 1.5 spirit flat damage (which the amp rework boosts), but it no longer triggers off bullets and the disarm and immobilise are gone, so gun carries stop being punished for shooting him. Flawless Advance 26s->30s and the T2 swap away from melee-resist shred mean he trades the tank-bruiser matchup for raw spirit damage.",
+   "enabled_by": [
+    "economy/tempo patch (09-16)",
+    "comeback-soul gutting",
+    "early-Rift resist nerf",
+    "Riposte deflects ability damage; Pommel Hit 100 + 1.5 spirit flat damage scales with the new amp rules",
+    "spirit item pool untouched",
+    "tower-dive still open with T3 bullet resist vs the parry-cooldown change"
+   ],
+   "countered_by": [
+    "Lash",
+    "Abrams",
+    "Mo & Krill",
+    "Warden",
+    "gun carries that can now shoot into Riposte freely (no bullet trigger, no disarm)",
+    "anti-heal vs his Locket/heal sustain"
+   ],
+   "last_changed_patch": "Minor Update - 11-26-2026",
+   "notes": "11-26: Riposte no longer triggers off bullets (bullets only reflected during the window) but now deflects ability damage; Pommel Hit is knockup + 50% slow + 2s stamina lock with 100+1.5 spirit damage, losing disarm and melee-resist shred; Flawless Advance 26->30s, Riposte T1 -9s, Disengaging Sigil 11s with cooldown starting immediately.\n11-04: Riposte Pommel Hit adds a disarm, T2 +0.6->+0.7s; Itani Lo Sahn T3 +50->+60%; Pummel ends the target's preexisting parry (wording unclear). Still an immobilize, not a stun.\n10-30 Halloween + Gameplay Update: Riposte Pommel Hit is now an immobilize + parry disable, not a stun — 0.8->1.5s with dash reliability fixes and CC refunds; he loses the channel interrupt (Seven/Bebop/Harrow ults) and Healing Booster's gutting thins his sustain."
+  }
+ },
+ "change_log": [
+  "Mirage: why/notes rewritten (Dust Devil cooldown + Traveler alt-cast now live, Dispel Magic 52s and base HP -8% as the counterweight); last_changed_patch -> 11-26",
+  "Vyper: trend falling -> rising (not on the per-boon bullet-growth exclusion list; Apollo lost Riposte's bullet trigger)",
+  "Sinclair: trend falling -> stable, why/notes rewritten (Vexing Bolt objective damage restored; amp rework and -8% base HP lift burst, copy nerfs still cap him)",
+  "Mina: trend stable -> falling, why/notes rewritten (Love Bites 1.85->1.5, regen 2->1.5, Sanguine Retreat T3 4m->3m, Dispel Magic 52s); last_changed_patch -> 11-26",
+  "Drifter: trend stable -> rising, why/notes rewritten (Kelvin and Ivy lanes trimmed, harder Haunts favour his sustain, heavy-melee immobilise fix)",
+  "Venator: trend falling -> rising, why/notes rewritten (traps immune to weapon damage before arming kills the Graves counter; Melee Resist now counts boon Bullet Resist); last_changed_patch -> 11-26",
+  "The Doorman: why/notes rewritten (Doorway outline and Cart fix are usability; Door Recall no longer grants charges); last_changed_patch -> 11-26",
+  "Billy: trend stable -> rising, why/notes rewritten (Blasted amp works on every bullet and vs barriers); last_changed_patch -> 11-26",
+  "Graves: trend stable -> falling, why/notes rewritten (fire rate -5%, move speed 6.5m, ghouls -25% obj, trap-clearing into Venator dead), enabled_by drops 'Venator in the lobby' and gains the per-boon bullet growth; last_changed_patch -> 11-26",
+  "Apollo: trend rising -> stable, why/notes rewritten (Riposte rework: no bullet trigger, no disarm/immobilise, but ability deflect + 100+1.5 spirit Pommel Hit); enabled_by Riposte line and countered_by updated for the lost anti-gun-carry punish; last_changed_patch -> 11-26"
+ ]
+}
