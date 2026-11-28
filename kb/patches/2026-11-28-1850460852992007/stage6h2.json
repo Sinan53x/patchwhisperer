@@ -1,0 +1,26 @@
+{
+ "hero_updates": {
+  "Baba": {
+   "trend": "rising",
+   "why": "S-tier frontline whose resist wall has been trimmed three patches running, but Threadsap 18+0.3 on a 26s cooldown and Granny Long Legs 0.9 spirit scaling make her the rare tank that also wins the poke war; still folds to stacked anti-heal and to channel interrupts on her ult.",
+   "enabled_by": [
+    "Tough Crates need heavy melee and Haunts group-and-sustain-check — Baba clears both with Granny Long Legs melee (now 0.9 spirit scaling) plus a regen stack",
+    "Forced, telegraphed hub fights at Sunken Plaza and Bell Tower reward her AoE hex and silence on grouped enemies",
+    "Global slows -20% / air drag 35% favor grounded bruisers over flyers",
+    "Heavy-Melee Cauldrons and Healing Snacks 10->14%"
+   ],
+   "last_changed_patch": "Minor Update - 11-27-2026",
+   "notes": "11-27 Minor: Threadsap 12+0.26->18+0.3 per bullet and 28->26s cooldown (~50% more poke), Granny Long Legs spirit scaling 0.6->0.9 with 32->30s and 0.1s faster playout, base bullet resist -7%->-4%, Feed The Birds T1 +4->+5m. Compensation for the 11-26 resist-wall trims — S held, trend falling -> rising.\n\n11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap 16->10s (T2 +8->+6s) but 8->12 damage per bullet; Granny Long Legs now stuns her when parried and heavy melee no longer hits through walls; Feed The Birds 450->650 max damage, 18->20m, time-to-max 3.5->4s and blocked by invulnerable/unstoppable targets. Kelvin and Holliday nerfs offset — held S, trend falling.\n\n11-04 Minor: S held (measured). Spirit Resistance scaling 0.7->0.5, melee damage -10% per boon, Granny Long Legs melee/debuff resist 30->25%, Baba's Brew cooldown 27->28s, cycle 1.5->1.6s and burn scaling 0.15->0.13 — the resist wall and crate-clear both thinner."
+  },
+  "Violet": {
+   "notes": "11-27 Minor: no direct change; Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling strengthen a listed frontline loss (41% vs Baba), the only cross-hero pressure on her — held D, trend stable.\n\n11-04 Minor: no direct change; Healbane's stacked heal-cut ceiling 82.2->72% is the one item-side relief for her Radiant Regeneration/Mystic Regeneration/Healing Booster stack, while Baba's resist/melee cuts soften a listed loss and Rat King's buffs worsen another — held B, trend falling -> stable.\n\n10-30 Halloween + Gameplay Update: B -> C. Abstract Landscape 165->180s, 0.04->0.01 duration scaling, ends on death, 0.5->0.75s re-apply and T3 ink destructible again; Still Life stun 1.0->0.9s, LOS required at channel end, T1 regen only while drawing (0.25->0.15). Spirit Lifesteal 6->8 spirit / 13->15% is the replacement sustain; anti-heal stacking taxes the rest."
+  }
+ },
+ "change_log": [
+  "Baba: trend falling -> rising (Threadsap 12+0.26->18+0.3 on 28->26s, Granny Long Legs 0.6->0.9 spirit scaling, bullet resist -7%->-4%)",
+  "Baba: why rewritten to present-tense state — damage now offsets the three-patch resist-wall trim",
+  "Baba: enabled_by Tough Crates line updated to cite the 0.9 Granny Long Legs scaling",
+  "Baba: notes prepended with 11-27 line, oldest block dropped; last_changed_patch -> Minor Update - 11-27-2026",
+  "Violet: notes prepended with 11-27 indirect line (Baba buff deepens a listed frontline loss); tier/trend unchanged"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "hero_updates": {
+  "Apollo": {
+   "trend": "rising",
+   "why": "Lane-bully initiator whose Riposte is a melee-trade tool again: it procs on melee hits on a 20s cooldown with a longer T2 debuff, so bruisers cannot brawl him for free, while it still deflects ability damage and ignores bullets. Flawless Advance at 30s and the spirit-damage Pommel Hit keep him a spirit-leaning lane bully; gun carries still shoot into Riposte freely.",
+   "enabled_by": [
+    "economy/tempo patch (09-16)",
+    "comeback-soul gutting",
+    "early-Rift resist nerf",
+    "Riposte procs on melee hits (20s cd, T2 debuff +1.25s) and still deflects ability damage; Pommel Hit 100 + 1.5 spirit flat damage scales with the new amp rules",
+    "spirit item pool untouched",
+    "tower-dive still open with T3 bullet resist vs the parry-cooldown change"
+   ],
+   "last_changed_patch": "Minor Update - 11-27-2026",
+   "notes": "Minor Update - 11-27-2026 (direct): Riposte now procs on melee hits, cooldown 22->20s and T2 debuff +1->+1.25s — the parry is a lane tool against bruisers again; the bullet trigger stays removed.\nMinor Update - 11-26-2026 (direct): Riposte no longer triggers off bullets but deflects ability damage; Pommel Hit is knockup + 50% slow + 2s stamina lock with 100+1.5 spirit damage, losing disarm and melee-resist shred; Flawless Advance 26->30s, Riposte T1 -9s, Disengaging Sigil 11s.\nMinor Update - 11-04-2026 (direct): Riposte Pommel Hit adds a disarm, T2 +0.6->+0.7s; Itani Lo Sahn T3 +50->+60%; Pummel ends the target's preexisting parry (wording unclear). Still an immobilize, not a stun."
+  },
+  "Drifter": {
+   "why": "Blind-pickable spirit-melee bruiser whose sustain and crate access still carry him, but Apollo's Riposte now procs on melee hits, taxing the brawl he wins 59%; no hard CC or closing mobility keeps him off the top tiers.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), so melee trades into Apollo — a lane he wins 59% — are riskier; bait the parry before committing Spirit Strike.\n11-26: no direct change; Kelvin (Arctic Beam 0.38->0.32, T2 0.6->0.5, +1s cd) and Ivy (-6% HP per boon) both trimmed, harder Haunts favour his lifesteal sustain, and heavy melee now resolves when immobilised (crate access protected).\n11-04: Healbane 2-source cut 57.8->54.7% devalues the anti-heal bruiser variant; Apollo's Riposte disarm and Mo & Krill's Scorn 1.2x->1.3x harden two losing lanes."
+  },
+  "Abrams": {
+   "why": "Melee tank who still owns the routes ranged kits cannot contest — Tough Crates and Barrel Mimics — and the in-fight props suit his brawl better than his old aura did. Hunter's Aura's LOS gate and Apollo's new melee-proc Riposte are the costs: his engage pays one window later and his brawl into Apollo is riskier.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), so Abrams' melee brawl into a lane Apollo already wins 51% costs more.\nHalloween 2026 + Gameplay Update (10-30, direct): base gun damage +5% and Siphon Life T3 +18->+22 DPS are small fight-length gains, but the Shoulder Charge fix removes his free hold on enemies who never hit a wall; Hunter's Aura is now LOS-gated, so Battle Vest/Bullet Lifesteal (which never turn off) compete for the same slot.\nShh... This Won't Hurt a Bit. (10-20, indirect): Barrel Mimics convert breakable-chaining into a sustain check his heavy-melee + Siphon core passes, making the uncontestable crate route safer than it is for squishy gun clearers."
+  },
+  "Billy": {
+   "why": "Lane-bully frontline whose Blasted amp now lands on every bullet and against barriers, backed by the Rising Ram max-HP window and the 25s Blasted cooldown. He still bleeds to ranged-kite lanes and stacking anti-heal, and Apollo's melee-proc Riposte taxes his close-range brawl.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), a small tax on Billy's Spirit Snatch/Close Quarters brawl into that lane.\n11-26: Blasted bullet amp now applies vs barriers and no longer skips every other bullet at low weapon damage, Bashdown resolves faster when immobilised, Rising Ram resumes after Kinetic Carbine Time-Stop; he also gains the +5% per-boon bullet growth (not on the exclusion list) against Buff Container Bullet Resist rises.\n10-30 Halloween + Gameplay Update: Rising Ram T3 +10%->+15% max HP for 16s->20s and Blasted 27->25s; Torment Pulse +4% melee resist plus the Radiant Regeneration/Healbane trims on Shiv help, but tick souls to the two poorest blunt the lane lead he converts."
+  },
+  "Calico": {
+   "why": "Melee-spirit assassin whose burst window keeps growing — Leaping Slash hits on contact and T3 is +100 damage / 60% CDR — and three of her worst lanes were directly nerfed in the same patch. Stacked-HP frontlines still cap her, and Apollo's Riposte now procs on melee hits to punish her dive.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), giving that lane a counter-tool against her melee-spirit dive.\nMinor Update - 11-26-2026 (direct): Leaping Slash hits on contact with the first hero instead of after passing them, T3 +90->+100 damage and 50->60% CDR; Witchmail's CDR is no longer wasted while Ava damage-locks her, turning a dead slot into a real buy. Lady Geist, Wraith and Paradox all took direct nerfs.\nHalloween 2026 + Gameplay Update (10-30, direct): Leaping Slash T3 +60->+90 damage and Ava T3 6->8s sharpen her melee-spirit burst and second pick; the raised non-hero comeback gold + tick souls punish a snowball that stalls."
+  },
+  "Shiv": {
+   "why": "The knife exchange still wins (Serrated Knives rage 3.5%->4% current HP, +T3 spirit scaling) and weaker stacked anti-heal buys back some buffer, but Radiant Regeneration is still in-combat-only and Healbane's kill-heal was cut. Apollo's Riposte now procs on melee hits, a new anti-melee tax in a lane he wins 52%.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), a direct anti-melee tool in a lane Shiv currently wins 52%.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20% faster decay means the Radiant Regeneration + Spirit Lifesteal shell is less punishable by a team's second/third anti-heal source; his own single Healbane is unchanged.\nHalloween 2026: Serrated Knives rage 3.5%->4% + T3 spirit scaling up, Killing Blow recast 16->12s, alt-fire per boon -5%; Radiant Regeneration went in-combat-only at 65->40 and Healbane kill-heal 275->170, so his pre-fight buffer is gone — Torment Pulse +4% melee resist is the offset."
+  },
+  "Silver": {
+   "why": "Front-line gun tank whose fix-only patch removed real whiffs — Lycan Claws and Go For The Throat connect on invisible targets, Tail Whack hits Steam Vents — and who keeps the +5% per-boon bullet growth the pure carries lost. She still loses the attrition lane to Lady Geist and Haze, and Apollo's melee-proc Riposte taxes her heavy-melee trades.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), making Silver's heavy-melee trades into him riskier.\n11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible enemies, Tail Whack hits targets in Steam Vents, Boot Kick resumes after Kinetic Carbine. She is not on the excluded gun-carry list, so she gets the +5% bullet damage growth per boon, and three listed losing lanes (Lady Geist, Holliday, Mina) took direct nerfs — held D, trend stable -> rising.\n10-30 Halloween + Gameplay Update: S -> A. Hunter's Aura now requires line of sight (no through-wall shred) and Spirit Shielding 18->15% trim her core slots; anti-heal stacking attacks her Melee Lifesteal/Restorative Shot. Offsets: Go For The Throat now counts Point Blank/Opening Rounds, Point Blank slow 2->2.5s, Bola grounding fixes, and Rat King's nerf eases her worst matchup."
+  },
+  "Wraith": {
+   "why": "Fire-rate gun carry whose kiting is gone: move speed, sprint, regen and Card Trick generation were all cut, and she is excluded from the +5% per-boon bullet growth. Dispel Magic at 52s gives her one cleanse per fight, and Apollo — a 58% counter — got a cheaper, longer Riposte.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Apollo, who beats Wraith 58%, got Riposte cooldown 22->20s and a longer T2 debuff — a small push on an already-losing lane.\nMinor Update - 11-26-2026 (direct): move speed 7.2m->6.8m, sprint 1.6m->1.2m, health regen 2->1, Card Trick generation -20% and Full Auto T3 spirit 0.045->0.03 in one patch; she is also excluded from the +5% per-boon bullet growth and Dispel Magic 45->52s cuts her 85%-buy sustain slot to one cleanse per fight.\nHalloween 2026 + Gameplay Update (10-30, direct): Card Trick heal 60->45 and Project Mind 46->50s with a slower 0.75->1s initial cast trim the only sustain and the repositioning her survival plan runs on; her fire-rate gun core (Monster Rounds/Quicksilver Reload/Rapid Rounds/Swift Striker/Ricochet) is untouched."
+  },
+  "Paradox": {
+   "why": "Pick/sniper initiator whose carbine burst was trimmed on top of item nerfs, leaving the ability-burst line as the only path worth committing to. Baba — her worst lane at 38% — got a real poke and heavy-melee buff, so the D-tier hole gets deeper.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Baba — Paradox's worst lane at 38% — got Threadsap 12->18 damage, cooldown 28->26s and Granny Long Legs spirit scaling 0.6->0.9.\nMinor Update - 11-26-2026 (direct): Kinetic Carbine max damage 125->110% and T3 +55->+40% cut the burst her picks convert, on top of Express Shot growth and Sharpshooter falloff +20->+18% on the crit line; the amp rework raises the ability-burst line's flat damage, so Slowing Hex/Compress Cooldown/Tankbuster is now the primary path.\nHalloween 2026 + Gameplay Update (10-30, direct): Paradoxical Swap 110->95s adds a pick per fight cycle; Express Shot -5% secondary-fire damage and HVR velocity 60->45% cut the carbine crit burst — ability burst (Slowing Hex/Compress Cooldown/Tankbuster) now outranks the HVR/Express Shot crit line."
+  },
+  "Lady Geist": {
+   "why": "Regen frontline whose nuke no longer opens the trade: Essence Bomb lost damage, scaling, arm time and T2 and now costs 50% self damage, so the Soul Exchange finisher and the Extra Regen/Mystic Regeneration shell carry the kit. The 56.5% win rate keeps her S-tier, but Baba and Apollo — two of her wins — both got buffed this patch.",
+   "notes": "Minor Update - 11-27-2026 (indirect): Baba — a near-even 50% lane — got Threadsap 12->18 damage and Granny Long Legs spirit scaling 0.6->0.9; Apollo, whom she beats 63%, took small Riposte buffs (cooldown 22->20s, T2 debuff +1->+1.25s).\nMinor Update - 11-26-2026 (direct): Essence Bomb 90->85 damage, 1.35->1.3 spirit scaling, arm time 0.65->0.8s, self damage 30->50% and T2 +50->+45 — the bomb is now a follow-up, not an opener. Mystic Reverb no longer launders Spellbreaker's reduction, so Tankbuster is the better post-20m slot into Spellbreaker buyers.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20% faster decay makes her Extra Regen/Mystic Regeneration/Radiant Regeneration core harder to fully suppress; she buys no Healbane, so the trim is pure upside, and Drifter's anti-heal bruiser variant is hit."
+  }
+ },
+ "change_log": [
+  "Apollo: trend stable -> rising; why/enabled_by/notes updated for Riposte melee proc, 20s cooldown and longer T2 debuff; last_changed_patch -> 11-27.",
+  "Drifter: why/notes updated for Apollo Riposte melee-proc tax on his 59% lane.",
+  "Abrams: why/notes updated for Apollo Riposte melee-proc tax on his brawl.",
+  "Billy: why/notes updated for Apollo Riposte melee-proc tax on close-range brawl.",
+  "Calico: why/notes updated for Apollo Riposte melee-proc counter to her dive.",
+  "Shiv: why/notes updated for Apollo Riposte melee-proc anti-melee tax.",
+  "Silver: why/notes updated for Apollo Riposte melee-proc tax on heavy-melee trades.",
+  "Wraith: why/notes updated for Apollo Riposte buff on her 58% losing lane.",
+  "Paradox: why/notes updated for Baba Threadsap/Granny Long Legs buff deepening her 38% worst lane.",
+  "Lady Geist: why/notes updated for Baba and Apollo buffs hitting two of her wins."
+ ]
+}

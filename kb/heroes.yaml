@@ -99,15 +99,19 @@ Infernus:
       09-16 (spirit 40->30, fire rate 30->25%, slower buildup) so it is dropped for
       Swift Striker/Titanic Magazine — still his weaker-performing item set.
   matchups:
-    beats: []
-    loses_to:
-    - Lady Geist
-    - Ivy
-    - Wraith
+    beats:
+    - Lash
     - Drifter
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Lady Geist 42%, Ivy 43%, Wraith 44%, Drifter 47%, Abrams 47%.'
+    - Haze
+    loses_to:
+    - Kelvin
+    - Ivy
+    - Lady Geist
+    - Wraith
+    - Mina
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Lash 53%,
+    Drifter 51%, Haze 50%. Worst: Kelvin 40%, Ivy 42%, Lady Geist 43%, Wraith 45%,
+    Mina 47%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -195,16 +199,18 @@ Seven:
     beats:
     - Paradox
     - Mina
-    - Abrams
-    - Drifter
     - Bebop
+    - Ivy
+    - Abrams
     loses_to:
     - Lady Geist
     - Kelvin
+    - Vindicta
+    - Lash
     - Holliday
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    60%, Mina 59%, Abrams 57%, Drifter 55%, Bebop 54%. Worst: Lady Geist 44%, Kelvin
-    46%, Holliday 47%.'
+    61%, Mina 58%, Bebop 55%, Ivy 55%, Abrams 55%. Worst: Lady Geist 43%, Kelvin 45%,
+    Vindicta 46%, Lash 48%, Holliday 48%.'
   confidence: 0.52
   released_on: null
   provisional: false
@@ -293,20 +299,20 @@ Vindicta:
       game even on the gun build.
   matchups:
     beats:
-    - Venator
-    - Drifter
     - Shiv
     - Yamato
-    - Grey Talon
+    - Drifter
+    - Venator
+    - Seven
     loses_to:
     - Lady Geist
-    - Ivy
     - Kelvin
-    - Billy
+    - Ivy
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    58%, Drifter 56%, Shiv 55%, Yamato 55%, Grey Talon 54%. Worst: Lady Geist 41%,
-    Ivy 43%, Kelvin 43%, Billy 45%, Haze 47%.'
+    - Billy
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 59%,
+    Yamato 57%, Drifter 55%, Venator 55%, Seven 54%. Worst: Lady Geist 43%, Kelvin
+    44%, Ivy 45%, Haze 46%, Billy 46%.'
   confidence: 0.63
   released_on: null
   provisional: false
@@ -320,10 +326,10 @@ Lady Geist:
   tier: S
   trend: falling
   why: 'Regen frontline whose nuke no longer opens the trade: Essence Bomb lost damage,
-    scaling, arm time and T2 in one patch and now costs 50% self damage, so the Soul
-    Exchange finisher and the Extra Regen/Mystic Regeneration shell carry the kit.
-    The 56.5% win rate and the 11-04 anti-heal cap keep her alive; silence-plus-burst
-    before Soul Exchange still ends her.'
+    scaling, arm time and T2 and now costs 50% self damage, so the Soul Exchange finisher
+    and the Extra Regen/Mystic Regeneration shell carry the kit. The 56.5% win rate
+    keeps her S-tier, but Baba and Apollo — two of her wins — both got buffed this
+    patch.'
   core_items:
   - Extra Regen
   - Monster Rounds
@@ -353,24 +359,19 @@ Lady Geist:
   - Silver (S) gun tank that out-damages and out-tanks her
   - silence/burst before Soul Exchange
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-26-2026 (direct): Essence Bomb 90->85 damage, 1.35->1.3
-    spirit scaling, arm time 0.65->0.8s, self damage 30->50% and T2 +50->+45 — the
-    bomb is now a follow-up, not an opener. Mystic Reverb no longer launders Spellbreaker''s
+  notes: 'Minor Update - 11-27-2026 (indirect): Baba — a near-even 50% lane — got
+    Threadsap 12->18 damage and Granny Long Legs spirit scaling 0.6->0.9; Apollo,
+    whom she beats 63%, took small Riposte buffs (cooldown 22->20s, T2 debuff +1->+1.25s).
+
+    Minor Update - 11-26-2026 (direct): Essence Bomb 90->85 damage, 1.35->1.3 spirit
+    scaling, arm time 0.65->0.8s, self damage 30->50% and T2 +50->+45 — the bomb is
+    now a follow-up, not an opener. Mystic Reverb no longer launders Spellbreaker''s
     reduction, so Tankbuster is the better post-20m slot into Spellbreaker buyers.
 
     Minor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20%
     faster decay makes her Extra Regen/Mystic Regeneration/Radiant Regeneration core
     harder to fully suppress; she buys no Healbane, so the trim is pure upside, and
-    Drifter''s anti-heal bruiser variant is hit.
-
-    Halloween 2026 + Gameplay Update (10-30, direct): Essence Bomb 1.22->1.35 spirit
-    scaling only pays the Soul-Exchange line; Radiant Regeneration becomes in-combat-only
-    at 65->40/1.7->1.4/0.35->0.25 on a 98%-buy slot, and Decay''s incoming-heal penalty
-    deepens -50->-55% on a core slot she fights out of.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): harder camps plus Barrel Mimic
-    fights make farm a sustain check her regen stack passes, and container Bullet/Spirit
-    Resist rolls add free frontline stats; the same dive heroes still eat her.'
+    Drifter''s anti-heal bruiser variant is hit.'
   builds:
   - name: Regen gun-bruiser
     damage: hybrid
@@ -403,14 +404,15 @@ Lady Geist:
   matchups:
     beats:
     - Rem
-    - Apollo
-    - Calico
     - Silver
+    - Calico
+    - Apollo
     - Pocket
     loses_to:
-    - Baba
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Rem 66%,
-    Apollo 64%, Calico 64%, Silver 63%, Pocket 63%. Worst: Baba 49%.'
+    - Ivy
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Rem 65%,
+    Silver 65%, Calico 65%, Apollo 63%, Pocket 61%. Worst: Ivy 50%, Warden 50%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -423,11 +425,9 @@ Abrams:
   tier: A
   trend: stable
   why: 'Melee tank who still owns the routes ranged kits cannot contest — Tough Crates
-    and Barrel Mimics — and the patch''s in-fight props (Torment Pulse +4% melee resist,
-    Battle Vest 18->22%, Bullet Lifesteal) suit his brawl better than his old aura
-    did. Hunter''s Aura''s LOS gate is the cost: it no longer shreds through walls
-    on the Shoulder Charge approach, so his engage pays one window later than it used
-    to.'
+    and Barrel Mimics — and the in-fight props suit his brawl better than his old
+    aura did. Hunter''s Aura''s LOS gate and Apollo''s new melee-proc Riposte are
+    the costs: his engage pays one window later and his brawl into Apollo is riskier.'
   core_items:
   - Close Quarters
   - Monster Rounds
@@ -463,19 +463,18 @@ Abrams:
   - Shiv (anti-tank bruiser)
   - Ivy (peel/slow)
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: 'Halloween 2026 + Gameplay Update (10-30, direct): base gun damage +5% and
-    Siphon Life T3 +18->+22 DPS are small fight-length gains, but the Shoulder Charge
-    fix removes his free hold on enemies who never hit a wall; Hunter''s Aura is now
-    LOS-gated, so Battle Vest/Bullet Lifesteal (which never turn off) compete for
-    the same slot.
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), so Abrams'' melee brawl into a lane Apollo already
+    wins 51% costs more.
+
+    Halloween 2026 + Gameplay Update (10-30, direct): base gun damage +5% and Siphon
+    Life T3 +18->+22 DPS are small fight-length gains, but the Shoulder Charge fix
+    removes his free hold on enemies who never hit a wall; Hunter''s Aura is now LOS-gated,
+    so Battle Vest/Bullet Lifesteal (which never turn off) compete for the same slot.
 
     Shh... This Won''t Hurt a Bit. (10-20, indirect): Barrel Mimics convert breakable-chaining
     into a sustain check his heavy-melee + Siphon core passes, making the uncontestable
-    crate route safer than it is for squishy gun clearers.
-
-    Paint the Town (10-16, indirect): his melee core remains the cheap route into
-    the Haunt/crate farm and the objective-parry change keeps dives on him risky;
-    frontline up, anti-tank Shiv his real counter.'
+    crate route safer than it is for squishy gun clearers.'
   builds:
   - name: Melee brawler (gun)
     damage: gun
@@ -514,16 +513,16 @@ Abrams:
     - Mo & Krill
     - Shiv
     - Grey Talon
-    - Paradox
+    - Silver
     loses_to:
-    - Seven
     - Nurse Harrow
     - Lady Geist
-    - Vindicta
-    - Holliday
+    - Seven
+    - Warden
+    - Kelvin
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    63%, Mo & Krill 62%, Shiv 58%, Grey Talon 56%, Paradox 55%. Worst: Seven 43%,
-    Nurse Harrow 43%, Lady Geist 44%, Vindicta 47%, Holliday 48%.'
+    66%, Mo & Krill 61%, Shiv 59%, Grey Talon 59%, Silver 56%. Worst: Nurse Harrow
+    40%, Lady Geist 45%, Seven 45%, Warden 48%, Kelvin 48%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -535,10 +534,10 @@ Wraith:
   - late scaler
   tier: B
   trend: falling
-  why: 'Fire-rate gun carry whose kiting is gone: move speed 7.2->6.8m, sprint 1.6->1.2m,
-    regen 2->1 and Card Trick generation -20% remove the spacing and sustain her M1
-    plan runs on, and she is excluded from the +5% per-boon bullet growth every other
-    gun hero got. Dispel Magic at 52s gives her one cleanse per fight instead of two.'
+  why: 'Fire-rate gun carry whose kiting is gone: move speed, sprint, regen and Card
+    Trick generation were all cut, and she is excluded from the +5% per-boon bullet
+    growth. Dispel Magic at 52s gives her one cleanse per fight, and Apollo — a 58%
+    counter — got a cheaper, longer Riposte.'
   core_items:
   - Monster Rounds
   - Quicksilver Reload
@@ -564,7 +563,11 @@ Wraith:
   - Paige
   - Sinclair
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-26-2026 (direct): move speed 7.2m->6.8m, sprint 1.6m->1.2m,
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo, who beats Wraith 58%, got
+    Riposte cooldown 22->20s and a longer T2 debuff — a small push on an already-losing
+    lane.
+
+    Minor Update - 11-26-2026 (direct): move speed 7.2m->6.8m, sprint 1.6m->1.2m,
     health regen 2->1, Card Trick generation -20% and Full Auto T3 spirit 0.045->0.03
     in one patch; she is also excluded from the +5% per-boon bullet growth and Dispel
     Magic 45->52s cuts her 85%-buy sustain slot to one cleanse per fight.
@@ -572,16 +575,7 @@ Wraith:
     Halloween 2026 + Gameplay Update (10-30, direct): Card Trick heal 60->45 and Project
     Mind 46->50s with a slower 0.75->1s initial cast trim the only sustain and the
     repositioning her survival plan runs on; her fire-rate gun core (Monster Rounds/Quicksilver
-    Reload/Rapid Rounds/Swift Striker/Ricochet) is untouched.
-
-    09-16: Card Trick heal 75->60, heal scaling 0.75->0.5, resist shred -8->-7% (T3
-    -5->-4%), T3 slow +20->+15%; Mercurial Magnum + Spiritual Overflow gutted and
-    Plated Armor now blanks Full Auto spirit damage — on-hit-spirit core weakened,
-    lean pure gun.
-
-    Creator-cited Capacitor/Slowing Hex appear in none of the top-15 item slots; usage
-    says the real core was spirit on-hit (Quicksilver Reload 100%, Mercurial Magnum
-    93%) — Magnum now weakened.'
+    Reload/Rapid Rounds/Swift Striker/Ricochet) is untouched.'
   builds:
   - name: Gun carry (pure gun)
     damage: gun
@@ -611,20 +605,20 @@ Wraith:
       you're free-hitting.
   matchups:
     beats:
-    - Calico
     - Infernus
     - Paradox
     - Mina
-    - Shiv
+    - Calico
+    - Dynamo
     loses_to:
-    - Baba
-    - Apollo
     - Vyper
+    - Apollo
     - Lady Geist
     - Kelvin
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Calico
-    56%, Infernus 56%, Paradox 56%, Mina 55%, Shiv 53%. Worst: Baba 36%, Apollo 42%,
-    Vyper 43%, Lady Geist 44%, Kelvin 46%.'
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Infernus
+    55%, Paradox 55%, Mina 54%, Calico 54%, Dynamo 53%. Worst: Vyper 40%, Apollo 42%,
+    Lady Geist 42%, Kelvin 44%, Warden 45%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -718,12 +712,12 @@ McGinnis:
       Suppressor applies her slow, Medicinal Specter covers extended fights.
   matchups:
     beats:
+    - Shiv
     - Haze
-    - Wraith
     loses_to:
     - Lady Geist
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Haze 52%,
-    Wraith 51%. Worst: Lady Geist 43%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 59%,
+    Haze 51%. Worst: Lady Geist 44%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -736,11 +730,10 @@ Paradox:
   - poke/siege
   tier: D
   trend: falling
-  why: 'Pick/sniper initiator whose carbine burst was trimmed on top of her item nerfs:
-    Kinetic Carbine 125->110% max damage and T3 +55->+40% cut what a pick converts,
-    and Express Shot growth plus Sharpshooter falloff weaken the crit line further.
-    The ability-burst line (Slowing Hex/Compress Cooldown/Tankbuster) is now the only
-    line worth committing to; anything that closes distance still kills her.'
+  why: Pick/sniper initiator whose carbine burst was trimmed on top of item nerfs,
+    leaving the ability-burst line as the only path worth committing to. Baba — her
+    worst lane at 38% — got a real poke and heavy-melee buff, so the D-tier hole gets
+    deeper.
   core_items:
   - Restorative Shot
   - Headshot Booster
@@ -774,24 +767,19 @@ Paradox:
   - Veil Walker
   - range denial
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-26-2026 (direct): Kinetic Carbine max damage 125->110%
-    and T3 +55->+40% cut the burst her picks convert, on top of Express Shot growth
-    and Sharpshooter falloff +20->+18% on the crit line; the amp rework raises the
-    ability-burst line''s flat damage, so Slowing Hex/Compress Cooldown/Tankbuster
-    is now the primary path.
+  notes: 'Minor Update - 11-27-2026 (indirect): Baba — Paradox''s worst lane at 38%
+    — got Threadsap 12->18 damage, cooldown 28->26s and Granny Long Legs spirit scaling
+    0.6->0.9.
+
+    Minor Update - 11-26-2026 (direct): Kinetic Carbine max damage 125->110% and T3
+    +55->+40% cut the burst her picks convert, on top of Express Shot growth and Sharpshooter
+    falloff +20->+18% on the crit line; the amp rework raises the ability-burst line''s
+    flat damage, so Slowing Hex/Compress Cooldown/Tankbuster is now the primary path.
 
     Halloween 2026 + Gameplay Update (10-30, direct): Paradoxical Swap 110->95s adds
     a pick per fight cycle; Express Shot -5% secondary-fire damage and HVR velocity
     60->45% cut the carbine crit burst — ability burst (Slowing Hex/Compress Cooldown/Tankbuster)
-    now outranks the HVR/Express Shot crit line.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): instant casts tighten her carbine->swap
-    combo, and Barrel Mimics leave squishy crate clearers stationary for picks; mobile
-    divers still close on her.
-
-    Paint the Town (10-16, indirect): new districts, more hiding spots and Steam-Vent
-    invisibility sharpen her roamer pick setups and keep her ahead of Bebop in that
-    slot; the sniper line still folds to mobile divers.'
+    now outranks the HVR/Express Shot crit line.'
   builds:
   - name: Carbine sniper
     damage: gun
@@ -831,8 +819,8 @@ Paradox:
     beats:
     - Pocket
     - Grey Talon
-    - Infernus
-    - Venator
+    - Apollo
+    - Drifter
     - Vindicta
     loses_to:
     - Baba
@@ -841,8 +829,8 @@ Paradox:
     - Graves
     - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    54%, Grey Talon 53%, Infernus 53%, Venator 53%, Vindicta 53%. Worst: Baba 38%,
-    Kelvin 39%, Seven 40%, Graves 42%, Lady Geist 42%.'
+    58%, Grey Talon 53%, Apollo 52%, Drifter 52%, Vindicta 52%. Worst: Baba 38%, Kelvin
+    38%, Seven 39%, Graves 41%, Lady Geist 42%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -929,14 +917,15 @@ Dynamo:
       Superior Cooldown 56.6%).
   matchups:
     beats:
+    - Bebop
     - Drifter
+    - Paradox
     loses_to:
     - Lady Geist
     - Wraith
-    - Ivy
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
-    54%. Worst: Lady Geist 41%, Wraith 48%, Ivy 48%, Haze 48%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
+    56%, Drifter 55%, Paradox 52%. Worst: Lady Geist 42%, Wraith 47%, Haze 48%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -1027,18 +1016,18 @@ Kelvin:
   matchups:
     beats:
     - Pocket
-    - Drifter
     - Paradox
-    - Vindicta
-    - Grey Talon
+    - Infernus
+    - Drifter
+    - Billy
     loses_to:
     - Nurse Harrow
     - Holliday
-    - Lady Geist
     - Paige
+    - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    67%, Drifter 61%, Paradox 61%, Vindicta 57%, Grey Talon 56%. Worst: Nurse Harrow
-    45%, Holliday 48%, Lady Geist 49%, Paige 49%.'
+    64%, Paradox 62%, Infernus 60%, Drifter 58%, Billy 57%. Worst: Nurse Harrow 46%,
+    Holliday 48%, Paige 48%, Lady Geist 48%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -1123,20 +1112,20 @@ Haze:
       is a fallback when the game stretches, not a win condition.
   matchups:
     beats:
-    - Shiv
     - Calico
+    - Pocket
+    - Shiv
     - Silver
     - Victor
-    - Pocket
     loses_to:
     - Lady Geist
-    - Baba
     - Vyper
-    - Nurse Harrow
-    - Kelvin
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 56%,
-    Calico 56%, Silver 56%, Victor 55%, Pocket 55%. Worst: Lady Geist 41%, Baba 43%,
-    Vyper 45%, Nurse Harrow 46%, Kelvin 47%.'
+    - Lash
+    - Billy
+    - Abrams
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Calico
+    59%, Pocket 57%, Shiv 56%, Silver 55%, Victor 55%. Worst: Lady Geist 41%, Vyper
+    46%, Lash 47%, Billy 48%, Abrams 48%.'
   confidence: 0.68
   released_on: null
   provisional: false
@@ -1146,7 +1135,7 @@ Holliday:
   archetypes:
   - mobile assassin
   - initiator
-  tier: C
+  tier: B
   trend: stable
   why: 'Mobile lasso assassin whose pick burst is thinner: ammo 10->8 is a 20% magazine
     cut, per-boon bullet damage 1.144->1.05 and Crackshot spirit 1.116->0.9 lower
@@ -1237,17 +1226,16 @@ Holliday:
   matchups:
     beats:
     - Shiv
+    - Silver
     - Grey Talon
     - Apollo
     - Paradox
-    - Silver
     loses_to:
     - Lady Geist
     - Lash
-    - Wraith
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 61%,
-    Grey Talon 56%, Apollo 56%, Paradox 56%, Silver 55%. Worst: Lady Geist 44%, Lash
-    49%, Wraith 50%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 59%,
+    Silver 59%, Grey Talon 58%, Apollo 58%, Paradox 56%. Worst: Lady Geist 45%, Lash
+    49%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1342,20 +1330,20 @@ Bebop:
       and it only scales late off Siphon Bullets (28.5 min), so few commit to it.
   matchups:
     beats:
-    - Mo & Krill
-    - Pocket
     - Venator
+    - Mo & Krill
+    - Silver
+    - Pocket
     - Mina
-    - Apollo
     loses_to:
     - Lady Geist
+    - Dynamo
+    - Calico
     - Nurse Harrow
-    - Paige
-    - Kelvin
     - Seven
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mo & Krill
-    58%, Pocket 55%, Venator 53%, Mina 53%, Apollo 52%. Worst: Lady Geist 39%, Nurse
-    Harrow 44%, Paige 45%, Kelvin 46%, Seven 46%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    57%, Mo & Krill 56%, Silver 53%, Pocket 53%, Mina 53%. Worst: Lady Geist 40%,
+    Dynamo 44%, Calico 44%, Nurse Harrow 45%, Seven 45%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1366,10 +1354,10 @@ Calico:
   - mobile assassin
   tier: C
   trend: rising
-  why: Melee-spirit assassin whose burst window keeps growing — Leaping Slash now
-    slashes on contact with the first hero hit and T3 is +100 damage / 60% CDR — and
-    three of her worst lanes (Lady Geist, Wraith, Paradox) were directly nerfed in
-    the same patch. Stacked-HP frontlines still cap her.
+  why: Melee-spirit assassin whose burst window keeps growing — Leaping Slash hits
+    on contact and T3 is +100 damage / 60% CDR — and three of her worst lanes were
+    directly nerfed in the same patch. Stacked-HP frontlines still cap her, and Apollo's
+    Riposte now procs on melee hits to punish her dive.
   core_items:
   - Melee Lifesteal
   - Stalker
@@ -1397,18 +1385,18 @@ Calico:
   - long-range kiting gun carries (Vyper, Warden)
   - burst vs low HP (Yamato)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-26-2026 (direct): Leaping Slash hits on contact with the
-    first hero instead of after passing them, T3 +90->+100 damage and 50->60% CDR;
-    Witchmail''s CDR is no longer wasted while Ava damage-locks her, turning a dead
-    slot into a real buy. Lady Geist, Wraith and Paradox all took direct nerfs.
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), giving that lane a counter-tool against her melee-spirit
+    dive.
+
+    Minor Update - 11-26-2026 (direct): Leaping Slash hits on contact with the first
+    hero instead of after passing them, T3 +90->+100 damage and 50->60% CDR; Witchmail''s
+    CDR is no longer wasted while Ava damage-locks her, turning a dead slot into a
+    real buy. Lady Geist, Wraith and Paradox all took direct nerfs.
 
     Halloween 2026 + Gameplay Update (10-30, direct): Leaping Slash T3 +60->+90 damage
     and Ava T3 6->8s sharpen her melee-spirit burst and second pick; the raised non-hero
-    comeback gold + tick souls punish a snowball that stalls.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): districts and vent invisibility
-    extend her roam; cat form still can''t heavy-melee Tough Crates, and the frontline
-    meta gives her more unburstable bodies.'
+    comeback gold + tick souls punish a snowball that stalls.'
   builds:
   - name: Melee spirit assassin
     damage: spirit
@@ -1437,17 +1425,18 @@ Calico:
   matchups:
     beats:
     - Bebop
+    - Grey Talon
     - Shiv
     - Mina
     loses_to:
     - Lady Geist
     - Haze
+    - Holliday
+    - Abrams
     - Wraith
-    - Drifter
-    - Paradox
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
-    54%, Shiv 52%, Mina 51%. Worst: Lady Geist 36%, Haze 44%, Wraith 44%, Drifter
-    46%, Paradox 49%.'
+    56%, Grey Talon 55%, Shiv 52%, Mina 51%. Worst: Lady Geist 35%, Haze 41%, Holliday
+    45%, Abrams 45%, Wraith 46%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -1548,16 +1537,14 @@ Grey Talon:
   matchups:
     beats:
     - Venator
-    - Shiv
     loses_to:
-    - Lady Geist
     - Ivy
     - Abrams
     - Holliday
+    - Lady Geist
     - Kelvin
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    53%, Shiv 51%. Worst: Lady Geist 40%, Ivy 41%, Abrams 44%, Holliday 44%, Kelvin
-    44%.'
+    55%. Worst: Ivy 41%, Abrams 41%, Holliday 42%, Lady Geist 42%, Kelvin 44%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -1642,18 +1629,15 @@ Mo & Krill:
       fights, Tankbuster shreds enemy fronts; luxuries that only pay once the game
       is won on tempo.'
   matchups:
-    beats:
-    - Paradox
-    - Wraith
+    beats: []
     loses_to:
     - Abrams
     - Bebop
-    - Lady Geist
-    - Holliday
     - Lash
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    52%, Wraith 52%. Worst: Abrams 38%, Bebop 42%, Lady Geist 46%, Holliday 46%, Lash
-    47%.'
+    - Holliday
+    - Shiv
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
+    Abrams 39%, Bebop 44%, Lash 45%, Holliday 48%, Shiv 48%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -1666,9 +1650,9 @@ Shiv:
   tier: D
   trend: falling
   why: The knife exchange still wins (Serrated Knives rage 3.5%->4% current HP, +T3
-    spirit scaling) and 11-04's weaker stacked anti-heal buys back some buffer for
-    Radiant Regeneration/Spirit Lifesteal, but Radiant Regeneration is still in-combat-only
-    at 65->40 and Healbane's kill-heal was cut — he starts fights smaller than pre-10-30.
+    spirit scaling) and weaker stacked anti-heal buys back some buffer, but Radiant
+    Regeneration is still in-combat-only and Healbane's kill-heal was cut. Apollo's
+    Riposte now procs on melee hits, a new anti-melee tax in a lane he wins 52%.
   core_items:
   - Mystic Regeneration
   - Extra Regen
@@ -1696,19 +1680,18 @@ Shiv:
   - Dynamo (CC)
   - Healbane / anti-heal
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: 'Minor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72%
-    with 20% faster decay means the Radiant Regeneration + Spirit Lifesteal shell
-    is less punishable by a team''s second/third anti-heal source; his own single
-    Healbane is unchanged.
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), a direct anti-melee tool in a lane Shiv currently
+    wins 52%.
+
+    Minor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% with 20%
+    faster decay means the Radiant Regeneration + Spirit Lifesteal shell is less punishable
+    by a team''s second/third anti-heal source; his own single Healbane is unchanged.
 
     Halloween 2026: Serrated Knives rage 3.5%->4% + T3 spirit scaling up, Killing
     Blow recast 16->12s, alt-fire per boon -5%; Radiant Regeneration went in-combat-only
     at 65->40 and Healbane kill-heal 275->170, so his pre-fight buffer is gone — Torment
-    Pulse +4% melee resist is the offset.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): harder camps reward his regen
-    stack and the rising frontline feeds current-HP Serrated Knives, but vents hand
-    divers a free approach before he ramps.'
+    Pulse +4% melee resist is the offset.'
   builds:
   - name: Spirit sustain bruiser
     damage: spirit
@@ -1738,20 +1721,20 @@ Shiv:
       resist is the one piece of the front-line package that improved this patch.
   matchups:
     beats:
-    - Pocket
     - Drifter
+    - Pocket
     - Venator
     - Apollo
-    - Nurse Harrow
+    - Mo & Krill
     loses_to:
-    - Baba
     - Holliday
+    - McGinnis
     - Abrams
+    - Vindicta
     - Lady Geist
-    - Yamato
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    57%, Drifter 54%, Venator 53%, Apollo 51%, Nurse Harrow 51%. Worst: Baba 38%,
-    Holliday 39%, Abrams 42%, Lady Geist 42%, Yamato 43%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
+    55%, Pocket 54%, Venator 53%, Apollo 52%, Mo & Krill 52%. Worst: Holliday 41%,
+    McGinnis 41%, Abrams 41%, Vindicta 41%, Lady Geist 42%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1844,19 +1827,19 @@ Ivy:
   matchups:
     beats:
     - Grey Talon
-    - Drifter
-    - Vindicta
+    - Infernus
     - Paige
-    - Paradox
+    - Drifter
+    - Yamato
     loses_to:
     - Seven
-    - Kelvin
     - Holliday
-    - Nurse Harrow
     - Abrams
+    - Nurse Harrow
+    - Graves
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    59%, Drifter 58%, Vindicta 57%, Paige 57%, Paradox 57%. Worst: Seven 47%, Kelvin
-    48%, Holliday 48%, Nurse Harrow 48%, Abrams 48%.'
+    59%, Infernus 58%, Paige 58%, Drifter 57%, Yamato 56%. Worst: Seven 45%, Holliday
+    47%, Abrams 47%, Nurse Harrow 48%, Graves 48%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -1940,14 +1923,18 @@ Warden:
       Battle Vest/Bullet Lifesteal, which never turn off.'
   matchups:
     beats:
-    - Paradox
+    - Drifter
+    - Mina
     - Wraith
-    - Bebop
+    - Shiv
+    - Venator
     loses_to:
-    - Lady Geist
+    - Holliday
+    - Lash
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    52%, Wraith 52%, Bebop 52%. Worst: Lady Geist 48%, Haze 50%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
+    60%, Mina 55%, Wraith 55%, Shiv 54%, Venator 53%. Worst: Holliday 45%, Lash 46%,
+    Haze 50%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2042,18 +2029,18 @@ Yamato:
     beats:
     - Shiv
     - Venator
+    - Wraith
     - Bebop
     - Mina
-    - Paradox
     loses_to:
-    - Vindicta
     - Lady Geist
+    - Vindicta
+    - Kelvin
     - Ivy
     - Holliday
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 57%,
-    Venator 55%, Bebop 53%, Mina 52%, Paradox 52%. Worst: Vindicta 45%, Lady Geist
-    45%, Ivy 46%, Holliday 47%, Abrams 47%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 55%,
+    Venator 54%, Wraith 53%, Bebop 52%, Mina 51%. Worst: Lady Geist 43%, Vindicta
+    43%, Kelvin 43%, Ivy 44%, Holliday 46%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -2139,20 +2126,20 @@ Lash:
       a shared defensive layer over either damage path, not a standalone build.
   matchups:
     beats:
-    - Mina
-    - Venator
     - Drifter
+    - Shiv
+    - Celeste
+    - Venator
     - Grey Talon
-    - Paige
     loses_to:
     - Lady Geist
-    - Kelvin
     - Ivy
-    - Bebop
-    - Seven
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 58%,
-    Venator 56%, Drifter 56%, Grey Talon 55%, Paige 55%. Worst: Lady Geist 40%, Kelvin
-    48%, Ivy 48%, Bebop 49%, Seven 50%.'
+    - Infernus
+    - Silver
+    - Kelvin
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
+    57%, Shiv 56%, Celeste 56%, Venator 56%, Grey Talon 55%. Worst: Lady Geist 42%,
+    Ivy 47%, Infernus 47%, Silver 48%, Kelvin 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2234,11 +2221,11 @@ Viscous:
     notes: Cooldown-stacking enabler shell that maximizes Cube uptime and Goo Ball
       resets for coordinated rescue plays.
   matchups:
-    beats: []
-    loses_to:
-    - Lady Geist
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Lady Geist 49%.'
+    beats:
+    - Paradox
+    loses_to: []
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
+    51%. Worst: .'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -2324,15 +2311,18 @@ Pocket:
       Sacrifice to clear camps, Majestic Leap and Dispel Magic to engage or bail out;
       taken when the enemy comp punishes the all-in.
   matchups:
-    beats: []
+    beats:
+    - Vindicta
+    - Wraith
     loses_to:
     - Kelvin
     - Lady Geist
-    - Venator
-    - Shiv
+    - Paradox
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Kelvin 33%, Lady Geist 37%, Venator 43%, Shiv 43%, Haze 45%.'
+    - Mina
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Vindicta
+    51%, Wraith 50%. Worst: Kelvin 36%, Lady Geist 39%, Paradox 42%, Haze 43%, Mina
+    44%.'
   confidence: 0.58
   released_on: null
   provisional: false
@@ -2506,11 +2496,12 @@ Vyper:
     beats:
     - Wraith
     - Haze
-    - Ivy
+    - Shiv
     loses_to:
     - Lady Geist
+    - Ivy
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    57%, Haze 55%, Ivy 51%. Worst: Lady Geist 43%.'
+    60%, Haze 54%, Shiv 52%. Worst: Lady Geist 42%, Ivy 49%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2677,19 +2668,19 @@ Mina:
   matchups:
     beats:
     - Pocket
-    - Grey Talon
     - Venator
-    - Silver
     - Infernus
+    - Paradox
+    - Shiv
     loses_to:
     - Lady Geist
     - Seven
-    - Apollo
-    - Lash
+    - Holliday
+    - Graves
     - Ivy
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    55%, Grey Talon 53%, Venator 53%, Silver 51%, Infernus 51%. Worst: Lady Geist
-    41%, Seven 41%, Apollo 42%, Lash 42%, Ivy 44%.'
+    56%, Venator 54%, Infernus 53%, Paradox 52%, Shiv 52%. Worst: Lady Geist 40%,
+    Seven 42%, Holliday 44%, Graves 44%, Ivy 44%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -2701,11 +2692,9 @@ Drifter:
   - tank/frontline
   tier: B
   trend: rising
-  why: 'Blind-pickable spirit-melee bruiser whose case improved with no line in the
-    notes: Kelvin (39%) and Ivy (42%) — two of his worst lanes — both took direct
-    trims, and 30% harder Haunts reward his Melee Lifesteal sustain where they punish
-    squishier one-cycle clearers. Still no hard CC or closing mobility, so lane bullies
-    keep him off the top tiers.'
+  why: Blind-pickable spirit-melee bruiser whose sustain and crate access still carry
+    him, but Apollo's Riposte now procs on melee hits, taxing the brawl he wins 59%;
+    no hard CC or closing mobility keeps him off the top tiers.
   core_items:
   - Melee Lifesteal
   - Stalker
@@ -2734,17 +2723,17 @@ Drifter:
   - anti-heal (single-source Healbane, Toxic Bullets)
   - CC/silence
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: '11-26: no direct change; Kelvin (Arctic Beam 0.38->0.32, T2 0.6->0.5, +1s
-    cd) and Ivy (-6% HP per boon) both trimmed, harder Haunts favour his lifesteal
-    sustain, and heavy melee now resolves when immobilised (crate access protected).
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), so melee trades into Apollo — a lane he wins
+    59% — are riskier; bait the parry before committing Spirit Strike.
+
+    11-26: no direct change; Kelvin (Arctic Beam 0.38->0.32, T2 0.6->0.5, +1s cd)
+    and Ivy (-6% HP per boon) both trimmed, harder Haunts favour his lifesteal sustain,
+    and heavy melee now resolves when immobilised (crate access protected).
 
     11-04: Healbane 2-source cut 57.8->54.7% devalues the anti-heal bruiser variant;
     Apollo''s Riposte disarm and Mo & Krill''s Scorn 1.2x->1.3x harden two losing
-    lanes.
-
-    Halloween 2026: base gun damage +3%, Bloodscent T3 +11%->+12% amp, Eternal Night
-    T3 +2.5->2.75s; Haunt bounty/growth +10% raises his crate/vent roam income and
-    multi-source anti-heal now composes with his built-in heal cut.'
+    lanes.'
   builds:
   - name: Spirit melee bruiser
     damage: spirit
@@ -2770,20 +2759,20 @@ Drifter:
       into healing comps and tanky fronts.
   matchups:
     beats:
+    - Apollo
     - Venator
     - Pocket
-    - Apollo
-    - Bebop
-    - Calico
+    - Wraith
+    - Mina
     loses_to:
+    - Warden
     - Kelvin
     - Ivy
-    - Vindicta
     - Lash
-    - Seven
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    56%, Pocket 55%, Apollo 54%, Bebop 54%, Calico 54%. Worst: Kelvin 39%, Ivy 42%,
-    Vindicta 44%, Lash 44%, Seven 45%.'
+    - Dynamo
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Apollo
+    59%, Venator 56%, Pocket 54%, Wraith 53%, Mina 52%. Worst: Warden 40%, Kelvin
+    42%, Ivy 43%, Lash 43%, Dynamo 45%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -2871,12 +2860,12 @@ Venator:
     loses_to:
     - Abrams
     - Lady Geist
-    - Vindicta
-    - Billy
-    - Ivy
+    - Bebop
+    - Drifter
+    - Lash
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    57%, Wraith 51%. Worst: Abrams 37%, Lady Geist 38%, Vindicta 42%, Billy 43%, Ivy
-    43%.'
+    54%, Wraith 51%. Worst: Abrams 34%, Lady Geist 40%, Bebop 43%, Drifter 44%, Lash
+    44%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2959,7 +2948,7 @@ Victor:
     - Lady Geist
     - Haze
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Lady Geist 43%, Haze 45%.'
+    Lady Geist 42%, Haze 45%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3034,19 +3023,19 @@ Paige:
   matchups:
     beats:
     - Bebop
-    - Shiv
-    - Billy
     - Mina
+    - Shiv
     - Wraith
+    - Venator
     loses_to:
     - Ivy
-    - Lash
     - Lady Geist
-    - Holliday
     - Drifter
+    - Lash
+    - Abrams
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
-    55%, Shiv 54%, Billy 54%, Mina 54%, Wraith 53%. Worst: Ivy 43%, Lash 45%, Lady
-    Geist 46%, Holliday 48%, Drifter 48%.'
+    55%, Mina 54%, Shiv 54%, Wraith 53%, Venator 53%. Worst: Ivy 42%, Lady Geist 48%,
+    Drifter 48%, Lash 48%, Abrams 49%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3141,11 +3130,10 @@ Billy:
   - lane bully
   tier: C
   trend: rising
-  why: Lane-bully frontline whose Blasted amp now actually lands on every bullet and
-    against barriers — a straight restore of the gun half of his all-in — backed by
-    the Rising Ram max-HP window and the 25s Blasted cooldown. He still bleeds to
-    the ranged-kite lanes (Seven, Lash, Paige, Holliday at 46-47%) and to stacking
-    anti-heal, and the harder troopers make his early dive costlier.
+  why: Lane-bully frontline whose Blasted amp now lands on every bullet and against
+    barriers, backed by the Rising Ram max-HP window and the 25s Blasted cooldown.
+    He still bleeds to ranged-kite lanes and stacking anti-heal, and Apollo's melee-proc
+    Riposte taxes his close-range brawl.
   core_items:
   - Spirit Snatch
   - Stalker
@@ -3178,19 +3166,18 @@ Billy:
     Weave rework make that lane softer)
   - sustain-peel (Ivy)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-26: Blasted bullet amp now applies vs barriers and no longer skips every
-    other bullet at low weapon damage, Bashdown resolves faster when immobilised,
-    Rising Ram resumes after Kinetic Carbine Time-Stop; he also gains the +5% per-boon
-    bullet growth (not on the exclusion list) against Buff Container Bullet Resist
-    rises.
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), a small tax on Billy''s Spirit Snatch/Close Quarters
+    brawl into that lane.
+
+    11-26: Blasted bullet amp now applies vs barriers and no longer skips every other
+    bullet at low weapon damage, Bashdown resolves faster when immobilised, Rising
+    Ram resumes after Kinetic Carbine Time-Stop; he also gains the +5% per-boon bullet
+    growth (not on the exclusion list) against Buff Container Bullet Resist rises.
 
     10-30 Halloween + Gameplay Update: Rising Ram T3 +10%->+15% max HP for 16s->20s
     and Blasted 27->25s; Torment Pulse +4% melee resist plus the Radiant Regeneration/Healbane
-    trims on Shiv help, but tick souls to the two poorest blunt the lane lead he converts.
-
-    10-20 Shh...: no direct change; harder Haunt camps reward sustained frontline
-    presence, but Mo & Krill still owns the front-line slot and ranged corridor clear
-    beats his all-in.'
+    trims on Shiv help, but tick souls to the two poorest blunt the lane lead he converts.'
   builds:
   - name: Melee-range hybrid bruiser
     damage: hybrid
@@ -3216,20 +3203,20 @@ Billy:
       pick it when the enemy frontline, not their backline, is the problem.
   matchups:
     beats:
-    - Venator
-    - Vindicta
     - Drifter
-    - Shiv
+    - Vindicta
+    - Yamato
+    - Venator
     - Grey Talon
     loses_to:
     - Kelvin
     - Seven
-    - Lash
+    - Lady Geist
     - Paige
-    - Holliday
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    57%, Vindicta 55%, Drifter 55%, Shiv 54%, Grey Talon 54%. Worst: Kelvin 45%, Seven
-    46%, Lash 46%, Paige 46%, Holliday 47%.'
+    - Lash
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
+    55%, Vindicta 54%, Yamato 54%, Venator 54%, Grey Talon 54%. Worst: Kelvin 42%,
+    Seven 45%, Lady Geist 46%, Paige 47%, Lash 48%.'
   confidence: 0.58
   released_on: null
   provisional: false
@@ -3313,19 +3300,19 @@ Graves:
   matchups:
     beats:
     - Paradox
-    - Shiv
     - Mina
-    - Wraith
+    - Shiv
     - Bebop
+    - Ivy
     loses_to:
     - Lady Geist
-    - Holliday
-    - Haze
     - Abrams
     - Lash
+    - Haze
+    - Drifter
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    58%, Shiv 55%, Mina 55%, Wraith 53%, Bebop 53%. Worst: Lady Geist 41%, Holliday
-    47%, Haze 47%, Abrams 48%, Lash 48%.'
+    59%, Mina 56%, Shiv 55%, Bebop 52%, Ivy 52%. Worst: Lady Geist 43%, Abrams 46%,
+    Lash 47%, Haze 48%, Drifter 49%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3337,13 +3324,12 @@ Apollo:
   - initiator
   - tank/frontline
   tier: B
-  trend: stable
-  why: 'Lane-bully initiator pushed from parry-punish toward spirit burst: Riposte
-    now deflects ability damage and the Pommel Hit carries 100 + 1.5 spirit flat damage
-    (which the amp rework boosts), but it no longer triggers off bullets and the disarm
-    and immobilise are gone, so gun carries stop being punished for shooting him.
-    Flawless Advance 26s->30s and the T2 swap away from melee-resist shred mean he
-    trades the tank-bruiser matchup for raw spirit damage.'
+  trend: rising
+  why: 'Lane-bully initiator whose Riposte is a melee-trade tool again: it procs on
+    melee hits on a 20s cooldown with a longer T2 debuff, so bruisers cannot brawl
+    him for free, while it still deflects ability damage and ignores bullets. Flawless
+    Advance at 30s and the spirit-damage Pommel Hit keep him a spirit-leaning lane
+    bully; gun carries still shoot into Riposte freely.'
   core_items:
   - Extra Regen
   - Mystic Burst
@@ -3365,8 +3351,8 @@ Apollo:
   - economy/tempo patch (09-16)
   - comeback-soul gutting
   - early-Rift resist nerf
-  - Riposte deflects ability damage; Pommel Hit 100 + 1.5 spirit flat damage scales
-    with the new amp rules
+  - Riposte procs on melee hits (20s cd, T2 debuff +1.25s) and still deflects ability
+    damage; Pommel Hit 100 + 1.5 spirit flat damage scales with the new amp rules
   - spirit item pool untouched
   - tower-dive still open with T3 bullet resist vs the parry-cooldown change
   countered_by:
@@ -3376,21 +3362,19 @@ Apollo:
   - Warden
   - gun carries that can now shoot into Riposte freely (no bullet trigger, no disarm)
   - anti-heal vs his Locket/heal sustain
-  last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-26: Riposte no longer triggers off bullets (bullets only reflected during
-    the window) but now deflects ability damage; Pommel Hit is knockup + 50% slow
-    + 2s stamina lock with 100+1.5 spirit damage, losing disarm and melee-resist shred;
-    Flawless Advance 26->30s, Riposte T1 -9s, Disengaging Sigil 11s with cooldown
-    starting immediately.
+  last_changed_patch: Minor Update - 11-27-2026
+  notes: 'Minor Update - 11-27-2026 (direct): Riposte now procs on melee hits, cooldown
+    22->20s and T2 debuff +1->+1.25s — the parry is a lane tool against bruisers again;
+    the bullet trigger stays removed.
 
-    11-04: Riposte Pommel Hit adds a disarm, T2 +0.6->+0.7s; Itani Lo Sahn T3 +50->+60%;
-    Pummel ends the target''s preexisting parry (wording unclear). Still an immobilize,
-    not a stun.
+    Minor Update - 11-26-2026 (direct): Riposte no longer triggers off bullets but
+    deflects ability damage; Pommel Hit is knockup + 50% slow + 2s stamina lock with
+    100+1.5 spirit damage, losing disarm and melee-resist shred; Flawless Advance
+    26->30s, Riposte T1 -9s, Disengaging Sigil 11s.
 
-    10-30 Halloween + Gameplay Update: Riposte Pommel Hit is now an immobilize + parry
-    disable, not a stun — 0.8->1.5s with dash reliability fixes and CC refunds; he
-    loses the channel interrupt (Seven/Bebop/Harrow ults) and Healing Booster''s gutting
-    thins his sustain.'
+    Minor Update - 11-04-2026 (direct): Riposte Pommel Hit adds a disarm, T2 +0.6->+0.7s;
+    Itani Lo Sahn T3 +50->+60%; Pummel ends the target''s preexisting parry (wording
+    unclear). Still an immobilize, not a stun.'
   builds:
   - name: Spirit bruiser
     damage: spirit
@@ -3430,16 +3414,18 @@ Apollo:
       55.6%) but low share, so it is a win-more when games run long.
   matchups:
     beats:
-    - Mina
     - Wraith
+    - Mina
+    - Abrams
     loses_to:
     - Lady Geist
-    - Holliday
-    - Haze
     - Drifter
+    - Holliday
     - Lash
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 58%,
-    Wraith 58%. Worst: Lady Geist 36%, Holliday 44%, Haze 46%, Drifter 46%, Lash 47%.'
+    - Haze
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
+    58%, Mina 53%, Abrams 51%. Worst: Lady Geist 37%, Drifter 41%, Holliday 42%, Lash
+    46%, Haze 47%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3542,7 +3528,7 @@ Rem:
     loses_to:
     - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    53%. Worst: Lady Geist 34%.'
+    55%. Worst: Lady Geist 35%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3555,10 +3541,10 @@ Silver:
   tier: D
   trend: rising
   why: Front-line gun tank whose fix-only patch removed real whiffs — Lycan Claws
-    and Go For The Throat now connect on invisible targets, Tail Whack hits Steam
-    Vents — and who is not on the excluded list, so she keeps the +5% per-boon bullet
-    growth the pure carries lost; still loses the attrition lane to Lady Geist and
-    Haze.
+    and Go For The Throat connect on invisible targets, Tail Whack hits Steam Vents
+    — and who keeps the +5% per-boon bullet growth the pure carries lost. She still
+    loses the attrition lane to Lady Geist and Haze, and Apollo's melee-proc Riposte
+    taxes her heavy-melee trades.
   core_items:
   - Restorative Shot
   - Melee Lifesteal
@@ -3590,22 +3576,21 @@ Silver:
   - Hunter's Aura no longer shreds through walls; Spirit Shielding 18->15%
   - matches up badly vs Lash and Drifter
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible
+  notes: 'Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee
+    hits (20s cd, longer T2 debuff), making Silver''s heavy-melee trades into him
+    riskier.
+
+    11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible
     enemies, Tail Whack hits targets in Steam Vents, Boot Kick resumes after Kinetic
     Carbine. She is not on the excluded gun-carry list, so she gets the +5% bullet
     damage growth per boon, and three listed losing lanes (Lady Geist, Holliday, Mina)
     took direct nerfs — held D, trend stable -> rising.
 
-
     10-30 Halloween + Gameplay Update: S -> A. Hunter''s Aura now requires line of
     sight (no through-wall shred) and Spirit Shielding 18->15% trim her core slots;
     anti-heal stacking attacks her Melee Lifesteal/Restorative Shot. Offsets: Go For
     The Throat now counts Point Blank/Opening Rounds, Point Blank slow 2->2.5s, Bola
-    grounding fixes, and Rat King''s nerf eases her worst matchup.
-
-
-    10-16 Paint the Town: no direct change; the contested, earlier soul economy rewards
-    her front-line tempo and Weighted Bola anti-air, so tier S holds.'
+    grounding fixes, and Rat King''s nerf eases her worst matchup.'
   builds:
   - name: Gun tank
     damage: gun
@@ -3639,16 +3624,18 @@ Silver:
     beats:
     - Drifter
     - Wraith
+    - Lash
     - Paradox
+    - Shiv
     loses_to:
     - Lady Geist
-    - Haze
     - Holliday
-    - Mina
+    - Abrams
+    - Haze
     - Bebop
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
-    54%, Wraith 52%, Paradox 51%. Worst: Lady Geist 37%, Haze 44%, Holliday 45%, Mina
-    49%, Bebop 49%.'
+    54%, Wraith 52%, Lash 52%, Paradox 51%, Shiv 51%. Worst: Lady Geist 35%, Holliday
+    41%, Abrams 44%, Haze 45%, Bebop 47%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -3745,18 +3732,19 @@ Celeste:
   matchups:
     beats:
     - Paradox
+    - Wraith
     - Shiv
-    - Haze
-    - Mina
+    - Abrams
     - Bebop
     loses_to:
     - Lady Geist
     - Lash
-    - Ivy
     - Holliday
+    - Ivy
+    - Mina
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    56%, Shiv 52%, Haze 52%, Mina 52%, Bebop 51%. Worst: Lady Geist 40%, Lash 48%,
-    Ivy 48%, Holliday 48%.'
+    55%, Wraith 54%, Shiv 52%, Abrams 51%, Bebop 50%. Worst: Lady Geist 39%, Lash
+    44%, Holliday 49%, Ivy 50%, Mina 50%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3872,11 +3860,11 @@ Baba:
   - lane bully
   - initiator
   tier: S
-  trend: falling
-  why: Grounded regen bruiser whose resist wall (spirit resist scaling 0.05->0.02)
-    and Threadsap window (16s->10s) were cut for the third patch running; Feed The
-    Birds 450->650 and 18->20m is the offset, but the pigeon is now blocked by invulnerable/unstoppable
-    targets and getting parried stuns her.
+  trend: rising
+  why: S-tier frontline whose resist wall has been trimmed three patches running,
+    but Threadsap 18+0.3 on a 26s cooldown and Granny Long Legs 0.9 spirit scaling
+    make her the rare tank that also wins the poke war; still folds to stacked anti-heal
+    and to channel interrupts on her ult.
   core_items:
   - Extra Charge
   - Extra Regen
@@ -3893,7 +3881,7 @@ Baba:
   - Cooldown caster
   enabled_by:
   - Tough Crates need heavy melee and Haunts group-and-sustain-check — Baba clears
-    both with Granny Long Legs melee plus a regen stack
+    both with Granny Long Legs melee (now 0.9 spirit scaling) plus a regen stack
   - Forced, telegraphed hub fights at Sunken Plaza and Bell Tower reward her AoE hex
     and silence on grouped enemies
   - Global slows -20% / air drag 35% favor grounded bruisers over flyers
@@ -3906,8 +3894,14 @@ Baba:
   - 'Channel interrupts/silence on her ult: Knockdown, Cursed Relic, Silencer'
   - 'Burst/mobile gun pressure she can''t out-poke: Holliday, Wraith; Plated Armor
     and Bullet Resilience vs her gun damage'
-  last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap
+  last_changed_patch: Minor Update - 11-27-2026
+  notes: '11-27 Minor: Threadsap 12+0.26->18+0.3 per bullet and 28->26s cooldown (~50%
+    more poke), Granny Long Legs spirit scaling 0.6->0.9 with 32->30s and 0.1s faster
+    playout, base bullet resist -7%->-4%, Feed The Birds T1 +4->+5m. Compensation
+    for the 11-26 resist-wall trims — S held, trend falling -> rising.
+
+
+    11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap
     16->10s (T2 +8->+6s) but 8->12 damage per bullet; Granny Long Legs now stuns her
     when parried and heavy melee no longer hits through walls; Feed The Birds 450->650
     max damage, 18->20m, time-to-max 3.5->4s and blocked by invulnerable/unstoppable
@@ -3917,14 +3911,7 @@ Baba:
     11-04 Minor: S held (measured). Spirit Resistance scaling 0.7->0.5, melee damage
     -10% per boon, Granny Long Legs melee/debuff resist 30->25%, Baba''s Brew cooldown
     27->28s, cycle 1.5->1.6s and burn scaling 0.15->0.13 — the resist wall and crate-clear
-    both thinner.
-
-
-    10-30 Halloween + Gameplay Update: C -> D. Baba''s Brew order is random each cast
-    on a 1->1.5s cycle (silence 3->2.75s), spirit-resist scaling 0.1->0.07, Threadsap
-    22->16s and cleanse now wipes stolen spirit, Granny heavy-melee slow 4->2s; Radiant
-    Regeneration (94% buy) and Healing Booster both gutted into an anti-heal patch.
-    Offsets: Heavy-Melee Cauldrons, Healing Snacks 10->14%.'
+    both thinner.'
   builds:
   - name: Cooldown caster
     damage: spirit
@@ -3955,14 +3942,11 @@ Baba:
       -55%, Healbane) now cuts straight through it.
   matchups:
     beats:
-    - Wraith
-    - Shiv
     - Paradox
-    - Haze
+    loses_to:
     - Lady Geist
-    loses_to: []
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    64%, Shiv 62%, Paradox 62%, Haze 57%, Lady Geist 51%. Worst: .'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
+    62%. Worst: Lady Geist 50%.'
   confidence: 0.55
   released_on: '2026-10-06'
   provisional: false
@@ -4175,7 +4159,7 @@ Deadman Danny:
     loses_to:
     - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Lady Geist 41%.'
+    Lady Geist 43%.'
   confidence: 0.55
   released_on: '2026-10-13'
   provisional: false
@@ -4232,7 +4216,12 @@ Violet:
   - Silence Wave / Knockdown / Disarming Hex — interrupt or cancel the Still Life
     gaze
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: '11-04 Minor: no direct change; Healbane''s stacked heal-cut ceiling 82.2->72%
+  notes: '11-27 Minor: no direct change; Baba''s Threadsap 12->18 and Granny Long
+    Legs 0.6->0.9 scaling strengthen a listed frontline loss (41% vs Baba), the only
+    cross-hero pressure on her — held D, trend stable.
+
+
+    11-04 Minor: no direct change; Healbane''s stacked heal-cut ceiling 82.2->72%
     is the one item-side relief for her Radiant Regeneration/Mystic Regeneration/Healing
     Booster stack, while Baba''s resist/melee cuts soften a listed loss and Rat King''s
     buffs worsen another — held B, trend falling -> stable.
@@ -4242,17 +4231,7 @@ Violet:
     duration scaling, ends on death, 0.5->0.75s re-apply and T3 ink destructible again;
     Still Life stun 1.0->0.9s, LOS required at channel end, T1 regen only while drawing
     (0.25->0.15). Spirit Lifesteal 6->8 spirit / 13->15% is the replacement sustain;
-    anti-heal stacking taxes the rest.
-
-
-    7-day check-in (2026-10-23): tier B -> C, WR 50%, PR 64% over 539876 matches.
-    Data corrects the day-0 read: B/rising was a tooltip judgment, so C is a correction,
-    not a decline — 46.1% WR at 70.9% PR, and she loses to frontline brawlers rather
-    than punishing melee. Watch whether her WR climbs with reps; the tooltip read
-    also claimed Seven and the gun line as wins, but Seven is 49% over 170 and Living
-    Ink/HVR no longer appear in her item data at all. 10-20 Shh...: no Violet changes;
-    her position moves on systems (Haunt grouping, Tough Crates, hub fights) and on
-    the dive/frontline meta around her.'
+    anti-heal stacking taxes the rest.'
   builds:
   - name: Spirit caster (lead)
     damage: spirit
@@ -4417,18 +4396,17 @@ Nurse Harrow:
   matchups:
     beats:
     - Abrams
-    - Mina
     - Bebop
+    - Mina
     - Kelvin
-    - Paradox
+    - Drifter
     loses_to:
     - Holliday
-    - Lady Geist
     - Shiv
-    - Wraith
+    - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Abrams
-    57%, Mina 56%, Bebop 56%, Kelvin 55%, Paradox 54%. Worst: Holliday 48%, Lady Geist
-    48%, Shiv 49%, Wraith 50%.'
+    60%, Bebop 55%, Mina 55%, Kelvin 54%, Drifter 53%. Worst: Holliday 48%, Shiv 50%,
+    Lady Geist 50%.'
   confidence: 0.6
   released_on: '2026-10-20'
   provisional: false
