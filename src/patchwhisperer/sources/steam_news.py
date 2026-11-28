@@ -12,7 +12,9 @@ APP_ID = 1422450
 
 _DATE_TITLE_RE = re.compile(r"\b\d{2}-\d{2}-\d{4}\b")
 _UPDATE_TITLE_RE = re.compile(r"update|hotfix", re.IGNORECASE)
-_HERO_RELEASE_RE = re.compile(r"available (?:to play )?now", re.IGNORECASE)
+_HERO_RELEASE_RE = re.compile(
+    r"available\s+(?:to\s+play\s+|in[-\s]game\s+)?now", re.IGNORECASE
+)
 _MAJOR_RE = re.compile(r"\bnew heroes\b|\bmajor update\b", re.IGNORECASE)
 _RANKED_SEASON_RE = re.compile(r"\branked\b|\bseason\b", re.IGNORECASE)
 

@@ -82,3 +82,24 @@ def test_classify_balance_wins_over_season_title():
 
 def test_classify_unrelated_title_stays_other():
     assert classify_post(_post("Community Spotlight")) == PostKind.other
+
+
+def test_classify_hero_release_wordings():
+    # Real wordings from Valve's hero-release posts.
+    for title, contents in [
+        ("Fairfax Industries Employee Spotlight",
+         "Take flight with Deadman Danny, available in-game now!"),
+        ("Make Your Move.", "Solomon is available in-game now"),
+        ("New hero", "Baba is available now"),
+        ("New hero", "Rat King is available to play now"),
+    ]:
+        assert classify_post(_post(title, contents=contents)) == PostKind.hero_release
+
+
+def test_classify_hero_release_wins_over_major_link():
+    post = _post(
+        "Paint the Town",
+        contents="Violet is available in-game now! "
+        "https://www.playdeadlock.com/cityneversleeps",
+    )
+    assert classify_post(post) == PostKind.hero_release
