@@ -109,7 +109,11 @@ def analyze_and_post(
         hotfix = patch.is_hotfix()
         creator_sources = creator_sources_fn(post) if creator_sources_fn else ""
         if not force and (kb.patch_dir(patch_id) / "analysis.json").exists():
-            # a second machine already processed this post; kb is git-synced
+            # analyzed already: on another machine (kb is git-synced), or here
+            # by an earlier attempt whose commit failed, so commit it now
+            commit_fn(
+                repo_root, [kb.patch_dir(patch_id)], f"kb: {patch.title} (analysis)"
+            )
             state.seen_mark(
                 post.gid, post.title, f"{post.date:%Y-%m-%d}", "analyzed", db
             )
@@ -140,6 +144,13 @@ def analyze_and_post(
             creator_sources=creator_sources,
         )
 
+        kb_updated = False
+        patch_dir = kb.patch_dir(patch_id)
+        # publish the analysis artifacts now so a stage-6 failure cannot keep
+        # them off the website; the KB update commit below still lands later.
+        # Mark the post done only once this commit exists: if it raises, the
+        # post stays pending and the next poll commits the analysis on disk.
+        commit_fn(repo_root, [patch_dir], f"kb: {patch.title} (analysis)")
         state.seen_mark(
             post.gid,
             post.title,
@@ -147,14 +158,6 @@ def analyze_and_post(
             "hotfix" if hotfix else "analyzed",
             db,
         )
-        kb_updated = False
-        patch_dir = kb.patch_dir(patch_id)
-        # publish the analysis artifacts now so a stage-6 failure cannot keep
-        # them off the website; the KB update commit below still lands later
-        try:
-            commit_fn(repo_root, [patch_dir], f"kb: {patch.title} (analysis)")
-        except Exception:
-            log.exception("early patch commit failed for %s", patch_id)
         if not hotfix:
             try:
                 kb_update = run_kb_update(patch, kb, bundle, llm)
@@ -203,20 +206,22 @@ def _process_season(
     """Extract a ranked-season post into kb. No KB update."""
     patch_id = f"{post.date:%Y-%m-%d}-{post.gid}"
     pdir = kb.patch_dir(patch_id)
+    message = f"kb: {post.title} (ranked season)"
     if not force and (pdir / "season.json").exists():
-        # a second machine already processed this post; kb is git-synced
+        # extracted already: on another machine (kb is git-synced), or here by
+        # an earlier attempt whose commit failed, so commit it now
+        commit_fn(repo_root, [pdir], message)
         state.seen_mark(
             post.gid, post.title, f"{post.date:%Y-%m-%d}", "ranked_season", db
         )
         return None
     extract_season(post, kb, llm)
+    # mark done only once the commit exists; if it raises, the post stays
+    # pending and the next poll commits the season.json on disk
+    commit_fn(repo_root, [pdir], message)
     state.seen_mark(
         post.gid, post.title, f"{post.date:%Y-%m-%d}", "ranked_season", db
     )
-    try:
-        commit_fn(repo_root, [pdir], f"kb: {post.title} (ranked season)")
-    except Exception:
-        log.exception("season commit failed for %s", patch_id)
     return PostResult(patch_id=patch_id, kind="ranked_season")
 
 

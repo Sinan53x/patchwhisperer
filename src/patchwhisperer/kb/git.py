@@ -66,20 +66,43 @@ def git_commit_kb(repo_root: Path, paths: list[Path], message: str) -> str | Non
         capture_output=True,
         text=True,
     )
-    if git_sync(repo_root):
-        try:
-            subprocess.run(
-                ["git", "push"],
-                cwd=repo_root,
-                check=True,
-                capture_output=True,
-                timeout=60,
-            )
-        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
-            log.warning("kb commit not pushed: %s", e)
-    else:
-        log.warning("kb commit left unpushed: git sync failed")
+    git_publish(repo_root)
     return out.stdout.strip()
+
+
+def git_publish(repo_root: Path) -> bool:
+    """Push local commits the remote is missing. Idempotent, so the watcher
+    calls it every poll to retry commits stranded by a failed push.
+    Never raises; returns True when nothing is left unpushed."""
+    repo_root = Path(repo_root)
+    ahead = subprocess.run(
+        ["git", "rev-list", "--count", "@{upstream}..HEAD"],
+        cwd=repo_root,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    if ahead.returncode != 0:
+        log.warning("kb not published: no upstream branch")
+        return False
+    if ahead.stdout.strip() == "0":
+        return True
+    if not git_sync(repo_root):
+        log.warning("kb not published: git sync failed; will retry")
+        return False
+    try:
+        subprocess.run(
+            ["git", "push"],
+            cwd=repo_root,
+            check=True,
+            capture_output=True,
+            timeout=60,
+        )
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+        log.warning("kb not published: push failed: %s; will retry", e)
+        return False
+    log.info("kb published")
+    return True
 
 
 def kb_commit_message(patch_title: str, change_log: list[str]) -> str:

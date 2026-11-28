@@ -587,6 +587,7 @@ def watch() -> None:
     import logging
 
     from patchwhisperer.bot import jobs, poller
+    from patchwhisperer.kb.git import git_publish
 
     logging.basicConfig(level=logging.INFO)
 
@@ -595,7 +596,13 @@ def watch() -> None:
             gid, on_hero_release=lambda post: jobs.run_roster_sync(release_post=post)
         )
 
-    asyncio.run(poller.poll_loop(job, roster_job=jobs.run_roster_sync))
+    asyncio.run(
+        poller.poll_loop(
+            job,
+            roster_job=jobs.run_roster_sync,
+            publish_job=lambda: git_publish(jobs.REPO_ROOT),
+        )
+    )
 
 
 @app.command()

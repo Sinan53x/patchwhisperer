@@ -61,9 +61,15 @@ async def poll_loop(
     shutdown: asyncio.Event | None = None,
     roster_job=None,
     roster_every: int = 12,
+    publish_job=None,
 ) -> None:
     iteration = 0
     while shutdown is None or not shutdown.is_set():
+        if publish_job is not None:
+            try:
+                await _maybe_call(publish_job)
+            except Exception:
+                log.exception("publish retry failed")
         try:
             await poll_once(
                 job,

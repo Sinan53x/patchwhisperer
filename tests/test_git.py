@@ -1,6 +1,11 @@
 import subprocess
 
-from patchwhisperer.kb.git import git_commit_kb, git_sync, kb_commit_message
+from patchwhisperer.kb.git import (
+    git_commit_kb,
+    git_publish,
+    git_sync,
+    kb_commit_message,
+)
 
 
 def _repo(tmp_path):
@@ -67,10 +72,10 @@ def _run(args, cwd):
 def _clone_pair(tmp_path):
     """Bare remote + clones a/ (bot) and b/ (MacBook)."""
     remote = tmp_path / "remote.git"
-    _run(["git", "init", "-q", "--bare", str(remote)], tmp_path)
+    _run(["git", "init", "-q", "-b", "master", "--bare", str(remote)], tmp_path)
     seed = tmp_path / "seed"
     seed.mkdir()
-    _run(["git", "init", "-q"], seed)
+    _run(["git", "init", "-q", "-b", "master"], seed)
     (seed / "tracked.txt").write_text("base\n")
     _run(["git", "add", "."], seed)
     _run(
@@ -141,6 +146,27 @@ def test_sync_conflict_skips_push(tmp_path):
     # push skipped: remote still has B's version only
     remote_head = _run(["git", "log", "--format=%s", "HEAD"], remote)
     assert remote_head.strip().count("\n") == 1  # init + B's commit only
+
+
+def _remote_subjects(remote):
+    return _run(["git", "log", "--format=%s", "master"], remote).split("\n")
+
+
+def test_commit_stranded_by_outage_is_published_later(tmp_path):
+    remote, a, _ = _clone_pair(tmp_path)
+    offline = tmp_path / "offline.git"
+    remote.rename(offline)  # remote unreachable
+    (a / "heroes.yaml").write_text("Wraith: {}\n")
+    assert git_commit_kb(a, [a / "heroes.yaml"], "kb: stranded") is not None
+    assert git_publish(a) is False
+    offline.rename(remote)  # remote is back
+    assert git_publish(a) is True
+    assert "kb: stranded" in _remote_subjects(remote)
+
+
+def test_publish_when_up_to_date(tmp_path):
+    _, a, _ = _clone_pair(tmp_path)
+    assert git_publish(a) is True
 
 
 def test_message_format():

@@ -203,24 +203,28 @@ def test_failure_attempts_and_skip(env, tmp_path, monkeypatch):
     assert row["kind"] == "skipped"
 
 
-def test_commit_failure_still_returns(env, tmp_path):
-    commit = MagicMock(side_effect=RuntimeError("git exploded"))
-    sync = MagicMock(return_value=True)
-    result = analyze_and_post(
-        env["post"].gid,
-        pool=[],
-        llm=env["llm"],
-        kb=env["kb"],
-        index=env["index"],
-        api=env["api"],
-        db=env["db"],
-        repo_root=tmp_path,
-        commit_fn=commit,
-        sync_fn=sync,
-    )
-    assert result.kind == "analyzed"
-    assert result.kb_updated is True
-    assert commit.call_count == 2
+def test_commit_failure_keeps_post_pending_and_retry_commits(env, tmp_path):
+    kwargs = {
+        "pool": [],
+        "llm": env["llm"],
+        "kb": env["kb"],
+        "index": env["index"],
+        "api": env["api"],
+        "db": env["db"],
+        "repo_root": tmp_path,
+        "sync_fn": MagicMock(return_value=True),
+    }
+    broken = MagicMock(side_effect=RuntimeError("git exploded"))
+    with pytest.raises(RuntimeError):
+        analyze_and_post(env["post"].gid, commit_fn=broken, **kwargs)
+    row = state.seen_get(env["post"].gid, env["db"])
+    assert row["kind"] == "pending"
+
+    # next poll: the analysis is already on disk, so it is committed, not rerun
+    commit = MagicMock(return_value="abc123")
+    assert analyze_and_post(env["post"].gid, commit_fn=commit, **kwargs) is None
+    (patch_dir,) = commit.call_args[0][1]
+    assert (patch_dir / "analysis.json").exists()
     assert state.seen_get(env["post"].gid, env["db"])["kind"] == "analyzed"
 
 
