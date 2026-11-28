@@ -1,0 +1,115 @@
+{
+ "patch_size": "hotfix",
+ "size_why": "Ten lines, all of them hero-kit edits on two heroes (Apollo, Baba) — no systems, no items, no map. The label undersells it only because Baba was already S-tier and her main poke got roughly 50% stronger.",
+ "headline": "Baba, already the best frontline in the game, got her poke and her heavy melee buffed; Apollo's parry now punishes melee hits.",
+ "meta_thesis": {
+  "previous": "Whoever opens the fight wins: damage amps feed every damage type, base HP fell 8%, anti-burst and anti-CC cooldowns went up, catch-up gold is thinner, and the six dedicated gun carries lost per-boon growth.",
+  "new": "Structurally unchanged — the 11-26 burst-favored, thin-catch-up tempo still stands untested. The only movement is at the edges: the S-tier resist-wall frontline now also deals damage, and the melee bruiser archetype 11-26 promoted picks up a new tax in Apollo's Riposte.",
+  "relationship": "continuation",
+  "why": "No soul income, objective, respawn, movement or jungle line moved, so nothing re-prices tempo. Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling, plus Riposte's melee proc, are kit-level edits inside the existing meta."
+ },
+ "winners": [
+  {
+   "hero": "Baba",
+   "why": "Threadsap 12+0.26 -> 18+0.3 per bullet on a 28->26s cooldown is roughly 50% more poke, and Granny Long Legs spirit scaling 0.6->0.9 turns her heavy melee into a damage source — the 11-26 resist-wall nerfs get repaid in output.",
+   "indirect": false
+  },
+  {
+   "hero": "Apollo",
+   "why": "Riposte procs on melee hits again, on a 22->20s cooldown with a +1->+1.25s T2 debuff, so the parry is now a lane tool against bruisers, not just an ability-burst deflect.",
+   "indirect": false
+  }
+ ],
+ "losers": [
+  {
+   "hero": "Drifter",
+   "why": "His melee-heavy brawl is exactly what the new Riposte trigger punishes, and he currently wins the Apollo lane 59% — that edge is the one being trimmed.",
+   "indirect": true
+  },
+  {
+   "hero": "Abrams",
+   "why": "Melee brawl into a 20s-cooldown Riposte that now fires on melee hits, in a lane Apollo already wins 51%.",
+   "indirect": true
+  },
+  {
+   "hero": "Paradox",
+   "why": "Baba is her worst lane at 38% and just got Threadsap damage, cooldown and Granny Long Legs scaling — the D-tier hole gets deeper.",
+   "indirect": true
+  },
+  {
+   "hero": "Billy",
+   "why": "Close-range melee brawl (Spirit Snatch, Close Quarters) now eats a parry proc it could previously ignore.",
+   "indirect": true
+  },
+  {
+   "hero": "Lady Geist",
+   "why": "Still S at 56%, but both Baba (a near-even lane) and Apollo (a 63% win for her) got buffed — two of her wins got harder in the same patch.",
+   "indirect": true
+  }
+ ],
+ "non_obvious_calls": [
+  {
+   "claim": "The Riposte melee proc is an anti-bruiser change disguised as an Apollo buff — it taxes the entire heavy-melee archetype that 11-26 deliberately promoted.",
+   "why": "11-26 made Melee Resist count boon bullet resist and let heavy melee resolve while immobilized; one patch later the parry hero gets a melee trigger back, which hits Drifter, Abrams, Billy, Silver, Shiv and Calico at once.",
+   "confidence": 0.65
+  },
+  {
+   "claim": "Baba's buff is compensation, not a new direction — she was S-tier before the 11-26 resist-wall trims and is S-tier after, now with damage on top.",
+   "why": "Threadsap 12->18 base is a ~50% jump on the per-bullet number, and base bullet resist -7% -> -4% gives back survivability she lost; the net is a stronger version of the same hero.",
+   "confidence": 0.6
+  },
+  {
+   "claim": "Granny Long Legs 0.6->0.9 spirit scaling quietly re-opens the Tough Crate route for Baba.",
+   "why": "Crates are Heavy Melee only and pay ~12% less since 11-26; a heavy melee that now scales 50% harder on spirit makes the crate-and-hub route worth running again on a hero who already builds spirit.",
+   "confidence": 0.5
+  },
+  {
+   "claim": "This patch has almost no indirect winners — it is a two-hero edit, so any tier movement beyond Baba and Apollo is noise.",
+   "why": "Zero item and zero system lines means no archetype gets re-priced; the only cross-hero effect is Riposte's melee proc, and it is purely negative for melee bruisers.",
+   "confidence": 0.7
+  }
+ ],
+ "uncertainties": [
+  "Whether Riposte's melee proc actually moves win rates: it is a parry window, so the value depends on bruisers walking into it rather than on the trigger existing.",
+  "Whether Baba's Threadsap buff changes anything measurable at all — she was already top win rate, and a hero at the ceiling often just converts a buff into ban/pick pressure.",
+  "Whether the melee proc is a re-add of a trigger removed on 11-26 or a genuinely new one; the notes do not say, and it changes how much of a correction this is.",
+  "Whether the 11-26 systems (thin catch-up, burst-favored amps, Haunt tax) are actually settling as intended — this patch gives no new evidence either way."
+ ],
+ "what_to_watch": [
+  "Apollo's win rate specifically into Drifter, Abrams and Billy in the first week — that is the clean test of the melee proc.",
+  "Baba's win rate and pick rate: if she climbs off an already-top number, the Threadsap buff was too much.",
+  "Whether melee bruisers start itemizing around parry windows (baiting Riposte before committing) or just stop picking into Apollo.",
+  "Whether Baba players shift item priority toward spirit and cooldown (Compress Cooldown, Superior Cooldown) to exploit both buffed abilities.",
+  "Any sign that Valve is holding systems changes back for a larger patch — two consecutive hero-only updates suggests a bigger swing is queued."
+ ],
+ "biggest_changes": [
+  {
+   "kind": "hero",
+   "subject": "Baba",
+   "title": "Baba's main poke hits about 50% harder",
+   "why": "Threadsap goes from 12+0.26 to 18+0.3 damage per bullet on a 28->26s cooldown.",
+   "effect": "up"
+  },
+  {
+   "kind": "hero",
+   "subject": "Apollo",
+   "title": "Riposte now procs when you melee Apollo",
+   "why": "The parry triggers on melee hits, so bruisers can no longer brawl him for free.",
+   "effect": "up"
+  },
+  {
+   "kind": "hero",
+   "subject": "Baba",
+   "title": "Granny Long Legs heavy melee scales 0.6 to 0.9",
+   "why": "Spirit scaling up 50% with a 32->30s cooldown makes her heavy melee a real damage and crate tool.",
+   "effect": "up"
+  },
+  {
+   "kind": "hero",
+   "subject": "Apollo",
+   "title": "Riposte cooldown down to 20 seconds",
+   "why": "22->20s with a +1->+1.25s T2 debuff means the parry is up for nearly every bruiser engage.",
+   "effect": "up"
+  }
+ ]
+}

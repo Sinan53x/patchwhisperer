@@ -1,0 +1,1154 @@
+{
+ "patch_id": "2026-11-28-1850460852992007",
+ "patch_title": "Minor Update - 11-27-2026",
+ "systems": {
+  "systems_changed": [],
+  "tempo_shift": {
+   "direction": "neutral",
+   "confidence": 0.9,
+   "why": "No General/systems lines, no item changes, and only two hero-kit edits (Apollo, Baba), so nothing moves soul income, objective value, respawn, movement or jungle risk. The tempo read from 11-26 (thin catch-up, richer first blood, burst-favored) carries over unchanged."
+  },
+  "archetype_effects": [],
+  "intent_read": "A pure hero-kit cleanup patch: Valve is trimming two specific kits (Apollo, Baba) rather than steering the game, which is consistent with letting the 11-26 systems shake out before the next measured read. Nothing here changes where souls come from or where fights happen, so any archetype movement this week is hero-specific, not systemic."
+ },
+ "items": {
+  "items": [],
+  "notable_item_stories": []
+ },
+ "heroes": {
+  "heroes": [
+   {
+    "hero": "Infernus",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Nothing changed for him — same C-tier burn carry, still loses the Kelvin and Ivy lanes.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Seven",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Untouched S-tier farmer; the 11-26 Haunt tax is still his only problem, nothing new here.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Vindicta",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.75,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "No changes; still a B poke carry squeezed by the 11-26 range and orb nerfs.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Lady Geist",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.4,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Baba — a near-even 50% lane for her — got Threadsap 12->18 damage and Granny Long Legs spirit scaling 0.6->0.9.",
+     "Apollo, whom she beats 63%, took small Riposte buffs (cooldown 22->20s, T2 debuff +1->+1.25s), a slightly harder win rather than a threat."
+    ],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Still S at 56%, but Baba and Apollo — two of her wins — both got buffed this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Abrams",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits, so Abrams' melee brawl triggers it — and Apollo already beats him 51%.",
+     "Apollo also got Riposte cooldown 22->20s and T2 debuff +1->+1.25s, sharpening the same lane."
+    ],
+    "build_changes": [],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Apollo's Riposte now procs on melee hits, so his brawl into Apollo is worse; otherwise unchanged.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Wraith",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.4,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo, who beats Wraith 58%, got Riposte cooldown 22->20s and a longer T2 debuff — a small push on an already-losing lane."
+    ],
+    "build_changes": [],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "No direct change, but Apollo (a 58% counter) got buffed — she keeps sliding.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "McGinnis",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Untouched; turret zoning holds at B with nothing moving against her.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Paradox",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Baba — Paradox's worst lane at 38% — got Threadsap 12->18 damage, cooldown 28->26s and Granny Long Legs spirit scaling 0.6->0.9."
+    ],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Baba — her worst lane at 38% — got a real buff, deepening the D-tier hole.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Dynamo",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No changes; Singularity initiator holds A with his core untouched.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Kelvin",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Untouched S healer; nothing in this patch touches his dome or his bad lanes.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Haze",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.7,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No changes; still S at 54%, though Apollo's buff slightly hardens one winning lane.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Holliday",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.7,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "No changes; B pick assassin holds, and her Apollo lane (58%) got marginally harder.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Bebop",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Untouched this patch; same hook-combo pick, still outclassed in the roamer slot.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Calico",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.4,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits (cooldown 22->20s, T2 debuff +1->+1.25s), giving an enemy Apollo a counter-tool against her melee-spirit dive that did not exist when it only triggered off bullets."
+    ],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Melee burst intact, but Apollo's Riposte now punishes your melee dives.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Grey Talon",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No changes; still a sub-50% poke carry with no camp or crate route.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mo & Krill",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Untouched; the same sustained frontline that holds targets without threatening them.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Shiv",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.4,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits (cooldown 22->20s, T2 debuff +1->+1.25s) — a direct anti-melee tool against the knife-exchange bruiser, and Apollo is a matchup Shiv currently wins (52%)."
+    ],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Knife exchange unchanged, but Apollo's Riposte now procs on your melee.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Ivy",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No changes; still the best peel support, gun core still the build to fund.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Warden",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Untouched; the silence-cage gun carry keeps its 11-26 gains.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Yamato",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No changes; engage reach still capped, on-hit spirit core unchanged.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Lash",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Untouched; spirit stomp core and Death Slam fixes carry over from 11-26.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Viscous",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No changes; hybrid shell still thin on the weapon half.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Pocket",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.8,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Untouched; Affliction ramp still slow for the tempo meta.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mirage",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.75,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No changes; split-push still converts to less income in the corridor economy.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Vyper",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Nothing moved for Vyper this patch; her gun brawl is untouched.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Sinclair",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No direct or indirect change for Sinclair this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mina",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No direct or indirect change for Mina this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Drifter",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits, so Drifter's melee-heavy brawl into Apollo (a matchup he wins 59%) is riskier."
+    ],
+    "build_changes": [
+     "Don't open melee trades into Apollo's Riposte window; bait the parry before committing Spirit Strike."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Apollo's Riposte now punishes melee hits, so your melee trades into him cost more.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Venator",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No direct or indirect change for Venator this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Victor",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No direct or indirect change for Victor this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Paige",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No direct or indirect change for Paige this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "The Doorman",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No direct or indirect change for The Doorman this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Billy",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits, taxing Billy's close-range melee brawl (Spirit Snatch/Close Quarters) into that lane."
+    ],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Apollo's Riposte now punishes melee hits, a small tax on your close-range brawl.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Graves",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No direct or indirect change for Graves this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Apollo",
+    "in_notes": true,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.7,
+    "direct_reasons": [
+     "Riposte now procs on melee hits, adding a trigger it lost when the bullet proc was removed on 11-26.",
+     "Riposte cooldown 22s->20s and T2 debuff +1s->+1.25s make the parry window cheaper and the punish longer."
+    ],
+    "indirect_reasons": [
+     "Punishes melee bruisers (Drifter, Billy) that previously only had to fear the ability-damage deflect."
+    ],
+    "build_changes": [
+     "Value Riposte as a real melee-trade tool in lane again; the shorter cooldown makes it worth holding for a bruiser's engage, not just ability burst."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Riposte now also procs on melee hits, on a 22s->20s cooldown with a longer T2 debuff - better into bruisers.",
+    "verdict": "keep",
+    "rows": [
+     {
+      "label": "Trigger",
+      "old": null,
+      "new": null,
+      "text": "Now procs on melee hits",
+      "effect": "good",
+      "ability": "Riposte"
+     },
+     {
+      "label": "Cooldown",
+      "old": "22s",
+      "new": "20s",
+      "text": null,
+      "effect": "good",
+      "ability": "Riposte"
+     },
+     {
+      "label": "T2 debuff",
+      "old": "+1s",
+      "new": "+1.25s",
+      "text": null,
+      "effect": "good",
+      "ability": "Riposte"
+     }
+    ],
+    "change_kind": "buff",
+    "change_size": "moderate"
+   },
+   {
+    "hero": "Rem",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No direct or indirect change for Rem this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Silver",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Apollo's Riposte now procs on melee hits (plus 22→20s cooldown, T2 debuff +1→+1.25s) — a direct punish for a melee-core gun tank running Melee Lifesteal/Stalker."
+    ],
+    "build_changes": [
+     "No change to her own shell; just respect Apollo's parry window before committing heavy melee into him."
+    ],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Nothing for Silver directly, but Apollo's melee-proc Riposte makes her melee trades into him riskier.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Celeste",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "No changes touch Celeste; her burst window and sustain shell are exactly as they were.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Rat King",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Untouched — Rat King keeps his S-tier frontline and crate route with no new pressure.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Baba",
+    "in_notes": true,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.7,
+    "direct_reasons": [
+     "Threadsap damage per bullet 12+0.26 → 18+0.3 and cooldown 28→26s — her main poke hits roughly 50% harder and comes up faster.",
+     "Granny Long Legs heavy melee spirit scaling 0.6→0.9 with 0.1s faster playout and 32→30s cooldown — the crate-clear/hub-fight tool is now a real damage source.",
+     "Base bullet resistance -7% → -4% and Feed The Birds T1 +4m → +5m cast range."
+    ],
+    "indirect_reasons": [],
+    "build_changes": [
+     "Cooldown caster line (Compress Cooldown, Superior Cooldown, Rapid Recharge) pays more now — both Threadsap and Granny Long Legs cycle faster.",
+     "Granny Long Legs heavy melee is worth leaning on for Tough Crates and grouped hub fights, not just utility."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Threadsap hits ~50% harder and Granny Long Legs scales 0.6→0.9 — the resist-wall nerfs get repaid in damage.",
+    "verdict": "keep",
+    "rows": [
+     {
+      "label": "Bullet resist",
+      "old": "-7%",
+      "new": "-4%",
+      "text": null,
+      "effect": "good",
+      "ability": null
+     },
+     {
+      "label": "Cooldown",
+      "old": "28s",
+      "new": "26s",
+      "text": null,
+      "effect": "good",
+      "ability": "Threadsap"
+     },
+     {
+      "label": "Damage per bullet",
+      "old": "12 + 0.26",
+      "new": "18 + 0.3",
+      "text": null,
+      "effect": "good",
+      "ability": "Threadsap"
+     },
+     {
+      "label": "Cooldown",
+      "old": "32s",
+      "new": "30s",
+      "text": null,
+      "effect": "good",
+      "ability": "Granny Long Legs"
+     },
+     {
+      "label": "Heavy melee",
+      "old": null,
+      "new": null,
+      "text": "0.1s faster to play out",
+      "effect": "good",
+      "ability": "Granny Long Legs"
+     },
+     {
+      "label": "Heavy melee scaling",
+      "old": "0.6",
+      "new": "0.9",
+      "text": null,
+      "effect": "good",
+      "ability": "Granny Long Legs"
+     },
+     {
+      "label": "T1",
+      "old": "+4m cast range",
+      "new": "+5m cast range",
+      "text": null,
+      "effect": "good",
+      "ability": "Feed The Birds"
+     }
+    ],
+    "change_kind": "buff",
+    "change_size": "moderate"
+   },
+   {
+    "hero": "Solomon",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No changes reach Solomon; his cooldown-control zone game is unchanged this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Deadman Danny",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Untouched — Danny's mark-burst dive is exactly where 11-26 left it.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Violet",
+    "in_notes": false,
+    "direction": "down",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Baba — a frontline HP stack her DoT can't chew (KB countered_by) — got Threadsap damage and Granny Long Legs scaling buffs, worsening a matchup already against her."
+    ],
+    "build_changes": [],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Nothing for Violet, but the frontline she already struggles to burn (Baba) got a damage buff.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Nurse Harrow",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "none",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [],
+    "build_changes": [],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No changes touch Harrow; her mag-dump sustain build is unchanged this patch.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   }
+  ]
+ },
+ "synthesis": {
+  "patch_size": "hotfix",
+  "size_why": "Ten lines, all of them hero-kit edits on two heroes (Apollo, Baba) — no systems, no items, no map. The label undersells it only because Baba was already S-tier and her main poke got roughly 50% stronger.",
+  "headline": "Baba, already the best frontline in the game, got her poke and her heavy melee buffed; Apollo's parry now punishes melee hits.",
+  "meta_thesis": {
+   "previous": "Whoever opens the fight wins: damage amps feed every damage type, base HP fell 8%, anti-burst and anti-CC cooldowns went up, catch-up gold is thinner, and the six dedicated gun carries lost per-boon growth.",
+   "new": "Structurally unchanged — the 11-26 burst-favored, thin-catch-up tempo still stands untested. The only movement is at the edges: the S-tier resist-wall frontline now also deals damage, and the melee bruiser archetype 11-26 promoted picks up a new tax in Apollo's Riposte.",
+   "relationship": "continuation",
+   "why": "No soul income, objective, respawn, movement or jungle line moved, so nothing re-prices tempo. Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling, plus Riposte's melee proc, are kit-level edits inside the existing meta."
+  },
+  "winners": [
+   {
+    "hero": "Baba",
+    "why": "Threadsap 12+0.26 -> 18+0.3 per bullet on a 28->26s cooldown is roughly 50% more poke, and Granny Long Legs spirit scaling 0.6->0.9 turns her heavy melee into a damage source — the 11-26 resist-wall nerfs get repaid in output.",
+    "indirect": false
+   },
+   {
+    "hero": "Apollo",
+    "why": "Riposte procs on melee hits again, on a 22->20s cooldown with a +1->+1.25s T2 debuff, so the parry is now a lane tool against bruisers, not just an ability-burst deflect.",
+    "indirect": false
+   }
+  ],
+  "losers": [
+   {
+    "hero": "Drifter",
+    "why": "His melee-heavy brawl is exactly what the new Riposte trigger punishes, and he currently wins the Apollo lane 59% — that edge is the one being trimmed.",
+    "indirect": true
+   },
+   {
+    "hero": "Abrams",
+    "why": "Melee brawl into a 20s-cooldown Riposte that now fires on melee hits, in a lane Apollo already wins 51%.",
+    "indirect": true
+   },
+   {
+    "hero": "Paradox",
+    "why": "Baba is her worst lane at 38% and just got Threadsap damage, cooldown and Granny Long Legs scaling — the D-tier hole gets deeper.",
+    "indirect": true
+   },
+   {
+    "hero": "Billy",
+    "why": "Close-range melee brawl (Spirit Snatch, Close Quarters) now eats a parry proc it could previously ignore.",
+    "indirect": true
+   },
+   {
+    "hero": "Lady Geist",
+    "why": "Still S at 56%, but both Baba (a near-even lane) and Apollo (a 63% win for her) got buffed — two of her wins got harder in the same patch.",
+    "indirect": true
+   }
+  ],
+  "non_obvious_calls": [
+   {
+    "claim": "The Riposte melee proc is an anti-bruiser change disguised as an Apollo buff — it taxes the entire heavy-melee archetype that 11-26 deliberately promoted.",
+    "why": "11-26 made Melee Resist count boon bullet resist and let heavy melee resolve while immobilized; one patch later the parry hero gets a melee trigger back, which hits Drifter, Abrams, Billy, Silver, Shiv and Calico at once.",
+    "confidence": 0.65
+   },
+   {
+    "claim": "Baba's buff is compensation, not a new direction — she was S-tier before the 11-26 resist-wall trims and is S-tier after, now with damage on top.",
+    "why": "Threadsap 12->18 base is a ~50% jump on the per-bullet number, and base bullet resist -7% -> -4% gives back survivability she lost; the net is a stronger version of the same hero.",
+    "confidence": 0.6
+   },
+   {
+    "claim": "Granny Long Legs 0.6->0.9 spirit scaling quietly re-opens the Tough Crate route for Baba.",
+    "why": "Crates are Heavy Melee only and pay ~12% less since 11-26; a heavy melee that now scales 50% harder on spirit makes the crate-and-hub route worth running again on a hero who already builds spirit.",
+    "confidence": 0.5
+   },
+   {
+    "claim": "This patch has almost no indirect winners — it is a two-hero edit, so any tier movement beyond Baba and Apollo is noise.",
+    "why": "Zero item and zero system lines means no archetype gets re-priced; the only cross-hero effect is Riposte's melee proc, and it is purely negative for melee bruisers.",
+    "confidence": 0.7
+   }
+  ],
+  "uncertainties": [
+   "Whether Riposte's melee proc actually moves win rates: it is a parry window, so the value depends on bruisers walking into it rather than on the trigger existing.",
+   "Whether Baba's Threadsap buff changes anything measurable at all — she was already top win rate, and a hero at the ceiling often just converts a buff into ban/pick pressure.",
+   "Whether the melee proc is a re-add of a trigger removed on 11-26 or a genuinely new one; the notes do not say, and it changes how much of a correction this is.",
+   "Whether the 11-26 systems (thin catch-up, burst-favored amps, Haunt tax) are actually settling as intended — this patch gives no new evidence either way."
+  ],
+  "what_to_watch": [
+   "Apollo's win rate specifically into Drifter, Abrams and Billy in the first week — that is the clean test of the melee proc.",
+   "Baba's win rate and pick rate: if she climbs off an already-top number, the Threadsap buff was too much.",
+   "Whether melee bruisers start itemizing around parry windows (baiting Riposte before committing) or just stop picking into Apollo.",
+   "Whether Baba players shift item priority toward spirit and cooldown (Compress Cooldown, Superior Cooldown) to exploit both buffed abilities.",
+   "Any sign that Valve is holding systems changes back for a larger patch — two consecutive hero-only updates suggests a bigger swing is queued."
+  ],
+  "biggest_changes": [
+   {
+    "kind": "hero",
+    "subject": "Baba",
+    "title": "Baba's main poke hits about 50% harder",
+    "why": "Threadsap goes from 12+0.26 to 18+0.3 damage per bullet on a 28->26s cooldown.",
+    "effect": "up"
+   },
+   {
+    "kind": "hero",
+    "subject": "Apollo",
+    "title": "Riposte now procs when you melee Apollo",
+    "why": "The parry triggers on melee hits, so bruisers can no longer brawl him for free.",
+    "effect": "up"
+   },
+   {
+    "kind": "hero",
+    "subject": "Baba",
+    "title": "Granny Long Legs heavy melee scales 0.6 to 0.9",
+    "why": "Spirit scaling up 50% with a 32->30s cooldown makes her heavy melee a real damage and crate tool.",
+    "effect": "up"
+   },
+   {
+    "kind": "hero",
+    "subject": "Apollo",
+    "title": "Riposte cooldown down to 20 seconds",
+    "why": "22->20s with a +1->+1.25s T2 debuff means the parry is up for nearly every bruiser engage.",
+    "effect": "up"
+   }
+  ]
+ },
+ "pool": {
+  "verdicts": [
+   {
+    "hero": "Venator",
+    "verdict": "keep",
+    "one_liner": "Untouched; his 11-26 trap and Melee Resist gains still stand.",
+    "direct": "No direct changes.",
+    "indirect": "Apollo's Riposte buff doesn't touch his lanes — Apollo isn't in his matchup spread, and his gun-bruiser plan doesn't hinge on melee trades into a parry.",
+    "build_adjustments": [],
+    "confidence": 0.7
+   },
+   {
+    "hero": "Haze",
+    "verdict": "keep",
+    "one_liner": "Still S; nothing in this patch reaches her.",
+    "direct": "No direct changes.",
+    "indirect": "No meaningful indirect effects — Apollo isn't a listed matchup, and no item or system line moved to re-price her Fixation core.",
+    "build_adjustments": [],
+    "confidence": 0.75
+   },
+   {
+    "hero": "Wraith",
+    "verdict": "keep",
+    "one_liner": "Apollo, already her 42% lane, got a slightly better parry.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte cooldown 22->20s and a longer T2 debuff harden a lane she already loses badly (42%), but her problem is the 11-26 move-speed and Card Trick cuts, not this.",
+    "build_adjustments": [],
+    "confidence": 0.55
+   },
+   {
+    "hero": "Warden",
+    "verdict": "keep",
+    "one_liner": "Untouched; the silence-cage gun carry keeps its 11-26 body.",
+    "direct": "No direct changes.",
+    "indirect": "No meaningful indirect effects — no item or system line moved, and Apollo isn't a matchup that decides his games.",
+    "build_adjustments": [],
+    "confidence": 0.75
+   },
+   {
+    "hero": "Shiv",
+    "verdict": "keep",
+    "one_liner": "Your knife exchange is fine, but Apollo's parry now fires on your melee.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte now procs on melee hits at a 20s cooldown, taxing the melee-weaving bruiser pattern — and Apollo is a lane he currently wins 52%, so that edge is the one being trimmed.",
+    "build_adjustments": [
+     "Bait Riposte before committing Serrated Knives melee trades into Apollo",
+     "Lean on the cooldown-spirit shred line rather than extended melee exchanges in that lane"
+    ],
+    "confidence": 0.5
+   },
+   {
+    "hero": "Yamato",
+    "verdict": "keep",
+    "one_liner": "No changes; her engage-reach cap is still the real problem.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte's melee proc is a small tax on her melee weaving, but Apollo isn't in her matchup spread and her losses are to Lady Geist, Vindicta, Kelvin and Ivy.",
+    "build_adjustments": [],
+    "confidence": 0.6
+   },
+   {
+    "hero": "Mina",
+    "verdict": "keep",
+    "one_liner": "Nothing here; her 11-26 burst cut is still the story.",
+    "direct": "No direct changes.",
+    "indirect": "No meaningful indirect effects — neither buffed hero appears in her matchup spread.",
+    "build_adjustments": [],
+    "confidence": 0.65
+   },
+   {
+    "hero": "Paradox",
+    "verdict": "watch",
+    "one_liner": "Baba, her 38% worst lane, got roughly 50% more poke.",
+    "direct": "No direct changes.",
+    "indirect": "Threadsap 12->18 per bullet on a 26s cooldown plus Granny Long Legs 0.6->0.9 spirit scaling deepen the D-tier hole — Baba is already her single worst matchup.",
+    "build_adjustments": [
+     "Avoid the Baba lane entirely if you can; if forced, play the ability-burst line at range, not the carbine crit line"
+    ],
+    "confidence": 0.55
+   },
+   {
+    "hero": "Mirage",
+    "verdict": "keep",
+    "one_liner": "Untouched; split-push still converts to less income.",
+    "direct": "No direct changes.",
+    "indirect": "No meaningful indirect effects — no item, system or matchup-relevant hero moved.",
+    "build_adjustments": [],
+    "confidence": 0.7
+   },
+   {
+    "hero": "Infernus",
+    "verdict": "keep",
+    "one_liner": "Same C-tier burn carry; nothing in this patch reaches him.",
+    "direct": "No direct changes.",
+    "indirect": "No meaningful indirect effects — neither Baba nor Apollo appears in his matchup spread.",
+    "build_adjustments": [],
+    "confidence": 0.75
+   },
+   {
+    "hero": "Holliday",
+    "verdict": "keep",
+    "one_liner": "Her 58% Apollo lane got marginally harder, nothing more.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte's shorter cooldown and longer T2 debuff trim an edge she already owns (58% into Apollo); her real drag is the 11-26 ammo and per-boon damage cuts.",
+    "build_adjustments": [],
+    "confidence": 0.6
+   },
+   {
+    "hero": "Drifter",
+    "verdict": "watch",
+    "one_liner": "Apollo's parry now punishes your melee — your best lane got taxed.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte procs on melee hits at 20s with a longer T2 debuff, and Apollo is his best lane at 59% — the exact edge this change targets.",
+    "build_adjustments": [
+     "Bait Riposte before committing Spirit Strike or any melee trade into Apollo",
+     "Value Melee Lifesteal sustain over extended melee duels in that lane"
+    ],
+    "confidence": 0.55
+   },
+   {
+    "hero": "Billy",
+    "verdict": "watch",
+    "one_liner": "Close-range melee brawl now eats a parry proc it could ignore.",
+    "direct": "No direct changes.",
+    "indirect": "Riposte's melee trigger taxes Spirit Snatch/Close Quarters all-ins into Apollo; small, since his losses are to ranged kite (Seven, Lash, Paige), not Apollo.",
+    "build_adjustments": [
+     "Don't open with melee into Apollo — force the parry with gun first, then commit"
+    ],
+    "confidence": 0.45
+   }
+  ]
+ },
+ "kb_update": null,
+ "usage": {
+  "prompt_tokens": 186681,
+  "completion_tokens": 30750,
+  "stage_seconds": {
+   "1": 5.22205114364624,
+   "2": 0.0,
+   "3b1": 44.68800067901611,
+   "3b2": 35.114492893218994,
+   "3b3": 41.25977396965027,
+   "3b4": 41.83652400970459,
+   "3a1": 47.90691804885864,
+   "4": 41.896307945251465,
+   "5": 15.044848918914795
+  }
+ }
+}

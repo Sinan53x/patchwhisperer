@@ -1,0 +1,131 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "keep",
+   "one_liner": "Untouched; his 11-26 trap and Melee Resist gains still stand.",
+   "direct": "No direct changes.",
+   "indirect": "Apollo's Riposte buff doesn't touch his lanes — Apollo isn't in his matchup spread, and his gun-bruiser plan doesn't hinge on melee trades into a parry.",
+   "build_adjustments": [],
+   "confidence": 0.7
+  },
+  {
+   "hero": "Haze",
+   "verdict": "keep",
+   "one_liner": "Still S; nothing in this patch reaches her.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects — Apollo isn't a listed matchup, and no item or system line moved to re-price her Fixation core.",
+   "build_adjustments": [],
+   "confidence": 0.75
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "keep",
+   "one_liner": "Apollo, already her 42% lane, got a slightly better parry.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte cooldown 22->20s and a longer T2 debuff harden a lane she already loses badly (42%), but her problem is the 11-26 move-speed and Card Trick cuts, not this.",
+   "build_adjustments": [],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Warden",
+   "verdict": "keep",
+   "one_liner": "Untouched; the silence-cage gun carry keeps its 11-26 body.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects — no item or system line moved, and Apollo isn't a matchup that decides his games.",
+   "build_adjustments": [],
+   "confidence": 0.75
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "keep",
+   "one_liner": "Your knife exchange is fine, but Apollo's parry now fires on your melee.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte now procs on melee hits at a 20s cooldown, taxing the melee-weaving bruiser pattern — and Apollo is a lane he currently wins 52%, so that edge is the one being trimmed.",
+   "build_adjustments": [
+    "Bait Riposte before committing Serrated Knives melee trades into Apollo",
+    "Lean on the cooldown-spirit shred line rather than extended melee exchanges in that lane"
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "keep",
+   "one_liner": "No changes; her engage-reach cap is still the real problem.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte's melee proc is a small tax on her melee weaving, but Apollo isn't in her matchup spread and her losses are to Lady Geist, Vindicta, Kelvin and Ivy.",
+   "build_adjustments": [],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Mina",
+   "verdict": "keep",
+   "one_liner": "Nothing here; her 11-26 burst cut is still the story.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects — neither buffed hero appears in her matchup spread.",
+   "build_adjustments": [],
+   "confidence": 0.65
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "watch",
+   "one_liner": "Baba, her 38% worst lane, got roughly 50% more poke.",
+   "direct": "No direct changes.",
+   "indirect": "Threadsap 12->18 per bullet on a 26s cooldown plus Granny Long Legs 0.6->0.9 spirit scaling deepen the D-tier hole — Baba is already her single worst matchup.",
+   "build_adjustments": [
+    "Avoid the Baba lane entirely if you can; if forced, play the ability-burst line at range, not the carbine crit line"
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "keep",
+   "one_liner": "Untouched; split-push still converts to less income.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects — no item, system or matchup-relevant hero moved.",
+   "build_adjustments": [],
+   "confidence": 0.7
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "Same C-tier burn carry; nothing in this patch reaches him.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects — neither Baba nor Apollo appears in his matchup spread.",
+   "build_adjustments": [],
+   "confidence": 0.75
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "keep",
+   "one_liner": "Her 58% Apollo lane got marginally harder, nothing more.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte's shorter cooldown and longer T2 debuff trim an edge she already owns (58% into Apollo); her real drag is the 11-26 ammo and per-boon damage cuts.",
+   "build_adjustments": [],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "watch",
+   "one_liner": "Apollo's parry now punishes your melee — your best lane got taxed.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte procs on melee hits at 20s with a longer T2 debuff, and Apollo is his best lane at 59% — the exact edge this change targets.",
+   "build_adjustments": [
+    "Bait Riposte before committing Spirit Strike or any melee trade into Apollo",
+    "Value Melee Lifesteal sustain over extended melee duels in that lane"
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Billy",
+   "verdict": "watch",
+   "one_liner": "Close-range melee brawl now eats a parry proc it could ignore.",
+   "direct": "No direct changes.",
+   "indirect": "Riposte's melee trigger taxes Spirit Snatch/Close Quarters all-ins into Apollo; small, since his losses are to ranged kite (Seven, Lash, Paige), not Apollo.",
+   "build_adjustments": [
+    "Don't open with melee into Apollo — force the parry with gun first, then commit"
+   ],
+   "confidence": 0.45
+  }
+ ]
+}

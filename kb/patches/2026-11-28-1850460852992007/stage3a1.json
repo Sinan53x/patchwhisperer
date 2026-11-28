@@ -1,0 +1,13 @@
+{
+ "fixes": [
+  {
+   "hero": "Apollo",
+   "issue": "The entry claims Riposte's bullet proc was removed on 11-26, but the notes only add a melee trigger and never state any removal, so the 'trigger it lost' framing is unsourced.",
+   "change_kind": null,
+   "change_size": null,
+   "verdict": null,
+   "one_liner": "Riposte now also procs on melee hits, on a 22s->20s cooldown with a longer T2 debuff - better into bruisers.",
+   "rows": null
+  }
+ ]
+}

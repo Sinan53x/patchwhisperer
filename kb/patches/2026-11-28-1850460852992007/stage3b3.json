@@ -1,0 +1,246 @@
+{
+ "heroes": [
+  {
+   "hero": "Apollo",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.7,
+   "direct_reasons": [
+    "Riposte now procs on melee hits, adding a trigger it lost when the bullet proc was removed on 11-26.",
+    "Riposte cooldown 22s->20s and T2 debuff +1s->+1.25s make the parry window cheaper and the punish longer."
+   ],
+   "indirect_reasons": [
+    "Punishes melee bruisers (Drifter, Billy) that previously only had to fear the ability-damage deflect."
+   ],
+   "build_changes": [
+    "Value Riposte as a real melee-trade tool in lane again; the shorter cooldown makes it worth holding for a bruiser's engage, not just ability burst."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Riposte now punishes melee too, on a shorter cooldown with a longer T2 debuff — better into bruisers.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Trigger",
+     "old": null,
+     "new": null,
+     "text": "Now procs on melee hits",
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "Cooldown",
+     "old": "22s",
+     "new": "20s",
+     "text": null,
+     "effect": "good",
+     "ability": "Riposte"
+    },
+    {
+     "label": "T2 debuff",
+     "old": "+1s",
+     "new": "+1.25s",
+     "text": null,
+     "effect": "good",
+     "ability": "Riposte"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Drifter",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Apollo's Riposte now procs on melee hits, so Drifter's melee-heavy brawl into Apollo (a matchup he wins 59%) is riskier."
+   ],
+   "build_changes": [
+    "Don't open melee trades into Apollo's Riposte window; bait the parry before committing Spirit Strike."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Apollo's Riposte now punishes melee hits, so your melee trades into him cost more.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Billy",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Apollo's Riposte now procs on melee hits, taxing Billy's close-range melee brawl (Spirit Snatch/Close Quarters) into that lane."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Apollo's Riposte now punishes melee hits, a small tax on your close-range brawl.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vyper",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Nothing moved for Vyper this patch; her gun brawl is untouched.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Sinclair",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct or indirect change for Sinclair this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mina",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct or indirect change for Mina this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Venator",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct or indirect change for Venator this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Victor",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No direct or indirect change for Victor this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paige",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No direct or indirect change for Paige this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "The Doorman",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct or indirect change for The Doorman this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Graves",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No direct or indirect change for Graves this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rem",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct or indirect change for Rem this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Apollo's Riposte now procs on melee hits (plus 22→20s cooldown, T2 debuff +1→+1.25s) — a direct punish for a melee-core gun tank running Melee Lifesteal/Stalker."
+   ],
+   "build_changes": [
+    "No change to her own shell; just respect Apollo's parry window before committing heavy melee into him."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Nothing for Silver directly, but Apollo's melee-proc Riposte makes her melee trades into him riskier.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No changes touch Celeste; her burst window and sustain shell are exactly as they were.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Untouched — Rat King keeps his S-tier frontline and crate route with no new pressure.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.7,
+   "direct_reasons": [
+    "Threadsap damage per bullet 12+0.26 → 18+0.3 and cooldown 28→26s — her main poke hits roughly 50% harder and comes up faster.",
+    "Granny Long Legs heavy melee spirit scaling 0.6→0.9 with 0.1s faster playout and 32→30s cooldown — the crate-clear/hub-fight tool is now a real damage source.",
+    "Base bullet resistance -7% → -4% and Feed The Birds T1 +4m → +5m cast range."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [
+    "Cooldown caster line (Compress Cooldown, Superior Cooldown, Rapid Recharge) pays more now — both Threadsap and Granny Long Legs cycle faster.",
+    "Granny Long Legs heavy melee is worth leaning on for Tough Crates and grouped hub fights, not just utility."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Threadsap hits ~50% harder and Granny Long Legs scales 0.6→0.9 — the resist-wall nerfs get repaid in damage.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Bullet resist",
+     "old": "-7%",
+     "new": "-4%",
+     "text": null,
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Cooldown",
+     "old": "28s",
+     "new": "26s",
+     "text": null,
+     "effect": "good",
+     "ability": "Threadsap"
+    },
+    {
+     "label": "Damage per bullet",
+     "old": "12 + 0.26",
+     "new": "18 + 0.3",
+     "text": null,
+     "effect": "good",
+     "ability": "Threadsap"
+    },
+    {
+     "label": "Cooldown",
+     "old": "32s",
+     "new": "30s",
+     "text": null,
+     "effect": "good",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Heavy melee",
+     "old": null,
+     "new": null,
+     "text": "0.1s faster to play out",
+     "effect": "good",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Heavy melee scaling",
+     "old": "0.6",
+     "new": "0.9",
+     "text": null,
+     "effect": "good",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "T1",
+     "old": "+4m cast range",
+     "new": "+5m cast range",
+     "text": null,
+     "effect": "good",
+     "ability": "Feed The Birds"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No changes reach Solomon; his cooldown-control zone game is unchanged this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Untouched — Danny's mark-burst dive is exactly where 11-26 left it.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Baba — a frontline HP stack her DoT can't chew (KB countered_by) — got Threadsap damage and Granny Long Legs scaling buffs, worsening a matchup already against her."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Nothing for Violet, but the frontline she already struggles to burn (Baba) got a damage buff.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "No changes touch Harrow; her mag-dump sustain build is unchanged this patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

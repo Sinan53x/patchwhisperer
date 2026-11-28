@@ -1,0 +1,10 @@
+{
+ "systems_changed": [],
+ "tempo_shift": {
+  "direction": "neutral",
+  "confidence": 0.9,
+  "why": "No General/systems lines, no item changes, and only two hero-kit edits (Apollo, Baba), so nothing moves soul income, objective value, respawn, movement or jungle risk. The tempo read from 11-26 (thin catch-up, richer first blood, burst-favored) carries over unchanged."
+ },
+ "archetype_effects": [],
+ "intent_read": "A pure hero-kit cleanup patch: Valve is trimming two specific kits (Apollo, Baba) rather than steering the game, which is consistent with letting the 11-26 systems shake out before the next measured read. Nothing here changes where souls come from or where fights happen, so any archetype movement this week is hero-specific, not systemic."
+}
