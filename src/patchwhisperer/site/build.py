@@ -19,6 +19,8 @@ from patchwhisperer.parse.models import Patch
 from patchwhisperer.site.art import DEFAULT_CACHE_DIR, SiteArt
 from patchwhisperer.site.page import (
     ArchiveEntry,
+    PatchPageModel,
+    _date_parts,
     _parse_date,
     build_page_model,
     build_season_model,
@@ -111,6 +113,41 @@ def _reset_on(patch: Patch, season_starts: list[date], today: date) -> str | Non
         default=None,
     )
     return f"{hit:%b} {hit.day}" if hit else None
+
+
+def _patch_archive_entry(page: PatchPageModel, patch_id: str) -> ArchiveEntry:
+    return ArchiveEntry(
+        patch_id=patch_id,
+        title=page.title,
+        date_display=page.date_display,
+        headline=page.headline,
+        label=page.patch_size,
+        kind=page.kind,
+        day=page.day,
+        month_year=page.month_year,
+        cast=page.cast[:4],
+        cast_more=max(0, len(page.cast) - 4),
+        buffed=page.buffed,
+        nerfed=page.nerfed,
+    )
+
+
+def _season_archive_entry(
+    bundle: SeasonBundle, patch_id: str, badge: str | None
+) -> ArchiveEntry:
+    started = _parse_date(bundle.date or bundle.starts)
+    day, month_year = _date_parts(started) if started else ("", "")
+    return ArchiveEntry(
+        patch_id=patch_id,
+        title=bundle.title or bundle.season_name,
+        date_display=fmt_date(bundle.date or bundle.starts),
+        headline=bundle.headline,
+        label="Ranked season",
+        kind="season",
+        day=day,
+        month_year=month_year,
+        badge=badge,
+    )
 
 
 def _season_banner(
@@ -207,13 +244,10 @@ def build_site(
             html = patch_tpl.render(page=page, rel="../../", **asset_v)
             (dest / "index.html").write_text(html)
             archive_entries.append(
-                ((patch.date.isoformat(), patch_dir.name), ArchiveEntry(
-                    patch_id=patch_dir.name,
-                    title=page.title,
-                    date_display=page.date_display,
-                    headline=page.headline,
-                    label=page.patch_size,
-                ))
+                (
+                    (patch.date.isoformat(), patch_dir.name),
+                    _patch_archive_entry(page, patch_dir.name),
+                )
             )
             pages += 1
 
@@ -235,6 +269,7 @@ def build_site(
         )
 
     ranks = art.rank_badges() if seasons else []
+    top_badge = ranks[-1].get("icon") if ranks else None
     for season_dir, bundle in seasons:
         page = build_season_model(bundle, season_dir.name, today, ranks)
         dest = out / "patches" / season_dir.name
@@ -243,13 +278,10 @@ def build_site(
             season_tpl.render(page=page, rel="../../", **asset_v)
         )
         archive_entries.append(
-            ((bundle.date or bundle.starts, season_dir.name), ArchiveEntry(
-                patch_id=season_dir.name,
-                title=bundle.title or bundle.season_name,
-                date_display=fmt_date(bundle.date or bundle.starts),
-                headline=bundle.headline,
-                label="Ranked season",
-            ))
+            (
+                (bundle.date or bundle.starts, season_dir.name),
+                _season_archive_entry(bundle, season_dir.name, top_badge),
+            )
         )
         pages += 1
 

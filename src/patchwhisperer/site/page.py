@@ -3,6 +3,7 @@
 import re
 from datetime import UTC, date, datetime
 from functools import partial
+from typing import Literal
 
 from pydantic import BaseModel
 
@@ -46,6 +47,12 @@ _TIER_RANK = {tier: i for i, tier in enumerate(_TIER_ORDER)}
 _MOVED_RANK = {"up": 0, None: 1, "down": 2}
 _BIG_KIND_LABEL = {"hero": "Hero", "item": "Item", "system": "Map & economy"}
 _SHEET_PREFIX = {"hero": "hero", "item": "item", "system": "sys"}
+_PATCH_KIND = {
+    "hotfix": "hotfix",
+    "minor": "minor",
+    "significant": "hero",
+    "major": "major",
+}
 _TEMPO = {
     "toward_tempo": ("Games shift toward early tempo", -1),
     "toward_scaling": ("Games shift toward late scaling", 1),
@@ -105,6 +112,14 @@ class HeroCardView(BaseModel):
     board_group: str | None = None
     chevrons: int = 0
     kind_word: str = ""
+
+
+class CastHeroView(BaseModel):
+    slug: str
+    name: str
+    initials: str
+    portrait: str | None = None
+    effect: Literal["up", "down", "neutral"] = "neutral"
 
 
 class HeroGroupView(BaseModel):
@@ -236,6 +251,12 @@ class PatchPageModel(BaseModel):
     archetypes: list[ArchetypeView] = []
     game_plan: str = ""
     counts_line: str = ""
+    cast: list[CastHeroView] = []
+    buffed: int = 0
+    nerfed: int = 0
+    kind: str = "minor"
+    day: str = ""
+    month_year: str = ""
 
 
 class ArchiveEntry(BaseModel):
@@ -244,6 +265,14 @@ class ArchiveEntry(BaseModel):
     date_display: str
     headline: str
     label: str
+    kind: str = "minor"
+    day: str = ""
+    month_year: str = ""
+    cast: list[CastHeroView] = []
+    cast_more: int = 0
+    buffed: int = 0
+    nerfed: int = 0
+    badge: str | None = None
 
 
 class RungView(BaseModel):
@@ -382,6 +411,10 @@ def fmt_date(iso: str) -> str:
     except ValueError:
         return iso
     return f"{d:%b} {d.day}, {d:%Y}"
+
+
+def _date_parts(d: date | datetime) -> tuple[str, str]:
+    return f"{d.day:02d}", f"{d:%b} {d:%Y}"
 
 
 def _parse_date(iso: str | None) -> date | None:
@@ -763,11 +796,35 @@ def _big_changes(
     return views
 
 
+def _hero_note_counts(heroes: list[HeroCardView]) -> dict[str, int]:
+    counts = {
+        key: 0
+        for key, _, _ in _HERO_GROUPS
+        if key not in ("indirect", "unchanged")
+    }
+    for hero in heroes:
+        if hero.board_group in counts:
+            counts[hero.board_group] += 1
+    return counts
 
+
+def _cast_heroes(heroes: list[HeroCardView]) -> list[CastHeroView]:
+    direct = [h for h in heroes if h.in_notes]
+    direct.sort(key=lambda h: _MAGNITUDE_RANK.get(h.magnitude, 4))
+    return [
+        CastHeroView(
+            slug=h.slug,
+            name=h.name,
+            initials=h.initials,
+            portrait=h.portrait,
+            effect=h.direction,
+        )
+        for h in direct
+    ]
 
 
 def _counts_line(
-    heroes: list[HeroCardView],
+    hero_counts: dict[str, int],
     item_groups: list[ItemGroupView],
     small_items: list[ItemCardView],
     systems: list[SystemView],
@@ -777,7 +834,7 @@ def _counts_line(
     for key, label, _ in _HERO_GROUPS:
         if key in ("indirect", "unchanged"):
             continue
-        n = sum(1 for h in heroes if h.board_group == key)
+        n = hero_counts[key]
         if n:
             parts.append(f"{n} {label.lower()}")
     n_items = len(small_items) + sum(len(g.items) for g in item_groups)
@@ -1019,6 +1076,8 @@ def build_page_model(
     small_systems = [s for s in systems if s.magnitude in ("minor", "none")]
     systems = [s for s in systems if s.magnitude not in ("minor", "none")]
 
+    hero_counts = _hero_note_counts(heroes)
+    day, month_year = _date_parts(patch.date)
     return PatchPageModel(
         patch_id=analysis.patch_id,
         title=analysis.patch_title or patch.title,
@@ -1042,6 +1101,12 @@ def build_page_model(
         small_systems=small_systems,
         game_plan=analysis.synthesis.meta_thesis.new,
         counts_line=_counts_line(
-            heroes, item_groups, small_items, systems, small_systems
+            hero_counts, item_groups, small_items, systems, small_systems
         ),
+        cast=_cast_heroes(heroes),
+        buffed=hero_counts["buff"],
+        nerfed=hero_counts["nerf"],
+        kind=_PATCH_KIND.get(analysis.synthesis.patch_size, "minor"),
+        day=day,
+        month_year=month_year,
     )

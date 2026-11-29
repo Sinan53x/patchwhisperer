@@ -1,11 +1,13 @@
 import hashlib
 import json
+import shutil
 from datetime import date
 from pathlib import Path
 
 import pytest
 from jinja2 import Environment, PackageLoader
 
+import patchwhisperer.site.build as site_build
 from patchwhisperer.analysis.schemas import ArchetypeEffect, BigChange, HeroEntry
 from patchwhisperer.analysis.tiers import (
     HeroTier,
@@ -17,7 +19,12 @@ from patchwhisperer.analysis.tiers import (
 from patchwhisperer.kb.store import slugify
 from patchwhisperer.parse.models import Change, Direction, EntityType, Patch
 from patchwhisperer.site.build import build_site, load_analysis
-from patchwhisperer.site.page import _band_note, _driving_deltas, build_page_model
+from patchwhisperer.site.page import (
+    ArchiveEntry,
+    _band_note,
+    _driving_deltas,
+    build_page_model,
+)
 
 FIXTURES = Path(__file__).parent / "fixtures" / "site"
 KB = FIXTURES / "kb"
@@ -439,6 +446,75 @@ def test_game_plan_and_counts_line():
     assert page.counts_line == "2 nerfed · 4 items · 2 map & economy"
 
 
+def _direct_hero_change(name):
+    return Change(
+        section="Heroes",
+        entity_type=EntityType.hero,
+        entity_name=name,
+        raw=f"{name}: adjusted",
+        direction=Direction.neutral,
+        resolved=True,
+    )
+
+
+def test_cast_orders_by_magnitude_and_keeps_page_order_for_ties():
+    def mutate(analysis, patch):
+        for name in ("Seven", "Vindicta", "Yamato"):
+            patch.changes.append(_direct_hero_change(name))
+        entries = {h.hero: h for h in analysis.heroes.heroes}
+        entries["Seven"].magnitude = "major"
+        entries["Seven"].direction = "down"
+        entries["Vindicta"].magnitude = "moderate"
+        entries["Vindicta"].direction = "neutral"
+        entries["Vindicta"].change_kind = "rework"
+        entries["Vindicta"].change_size = "major"
+        entries["Yamato"].magnitude = "moderate"
+        entries["Yamato"].direction = "up"
+        entries["Yamato"].change_kind = "buff"
+        entries["Yamato"].change_size = "minor"
+
+    page = _fixture_page(mutate)
+    assert [(h.name, h.effect) for h in page.cast] == [
+        ("Seven", "down"),
+        ("Vindicta", "neutral"),
+        ("Abrams", "down"),
+        ("Yamato", "up"),
+        ("Wraith", "down"),
+    ]
+
+
+def test_buffed_and_nerfed_match_the_counts_line():
+    def mutate(analysis, patch):
+        patch.changes.append(_direct_hero_change("Infernus"))
+
+    page = _fixture_page(mutate)
+    assert (page.buffed, page.nerfed) == (1, 2)
+    assert page.counts_line.startswith("1 buffed · 2 nerfed")
+
+
+@pytest.mark.parametrize(
+    ("patch_size", "kind"),
+    [
+        ("hotfix", "hotfix"),
+        ("minor", "minor"),
+        ("significant", "hero"),
+        ("major", "major"),
+        ("mystery", "minor"),
+    ],
+)
+def test_patch_kind_comes_from_the_patch_size_lookup(patch_size, kind):
+    def mutate(analysis, patch):
+        analysis.synthesis.patch_size = patch_size
+
+    assert _fixture_page(mutate).kind == kind
+
+
+def test_day_and_month_year_come_from_the_patch_date():
+    page = _fixture_page()
+    assert page.date_display == "Jan 1, 2026"
+    assert (page.day, page.month_year) == ("01", "Jan 2026")
+
+
 def test_page_model_hero_sort():
     page = _fixture_page()
     assert page.headline == "Comeback gold moves to the jungle."
@@ -466,6 +542,67 @@ def test_archive_lists_patch(built):
     html = (out / "patches" / "index.html").read_text()
     assert 'href="2026-01-01-111/"' in html
     assert "Fixture Update" in html
+
+
+def _copy_kb(tmp_path):
+    kb = tmp_path / "kb"
+    shutil.copytree(KB, kb)
+    return kb
+
+
+def _add_direct_changes(patch_path, names):
+    data = json.loads(patch_path.read_text())
+    data["changes"].extend(
+        {
+            "section": "Heroes",
+            "entity_type": "hero",
+            "entity_name": name,
+            "raw": f"{name}: adjusted",
+            "direction": "neutral",
+            "resolved": True,
+        }
+        for name in names
+    )
+    patch_path.write_text(json.dumps(data))
+
+
+def _build_with_archive_entries(tmp_path, monkeypatch, kb=KB, api=None):
+    entries = []
+    real_entry = ArchiveEntry
+
+    def capture(**kwargs):
+        entry = real_entry(**kwargs)
+        entries.append(entry)
+        return entry
+
+    monkeypatch.setattr(site_build, "ArchiveEntry", capture)
+    out = tmp_path / "dist"
+    build_site(
+        kb=kb,
+        out=out,
+        api=api or FakeAPI(),
+        cache_dir=tmp_path / "cache",
+        fetch=ok_fetch,
+    )
+    return out, entries
+
+
+def test_archive_entry_truncates_the_cast_to_four(tmp_path, monkeypatch):
+    kb = _copy_kb(tmp_path)
+    _add_direct_changes(
+        kb / "patches" / "2026-01-01-111" / "patch.json",
+        ["Infernus", "Dynamo", "Seven", "Vindicta"],
+    )
+    _, entries = _build_with_archive_entries(tmp_path, monkeypatch, kb=kb)
+
+    entry = next(e for e in entries if e.patch_id == "2026-01-01-111")
+    assert [h.name for h in entry.cast] == [
+        "Infernus", "Abrams", "Wraith", "Dynamo",
+    ]
+    assert entry.cast_more == 2
+    assert (entry.buffed, entry.nerfed) == (1, 2)
+    assert (entry.kind, entry.day, entry.month_year) == ("major", "01", "Jan 2026")
+    assert entry.badge is None
 
 
 def season_html(out):
@@ -528,6 +665,30 @@ def test_archive_lists_season_with_label(built):
     assert 'href="2026-01-03-333/"' in html
     assert "Ranked season" in html
     assert "Ranked - Beta Season 9" in html
+
+
+def test_archive_season_entry_has_season_kind_and_top_rank_badge(tmp_path, monkeypatch):
+    class RankAPI(FakeAPI):
+        def ranks(self):
+            names = ["Oracle", "Phantom", "Ascendant", "Eternus"]
+            return [{"tier": 0, "name": "Obscurus"}] + [
+                {"tier": i + 1, "name": n, "color": "#123456",
+                 "images": {"small_webp": f"https://img/{n}.webp"}}
+                for i, n in enumerate(names)
+            ]
+
+    _, entries = _build_with_archive_entries(
+        tmp_path, monkeypatch, api=RankAPI()
+    )
+
+    season = next(e for e in entries if e.patch_id == "2026-01-03-333")
+    assert season.kind == "season"
+    assert season.badge is not None
+    assert season.badge.startswith("assets/rank-eternus-")
+    assert season.badge.endswith(".webp")
+    assert season.cast == []
+    assert (season.cast_more, season.buffed, season.nerfed) == (0, 0, 0)
+    assert (season.day, season.month_year) == ("03", "Jan 2026")
 
 
 def test_root_index_stays_balance_patch_with_banner(tmp_path):
