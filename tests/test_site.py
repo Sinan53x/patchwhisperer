@@ -8,7 +8,12 @@ import pytest
 from jinja2 import Environment, PackageLoader
 
 import patchwhisperer.site.build as site_build
-from patchwhisperer.analysis.schemas import ArchetypeEffect, BigChange, HeroEntry
+from patchwhisperer.analysis.schemas import (
+    ArchetypeEffect,
+    BigChange,
+    HeroEntry,
+    SeasonBundle,
+)
 from patchwhisperer.analysis.tiers import (
     HeroTier,
     TierBand,
@@ -24,6 +29,7 @@ from patchwhisperer.site.page import (
     _band_note,
     _driving_deltas,
     build_page_model,
+    build_season_model,
 )
 
 FIXTURES = Path(__file__).parent / "fixtures" / "site"
@@ -294,6 +300,18 @@ def test_system_deltas_read_the_numbers_out_of_note_lines():
     ]
 
 
+def test_approximate_delta_sign_stays_after_the_marker():
+    deltas = _driving_deltas(
+        [
+            "Comeback souls reduced by ~5%",
+            "Haunts bounty increased by ~5%",
+            "Breakables growth reduced by -10%",
+            "Trooper damage increased by +10%",
+        ]
+    )
+    assert [d.value for d in deltas] == ["~−5%", "~+5%", "-10%", "+10%"]
+
+
 def render(page):
     env = Environment(
         loader=PackageLoader("patchwhisperer.site", "templates"),
@@ -359,6 +377,20 @@ def test_biggest_section_omitted_when_empty():
     assert "Biggest changes" not in render(page).split("</nav>", 1)[0]
 
 
+def test_biggest_changes_after_the_first_three_render_as_compact_briefs(built):
+    out, _ = built
+    biggest = patch_html(out).split('id="biggest"', 1)[1].split("</section>", 1)[0]
+    feature, briefs = biggest.split('<div class="big-briefs">', 1)
+    assert feature.count('class="big-card ') == 3
+    assert briefs.count('class="big-card big-brief') == 2
+    assert "Hero · Abrams · Nerf" in briefs
+    assert "brief-token" in briefs
+    css = (out / "style.css").read_text()
+    assert ".big-briefs" in css
+    assert "grid-template-columns: repeat(2, minmax(0, 1fr))" in css
+    assert "-webkit-line-clamp: 2" in css
+
+
 def test_tier_rows_order_moves_and_unrated():
     page = _fixture_page()
     assert [r.tier for r in page.tier_boards[0].rows] == ["S", "B", "C", "Unrated"]
@@ -409,6 +441,25 @@ def test_tier_rows_exclude_non_heroes_and_sort_within_a_row():
     assert "Mid-Boss" not in tiered
 
 
+def test_tier_board_has_a_visible_key_and_accessible_verdicts(built):
+    out, _ = built
+    html = patch_html(out)
+    heroes = html.split('id="heroes"', 1)[1].split('id="plan"', 1)[0]
+    assert "Keep" in heroes and "Watch" in heroes and "Bench" in heroes
+    assert heroes.index("tier-key") < heroes.index("tier-row")
+    assert 'aria-label="Infernus, tier S, moved up from A, keep"' in html
+
+
+def test_tier_counts_keep_the_dynamic_hook_and_plural_words(built):
+    out, _ = built
+    html = patch_html(out)
+    assert 'data-count data-singular="hero" data-plural="heroes">1 hero</span>' in html
+    assert 'data-count data-singular="hero" data-plural="heroes">31 heroes</span>' in html
+    js = (out / "app.js").read_text()
+    assert 'getAttribute("data-singular")' in js
+    assert 'n === 1 ? singular : plural' in js
+
+
 def test_minor_items_and_systems_land_in_small_lists(built):
     page = _fixture_page()
     assert {it.name for it in page.small_items} == {"Kinetic Dash"}
@@ -444,6 +495,34 @@ def test_game_plan_and_counts_line():
     assert page.game_plan == "Leads must convert."
     # infernus is only indirectly affected, so "buffed" counts note-kind only
     assert page.counts_line == "2 nerfed · 4 items · 2 map & economy"
+
+
+def test_lede_counts_expose_the_full_change_shape():
+    def mutate(analysis, patch):
+        patch.changes.extend([
+            _direct_hero_change("Infernus"),
+            _direct_hero_change("Vindicta"),
+        ])
+        entries = {h.hero: h for h in analysis.heroes.heroes}
+        entries["Infernus"].change_kind = "rework"
+        entries["Infernus"].change_size = "major"
+        entries["Vindicta"].change_kind = "adjusted"
+        entries["Vindicta"].change_size = "moderate"
+
+    page = _fixture_page(mutate)
+    assert page.counts.buffed == 0
+    assert page.counts.nerfed == 2
+    assert page.counts.reworked == 1
+    assert page.counts.adjusted == 1
+    assert page.counts.items == 4
+    assert page.counts.systems == 2
+    assert page.counts_line == "2 nerfed · 1 reworked · 1 adjusted · 4 items · 2 map & economy"
+    html = render(page)
+    assert "▼ 2 nerfed" in html
+    assert "↻ 1 reworked" in html
+    assert "≈ 1 adjusted" in html
+    assert "4 items" in html
+    assert "2 map &amp; economy" in html
 
 
 def _direct_hero_change(name):
@@ -605,6 +684,101 @@ def test_archive_entry_truncates_the_cast_to_four(tmp_path, monkeypatch):
     assert entry.badge is None
 
 
+def archive_html(out):
+    return (out / "patches" / "index.html").read_text()
+
+
+def test_archive_links_use_headline_names_and_machine_readable_dates(built):
+    out, _ = built
+    html = archive_html(out)
+    lead = html.split('<a class="archive-lead', 1)[1].split("</a>", 1)[0]
+    assert 'aria-labelledby="archive-lead-headline archive-lead-title"' in lead
+    assert "aria-label=" not in lead
+    assert '<time class="archive-dateblock archive-lead-date" datetime="2026-01-03">' in lead
+    assert 'id="archive-lead-headline"' in lead
+    assert 'id="archive-lead-title"' in lead
+
+    row_id = "archive-2026-01-01-111"
+    row = html.split('href="2026-01-01-111/"', 1)[0].rsplit("<li>", 1)[1] + html.split('href="2026-01-01-111/"', 1)[1].split("</a>", 1)[0]
+    assert f'aria-labelledby="{row_id}-headline {row_id}-title"' in row
+    assert f'aria-describedby="{row_id}-counts"' in row
+    assert '<time class="archive-dateblock archive-row-date" datetime="2026-01-01">' in row
+    assert f'id="{row_id}-counts">2 nerfed</span>' in row
+    assert "<img" in row and 'alt=""' in row
+
+
+def test_archive_rendered_cast_overflow_chip(tmp_path):
+    kb = _copy_kb(tmp_path)
+    _add_direct_changes(
+        kb / "patches" / "2026-01-01-111" / "patch.json",
+        ["Infernus", "Dynamo", "Seven", "Vindicta"],
+    )
+    out = tmp_path / "dist"
+    build_site(kb=kb, out=out, api=FakeAPI(), cache_dir=tmp_path / "cache", fetch=ok_fetch)
+    html = archive_html(out)
+    assert '<span aria-hidden="true">+2</span>' in html
+    assert '<span class="visually-hidden">2 more heroes</span>' in html
+
+
+def test_archive_rendered_season_rank_badge(tmp_path):
+    class RankAPI(FakeAPI):
+        def ranks(self):
+            names = ["Oracle", "Phantom", "Ascendant", "Eternus"]
+            return [{"tier": 0, "name": "Obscurus"}] + [
+                {"tier": i + 1, "name": n, "color": "#123456",
+                 "images": {"small_webp": f"https://img/{n}.webp"}}
+                for i, n in enumerate(names)
+            ]
+
+    out = tmp_path / "dist"
+    build_site(kb=KB, out=out, api=RankAPI(), cache_dir=tmp_path / "cache", fetch=ok_fetch)
+    html = archive_html(out)
+    assert '<span class="archive-rank-badge"><img src="../assets/rank-eternus-' in html
+
+
+def _set_season_dates(kb, date_value, starts_value):
+    season_path = kb / "patches" / "2026-01-03-333" / "season.json"
+    data = json.loads(season_path.read_text())
+    data["date"] = date_value
+    data["starts"] = starts_value
+    season_path.write_text(json.dumps(data))
+
+
+def test_archive_omits_an_empty_date_block_for_an_undated_season(tmp_path):
+    kb = _copy_kb(tmp_path)
+    _set_season_dates(kb, "0", "0")
+    out = tmp_path / "dist"
+    build_site(kb=kb, out=out, api=FakeAPI(), cache_dir=tmp_path / "cache", fetch=ok_fetch)
+    html = archive_html(out)
+    assert "since 0" not in html
+    assert "since Jan 1" in html
+
+    row_start = html.rfind('<a class="archive-row', 0, html.index('href="2026-01-03-333/"'))
+    row_end = html.index("</a>", html.index('href="2026-01-03-333/"'))
+    row = html[row_start:row_end]
+    assert "no-date" in row
+    assert "<time" not in row
+    assert 'class="archive-day"' not in row
+    assert 'class="archive-month"' not in row
+
+    season = season_html(out)
+    eyebrow = season.split('<p class="eyebrow">', 1)[1].split("</p>", 1)[0]
+    assert " · started" not in eyebrow
+
+
+@pytest.mark.parametrize("date_value", ["2026-01-03T04:05:06Z", "not-a-date"])
+def test_season_start_parsing_does_not_depend_on_the_date_field(tmp_path, date_value):
+    kb = _copy_kb(tmp_path)
+    _set_season_dates(kb, date_value, "2026-01-03")
+    out = tmp_path / "dist"
+    build_site(kb=kb, out=out, api=FakeAPI(), cache_dir=tmp_path / "cache", fetch=ok_fetch)
+    html = archive_html(out)
+    assert 'datetime="2026-01-03"' in html
+    assert "not-a-date" not in html
+    assert "2026-01-03T04:05:06Z" not in html
+    assert "started Jan 3, 2026" in season_html(out)
+
+
 def season_html(out):
     return (out / "patches" / "2026-01-03-333" / "index.html").read_text()
 
@@ -636,6 +810,29 @@ def test_season_rules_get_visual_indicators(built):
     assert 'class="bar-old" style="width: 86%"' in html
     assert "rule e-harsher" in html and "rule e-easier" in html
     assert "1 easier" in html and "1 harsher" in html and "2 neutral" in html
+
+
+def test_season_number_is_unbreakable_in_display_text(built):
+    html = season_html(built[0])
+    assert "Beta Season\u00a09" in html
+
+    bundle = SeasonBundle.model_validate_json(
+        (KB / "patches" / "2026-01-03-333" / "season.json").read_text()
+    )
+    bundle.season_name = "Beta Season 2"
+    bundle.headline = "Ranked Beta Season 2 resets ranks."
+    page = build_season_model(bundle, "season-test", date(2026, 1, 10))
+    assert page.season_name_display == "Beta Season\u00a02"
+    assert page.headline_display == "Ranked Beta Season\u00a02 resets ranks."
+
+
+def test_scoped_masthead_and_contrast_rules_are_present(built):
+    css = (built[0] / "style.css").read_text()
+    assert ".archive-masthead { display: block; }" in css
+    assert '.season-lede' in css
+    assert '"headline timeline"' in css
+    assert ".season-lede h1 { text-wrap: wrap; }" in css
+    assert ".rule.e-harsher .effect { color: #ff746b; }" in css
 
 
 def test_season_ladder_marks_caps_and_shieldless_ranks(tmp_path):
@@ -916,6 +1113,25 @@ def test_pace_card_still_renders_when_archetypes_exist():
     html = render(page)
     assert 'class="pace"' in html
     assert 'arche-chip d-down' in html
+
+
+def test_archetype_chips_expose_direction_and_explanation_without_hover():
+    def mutate(analysis, patch):
+        analysis.systems.archetype_effects = [
+            ArchetypeEffect(
+                archetype="split pusher",
+                direction="down",
+                magnitude="minor",
+                why="slower rotations",
+            )
+        ]
+
+    html = render(_fixture_page(mutate))
+    assert '<details class="arche-item d-down">' in html
+    assert '<span class="visually-hidden"> hurt</span>' in html
+    assert '<p class="arche-note">slower rotations</p>' in html
+    chip = html.split('<details class="arche-item d-down">', 1)[1].split('</details>', 1)[0]
+    assert "title=" not in chip
 
 
 def test_map_and_economy_hides_completely_without_systems():

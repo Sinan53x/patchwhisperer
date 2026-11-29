@@ -104,6 +104,47 @@
   {%- endif %}
 </article>
 {%- endmacro -%}
+{%- macro big_card(c, rank, compact=False) -%}
+{%- set effect_word = 'Buff' if c.effect == 'up' else ('Nerf' if c.effect == 'down' else 'Neutral') -%}
+{%- if c.sheet %}<a class="big-card{% if compact %} big-brief{% endif %} fx-{{ c.effect }} rise" style="--i: {{ rank - 1 }}" href="#{{ c.sheet }}" data-sheet="{{ c.sheet }}">
+{%- else %}<div class="big-card{% if compact %} big-brief{% endif %} fx-{{ c.effect }} rise" style="--i: {{ rank - 1 }}">
+{%- endif %}
+  {%- if compact %}
+  <span class="brief-art" aria-hidden="true">
+    {%- if c.kind == 'hero' and c.portrait %}
+    <span class="portrait fx-{{ c.effect }}"><img src="{{ rel }}{{ c.portrait }}" alt="" loading="lazy" width="64" height="64"></span>
+    {%- elif c.kind == 'item' and c.icon %}
+    <span class="item-icon fx-{{ c.effect }}"><img src="{{ rel }}{{ c.icon }}" alt="" loading="lazy" width="56" height="56"></span>
+    {%- else %}
+    <span class="brief-token">{{ c.initials }}</span>
+    {%- endif %}
+  </span>
+  <span class="brief-copy">
+    <span class="big-kind">{{ c.kind_label }} · {{ c.name }} · {{ effect_word }}</span>
+    <span class="big-rank" aria-hidden="true">{{ rank }}</span>
+    <span class="big-title">{{ c.title }}</span>
+    {%- if c.why %}<span class="big-why muted">{{ c.why }}</span>{% endif %}
+  </span>
+  {%- else %}
+  <span class="big-main">
+    {%- if c.kind == 'hero' and c.portrait %}
+    <span class="big-art"><span class="portrait fx-{{ c.effect }}"><img src="{{ rel }}{{ c.portrait }}" alt="" loading="lazy" width="64" height="64"></span></span>
+    {%- elif c.kind == 'item' and c.icon %}
+    <span class="big-art"><span class="item-icon fx-{{ c.effect }}"><img src="{{ rel }}{{ c.icon }}" alt="" loading="lazy" width="56" height="56"></span></span>
+    {%- endif %}
+    <span class="big-heading">
+      <span class="big-kind">{{ c.kind_label }} · {{ effect_word }}</span>
+      <span class="big-rank" aria-hidden="true">{{ rank }}</span>
+      <span class="big-name">{{ c.name }}</span>
+    </span>
+  </span>
+  <span class="big-text">
+    <span class="big-title">{{ c.title }}</span>
+    {%- if c.why %}<span class="big-why muted">{{ c.why }}</span>{% endif %}
+  </span>
+  {%- endif %}
+{%- if c.sheet %}</a>{% else %}</div>{% endif %}
+{%- endmacro -%}
 <!doctype html>
 <html lang="en">
 <head>
@@ -161,7 +202,7 @@
   {%- endif %}
   <p class="muted meta">
     <span class="stamp stamp-{{ page.kind }}">{{ page.kind }}</span>
-    {%- if page.buffed or page.nerfed %}<span class="counts" aria-label="Hero change counts">{%- if page.buffed %}<span class="up">▲ {{ page.buffed }} buffed</span>{% endif %}{%- if page.nerfed %}<span class="down">▼ {{ page.nerfed }} nerfed</span>{% endif %}</span>{% endif %}
+    {%- if page.counts.buffed or page.counts.nerfed or page.counts.reworked or page.counts.adjusted or page.counts.items or page.counts.systems %}<span class="counts" aria-label="Change counts">{%- if page.counts.buffed %}<span class="up">▲ {{ page.counts.buffed }} buffed</span>{% endif %}{%- if page.counts.nerfed %}<span class="down">▼ {{ page.counts.nerfed }} nerfed</span>{% endif %}{%- if page.counts.reworked %}<span class="neutral">↻ {{ page.counts.reworked }} reworked</span>{% endif %}{%- if page.counts.adjusted %}<span class="neutral">≈ {{ page.counts.adjusted }} adjusted</span>{% endif %}{%- if page.counts.items %}<span class="neutral">{{ page.counts.items }} item{{ 's' if page.counts.items != 1 }}</span>{% endif %}{%- if page.counts.systems %}<span class="neutral">{{ page.counts.systems }} map &amp; economy</span>{% endif %}</span>{% endif %}
     <a class="notes-link" href="{{ page.url }}" rel="noopener">Official notes <span aria-hidden="true">↗</span></a>
   </p>
 </header>
@@ -171,29 +212,17 @@
   <div class="section-head"><h2>Biggest changes</h2></div>
   <p class="board-sub muted">If you only read one thing.</p>
   <div class="big-grid">
-    {%- for c in page.biggest_changes %}
-    {%- if c.sheet %}<a class="big-card fx-{{ c.effect }} rise" style="--i: {{ loop.index0 }}" href="#{{ c.sheet }}" data-sheet="{{ c.sheet }}">
-    {%- else %}<div class="big-card fx-{{ c.effect }} rise" style="--i: {{ loop.index0 }}">
-    {%- endif %}
-      <span class="big-main">
-        {%- if c.kind == 'hero' and c.portrait %}
-        <span class="big-art"><span class="portrait fx-{{ c.effect }}"><img src="{{ rel }}{{ c.portrait }}" alt="" loading="lazy" width="64" height="64"></span></span>
-        {%- elif c.kind == 'item' and c.icon %}
-        <span class="big-art"><span class="item-icon fx-{{ c.effect }}"><img src="{{ rel }}{{ c.icon }}" alt="" loading="lazy" width="56" height="56"></span></span>
-        {%- endif %}
-        <span class="big-heading">
-          <span class="big-kind">{{ c.kind_label }} · {% if c.effect == 'up' %}Buff{% elif c.effect == 'down' %}Nerf{% else %}Neutral{% endif %}</span>
-          <span class="big-rank" aria-hidden="true">{{ loop.index }}</span>
-          <span class="big-name">{{ c.name }}</span>
-        </span>
-      </span>
-      <span class="big-text">
-        <span class="big-title">{{ c.title }}</span>
-        {%- if c.why %}<span class="big-why muted">{{ c.why }}</span>{% endif %}
-      </span>
-    {%- if c.sheet %}</a>{% else %}</div>{% endif %}
+    {%- for c in page.biggest_changes[:3] %}
+    {{ big_card(c, loop.index) }}
     {%- endfor %}
   </div>
+  {%- if page.biggest_changes|length > 3 %}
+  <div class="big-briefs">
+    {%- for c in page.biggest_changes[3:] %}
+    {{ big_card(c, loop.index + 3, True) }}
+    {%- endfor %}
+  </div>
+  {%- endif %}
 </section>
 {%- endif %}
 
@@ -214,6 +243,8 @@
       </div>
     </div>
   </div>
+
+  <p class="legend tier-key"><span class="dot v-keep"></span>Keep <span class="dot v-watch"></span>Watch <span class="dot v-bench"></span>Bench <span class="legend-sep">Ring color is whether to keep playing them.</span></p>
 
   <section class="pool-band no-js-hide" id="pool" aria-label="Your pool" hidden>
     <div class="section-head">
@@ -238,11 +269,11 @@
     <div class="tier-row tier-{{ row.tier|lower }} rise" data-group style="--i: {{ loop.index0 + 2 }}">
       <div class="tier-id">
         <span class="tier-letter t-{{ row.tier|lower }}" aria-label="Tier {{ row.tier }}">{{ row.tier if row.tier|length == 1 else '?' }}</span>
-        <span class="tier-count">{{ row.heroes|length }} hero{{ 'es' if row.heroes|length != 1 }}</span>
+        <span class="tier-count" data-count data-singular="hero" data-plural="heroes">{{ row.heroes|length }} hero{{ 'es' if row.heroes|length != 1 }}</span>
       </div>
       <div class="tier-tiles">
         {%- for h in row.heroes %}
-        <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}">
+        <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}{% if h.badge_word %}, {{ h.badge_word }}{% endif %}">
           <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}</span>{% endif %}</span>
           <span class="tile-name">{{ h.name }}</span>
           {%- if h.win_rate %}<span class="tier-wr">{{ h.win_rate }}</span>{% endif %}
@@ -293,7 +324,10 @@
         {%- for a in page.archetypes %}
         {%- set arche_glyph = '▲' if a.direction == 'up' else ('▼' if a.direction == 'down' else '•') -%}
         {%- set arche_stamp = 'stamp-buff' if a.direction == 'up' else ('stamp-nerf' if a.direction == 'down' else 'stamp-minor') -%}
-        <span class="arche-chip d-{{ a.direction }} stamp {{ arche_stamp }}" title="{{ a.why }}"><span class="arche-dir" aria-hidden="true">{%- for _ in range(a.chevrons or 1) %}{{ arche_glyph }}{% endfor -%}</span>{{ a.name }}</span>
+        <details class="arche-item d-{{ a.direction }}">
+          <summary class="arche-chip d-{{ a.direction }} stamp {{ arche_stamp }}"><span class="arche-dir" aria-hidden="true">{%- for _ in range(a.chevrons or 1) %}{{ arche_glyph }}{% endfor -%}</span>{{ a.name }}<span class="visually-hidden"> {{ 'favored' if a.direction == 'up' else 'hurt' }}</span></summary>
+          {%- if a.why %}<p class="arche-note">{{ a.why }}</p>{% endif %}
+        </details>
         {%- endfor %}
       </div>
       {%- else %}

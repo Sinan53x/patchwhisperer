@@ -38,8 +38,8 @@
 
 <main class="wrap">
 <header class="lede season-lede">
-  <p class="eyebrow"><span class="stamp stamp-season season-chip">Ranked season</span>{{ page.season_name }} · started {{ page.starts_display }}</p>
-  <h1>{{ page.headline or page.season_name }}</h1>
+  <p class="eyebrow"><span class="stamp stamp-season season-chip">Ranked season</span>{{ page.season_name_display or page.season_name }}{% if page.starts_display %} · started {{ page.starts_display }}{% endif %}</p>
+  <h1>{{ page.headline_display or page.headline or page.season_name_display or page.season_name }}</h1>
   <p class="muted meta season-meta"><a href="{{ page.url }}" rel="noopener">Official post</a></p>
 
   {%- if page.ends_display %}
