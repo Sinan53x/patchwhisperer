@@ -129,12 +129,32 @@
 
 <main class="wrap">
 {%- if banner %}
-<a class="season-banner" href="{{ banner.href }}">{{ banner.text }} <span class="nudge" aria-hidden="true">→</span></a>
+<a class="season-banner" href="{{ banner.href }}" aria-label="{{ banner.text }}">
+  <span class="season-mark" aria-hidden="true"><svg viewBox="0 0 18 12" width="18" height="12" focusable="false"><path d="M1.5 10.5 3.2 3.7 6.4 7.1 9 1.5l2.6 5.6 3.2-3.4 1.7 6.8Z" fill="currentColor"/></svg></span>
+  <span class="season-label">Ranked</span>
+  <span class="season-text">{{ banner.text|replace('Ranked ', '') }}</span>
+  <span class="nudge" aria-hidden="true">→</span>
+</a>
 {%- endif %}
-<header class="lede">
-  <p class="eyebrow">{{ page.title }} · {{ page.date_display }}</p>
+<header class="lede{% if not page.cast %} no-cover{% endif %}">
+  <p class="kicker">{{ page.title }} · {{ page.date_display }}</p>
   <h1>{{ page.headline }}</h1>
-  <p class="muted meta">{{ page.patch_size|capitalize }} patch{%- if page.counts_line %} · {{ page.counts_line }}{% endif %} · <a href="{{ page.url }}" rel="noopener">Official notes</a></p>
+  {%- if page.cast %}
+  {%- set shown_cast = page.cast[:3] -%}
+  <div class="lede-cover" aria-label="Heroes in this edition">
+    <div class="cover-cast cast">
+      {%- for c in shown_cast %}
+      {{ face(c.name, c.initials, c.portrait, 'fx-' ~ c.effect) }}
+      {%- endfor %}
+    </div>
+    <p class="cover-caption">In this edition · {{ shown_cast|map(attribute='name')|join(', ') }}{%- if page.cast|length > shown_cast|length %} <span class="cover-more">+{{ page.cast|length - shown_cast|length }} more</span>{% endif %}</p>
+  </div>
+  {%- endif %}
+  <p class="muted meta">
+    <span class="stamp stamp-{{ page.kind }}">{{ page.kind }}</span>
+    {%- if page.buffed or page.nerfed %}<span class="counts" aria-label="Hero change counts">{%- if page.buffed %}<span class="up">▲ {{ page.buffed }} buffed</span>{% endif %}{%- if page.nerfed %}<span class="down">▼ {{ page.nerfed }} nerfed</span>{% endif %}</span>{% endif %}
+    <a class="notes-link" href="{{ page.url }}" rel="noopener">Official notes <span aria-hidden="true">↗</span></a>
+  </p>
 </header>
 
 {%- if page.biggest_changes %}
@@ -143,20 +163,24 @@
   <p class="board-sub muted">If you only read one thing.</p>
   <div class="big-grid">
     {%- for c in page.biggest_changes %}
-    {%- if c.sheet %}<a class="big-card fx-{{ c.effect }}" href="#{{ c.sheet }}" data-sheet="{{ c.sheet }}">
-    {%- else %}<div class="big-card fx-{{ c.effect }}">
+    {%- if c.sheet %}<a class="big-card fx-{{ c.effect }} rise" style="--i: {{ loop.index0 }}" href="#{{ c.sheet }}" data-sheet="{{ c.sheet }}">
+    {%- else %}<div class="big-card fx-{{ c.effect }} rise" style="--i: {{ loop.index0 }}">
     {%- endif %}
-      <span class="big-top"><span class="big-kind muted">{{ c.kind_label }}</span><span class="big-rank" aria-hidden="true">{{ loop.index }}</span></span>
       <span class="big-main">
         {%- if c.kind == 'hero' and c.portrait %}
-        <span class="big-art"><span class="portrait"><img src="{{ rel }}{{ c.portrait }}" alt="" loading="lazy" width="64" height="64"></span></span>
+        <span class="big-art"><span class="portrait fx-{{ c.effect }}"><img src="{{ rel }}{{ c.portrait }}" alt="" loading="lazy" width="64" height="64"></span></span>
         {%- elif c.kind == 'item' and c.icon %}
-        <span class="big-art"><span class="item-icon"><img src="{{ rel }}{{ c.icon }}" alt="" loading="lazy" width="56" height="56"></span></span>
+        <span class="big-art"><span class="item-icon fx-{{ c.effect }}"><img src="{{ rel }}{{ c.icon }}" alt="" loading="lazy" width="56" height="56"></span></span>
         {%- endif %}
-        <span class="big-text">
-          <span class="big-title">{{ c.title }}</span>
-          {%- if c.why %}<span class="big-why muted">{{ c.why }}</span>{% endif %}
+        <span class="big-heading">
+          <span class="big-kind">{{ c.kind_label }} · {% if c.effect == 'up' %}Buff{% elif c.effect == 'down' %}Nerf{% else %}Neutral{% endif %}</span>
+          <span class="big-rank" aria-hidden="true">{{ loop.index }}</span>
+          <span class="big-name">{{ c.name }}</span>
         </span>
+      </span>
+      <span class="big-text">
+        <span class="big-title">{{ c.title }}</span>
+        {%- if c.why %}<span class="big-why muted">{{ c.why }}</span>{% endif %}
       </span>
     {%- if c.sheet %}</a>{% else %}</div>{% endif %}
     {%- endfor %}
@@ -165,8 +189,11 @@
 {%- endif %}
 
 <section class="board" id="heroes" aria-label="Heroes">
-  <div class="section-head">
-    <h2>Heroes</h2>
+  <div class="section-head heroes-head">
+    <div class="heroes-heading">
+      <h2>Heroes</h2>
+      <p class="heroes-sub muted">Tier list for this patch. Ring color says whether to keep playing them.</p>
+    </div>
     <div class="head-controls">
       <div class="segmented no-js-hide" role="group" aria-label="Board">
         <button type="button" data-board="tier" aria-pressed="true">Tier list</button>
@@ -199,15 +226,17 @@
     {%- for board in page.tier_boards %}
     <div data-rank-pane="{{ board.key }}">
     {%- for row in board.rows %}
-    <div class="tier-row" data-group>
-      <span class="tier-letter t-{{ row.tier|lower }}" aria-label="Tier {{ row.tier }}">{{ row.tier }}</span>
+    <div class="tier-row tier-{{ row.tier|lower }} rise" data-group style="--i: {{ loop.index0 + 2 }}">
+      <div class="tier-id">
+        <span class="tier-letter t-{{ row.tier|lower }}" aria-label="Tier {{ row.tier }}">{{ row.tier if row.tier|length == 1 else '?' }}</span>
+        <span class="tier-count">{{ row.heroes|length }} hero{{ 'es' if row.heroes|length != 1 }}</span>
+      </div>
       <div class="tier-tiles">
         {%- for h in row.heroes %}
-        <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}">
-          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}</span>
+        <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}">
+          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}</span>{% endif %}</span>
           <span class="tile-name">{{ h.name }}</span>
           {%- if h.win_rate %}<span class="tier-wr">{{ h.win_rate }}</span>{% endif %}
-          {%- if h.moved %}<span class="tier-moved {{ h.moved }}">{{ '▲' if h.moved == 'up' else '▼' }} was {{ h.was }}</span>{% endif %}
         </a>
         {%- endfor %}
       </div>
