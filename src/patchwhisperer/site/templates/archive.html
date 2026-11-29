@@ -1,3 +1,23 @@
+{%- macro archive_cast(e) -%}
+{%- if e.cast %}
+<span class="cast">
+  {%- for h in e.cast %}
+  <span class="portrait effect-{{ h.effect }}">
+    {%- if h.portrait %}<img src="{{ rel }}{{ h.portrait }}" alt="" loading="lazy" width="40" height="40">{% else %}<span class="initials" aria-hidden="true">{{ h.initials }}</span>{% endif -%}
+  </span>
+  {%- endfor %}
+  {%- if e.cast_more %}<span class="cast-more"><span aria-hidden="true">+{{ e.cast_more }}</span><span class="visually-hidden">{{ e.cast_more }} more heroes</span></span>{% endif %}
+</span>
+{%- endif %}
+{%- endmacro -%}
+{%- macro archive_counts(e) -%}
+{%- if e.buffed or e.nerfed %}
+<span class="counts">
+  {%- if e.buffed %}<span class="up"><span class="count-arrow" aria-hidden="true">▲</span><span class="visually-hidden">buffed</span><span class="count-num">{{ e.buffed }}</span><span class="count-word" aria-hidden="true">buffed</span></span>{% endif %}
+  {%- if e.nerfed %}<span class="down"><span class="count-arrow" aria-hidden="true">▼</span><span class="visually-hidden">nerfed</span><span class="count-num">{{ e.nerfed }}</span><span class="count-word" aria-hidden="true">nerfed</span></span>{% endif %}
+</span>
+{%- endif %}
+{%- endmacro -%}
 <!doctype html>
 <html lang="en">
 <head>
@@ -11,27 +31,84 @@
 <link rel="stylesheet" href="{{ rel }}style.css?v={{ css_v }}">
 </head>
 <body class="archive-page">
+{%- set lead = entries|first -%}
+{%- set rest = entries[1:] -%}
+{%- set oldest = entries|last -%}
 <nav class="topbar" aria-label="Sections">
   <span class="wordmark">Patch<b>Whisperer</b></span>
   <span class="topnav"><a href="{{ rel }}../">Latest patch</a></span>
 </nav>
-<main class="wrap">
-<header class="lede">
+<main class="wrap archive-main">
+<header class="lede archive-masthead">
+  <p class="kicker">The archive · {{ entries|length }} editions since {{ oldest.month_year.split()[0] }} {{ oldest.day|int }}</p>
   <h1>All patches</h1>
+  <p class="archive-subline muted">Every Deadlock patch, read the night it shipped. Newest first.</p>
 </header>
-<section>
-  <ul class="archive">
-    {%- for e in entries %}
+<div class="torn-rule archive-rule" aria-hidden="true"></div>
+
+<a class="archive-lead kind-{{ lead.kind }}" href="{{ lead.patch_id }}/" aria-label="{{ lead.title }}, {{ lead.date_display }}">
+  <span class="halftone" aria-hidden="true"></span>
+  <span class="archive-latest"><span aria-hidden="true">●</span> Latest</span>
+  <span class="archive-dateblock archive-lead-date">
+    <span class="archive-day">{{ lead.day }}</span>
+    <span class="archive-month">{{ lead.month_year }}</span>
+  </span>
+  <span class="archive-lead-body">
+    <span class="archive-titleline">
+      <span class="stamp stamp-{{ lead.kind }}">{{ lead.label if lead.kind == 'season' else lead.kind }}</span>
+      <span class="archive-issue">{{ lead.title }}</span>
+    </span>
+    <span class="archive-headline archive-lead-headline">{{ lead.headline }}</span>
+    {%- if lead.badge or lead.cast or lead.buffed or lead.nerfed %}
+    <span class="archive-meta">
+      {%- if lead.badge %}
+      <span class="archive-rank-badge"><img src="{{ rel }}{{ lead.badge }}" alt="" loading="lazy" width="44" height="44"></span>
+      {%- else %}
+      {{ archive_cast(lead) }}
+      {%- endif %}
+      {{ archive_counts(lead) }}
+    </span>
+    {%- endif %}
+  </span>
+</a>
+
+{%- if rest %}
+<section class="archive-earlier" aria-labelledby="archive-earlier-title">
+  <div class="archive-section-head">
+    <h2 id="archive-earlier-title">Earlier editions</h2>
+    <span class="archive-section-count">{{ rest|length }} patch{{ 'es' if rest|length != 1 else '' }}</span>
+  </div>
+  <ul class="archive-list">
+    {%- for e in rest %}
     <li>
-      <a href="{{ e.patch_id }}/">
-        <span class="archive-date muted">{{ e.date_display }} · {{ e.label }}</span>
-        <span class="archive-title">{{ e.title }}</span>
-        <span class="archive-head muted">{{ e.headline }}</span>
+      <a class="archive-row rise" style="--i: {{ loop.index0 }}" href="{{ e.patch_id }}/" aria-label="{{ e.title }}, {{ e.date_display }}">
+        <span class="archive-dateblock archive-row-date">
+          <span class="archive-day">{{ e.day }}</span>
+          <span class="archive-month">{{ e.month_year }}</span>
+        </span>
+        <span class="archive-row-main">
+          <span class="archive-titleline">
+            <span class="stamp stamp-{{ e.kind }}">{{ e.label if e.kind == 'season' else e.kind }}</span>
+            <span class="archive-issue">{{ e.title }}</span>
+          </span>
+          <span class="archive-headline">{{ e.headline }}</span>
+        </span>
+        {%- if e.badge or e.cast or e.buffed or e.nerfed %}
+        <span class="archive-row-side">
+          {%- if e.badge %}
+          <span class="archive-rank-badge"><img src="{{ rel }}{{ e.badge }}" alt="" loading="lazy" width="44" height="44"></span>
+          {%- else %}
+          {{ archive_cast(e) }}
+          {{ archive_counts(e) }}
+          {%- endif %}
+        </span>
+        {%- endif %}
       </a>
     </li>
     {%- endfor %}
   </ul>
 </section>
+{%- endif %}
 </main>
 <footer class="footer muted">
   <p class="footer-wordmark wordmark">Patch<b>Whisperer</b></p>
