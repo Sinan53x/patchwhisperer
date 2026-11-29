@@ -50,7 +50,7 @@ _SHEET_PREFIX = {"hero": "hero", "item": "item", "system": "sys"}
 _PATCH_KIND = {
     "hotfix": "hotfix",
     "minor": "minor",
-    "significant": "hero",
+    "significant": "significant",
     "major": "major",
 }
 _TEMPO = {

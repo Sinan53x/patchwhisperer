@@ -75,8 +75,8 @@ Scale: H1 headline `clamp(30px, 4.6vw, 52px)` / 1.08, section head
 
 - **Stamp** (`.stamp`): uppercase display text in a solid or outlined box,
   rotated -2deg, with slightly uneven corners via `clip-path: polygon(...)`.
-  Variants: tier (S to D), buff, nerf, rework, patch kind (major, minor, hotfix,
-  ranked season, hero release).
+  Variants: tier (S to D), buff, nerf, rework, patch kind (major, significant, minor, hotfix,
+  ranked season).
 - **Kicker**: brass display caps with a short brass rule before it.
 - **Cast strip**: overlapping round portraits (36 to 44px, -10px overlap, 2px
   ground-colored ring) of the heroes a patch touched, with a +N chip at the end.

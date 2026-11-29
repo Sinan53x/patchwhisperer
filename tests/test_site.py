@@ -497,7 +497,7 @@ def test_buffed_and_nerfed_match_the_counts_line():
     [
         ("hotfix", "hotfix"),
         ("minor", "minor"),
-        ("significant", "hero"),
+        ("significant", "significant"),
         ("major", "major"),
         ("mystery", "minor"),
     ],
