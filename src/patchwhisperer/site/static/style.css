@@ -1991,7 +1991,7 @@ a.season-banner { transition: background-color 150ms ease, transform 160ms var(-
   text-transform: uppercase;
 }
 .archive-masthead::before {
-  background: radial-gradient(circle at 82% 12%, rgba(220, 184, 120, 0.15), transparent 31%);
+  background: radial-gradient(ellipse 230px 105px at 78% 50%, rgba(220, 184, 120, 0.16), transparent);
 }
 .archive-masthead::after {
   inset: 14px 0 auto auto;
