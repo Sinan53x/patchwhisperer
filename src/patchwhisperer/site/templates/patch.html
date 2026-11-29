@@ -121,13 +121,18 @@
 </head>
 <body>
 <nav class="topbar" aria-label="Sections">
-  <span class="wordmark">Patch<b>Whisperer</b></span>
-  <span class="topnav">
+  <span class="topbar-main">
+    <span class="wordmark">Patch<b>Whisperer</b></span>
+    <span class="topnav topnav-pages">
+      {%- if rel %}<a href="{{ rel }}">Latest patch</a>{% endif %}
+      <a href="{{ rel }}patches/">All patches</a>
+    </span>
+  </span>
+  <span class="topnav topnav-sections">
     {%- if page.biggest_changes %}<a href="#biggest">Biggest changes</a>{% endif %}
     <a href="#heroes">Tier list</a>
     {%- if page.item_groups or page.small_items %}<a href="#items">Items</a>{% endif %}
     {%- if page.systems or page.small_systems %}<a href="#systems">Map &amp; economy</a>{% endif %}
-    <a href="{{ rel }}patches/">All patches</a>
   </span>
 </nav>
 

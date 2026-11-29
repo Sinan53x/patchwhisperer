@@ -35,8 +35,10 @@
 {%- set rest = entries[1:] -%}
 {%- set oldest = entries|last -%}
 <nav class="topbar" aria-label="Sections">
-  <span class="wordmark">Patch<b>Whisperer</b></span>
-  <span class="topnav"><a href="{{ rel }}../">Latest patch</a></span>
+  <span class="topbar-main">
+    <span class="wordmark">Patch<b>Whisperer</b></span>
+    <span class="topnav topnav-pages"><a href="{{ rel }}../">Latest patch</a></span>
+  </span>
 </nav>
 <main class="wrap archive-main">
 <header class="lede archive-masthead">

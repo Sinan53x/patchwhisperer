@@ -22,13 +22,17 @@
   "other": '<circle cx="12" cy="12" r="3"/>',
 } %}
 <nav class="topbar" aria-label="Sections">
-  <span class="wordmark">Patch<b>Whisperer</b></span>
-  <span class="topnav">
+  <span class="topbar-main">
+    <span class="wordmark">Patch<b>Whisperer</b></span>
+    <span class="topnav topnav-pages">
+      <a href="{{ rel }}">Latest patch</a>
+      <a href="{{ rel }}patches/">All patches</a>
+    </span>
+  </span>
+  <span class="topnav topnav-sections">
     <a href="#ladder">Rank reset</a>
     <a href="#rules">What changed</a>
     <a href="#who">Who wins</a>
-    <a href="{{ rel }}">Latest patch</a>
-    <a href="{{ rel }}patches/">All</a>
   </span>
 </nav>
 
