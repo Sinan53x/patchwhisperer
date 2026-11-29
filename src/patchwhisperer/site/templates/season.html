@@ -34,9 +34,9 @@
 
 <main class="wrap">
 <header class="lede season-lede">
-  <p class="eyebrow"><span class="season-chip">Ranked season</span> started {{ page.starts_display }} · <a href="{{ page.url }}" rel="noopener">Official post</a></p>
-  <h1>{{ page.season_name }}</h1>
-  {%- if page.headline %}<p class="season-headline">{{ page.headline }}</p>{% endif %}
+  <p class="eyebrow"><span class="stamp stamp-season season-chip">Ranked season</span>{{ page.season_name }} · started {{ page.starts_display }}</p>
+  <h1>{{ page.headline or page.season_name }}</h1>
+  <p class="muted meta season-meta"><a href="{{ page.url }}" rel="noopener">Official post</a></p>
 
   {%- if page.ends_display %}
   <div class="timeline" aria-label="Season progress: {{ page.left_line }}">
@@ -68,11 +68,11 @@
   <div class="section-head"><h2>Where you land</h2>{% if page.soft_reset %}<span class="reset-pill">Soft reset {{ page.soft_reset }}</span>{% endif %}</div>
 
   {%- if page.rungs %}
-  <div class="ladder" role="list" style="grid-template-columns: repeat({{ page.rungs | length }}, minmax(0, 1fr))">
+  <div class="ladder" role="list">
     {%- for r in page.rungs %}
-    <div class="rung{% if r.no_shield %} no-shield{% endif %}{% if r.in_stretch %} in-stretch{% endif %}" role="listitem" style="--rank: {{ r.color }}" title="{{ r.name }}">
-      {%- if r.icon %}<img src="{{ rel }}{{ r.icon }}" alt="" loading="lazy" width="40" height="40">{% else %}<span class="rung-dot"></span>{% endif %}
-      <span class="rung-name">{{ r.name }}</span>
+    <div class="rung{% if r.no_shield %} no-shield{% endif %}{% if r.in_stretch %} in-stretch{% endif %} rise" role="listitem" style="--rank: {{ r.color }}; --i: {{ loop.index }}" title="{{ r.name }}">
+      {%- if r.icon %}<img src="{{ rel }}{{ r.icon }}" alt="" loading="lazy" width="56" height="56">{% else %}<span class="rung-dot"></span>{% endif %}
+      <span class="rung-name stamp">{{ r.name }}</span>
       {%- if r.cap_after %}<span class="pin pin-new">New max</span>{% elif r.cap_before %}<span class="pin pin-old">Old max</span>{% endif %}
     </div>
     {%- endfor %}
@@ -97,9 +97,9 @@
 {%- if page.rules %}
 <section class="board" id="rules" aria-label="What changed">
   <div class="section-head"><h2>What changed</h2></div>
-  <div class="rule-grid">
+  <ol class="rule-grid">
     {%- for r in page.rules %}
-    <article class="rule e-{{ r.effect }}">
+    <li class="rule e-{{ r.effect }} rise" style="--i: {{ loop.index }}">
       <div class="rule-head">
         <span class="rule-cat"><svg viewBox="0 0 24 24" aria-hidden="true">{{ icons[r.category] | safe }}</svg>{{ r.category_label }}</span>
         {%- if r.effect_label %}<span class="effect">{% if r.effect == "easier" %}▲ {% elif r.effect == "harsher" %}▼ {% endif %}{{ r.effect_label }}</span>{% endif %}
@@ -115,9 +115,9 @@
       {%- endif %}
       <p class="rule-values">{% if r.before %}<s>{{ r.before }}</s><span class="arrow" aria-label="to">→</span>{% else %}<span class="new-tag">New</span>{% endif %}<b>{{ r.after }}</b></p>
       {%- if r.note %}<p class="rule-note muted">{{ r.note }}</p>{% endif %}
-    </article>
+    </li>
     {%- endfor %}
-  </div>
+  </ol>
 </section>
 {%- endif %}
 
@@ -126,7 +126,7 @@
   <div class="section-head"><h2>Who wins, who loses</h2></div>
   <div class="who-grid">
     {%- for side, items, word in (("win", page.winners, "Wins"), ("lose", page.losers, "Loses")) %}{% if items %}
-    <div class="who who-{{ side }}">
+    <div class="who who-{{ side }} rise" style="--i: {{ loop.index }}">
       <p class="who-head">{% if side == "win" %}▲{% else %}▼{% endif %} {{ word }}</p>
       <ul>{% for v in items %}<li><b>{{ v.who }}</b>{% if v.why %}<span class="muted">{{ v.why }}</span>{% endif %}</li>{% endfor %}</ul>
     </div>

@@ -28,17 +28,20 @@
 </div>
 {%- endmacro -%}
 {%- macro item_tile(it) -%}
-<a class="tile item-tile" href="#item-{{ it.slug }}" data-sheet="item-{{ it.slug }}" data-heroes="{{ it.hero_slugs }}" aria-label="{{ it.name }}, {{ it.direction }}, {{ it.magnitude }} change">
+{%- set glyph = '▲' if it.direction == 'buff' else ('▼' if it.direction == 'nerf' else ('↻' if it.direction == 'rework' else '•')) -%}
+{%- set direction_stamp = 'stamp-buff' if it.direction == 'buff' else ('stamp-nerf' if it.direction == 'nerf' else ('stamp-rework' if it.direction == 'rework' else 'stamp-minor')) -%}
+{%- set glyph_count = 1 if it.direction in ('rework', 'neutral') else (it.chevrons or 1) -%}
+<a class="tile item-tile d-{{ it.direction }}" href="#item-{{ it.slug }}" data-sheet="item-{{ it.slug }}" data-heroes="{{ it.hero_slugs }}" aria-label="{{ it.name }}, {{ it.direction }}, {{ it.magnitude }} change">
   <span class="tile-art">
     <span class="item-icon">{%- if it.icon %}<img src="{{ rel }}{{ it.icon }}" alt="" loading="lazy" width="56" height="56">{% else %}<span class="initials" aria-hidden="true">{{ it.initials }}</span>{% endif %}</span>
-    {%- if it.direction == 'rework' %}<span class="dir-badge d-rework" aria-hidden="true">↻</span>{% else %}{{ chev(it.chevrons, it.direction) }}{% endif %}
+    <span class="dir-stamp stamp {{ direction_stamp }} d-{{ it.direction }}" aria-hidden="true">{%- for _ in range(glyph_count) %}{{ glyph }}{% endfor -%}</span>
   </span>
   <span class="tile-name">{{ it.name }}</span>
 </a>
 {%- endmacro -%}
 {%- macro system_tile(s) -%}
-<a class="system-tile" href="#sys-{{ s.slug }}" data-sheet="sys-{{ s.slug }}">
-  <span class="system-head"><span class="system-name">{{ s.name }}</span><span class="badge m-{{ s.magnitude }}">{{ s.magnitude }}</span></span>
+<a class="system-tile mag-{{ s.magnitude }}" href="#sys-{{ s.slug }}" data-sheet="sys-{{ s.slug }}">
+  <span class="system-head"><span class="system-name">{{ s.name }}</span><span class="system-mag m-{{ s.magnitude }}">{{ s.magnitude }}</span></span>
   {%- if s.deltas %}
   <span class="deltas">
     {%- for d in s.deltas[:3] %}
@@ -51,11 +54,12 @@
 </a>
 {%- endmacro -%}
 {%- macro item_card(it) -%}
+{%- set direction_stamp = 'stamp-buff' if it.direction == 'buff' else ('stamp-nerf' if it.direction == 'nerf' else ('stamp-rework' if it.direction == 'rework' else 'stamp-minor')) -%}
 <article id="sheet-item-{{ it.slug }}" class="sheet-card">
   <header class="sheet-head">
-    <span class="item-icon">{%- if it.icon %}<img src="{{ rel }}{{ it.icon }}" alt="" loading="lazy" width="56" height="56">{% else %}<span class="initials" aria-hidden="true">{{ it.initials }}</span>{% endif %}</span>
-    <div>
-      <div class="hero-line"><h3>{{ it.name }}</h3><span class="badge dir-{{ it.direction }}">{{ it.direction }}</span></div>
+    <span class="item-icon sheet-art">{%- if it.icon %}<img src="{{ rel }}{{ it.icon }}" alt="" loading="lazy" width="56" height="56">{% else %}<span class="initials" aria-hidden="true">{{ it.initials }}</span>{% endif %}</span>
+    <div class="sheet-title">
+      <div class="hero-line"><h3>{{ it.name }}</h3><span class="stamp {{ direction_stamp }} sheet-direction">{{ it.direction }}</span></div>
       <p class="muted one-liner">{{ it.category|capitalize }} item · {{ it.magnitude }} change</p>
     </div>
   </header>
@@ -84,8 +88,8 @@
 {%- macro system_card(s) -%}
 <article id="sheet-sys-{{ s.slug }}" class="sheet-card">
   <header class="sheet-head">
-    <div>
-      <div class="hero-line"><h3>{{ s.name }}</h3><span class="badge m-{{ s.magnitude }}">{{ s.magnitude }}</span></div>
+    <div class="sheet-title">
+      <div class="hero-line"><h3>{{ s.name }}</h3><span class="system-mag m-{{ s.magnitude }}">{{ s.magnitude }}</span></div>
       <p class="muted one-liner">{{ s.change_summary }}</p>
     </div>
   </header>
@@ -282,7 +286,9 @@
       {%- if page.archetypes %}
       <div class="arche-list">
         {%- for a in page.archetypes %}
-        <span class="arche-chip d-{{ a.direction }}" title="{{ a.why }}">{{ chev(a.chevrons, a.direction) }}{{ a.name }}</span>
+        {%- set arche_glyph = '▲' if a.direction == 'up' else ('▼' if a.direction == 'down' else '•') -%}
+        {%- set arche_stamp = 'stamp-buff' if a.direction == 'up' else ('stamp-nerf' if a.direction == 'down' else 'stamp-minor') -%}
+        <span class="arche-chip d-{{ a.direction }} stamp {{ arche_stamp }}" title="{{ a.why }}"><span class="arche-dir" aria-hidden="true">{%- for _ in range(a.chevrons or 1) %}{{ arche_glyph }}{% endfor -%}</span>{{ a.name }}</span>
         {%- endfor %}
       </div>
       {%- else %}
@@ -302,7 +308,7 @@
   <div class="item-columns">
     {%- for g in page.item_groups %}
     <div class="item-group cat-{{ g.category }}" data-group>
-      <h3 class="cat">{{ g.category }}</h3>
+      <h3 class="cat">{{ g.category }}<span class="cat-count count" data-count>{{ g.items|length }}</span></h3>
       <div class="tile-grid items">
         {%- for it in g.items %}{{ item_tile(it) }}{% endfor %}
       </div>
@@ -368,9 +374,9 @@
   <article id="sheet-hero-{{ h.slug }}" class="sheet-card">
     <header class="sheet-head">
       {{ face(h.name, h.initials, h.portrait, h.badge_class) }}
-      <div>
-        <div class="hero-line"><h3>{{ h.name }}</h3>{% if h.tier_chip %}<span class="tier-chip">{{ h.tier_chip }}</span>{% endif %}<span class="badge {{ h.badge_class }}">{{ h.badge_word }}</span></div>
-        {%- if h.kind_word %}<p class="kind-line k-{{ h.board_group }}">{{ h.kind_word }} in this patch</p>{% elif not h.in_notes %}<p class="kind-line">Not in the notes</p>{% endif %}
+      <div class="sheet-title">
+        <div class="hero-line"><h3>{{ h.name }}</h3>{% if h.tier_chip %}<span class="tier-chip">{{ h.tier_chip }}</span>{% endif %}{% if h.kind_word %}<span class="stamp {% if h.board_group == 'buff' %}stamp-buff{% elif h.board_group == 'nerf' %}stamp-nerf{% elif h.board_group == 'rework' %}stamp-rework{% else %}stamp-minor{% endif %} sheet-direction">{{ h.kind_word }}</span>{% endif %}<span class="sheet-verdict badge {{ h.badge_class }}">{{ h.badge_word }}</span></div>
+        {%- if not h.in_notes %}<p class="kind-line">Not in the notes</p>{% endif %}
         <p class="muted one-liner">{{ h.one_liner }}</p>
       </div>
     </header>
