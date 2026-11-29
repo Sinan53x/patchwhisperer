@@ -8,6 +8,8 @@
 <meta property="og:title" content="Ranked {{ page.season_name }}">
 <meta property="og:description" content="{{ page.headline }}">
 <meta property="og:type" content="article">
+<link rel="preload" href="{{ rel }}fonts/big-shoulders-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ rel }}fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ rel }}style.css?v={{ css_v }}">
 </head>
 <body class="season-page">
@@ -20,7 +22,7 @@
   "other": '<circle cx="12" cy="12" r="3"/>',
 } %}
 <nav class="topbar" aria-label="Sections">
-  <span class="wordmark">PatchWhisperer</span>
+  <span class="wordmark">Patch<b>Whisperer</b></span>
   <span class="topnav">
     <a href="#ladder">Rank reset</a>
     <a href="#rules">What changed</a>
@@ -135,6 +137,7 @@
 </main>
 
 <footer class="footer muted">
+  <p class="footer-wordmark wordmark">Patch<b>Whisperer</b></p>
   <p>Unofficial fan project, not affiliated with or endorsed by Valve. Deadlock and its art belong to Valve. Analysis is AI-generated and can be wrong; check the <a href="{{ page.url }}" rel="noopener">official post</a>.</p>
 </footer>
 </body>
