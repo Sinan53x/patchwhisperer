@@ -12,10 +12,23 @@
 {%- endmacro -%}
 {%- macro archive_counts(e) -%}
 {%- if e.buffed or e.nerfed %}
-<span class="counts">
-  {%- if e.buffed %}<span class="up"><span class="count-arrow" aria-hidden="true">▲</span><span class="visually-hidden">buffed</span><span class="count-num">{{ e.buffed }}</span><span class="count-word" aria-hidden="true">buffed</span></span>{% endif %}
-  {%- if e.nerfed %}<span class="down"><span class="count-arrow" aria-hidden="true">▼</span><span class="visually-hidden">nerfed</span><span class="count-num">{{ e.nerfed }}</span><span class="count-word" aria-hidden="true">nerfed</span></span>{% endif %}
+<span class="counts" aria-hidden="true">
+  {%- if e.buffed %}<span class="up"><span class="count-arrow" aria-hidden="true">▲</span><span class="count-num">{{ e.buffed }}</span> <span class="count-word">buffed</span></span>{% endif %}
+  {%- if e.nerfed %}<span class="down"><span class="count-arrow" aria-hidden="true">▼</span><span class="count-num">{{ e.nerfed }}</span> <span class="count-word">nerfed</span></span>{% endif %}
 </span>
+{%- endif %}
+{%- endmacro -%}
+{%- macro archive_count_summary(e, entry_id) -%}
+{%- if e.buffed or e.nerfed -%}
+<span class="visually-hidden" id="{{ entry_id }}-counts">{%- if e.buffed %}{{ e.buffed }} buffed{% endif %}{%- if e.buffed and e.nerfed %}, {% endif %}{%- if e.nerfed %}{{ e.nerfed }} nerfed{% endif %}</span>
+{%- endif -%}
+{%- endmacro -%}
+{%- macro archive_dateblock(e, extra_class) -%}
+{%- if e.date_iso %}
+<time class="archive-dateblock {{ extra_class }}" datetime="{{ e.date_iso }}">
+  <span class="archive-day">{{ e.day }}</span>
+  <span class="archive-month">{{ e.month_year }}</span>
+</time>
 {%- endif %}
 {%- endmacro -%}
 <!doctype html>
@@ -33,32 +46,28 @@
 <body class="archive-page">
 {%- set lead = entries|first -%}
 {%- set rest = entries[1:] -%}
-{%- set oldest = entries|last -%}
 <nav class="topbar" aria-label="Sections">
   <span class="wordmark">Patch<b>Whisperer</b></span>
   <span class="topnav"><a href="{{ rel }}../">Latest patch</a></span>
 </nav>
 <main class="wrap archive-main">
 <header class="lede archive-masthead">
-  <p class="kicker">The archive · {{ entries|length }} editions since {{ oldest.month_year.split()[0] }} {{ oldest.day|int }}</p>
+  <p class="kicker">The archive · {{ entries|length }} editions{% if archive_since %} since {{ archive_since }}{% endif %}</p>
   <h1>All patches</h1>
   <p class="archive-subline muted">Every Deadlock patch, read the night it shipped. Newest first.</p>
 </header>
 <div class="torn-rule archive-rule" aria-hidden="true"></div>
 
-<a class="archive-lead kind-{{ lead.kind }}" href="{{ lead.patch_id }}/" aria-label="{{ lead.title }}, {{ lead.date_display }}">
+<a class="archive-lead kind-{{ lead.kind }}{% if not lead.date_iso %} no-date{% endif %}" href="{{ lead.patch_id }}/" aria-labelledby="archive-lead-headline archive-lead-title"{% if lead.buffed or lead.nerfed %} aria-describedby="archive-lead-counts"{% endif %}>
   <span class="halftone" aria-hidden="true"></span>
   <span class="archive-latest"><span aria-hidden="true">●</span> Latest</span>
-  <span class="archive-dateblock archive-lead-date">
-    <span class="archive-day">{{ lead.day }}</span>
-    <span class="archive-month">{{ lead.month_year }}</span>
-  </span>
+  {{ archive_dateblock(lead, "archive-lead-date") }}
   <span class="archive-lead-body">
     <span class="archive-titleline">
       <span class="stamp stamp-{{ lead.kind }}">{{ lead.label if lead.kind == 'season' else lead.kind }}</span>
-      <span class="archive-issue">{{ lead.title }}</span>
+      <span class="archive-issue" id="archive-lead-title">{{ lead.title }}</span>
     </span>
-    <span class="archive-headline archive-lead-headline">{{ lead.headline }}</span>
+    <span class="archive-headline archive-lead-headline" id="archive-lead-headline">{{ lead.headline }}</span>
     {%- if lead.badge or lead.cast or lead.buffed or lead.nerfed %}
     <span class="archive-meta">
       {%- if lead.badge %}
@@ -67,6 +76,7 @@
       {{ archive_cast(lead) }}
       {%- endif %}
       {{ archive_counts(lead) }}
+      {{ archive_count_summary(lead, "archive-lead") }}
     </span>
     {%- endif %}
   </span>
@@ -80,18 +90,16 @@
   </div>
   <ul class="archive-list">
     {%- for e in rest %}
+    {%- set entry_id = "archive-" ~ e.patch_id -%}
     <li>
-      <a class="archive-row rise" style="--i: {{ loop.index0 }}" href="{{ e.patch_id }}/" aria-label="{{ e.title }}, {{ e.date_display }}">
-        <span class="archive-dateblock archive-row-date">
-          <span class="archive-day">{{ e.day }}</span>
-          <span class="archive-month">{{ e.month_year }}</span>
-        </span>
+      <a class="archive-row rise{% if not e.date_iso %} no-date{% endif %}" style="--i: {{ loop.index0 }}" href="{{ e.patch_id }}/" aria-labelledby="{{ entry_id }}-headline {{ entry_id }}-title"{% if e.buffed or e.nerfed %} aria-describedby="{{ entry_id }}-counts"{% endif %}>
+        {{ archive_dateblock(e, "archive-row-date") }}
         <span class="archive-row-main">
           <span class="archive-titleline">
             <span class="stamp stamp-{{ e.kind }}">{{ e.label if e.kind == 'season' else e.kind }}</span>
-            <span class="archive-issue">{{ e.title }}</span>
+            <span class="archive-issue" id="{{ entry_id }}-title">{{ e.title }}</span>
           </span>
-          <span class="archive-headline">{{ e.headline }}</span>
+          <span class="archive-headline" id="{{ entry_id }}-headline">{{ e.headline }}</span>
         </span>
         {%- if e.badge or e.cast or e.buffed or e.nerfed %}
         <span class="archive-row-side">
@@ -101,6 +109,7 @@
           {{ archive_cast(e) }}
           {{ archive_counts(e) }}
           {%- endif %}
+          {{ archive_count_summary(e, entry_id) }}
         </span>
         {%- endif %}
       </a>
