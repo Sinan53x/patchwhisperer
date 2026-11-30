@@ -274,7 +274,7 @@
       <div class="tier-tiles">
         {%- for h in row.heroes %}
         <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}{% if h.badge_word %}, {{ h.badge_word }}{% endif %}">
-          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}</span>{% endif %}</span>
+          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}<b aria-hidden="true">{{ h.was }}</b></span>{% endif %}</span>
           <span class="tile-name">{{ h.name }}</span>
           {%- if h.win_rate %}<span class="tier-wr">{{ h.win_rate }}</span>{% endif %}
         </a>

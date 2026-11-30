@@ -951,6 +951,7 @@ a.big-card { transition: background-color 150ms ease, box-shadow 150ms ease, tra
   line-height: 1;
 }
 .tier-moved.down { background: var(--nerf); }
+.tier-moved b { margin-left: 1px; font-family: var(--font-display); font-size: 10px; font-weight: 900; }
 .tier-note { margin-top: 13px; font-size: 12px; }
 .tier-wr { font-size: 10.5px; color: var(--muted); font-variant-numeric: tabular-nums; line-height: 1.1; }
 .tier-stats {
