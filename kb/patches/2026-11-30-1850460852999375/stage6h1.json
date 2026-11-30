@@ -1,0 +1,59 @@
+{
+ "hero_updates": {
+  "Infernus": {
+   "trend": "stable",
+   "why": "Burn carry whose DoT still pays his one-cycle clear, but the flat 6.5s Mid-Boss crystal and removed trailing-team Rift resists delete two buy-time levers his slow burn plan used; displacement-plus-burst still negates his low-HP kiting.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Unstable Rift resists remove the stalling his burn build bought time with; no direct or item change.\nMinor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 10-15s faster respawns and 1.5%/min growth refunds the 11-26 camp-clear tax; he is off the +4% base-gun exclusion list (+4% gun, +25 HP).\nMinor Update - 11-26-2026 (direct): Napalm initial radius 0.5->0.75m; the amp rework raises his flat burn/item damage ceiling and he is not on the excluded gun list (+5% bullet growth per boon), while Haunt spirit resist +10% and 8% lower base HP trim his one-cycle clear."
+  },
+  "Abrams": {
+   "trend": "rising",
+   "why": "Melee tank who owns the heavy-melee crate routes and Siphon sustain; the flat 6.5s Mid-Boss crystal pays the side that starts the pit before a late rotation, and contested Rifts now resolve toward the stronger frontline. Still on the +4% base-gun exclusion and Hunter's Aura's LOS gate costs him an engage window.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and removed trailing-team Rift resists reward the committed frontline that starts the pit; Siphon sustain holds that fight. No direct or item change.\nMinor Update - 11-29-2026 (indirect): crates 180->165s densify the heavy-melee crate route only melee tanks can sweep, and the richer Haunt cycle feeds his Siphon clear; he is excluded from the +4% base gun.\nMinor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), so his brawl into a lane Apollo already wins 51% costs more."
+  },
+  "Wraith": {
+   "why": "Fire-rate gun carry still living with the 11-26 kiting gut and excluded from the +4% base gun; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists shrink the buy-time her late curve needs, and Card Trick T3 only partially refunds generation.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists trim the stalling a fire-rate carry has least slack to lose; no direct or item change.\nMinor Update - 11-29-2026 (direct): Card Trick T3 now also adds +8% card generation rate — a partial refund of the 11-26 -20% generation cut that costs T3. Indirectly she is excluded from the +4% base gun while lane opponents gain it plus +25 HP.\nMinor Update - 11-27-2026 (indirect): Apollo, who beats her 58%, got Riposte cooldown 22->20s and a longer T2 debuff."
+  },
+  "McGinnis": {
+   "why": "Turret zone controller who clears camps from cover and pays little of the Haunt damage; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists now make objective fights resolve on bodies already set up, so her turret/wall stack gains. Mobile burst divers that jump the wall still delete her turrets.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists reward pre-positioned turret/wall zoning at objectives; no direct or item change.\nMinor Update - 11-29-2026 (indirect): not on the gun exclusion list, so the gun-turret line takes the +4% base gun and +25 HP; richer Haunts suit cover-clear, and trooper siege damage plus the 40% nearby objective share reward her presence at structure kills.\nMinor Update - 11-26-2026 (direct): Medicinal Specter's bullet-blocking regression is fixed — a pure fix, no power change. Indirectly the +5% per-boon bullet growth lifts the gun-turret line and the amp rework makes Escalating Exposure a better mid-game buy; turrets clear grouped Haunts from cover without eating the +30% Haunt damage."
+  },
+  "Dynamo": {
+   "why": "Tempo initiator whose Singularity sets the Mid-Boss pit and converts on a flat 6.5s crystal; removing the trailing team's Rift resists means a behind team can no longer brawl even at the objective. Durable frontline and channel interrupts still check him.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists make a clean Singularity on the pit the whole play; Unstoppable/Debuff Reducer/Refresher on the channel tick up. No direct or item change.\nMinor Update - 11-29-2026 (indirect): objective nearby bounty 25->40% pays the initiator who is actually at the structure kill, he takes the +4% base gun and +25 HP, and the 0-20% respawn ramp barely touches a support sitting below average net worth.\nMinor Update - 11-04-2026 (indirect): Mo & Krill — his worst listed loss — got Scorn heal 1.2x->1.3x, Burrow radius +0.5m and Combo HP per kill 40->50, so the durable frontline that eats Singularity is better at exactly that."
+  },
+  "Haze": {
+   "why": "Tempo gun carry whose Fixation burst still wins lane, and the flat 6.5s Mid-Boss crystal makes an early lead convert faster; but she is two patches outside carry gun scaling, so her baseline lags and the late Ricochet/Capacitor pivot remains weak.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal rewards the ahead team's objective conversion, a small tempo tailwind for a lane-lead carry; her two-patch gun-scaling exclusion and weak T4 pivot still cap her.\nMinor Update - 11-29-2026 (indirect): excluded from the +4% base gun damage a second patch running, so lane opponents gained 4% base damage and she did not; +25 base HP is a small buffer on a low-HP carry and the 40% nearby objective share devalues the farm-while-the-team-pushes pattern.\nMinor Update - 11-26-2026 (indirect): excluded from the +5% per-boon bullet growth, orb drop 45->42m with 7% less pickup range, Capacitor shock 43->37 and Cheat Death 90->105s — stay on the Fixation single-target core longer instead of pivoting to Ricochet/Capacitor."
+  },
+  "Bebop": {
+   "why": "Hook initiator whose pick converts into a numbers advantage at a now-deterministic 6.5s Mid-Boss pit; the hook's Light Melee-value combo and spread-corridor farm still cap him. A C-tier coin flip.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal gives a hook-first engage less collapse time to beat, and removed trailing Rift resists make Rift contests resolve on bodies; no direct or item change.\nMinor Update - 11-29-2026 (indirect): not on the 11-hero exclusion list, so the +4% base gun is a free lane-trade and gun-build gain, and Kelvin (47%, one of his worst lanes) lost 0.2m move speed plus Arctic Beam's slow starting at 25% and ramping over 2.5s; the hook's spirit procs still pay Light Melee value and spread-corridor farm is untouched.\nMinor Update - 11-26-2026 (direct): Grapple Arm counts as Light Melee for Spirit Strike/Spirit Snatch/Melee Lifesteal/Lifestrike instead of full Heavy Melee value, thinning the hook combo's item damage; orb drop 45m->42m and 7% smaller pickup range push laners into hook range, a partial offset."
+  },
+  "Mo & Krill": {
+   "why": "Sustained front line — Scorn/Burrow, Torment Pulse melee resist and Combo lockdown — and the flat 6.5s Mid-Boss crystal plus removed trailing Rift resists reward bodies already committed to the pit; his 0.6 spirit per boon still means he holds targets without threatening them.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists reward committed frontline bodies at objectives; no direct or item change.\nMinor Update - 11-26-2026 (direct): Ammo 20->25, Scorn counts barrier-absorbed damage toward its heal, Combo no longer flings him off tethered/roped targets, Burrow passes under the Luggage Cart; two listed losses (Holliday ammo 10->8, Lady Geist Essence Bomb 90->85) took direct hits.\nMinor Update - 11-04-2026 (direct): Scorn heal from heroes 1.2x->1.3x, Burrow damage radius +0.5m, Combo HP per kill 40->50; Sand Blast T2 slow/dash retuned to -28% (from -24%/-26%), a small buff on both axes. Healbane stack ceiling 82.2%->72% indirectly helps Scorn sustain."
+  },
+  "Warden": {
+   "why": "Gun carry whose Last Stand still needs T2 lifesteal to frontline and who pays a 5.25s stamina cooldown; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists delete the stalling his late curve played around, compounding two patches of nerfs.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists remove the stalling his late curve lived on, compounding 11-29 Last Stand and stamina nerfs; value repositioning (Fleetfoot/Warp Stone) over stalling.\nMinor Update - 11-29-2026 (direct): Last Stand hero lifesteal 90->70% with T2 adding +20% back, range 12->11m, DPS 70->65 and T2 DPS +50->+40; stamina cooldown 4.5->5.25s. Excluded from the +4% base gun a second straight patch. Take Last Stand T2 before any other talent, and treat the ult as an 11m threat radius — he must commit further in before popping it, so Warp Stone/Fleetfoot repositioning carries the engage.\nMinor Update - 11-26-2026 (direct): Health per boon +8% offsets the global base-HP shift, Willpower T1 adds +50 barrier, Last Stand hero lifesteal 75%->90% and non-hero 10%->15%; excluded from the +5% per-boon bullet growth, a relative loss on a gun carry."
+  },
+  "Yamato": {
+   "trend": "falling",
+   "why": "Camp-clear on-hit assassin paid by the richer Haunt cycle, but the flat 6.5s Mid-Boss crystal and removed trailing Rift resists shrink the objective steal-and-pick window her dive route used; Flying Slash 23m still caps engage reach.",
+   "notes": "Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and no trailing-team Rift resists shrink the objective steal-and-pick window; the 11-29 Haunt income is unchanged.\nMinor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 1.5%/min growth and 10-15s faster respawns pay her camp-clear identity and +4% base gun (not excluded) feeds her on-hit weave; the respawn ramp now starting at 0% net worth taxes the early kill gold she banks, and Flying Slash is still 23m.\nMinor Update - 11-26-2026 (direct): Shadow Transformation no longer wastes stamina or an air dash and no longer breaks her other abilities as it ends; Mystic Reverb now counts Spellbreaker's reduction, cutting the post-20m Tankbuster/Reverb capstone against Spellbreaker buyers."
+  }
+ },
+ "change_log": [
+  "Infernus: trend rising -> stable; why/notes updated for flat 6.5s Mid-Boss crystal and removed trailing Rift resists (indirect down).",
+  "Abrams: trend stable -> rising; why/notes updated for committed-frontline objective tailwind.",
+  "Wraith: why/notes updated for lost stalling levers; trend stays falling.",
+  "McGinnis: why/notes updated for pre-positioned turret/wall value at a flat 6.5s Mid-Boss; trend stays rising.",
+  "Dynamo: why/notes updated for deterministic Singularity pit conversion; trend stays rising.",
+  "Haze: why/notes updated for tempo tailwind from faster ahead-team objective conversion; trend stays falling.",
+  "Bebop: why/notes updated for hook-first engage into a deterministic 6.5s pit; trend stays stable.",
+  "Mo & Krill: why/notes updated for committed frontline value at Mid-Boss/Rift; trend stays stable.",
+  "Warden: why/notes updated for removal of the stalling his late curve used; trend stays falling.",
+  "Yamato: trend stable -> falling; why/notes updated for the shrunken objective steal-and-pick window."
+ ]
+}

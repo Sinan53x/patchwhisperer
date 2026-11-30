@@ -7,12 +7,10 @@ Infernus:
   - mobile assassin
   - late scaler
   tier: C
-  trend: rising
-  why: Burn carry whose DoT amplifies flat burn and item damage and who sits outside
-    the gun exclusion list, so he takes the full +4% base gun and +25 HP; the richer
-    Haunt cycle (85 souls, faster respawn, 1.5%/min growth) pays his one-cycle burn
-    clear again. Still folds to displacement-plus-burst that negates low-HP kiting,
-    and the broadened 0-20% respawn tax prices his late deaths as a farm leader.
+  trend: stable
+  why: Burn carry whose DoT still pays his one-cycle clear, but the flat 6.5s Mid-Boss
+    crystal and removed trailing-team Rift resists delete two buy-time levers his
+    slow burn plan used; displacement-plus-burst still negates his low-HP kiting.
   core_items:
   - Extra Spirit
   - Improved Spirit
@@ -49,18 +47,18 @@ Infernus:
   - Lash
   - tempo/snowball meta
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 10-15s
-    faster respawns and 1.5%/min growth refunds the 11-26 camp-clear tax; he is off
-    the +4% base-gun exclusion list (+4% gun, +25 HP).
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Unstable Rift resists remove the stalling his burn build bought
+    time with; no direct or item change.
+
+    Minor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 10-15s faster
+    respawns and 1.5%/min growth refunds the 11-26 camp-clear tax; he is off the +4%
+    base-gun exclusion list (+4% gun, +25 HP).
 
     Minor Update - 11-26-2026 (direct): Napalm initial radius 0.5->0.75m; the amp
     rework raises his flat burn/item damage ceiling and he is not on the excluded
     gun list (+5% bullet growth per boon), while Haunt spirit resist +10% and 8% lower
-    base HP trim his one-cycle clear.
-
-    Halloween 2026 + Gameplay Update (10-30, direct): Napalm T2 lifesteal 15->20 and
-    Concussive Combustion T3 +0.4 spirit scaling lift Dashfernus; Spirit Lifesteal
-    and Toxic Bullets'' heal-cut pay his camp route.'
+    base HP trim his one-cycle clear.'
   builds:
   - name: Dashfernus (spirit dash)
     damage: spirit
@@ -399,12 +397,11 @@ Abrams:
   - tank/frontline
   - initiator
   tier: A
-  trend: stable
-  why: Melee tank who owns the routes ranged kits cannot contest — Tough Crates and
-    Barrel Mimics — and now gets them on a 165s respawn while the richer Haunt cycle
-    pays his Siphon sustain clear. He is on the +4% base-gun exclusion list, so his
-    damage relative to gun heroes slips, and Hunter's Aura's LOS gate plus Apollo's
-    melee-proc Riposte still cost him a window on the engage.
+  trend: rising
+  why: Melee tank who owns the heavy-melee crate routes and Siphon sustain; the flat
+    6.5s Mid-Boss crystal pays the side that starts the pit before a late rotation,
+    and contested Rifts now resolve toward the stronger frontline. Still on the +4%
+    base-gun exclusion and Hunter's Aura's LOS gate costs him an engage window.
   core_items:
   - Close Quarters
   - Monster Rounds
@@ -440,17 +437,17 @@ Abrams:
   - Shiv (anti-tank bruiser)
   - Ivy (peel/slow)
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: 'Minor Update - 11-29-2026 (indirect): crates 180->165s densify the heavy-melee
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    removed trailing-team Rift resists reward the committed frontline that starts
+    the pit; Siphon sustain holds that fight. No direct or item change.
+
+    Minor Update - 11-29-2026 (indirect): crates 180->165s densify the heavy-melee
     crate route only melee tanks can sweep, and the richer Haunt cycle feeds his Siphon
     clear; he is excluded from the +4% base gun.
 
     Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee hits
     (20s cd, longer T2 debuff), so his brawl into a lane Apollo already wins 51% costs
-    more.
-
-    Halloween 2026 + Gameplay Update (10-30, direct): base gun damage +5% and Siphon
-    Life T3 +18->+22 DPS; the Shoulder Charge fix removes his free hold on enemies
-    who never hit a wall and Hunter''s Aura is now LOS-gated.'
+    more.'
   builds:
   - name: Melee brawler (gun)
     damage: gun
@@ -510,11 +507,10 @@ Wraith:
   - late scaler
   tier: B
   trend: falling
-  why: Fire-rate gun carry still living with the 11-26 kiting gut — move speed, sprint,
-    regen and Card Trick generation all cut — and excluded from the +4% base gun while
-    lane opponents gained it. The new Card Trick T3 (+8% generation) refunds a fraction
-    of the generation nerf but costs a late talent point, so her fight pattern is
-    unchanged.
+  why: Fire-rate gun carry still living with the 11-26 kiting gut and excluded from
+    the +4% base gun; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists
+    shrink the buy-time her late curve needs, and Card Trick T3 only partially refunds
+    generation.
   core_items:
   - Monster Rounds
   - Quicksilver Reload
@@ -540,18 +536,16 @@ Wraith:
   - Paige
   - Sinclair
   last_changed_patch: Minor Update - 11-29-2026
-  notes: 'Minor Update - 11-29-2026 (direct): Card Trick T3 now also adds +8% card
-    generation rate — a partial refund of the 11-26 -20% generation cut that costs
-    T3. Indirectly she is excluded from the +4% base gun while lane opponents gain
-    it plus +25 HP.
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists trim the stalling a fire-rate carry has least slack
+    to lose; no direct or item change.
+
+    Minor Update - 11-29-2026 (direct): Card Trick T3 now also adds +8% card generation
+    rate — a partial refund of the 11-26 -20% generation cut that costs T3. Indirectly
+    she is excluded from the +4% base gun while lane opponents gain it plus +25 HP.
 
     Minor Update - 11-27-2026 (indirect): Apollo, who beats her 58%, got Riposte cooldown
-    22->20s and a longer T2 debuff.
-
-    Minor Update - 11-26-2026 (direct): move speed 7.2m->6.8m, sprint 1.6m->1.2m,
-    health regen 2->1, Card Trick generation -20% and Full Auto T3 spirit 0.045->0.03;
-    also excluded from the +5% per-boon bullet growth and Dispel Magic 45->52s cuts
-    her sustain slot to one cleanse per fight.'
+    22->20s and a longer T2 debuff.'
   builds:
   - name: Gun carry (pure gun)
     damage: gun
@@ -607,9 +601,9 @@ McGinnis:
   tier: B
   trend: rising
   why: Turret zone controller who clears camps from cover and pays little of the Haunt
-    damage, while the +4% base gun lifts the gun-turret line and the 40% nearby objective
-    share plus trooper siege pay her for standing at structure kills. Mobile burst
-    divers that jump the wall still delete her turrets.
+    damage; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists now make
+    objective fights resolve on bodies already set up, so her turret/wall stack gains.
+    Mobile burst divers that jump the wall still delete her turrets.
   core_items:
   - Intensifying Magazine
   - Monster Rounds
@@ -635,20 +629,20 @@ McGinnis:
   - AoE spirit burst (Lady Geist, Celeste, Dynamo) that clears turret stacks
   - global -20% slow nerf, which weakens her wall/Suppressor zoning
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): not on the gun exclusion list, so
-    the gun-turret line takes the +4% base gun and +25 HP; richer Haunts suit cover-clear,
-    and trooper siege damage plus the 40% nearby objective share reward her presence
-    at structure kills.
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists reward pre-positioned turret/wall zoning at objectives;
+    no direct or item change.
+
+    Minor Update - 11-29-2026 (indirect): not on the gun exclusion list, so the gun-turret
+    line takes the +4% base gun and +25 HP; richer Haunts suit cover-clear, and trooper
+    siege damage plus the 40% nearby objective share reward her presence at structure
+    kills.
 
     Minor Update - 11-26-2026 (direct): Medicinal Specter''s bullet-blocking regression
     is fixed — a pure fix, no power change. Indirectly the +5% per-boon bullet growth
     lifts the gun-turret line and the amp rework makes Escalating Exposure a better
     mid-game buy; turrets clear grouped Haunts from cover without eating the +30%
-    Haunt damage.
-
-    Halloween 2026 + Gameplay Update (10-30, direct): Mini Turret damage vs troopers
-    50->65% and health per boon 9->10 speed her lane farm and turret uptime, and Haunt
-    bounty/growth +10% rewards a kit that clears grouped camps from cover.'
+    Haunt damage.'
   builds:
   - name: Gun turret
     damage: gun
@@ -810,11 +804,10 @@ Dynamo:
   - support/healer
   tier: A
   trend: rising
-  why: 'Tempo initiator whose Singularity wins the now pre-announced hub fights —
-    fights are scheduled at Bell Tower and Sunken Plaza, so setup is planned rather
-    than opportunistic. 11-04 makes one of his worst walls taller: Mo & Krill''s Scorn
-    heal 1.2x->1.3x, Burrow radius +0.5m and Combo HP per kill 40->50 let the tank
-    survive Singularity longer.'
+  why: Tempo initiator whose Singularity sets the Mid-Boss pit and converts on a flat
+    6.5s crystal; removing the trailing team's Rift resists means a behind team can
+    no longer brawl even at the objective. Durable frontline and channel interrupts
+    still check him.
   core_items:
   - Extra Charge
   - Arcane Surge
@@ -844,18 +837,19 @@ Dynamo:
   - anti-heal vs Rejuvenating Aurora
   - Paige lane pressure
   last_changed_patch: Minor Update - 07-28-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): objective nearby bounty 25->40% pays
-    the initiator who is actually at the structure kill, he takes the +4% base gun
-    and +25 HP, and the 0-20% respawn ramp barely touches a support sitting below
-    average net worth.
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists make a clean Singularity on the pit the whole play;
+    Unstoppable/Debuff Reducer/Refresher on the channel tick up. No direct or item
+    change.
+
+    Minor Update - 11-29-2026 (indirect): objective nearby bounty 25->40% pays the
+    initiator who is actually at the structure kill, he takes the +4% base gun and
+    +25 HP, and the 0-20% respawn ramp barely touches a support sitting below average
+    net worth.
 
     Minor Update - 11-04-2026 (indirect): Mo & Krill — his worst listed loss — got
     Scorn heal 1.2x->1.3x, Burrow radius +0.5m and Combo HP per kill 40->50, so the
-    durable frontline that eats Singularity is better at exactly that.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): hub contests are pre-announced,
-    so his setup windows are planned rather than opportunistic — raising the value
-    of Unstoppable/Refresher on the channel.'
+    durable frontline that eats Singularity is better at exactly that.'
   builds:
   - name: Spirit AoE initiator
     damage: spirit
@@ -1001,11 +995,10 @@ Haze:
   - gun carry
   tier: S
   trend: falling
-  why: Tempo gun carry whose Fixation burst is intact but who is now two patches running
-    outside carry gun scaling (+5% per-boon on 11-26, +4% base gun here), so every
-    lane opponent's baseline rises while hers holds. A richer Haunt cycle and trooper
-    siege also pay farming and pushing more than the pick-and-farm-carry line she
-    leans on.
+  why: Tempo gun carry whose Fixation burst still wins lane, and the flat 6.5s Mid-Boss
+    crystal makes an early lead convert faster; but she is two patches outside carry
+    gun scaling, so her baseline lags and the late Ricochet/Capacitor pivot remains
+    weak.
   core_items:
   - Extra Spirit
   - Rapid Rounds
@@ -1032,25 +1025,19 @@ Haze:
   - Celeste burst
   - weak T4 gun items (Ricochet/Capacitor)
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: 'Minor Update - 11-29-2026 (indirect): excluded from the +4% base gun damage
-    a second patch running, so lane opponents gained 4% base damage and she did not;
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal rewards
+    the ahead team''s objective conversion, a small tempo tailwind for a lane-lead
+    carry; her two-patch gun-scaling exclusion and weak T4 pivot still cap her.
+
+    Minor Update - 11-29-2026 (indirect): excluded from the +4% base gun damage a
+    second patch running, so lane opponents gained 4% base damage and she did not;
     +25 base HP is a small buffer on a low-HP carry and the 40% nearby objective share
     devalues the farm-while-the-team-pushes pattern.
 
     Minor Update - 11-26-2026 (indirect): excluded from the +5% per-boon bullet growth,
     orb drop 45->42m with 7% less pickup range, Capacitor shock 43->37 and Cheat Death
     90->105s — stay on the Fixation single-target core longer instead of pivoting
-    to Ricochet/Capacitor.
-
-    Halloween 2026 + Gameplay Update (10-30, direct): Smoke Bomb T3 no longer dispels
-    undispellable debuffs (e.g. Specter Crash), and Return Fire now returns Fixation
-    damage plus shows its 10% bullet resist on the tooltip, handing frontline tanks
-    the anti-Haze slot they were already buying; Bullet Resilience 30->35% adds a
-    second cheap answer.
-
-    Role reframed per reader: farm-carry is meta-dependent, not her identity — historically
-    a Smoke Bomb roamer/ganker on isolated targets, and T4 weakness gates the late-scaler
-    label.'
+    to Ricochet/Capacitor.'
   builds:
   - name: Gun carry (Fixation)
     damage: gun
@@ -1210,11 +1197,9 @@ Bebop:
   - burst caster
   tier: C
   trend: stable
-  why: 'Single-target hook initiator who now wins the level-1 trade for free (+4%
-    base gun, not on the exclusion list) and whose Kelvin lane got softer with the
-    move-speed and Arctic Beam changes. His real problems are untouched: souls sit
-    in spread corridors, Steam Vents hand hooked targets a disengage, and the hook
-    combo still procs Light Melee value.'
+  why: Hook initiator whose pick converts into a numbers advantage at a now-deterministic
+    6.5s Mid-Boss pit; the hook's Light Melee-value combo and spread-corridor farm
+    still cap him. A C-tier coin flip.
   core_items:
   - Headshot Booster
   - Spirit Strike
@@ -1242,20 +1227,20 @@ Bebop:
   - burst-proof tanks (Abrams, Mo & Krill)
   - cleanse/dispel items
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): not on the 11-hero exclusion list,
-    so the +4% base gun is a free lane-trade and gun-build gain, and Kelvin (47%,
-    one of his worst lanes) lost 0.2m move speed plus Arctic Beam''s slow starting
-    at 25% and ramping over 2.5s; the hook''s spirit procs still pay Light Melee value
-    and spread-corridor farm is untouched.
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal gives
+    a hook-first engage less collapse time to beat, and removed trailing Rift resists
+    make Rift contests resolve on bodies; no direct or item change.
+
+    Minor Update - 11-29-2026 (indirect): not on the 11-hero exclusion list, so the
+    +4% base gun is a free lane-trade and gun-build gain, and Kelvin (47%, one of
+    his worst lanes) lost 0.2m move speed plus Arctic Beam''s slow starting at 25%
+    and ramping over 2.5s; the hook''s spirit procs still pay Light Melee value and
+    spread-corridor farm is untouched.
 
     Minor Update - 11-26-2026 (direct): Grapple Arm counts as Light Melee for Spirit
     Strike/Spirit Snatch/Melee Lifesteal/Lifestrike instead of full Heavy Melee value,
     thinning the hook combo''s item damage; orb drop 45m->42m and 7% smaller pickup
-    range push laners into hook range, a partial offset.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): Steam Vents give every hooked
-    target a free disengage he cannot chase, and a spread corridor farm offers a single-target
-    hook nothing to punish.'
+    range push laners into hook range, a partial offset.'
   builds:
   - name: Hook combo
     damage: hybrid
@@ -1525,10 +1510,10 @@ Mo & Krill:
   - initiator
   tier: C
   trend: stable
-  why: Default sustained front line — Scorn/Burrow, Torment Pulse melee resist and
-    Combo lockdown — now with 25 ammo and a Scorn heal that counts barrier-absorbed
-    damage, so his sustain is real rather than nominal. Spirit per boon 0.6 still
-    means he holds targets without threatening them.
+  why: Sustained front line — Scorn/Burrow, Torment Pulse melee resist and Combo lockdown
+    — and the flat 6.5s Mid-Boss crystal plus removed trailing Rift resists reward
+    bodies already committed to the pit; his 0.6 spirit per boon still means he holds
+    targets without threatening them.
   core_items:
   - Mystic Burst
   - Quicksilver Reload
@@ -1555,7 +1540,11 @@ Mo & Krill:
   - anti-tank bruisers (Billy, Shiv)
   - long-range gun carries (Vyper)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-26-2026 (direct): Ammo 20->25, Scorn counts barrier-absorbed
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists reward committed frontline bodies at objectives;
+    no direct or item change.
+
+    Minor Update - 11-26-2026 (direct): Ammo 20->25, Scorn counts barrier-absorbed
     damage toward its heal, Combo no longer flings him off tethered/roped targets,
     Burrow passes under the Luggage Cart; two listed losses (Holliday ammo 10->8,
     Lady Geist Essence Bomb 90->85) took direct hits.
@@ -1563,12 +1552,7 @@ Mo & Krill:
     Minor Update - 11-04-2026 (direct): Scorn heal from heroes 1.2x->1.3x, Burrow
     damage radius +0.5m, Combo HP per kill 40->50; Sand Blast T2 slow/dash retuned
     to -28% (from -24%/-26%), a small buff on both axes. Healbane stack ceiling 82.2%->72%
-    indirectly helps Scorn sustain.
-
-    Halloween 2026: spirit per boon 1.1->0.6 and -10% spirit damage on every ability;
-    Combo untouched, bullet per boon +4% — move one slot to gun (Bullet Lifesteal/Battle
-    Vest). Torment Pulse +4% melee resist up; Decay''s deeper self-heal penalty and
-    Healbane heal-on-kill 275->170 down.'
+    indirectly helps Scorn sustain.'
   builds:
   - name: Spirit bruiser
     damage: spirit
@@ -1820,11 +1804,10 @@ Warden:
   - late scaler
   tier: A
   trend: falling
-  why: 'Gun carry whose ult no longer tanks a fight: Last Stand at 70% hero lifesteal,
-    11m range and 65 DPS means the T2 lifesteal talent is mandatory before he can
-    frontline. He is also two patches off carry gun scaling (excluded from the +4%
-    base gun) and pays a 5.25s stamina cooldown on the resource his no-gap-closer
-    kit survives on.'
+  why: Gun carry whose Last Stand still needs T2 lifesteal to frontline and who pays
+    a 5.25s stamina cooldown; the flat 6.5s Mid-Boss crystal and removed trailing
+    Rift resists delete the stalling his late curve played around, compounding two
+    patches of nerfs.
   core_items:
   - High-Velocity Rounds
   - Opening Rounds
@@ -1851,8 +1834,13 @@ Warden:
   - Veil Walker nerf (lost Sprint Boots + movespeed-on-break)
   - weak T4 gun items (Mercurial Magnum / Spiritual Overflow class)
   last_changed_patch: Minor Update - 11-29-2026
-  notes: 'Minor Update - 11-29-2026 (direct): Last Stand hero lifesteal 90->70% with
-    T2 adding +20% back, range 12->11m, DPS 70->65 and T2 DPS +50->+40; stamina cooldown
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists remove the stalling his late curve lived on, compounding
+    11-29 Last Stand and stamina nerfs; value repositioning (Fleetfoot/Warp Stone)
+    over stalling.
+
+    Minor Update - 11-29-2026 (direct): Last Stand hero lifesteal 90->70% with T2
+    adding +20% back, range 12->11m, DPS 70->65 and T2 DPS +50->+40; stamina cooldown
     4.5->5.25s. Excluded from the +4% base gun a second straight patch. Take Last
     Stand T2 before any other talent, and treat the ult as an 11m threat radius —
     he must commit further in before popping it, so Warp Stone/Fleetfoot repositioning
@@ -1861,12 +1849,7 @@ Warden:
     Minor Update - 11-26-2026 (direct): Health per boon +8% offsets the global base-HP
     shift, Willpower T1 adds +50 barrier, Last Stand hero lifesteal 75%->90% and non-hero
     10%->15%; excluded from the +5% per-boon bullet growth, a relative loss on a gun
-    carry.
-
-    Halloween 2026: flask 40% faster travel (weapon damage -30% from -25%), Willpower
-    +15->+20% speed, Last Stand T2 +40.5->50 DPS with -40s cooldown; Shadow Weave
-    reworked into a 6s pre-stealth ambush item and HVR velocity 60->45% — kit up,
-    items down, tier holds C.'
+    carry.'
   builds:
   - name: Gun carry
     damage: gun
@@ -1923,11 +1906,10 @@ Yamato:
   - mobile assassin
   - burst caster
   tier: D
-  trend: stable
-  why: 'Camp-clear and objective-path champion who is finally paid for that identity:
-    Medium Haunt 71->85 with 10-15s faster respawns and 1.5%/min growth is the best
-    income on the map for a one-cycle clearer. Engage reach is still capped by Flying
-    Slash 23m and Shadow Transformation at T2/160s.'
+  trend: falling
+  why: Camp-clear on-hit assassin paid by the richer Haunt cycle, but the flat 6.5s
+    Mid-Boss crystal and removed trailing Rift resists shrink the objective steal-and-pick
+    window her dive route used; Flying Slash 23m still caps engage reach.
   core_items:
   - Spirit Strike
   - Spirit Snatch
@@ -1956,7 +1938,11 @@ Yamato:
   - Celeste
   - anti-heal (Healbane buyers)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 1.5%/min
+  notes: 'Minor Update - 11-30-2026 (indirect): flat 6.5s Rejuvenator crystal and
+    no trailing-team Rift resists shrink the objective steal-and-pick window; the
+    11-29 Haunt income is unchanged.
+
+    Minor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 1.5%/min
     growth and 10-15s faster respawns pay her camp-clear identity and +4% base gun
     (not excluded) feeds her on-hit weave; the respawn ramp now starting at 0% net
     worth taxes the early kill gold she banks, and Flying Slash is still 23m.
@@ -1964,12 +1950,7 @@ Yamato:
     Minor Update - 11-26-2026 (direct): Shadow Transformation no longer wastes stamina
     or an air dash and no longer breaks her other abilities as it ends; Mystic Reverb
     now counts Spellbreaker''s reduction, cutting the post-20m Tankbuster/Reverb capstone
-    against Spellbreaker buyers.
-
-    Halloween 2026: Flying Slash 26->23m (T3 +15->+8m) with the mark visible on cast,
-    Shadow Transformation 150->160s and moved to T2, Power Slash +6% spirit scaling.
-    Hunter''s Aura LOS gate and Healbane kill-heal 275->170 trim her late spirit line;
-    Torment Pulse +4% melee resist helps her commit.'
+    against Spellbreaker buyers.'
   builds:
   - name: on-hit spirit proc
     damage: hybrid
@@ -2131,10 +2112,9 @@ Viscous:
   - support/healer
   tier: D
   trend: falling
-  why: Tank/enabler whose Cube rescue and Splatter poke are intact, with +4% base
-    gun thickening the weapon half of the hybrid shell and +25 base HP a small frontline
-    buffer. Mo & Krill's sustain frontline still outlasts him and none of his listed
-    counters (Lash, Mo & Krill, Drifter, Silver) moved.
+  why: Tank/enabler whose Cube rescue and Splatter poke are intact on a body that
+    gains marginally from objective fights now resolving on the frontline. Mo & Krill's
+    sustain frontline still outlasts him and none of his listed counters moved.
   core_items:
   - High-Velocity Rounds
   - Mystic Burst
@@ -2162,20 +2142,23 @@ Viscous:
   - tempo snowball meta
   - global slows (slow-as-CC)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): not on the exclusion list, so the
-    +4% base gun slightly thickens the weapon half of the Splatter/Punch shell, and
-    +25 base HP is a marginal frontline gain; none of his listed counters (Lash, Mo
-    & Krill, Drifter, Silver) changed, and the richer Haunt cycle does nothing for
-    a hero who doesn''t route camps.
+  notes: '11-30: no direct change; the flat 6.5s Rejuvenator drop and the removal
+    of trailing-team Rift resists push contested objectives toward the beefier body,
+    a mild tailwind for a Cube/Goo Ball frontline at 45.6% — not enough to lift him
+    out of D.
+
+
+    Minor Update - 11-29-2026 (indirect): not on the exclusion list, so the +4% base
+    gun slightly thickens the weapon half of the Splatter/Punch shell, and +25 base
+    HP is a marginal frontline gain; none of his listed counters (Lash, Mo & Krill,
+    Drifter, Silver) changed, and the richer Haunt cycle does nothing for a hero who
+    doesn''t route camps.
+
 
     Minor Update - 11-26-2026 (direct): 10% headshot resist, Puddle Punch hits under
     low ceilings and in Steam Vents, Goo Ball/Splatter no longer bounce off curbs
     and small ledges; alt-fire ammo 5->4 and Express Shot secondary-fire growth -10%
-    trim the weapon half of his hybrid shell.
-
-    Halloween 2026: Splatter T1 +36->+45 damage and +5% alt-fire damage growth per
-    boon, Goo Ball melee/Ethereal Shift exploit during cast delay fixed; Express Shot
-    secondary-fire -5% sits in his core. Tier holds B.'
+    trim the weapon half of his hybrid shell.'
   builds:
   - name: Spirit-hybrid Splatter/Punch
     damage: hybrid
@@ -2220,10 +2203,11 @@ Pocket:
   - mobile assassin
   tier: D
   trend: falling
-  why: 'Spirit carry with a slow Affliction ramp whose worst lane (Kelvin, 38%) just
-    got softer: -0.2m move speed and Arctic Beam''s slow/DPS now starting at 25% and
-    ramping over 2.5s. He still folds to anything that out-ranges or sticks to a low-HP
-    caster, and his splash clear captures only a fraction of the new Haunt income.'
+  why: Spirit carry with a slow Affliction ramp in a patch that made objectives convert
+    faster — the lead-scaled crystal delay and the trailing team's Rift resists are
+    both gone, so tempo comps close before he spikes. He still folds to anything that
+    out-ranges or sticks to a low-HP caster, and his splash clear captures only a
+    fraction of Haunt income.
   core_items:
   - Mystic Burst
   - Monster Rounds
@@ -2251,19 +2235,23 @@ Pocket:
   - roots/lockdown (Warden, Viscous slows)
   - burst that out-ranges him (Celeste)
   last_changed_patch: Minor Update - 07-28-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): Kelvin (his 38% lane) lost 0.2m move
-    speed and had Arctic Beam''s slow/DPS reworked to start at 25% and ramp over 2.5s,
-    and +4% base gun plus +25 HP are worth more on a low-HP caster; his clear is Monster
+  notes: '11-30: no direct change; both objective stalling levers are deleted (crystal
+    drops in a flat 6.5s regardless of net-worth lead, no trailing-team Rift resists),
+    so the tempo comps that already beat his Affliction ramp get a faster clock and
+    he has no defensive stat grant to flip a losing objective fight.
+
+
+    Minor Update - 11-29-2026 (indirect): Kelvin (his 38% lane) lost 0.2m move speed
+    and had Arctic Beam''s slow/DPS reworked to start at 25% and ramp over 2.5s, and
+    +4% base gun plus +25 HP are worth more on a low-HP caster; his clear is Monster
     Rounds/Cultist Sacrifice splash, not a one-cycle camp engine, so the richer Haunt
     cycle pays him a fraction of Seven''s gain.
+
 
     Minor Update - 11-26-2026 (indirect): Dispel Magic 45->52s removes the second
     cleanse from the cloak-skirmish shell, Majestic Leap can no longer be reactivated
     while Cursed, Spirit Burn 8->7s trims the Affliction late slot, and comeback souls
-    -5% with a richer first kill erodes the slow-economy ramp.
-
-    11-04: no direct change; Celeste''s silence T3 +1.25->+0.75s, Radiant Daggers
-    30->25m and Shining Wonder 160->170s soften his worst lane.'
+    -5% with a richer first kill erodes the slow-economy ramp.'
   builds:
   - name: Affliction spirit burst
     damage: spirit
@@ -2314,10 +2302,11 @@ Mirage:
   - late scaler
   tier: D
   trend: stable
-  why: 'Split-push hybrid whose sidelane pressure finally converts: after 10 minutes
-    his crashing waves chip structures on their own and the 40% nearby objective share
-    pays him directly for soloing a Walker. He still folds to silence-lock tanks and
-    mobile assassins, and Dispel Magic at 52s leaves one cleanse per fight.'
+  why: Split-push hybrid whose sidelane pressure converts through post-10m trooper
+    siege and the 40% nearby objective share, but shorter games hurt him — deleting
+    the lead-scaled crystal delay and the trailing team's Rift resists gives farm-then-scale
+    comps less time to mature. He still folds to silence-lock tanks and mobile assassins,
+    and Dispel Magic at 52s leaves one cleanse per fight.
   core_items:
   - Mystic Regeneration
   - Healbane
@@ -2344,20 +2333,23 @@ Mirage:
   - ranged gun carries (Warden)
   - tempo/snowball meta
   last_changed_patch: Minor Update - 11-26-2026
-  notes: 'Minor Update - 11-29-2026 (indirect): the split-push identity finally converts
+  notes: '11-30: no direct change; the flat 6.5s Rejuvenator and the lost trailing-team
+    Rift resists shorten the games his sidelane plan matures in, and nothing in the
+    patch feeds his spirit-amp core — the split-push income structure from 11-29 is
+    intact but the clock is against him.
+
+
+    Minor Update - 11-29-2026 (indirect): the split-push identity finally converts
     — troopers ramp from +0% at 10m to +25% objective damage at 30m, and the nearby
     objective share rose 25->40%, so the solo finisher keeps far more of a Guardian
     or Walker kill. Push waves one crash earlier and rotate instead of holding the
     lane; +4% base gun (not excluded) helps the attack-speed variant.
 
+
     Minor Update - 11-26-2026: Dust Devil cooldown now starts immediately and resumes
     after Kinetic Carbine, Traveler alt-cast targets his healing area (uptime QoL);
     Dispel Magic 45->52s costs his near-universal core a cleanse, and base HP -8%
-    hurts a thin body.
-
-    Shh... This Won''t Hurt a Bit. (10-20, indirect): souls moved off the lanes into
-    corridors and shared objectives, so split-push converts to less income; Steam
-    Vents give roamers a free approach on his map-play.'
+    hurts a thin body.'
   builds:
   - name: Spirit-amp hybrid
     damage: hybrid
@@ -2496,11 +2488,12 @@ Sinclair:
   - burst caster
   - mobile assassin
   tier: D
-  trend: stable
-  why: Burst caster whose Vexing Bolt does full objective damage again and now gets
-    free structure pressure from post-10m trooper siege, on a low-HP frame that collected
-    the +4% base gun and +25 HP; the copy-duration 12->9s and copied-kit CD 40%->60%
-    caps still bind him and none of his diver counters lost anything.
+  trend: falling
+  why: Burst caster whose Vexing Bolt does full objective damage and now gets structure
+    pressure from post-10m trooper siege, but on a low-HP frame that dies to one rotation
+    and no longer has a defensive lever at contested objectives. The copy-duration
+    12->9s and copied-kit CD 40%->60% caps still bind him and none of his diver counters
+    lost anything.
   core_items:
   - Greater Expansion
   - Superior Duration
@@ -2525,20 +2518,21 @@ Sinclair:
   - Bebop hook
   - low base survivability
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29: no direct change; not on the base gun exclusion list, so his ~79%
-    HVR/Opening Rounds lane opener gains the full +4% plus +25 HP on a frame that
-    dies to one burst rotation, and trooper siege after 10m backs Vexing Bolt''s full
-    structure damage. The faster clock still works against a late-arriving engage.
+  notes: '11-30: no direct change; the Mid-Boss crystal is a flat 6.5s with no net-worth-lead
+    delay and trailing-team Rift resists are gone, so an ahead team converts the pit
+    before his stolen-kit value lands and he cannot contest an objective from behind
+    on stats — the late window his copy kit needs keeps shrinking.
+
+
+    11-29: no direct change; not on the base gun exclusion list, so his ~79% HVR/Opening
+    Rounds lane opener gains the full +4% plus +25 HP on a frame that dies to one
+    burst rotation, and trooper siege after 10m backs Vexing Bolt''s full structure
+    damage. The faster clock still works against a late-arriving engage.
 
 
     11-26: Vexing Bolt no longer does reduced damage to objectives (his only structure
     pressure is back); the amp rework and base HP -8% raise his burst, but Dispel
-    Magic 45->52s thins the CC answer he needs and his counters were untouched.
-
-
-    10-05: broad trim — HP regen 2->1, gun falloff 25-61->20-60 (also on Spectral
-    Assistant), bullet 17.76->16.5, Rabbit Hex radius 6.5->6m / T3 +3->+2m, Audience
-    Participation copy 12->9s and copied-kit CD 40%->60%, Vexing Bolt halved vs objectives.'
+    Magic 45->52s thins the CC answer he needs and his counters were untouched.'
   builds:
   - name: Spirit Duration
     damage: spirit
@@ -2776,11 +2770,11 @@ Venator:
   - tank/frontline
   tier: D
   trend: stable
-  why: Gun-bruiser whose undestroyable Snap Trap and boon-Bullet-Resist shell still
-    hold their 11-26 gains, but he has now missed carry gun scaling two patches running
-    (per-boon growth 11-26, base gun +4% on 11-29) with an empty item list for compensation,
-    so his lane damage falls behind the carries he trades with; long-range poke still
-    out-ranges him.
+  why: Gun-bruiser whose undestroyable Snap Trap and boon-Bullet-Resist shell hold
+    their 11-26 gains, and whose stat-check body is the shape the new objective fights
+    reward. He has still missed carry gun scaling two patches running, so his lane
+    damage falls behind the carries he trades with and long-range poke still out-ranges
+    him.
   core_items:
   - Restorative Shot
   - Close Quarters
@@ -2806,7 +2800,13 @@ Venator:
   - CC and kiting comps
   - poke that out-ranges him (Vindicta)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29: no direct change; second straight patch excluded from carry gun scaling
+  notes: '11-30: no direct change; objective fights now resolve on bodies (flat 6.5s
+    Rejuvenator with no lead delay, no trailing-team Rift resists), a small lift for
+    his frontline stat-check, but this is a third patch with no carry gun scaling
+    and an empty item list, so the lane deficit is unchanged.
+
+
+    11-29: no direct change; second straight patch excluded from carry gun scaling
     with no item compensation — lean the lane on Weakening Headshot and Battle Vest
     rather than bullet baseline. Nearby objective bounty 25->40% slightly helps his
     grenade/zone push; the respawn tax now starting at 0% net worth lead taxes a well-farming
@@ -2816,12 +2816,7 @@ Venator:
     11-26: Snap Trap not destructible before arming and immune to weapon-damage abilities
     (the Graves counter is gone), T3 amplifies pure damage, Melee Resist now includes
     boon Bullet Resist, Gutshot 23->20s, grenade/trap no longer snag on curbs; Rejuv
-    bounty now splits team-wide (personal income cut).
-
-
-    10-20 Shh...: Graves'' gun destroys his traps — the pre-placed lane-vision/zoning
-    habit now has a popular counter; tier A->B. Against a Graves, hold traps for fight
-    setup instead of pre-placing them.'
+    bounty now splits team-wide (personal income cut).'
   builds:
   - name: Gun bruiser
     damage: gun
@@ -2873,11 +2868,10 @@ Victor:
   - tank/frontline
   tier: S
   trend: rising
-  why: 'Sustain frontline the patch keeps feeding: a 71->85 Haunt bounty on a faster
-    cycle is near-free income for a shell that clears camps at full HP off Torment
-    Pulse and Escalating Exposure, and Healbane''s stacked ceiling stays cut at 72%;
-    only the Mid-Boss handicap and Healing Booster''s reworked early curve work against
-    him.'
+  why: 'Sustain frontline that now converts its own pit: with the Rejuvenator dropping
+    in a flat 6.5s regardless of lead and no trailing-team Rift resists, the grind-down
+    leads his Torment Pulse/Escalating Exposure shell builds turn into objectives.
+    Weak to burst on a low HP-per-boon frame, anti-heal, and ranged poke.'
   core_items:
   - High-Velocity Rounds
   - Extra Regen
@@ -2897,6 +2891,8 @@ Victor:
   - harder Haunt camps reward regen/sustain
   - Spirit Lifesteal + Healing Booster sustain stack
   - melee-diver meta he outlasts (Mina, Calico, Lash)
+  - flat 6.5s Rejuvenator drop (no lead scaling) converts a held pit before the trailing
+    team rotates
   countered_by:
   - burst vs low HP-per-boon (Yamato, Holliday)
   - anti-heal and trimmed healing items
@@ -2904,19 +2900,20 @@ Victor:
   - tank stat-checks (Abrams, Mo & Krill)
   - CC
   last_changed_patch: Halloween 2026 + Gameplay Update
-  notes: '11-29: no direct change; Medium Haunt 71->85 with 1.5%/min growth and 10-15s
-    faster respawns pay a frontline that clears camps without backing, and he takes
-    the +4% base gun on his HVR/Opening Rounds start. Mid-Boss now roars at 60% HP
-    when ahead 15% with a 9s crystal timer — a small brake on the leads his grind-down
-    shell builds.
+  notes: '11-30: no direct change; the Mid-Boss brake on his leads is deleted — the
+    lead-scaled 7.5-9s crystal is a flat 6.5s and the trailing team loses its Rift
+    resists, so a pit his frontline already holds pays out faster and contested Rifts
+    go to the beefier front.
+
+
+    11-29: no direct change; Medium Haunt 71->85 with 1.5%/min growth and 10-15s faster
+    respawns pay a frontline that clears camps without backing, and he takes the +4%
+    base gun on his HVR/Opening Rounds start. (The 60%-HP Mid-Boss roar and 9s crystal
+    timer noted here are superseded by 11-30.)
 
 
     11-04: no direct change; Healbane''s 4-stack ceiling 82.2->72% weakens the stacked
-    anti-heal that counters his sustain shell.
-
-
-    10-20 Shh...: no direct change; harder Haunt camps, longer PvE routes and Buff
-    Container Bullet/Spirit Resist rolls feed his sustain stack — A held.'
+    anti-heal that counters his sustain shell.'
   builds:
   - name: Spirit sustain bruiser
     damage: spirit
@@ -3135,9 +3132,10 @@ Billy:
   tier: C
   trend: rising
   why: Lane-bully frontline whose Blasted amp lands on every bullet and against barriers,
-    backed by the Rising Ram max-HP window and the 25s Blasted cooldown; the 11-29
-    base gun exclusion narrows his point-blank right-click trade, but Warden and Kelvin,
-    his two worst lanes, were both nerfed.
+    and whose early lead converts without the old leader brake — the Rejuvenator drops
+    in a flat 6.5s and the trailing team gets no Rift resists to brawl back with.
+    The 11-29 base gun exclusion still narrows his point-blank trade, but Warden and
+    Kelvin, his two worst lanes, have both been nerfed.
   core_items:
   - Spirit Snatch
   - Stalker
@@ -3170,22 +3168,22 @@ Billy:
     Weave rework make that lane softer)
   - sustain-peel (Ivy)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29: no direct change; on the base gun exclusion list, so the +4% goes
-    to his lane opponents (Paige 47%, Lady Geist 47%) and the free right-click trade
-    narrows. Warden (41%) and Kelvin (40%), his two worst lanes, both lost range/slow/DPS,
+  notes: '11-30: no direct change; the flat 6.5s Rejuvenator drop (no net-worth-lead
+    delay) converts the early lead his lane-bully brawl builds, and with no trailing-team
+    Rift resists the behind side cannot brawl back at the objective — his snowball
+    is harder to flip.
+
+
+    11-29: no direct change; on the base gun exclusion list, so the +4% goes to his
+    lane opponents (Paige 47%, Lady Geist 47%) and the free right-click trade narrows.
+    Warden (41%) and Kelvin (40%), his two worst lanes, both lost range/slow/DPS,
     and 165s crates feed his heavy-melee route; the respawn tax now starts at 0% net
     worth lead.
 
 
     Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee hits
     (20s cd, longer T2 debuff), a small tax on Billy''s Spirit Snatch/Close Quarters
-    brawl into that lane.
-
-
-    11-26: Blasted bullet amp now applies vs barriers and no longer skips every other
-    bullet at low weapon damage, Bashdown resolves faster when immobilised, Rising
-    Ram resumes after Kinetic Carbine Time-Stop; he also gains the +5% per-boon bullet
-    growth (not on the exclusion list) against Buff Container Bullet Resist rises.'
+    brawl into that lane.'
   builds:
   - name: Melee-range hybrid bruiser
     damage: hybrid
@@ -3236,12 +3234,12 @@ Graves:
   - split pusher
   - late scaler
   tier: S
-  trend: stable
-  why: Best gun-summoner split pusher and a direct beneficiary of 11-29's structural
-    income — post-10m trooper siege plus the 25->40% nearby objective share pay the
-    solo Walker she takes with Jar of Dead, partly refunding her 11-26 ghoul cut;
-    the 5% slower cycle rate, 6.5m move speed and a respawn tax that now starts at
-    0% net worth lead still cap her ~25-minute window.
+  trend: falling
+  why: Best gun-summoner split pusher whose income from post-10m trooper siege and
+    the 40% nearby objective share still pays her solo Walker, but both objective
+    stalling levers are gone — a flat 6.5s Rejuvenator and no trailing-team Rift resists
+    let an ahead team close out her ~25-minute window. Capped by the 5% slower cycle
+    rate, 6.5m move speed and a respawn tax that starts at 0% net worth lead.
   core_items:
   - Restorative Shot
   - Mystic Shot
@@ -3270,9 +3268,15 @@ Graves:
     10% bullet resist)
   - Barrel Mimics (crate chains while low HP)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29: no direct change; not on the base gun exclusion list (+4%), and the
-    25->40% nearby objective share plus trooper siege pay her solo split push directly,
-    partly refunding the 11-26 ghoul -25% objective damage. The respawn ramp now starting
+  notes: '11-30: no direct change; the lead-scaled crystal delay and the trailing
+    team''s Rift resists are both deleted, so a ~25-minute split-push comp loses both
+    ways of buying time against an ahead Mid-Boss. Snapshot 57% still conflicts with
+    the KB''s 48.5%/21% — recheck before re-tiering.
+
+
+    11-29: no direct change; not on the base gun exclusion list (+4%), and the 25->40%
+    nearby objective share plus trooper siege pay her solo split push directly, partly
+    refunding the 11-26 ghoul -25% objective damage. The respawn ramp now starting
     at 0% net worth lead charges the richest carry on the winning team the longest
     timer, and none of her mobile-assassin counters were weakened.
 
@@ -3280,12 +3284,7 @@ Graves:
     11-26: 5% slower cycle rate, move speed 6.7->6.5m, ghouls -25% damage to objectives,
     Split Shot multi-hero bonus now actually applies; trap-clearing into Venator is
     dead (traps immune to weapon damage before arming), and the snapshot''s 57.5%
-    WR still conflicts with the KB''s 48.5%/21% — recheck before re-tiering.
-
-
-    10-30 Halloween + Gameplay Update: move speed 7->6.7, bullet damage per boon -4%,
-    Grasping Hands deploy 0.6->0.8s and easier to double-jump, Borrowed Decree spawn-time
-    cut moved T2->T3; Echo Shard post-cast 0.5->0.2s offsets for the summoner core.'
+    WR still conflicts with the KB''s 48.5%/21%.'
   builds:
   - name: Summoner/cooldown spirit
     damage: spirit
@@ -3337,11 +3336,10 @@ Apollo:
   - tank/frontline
   tier: B
   trend: rising
-  why: 'Lane-bully initiator whose Riposte is a melee-trade tool again: it procs on
-    melee hits on a 20s cooldown with a longer T2 debuff, so bruisers cannot brawl
-    him for free, while it still deflects ability damage and ignores bullets. Flawless
-    Advance at 30s and the spirit-damage Pommel Hit keep him a spirit-leaning lane
-    bully; gun carries still shoot into Riposte freely.'
+  why: Lane-bully initiator whose Riposte procs on melee hits on a 20s cooldown with
+    a longer T2 debuff, so bruisers cannot brawl him for free while bullets still
+    bypass it. The deterministic 6.5s Mid-Boss rewards starting the pit first, which
+    is exactly his engage pattern.
   core_items:
   - Extra Regen
   - Mystic Burst
@@ -3375,18 +3373,21 @@ Apollo:
   - gun carries that can now shoot into Riposte freely (no bullet trigger, no disarm)
   - anti-heal vs his Locket/heal sustain
   last_changed_patch: Minor Update - 11-27-2026
-  notes: 'Minor Update - 11-27-2026 (direct): Riposte now procs on melee hits, cooldown
+  notes: '11-30: no direct change; starting the Mid-Boss pit now converts on a flat
+    6.5s with no lead penalty and the trailing team gets no Rift resists, so his engage-then-stand
+    fights at objectives gain a hair — still a spirit-leaning lane bully with no structural
+    change.
+
+
+    Minor Update - 11-27-2026 (direct): Riposte now procs on melee hits, cooldown
     22->20s and T2 debuff +1->+1.25s — the parry is a lane tool against bruisers again;
     the bullet trigger stays removed.
+
 
     Minor Update - 11-26-2026 (direct): Riposte no longer triggers off bullets but
     deflects ability damage; Pommel Hit is knockup + 50% slow + 2s stamina lock with
     100+1.5 spirit damage, losing disarm and melee-resist shred; Flawless Advance
-    26->30s, Riposte T1 -9s, Disengaging Sigil 11s.
-
-    Minor Update - 11-04-2026 (direct): Riposte Pommel Hit adds a disarm, T2 +0.6->+0.7s;
-    Itani Lo Sahn T3 +50->+60%; Pummel ends the target''s preexisting parry (wording
-    unclear). Still an immobilize, not a stun.'
+    26->30s, Riposte T1 -9s, Disengaging Sigil 11s.'
   builds:
   - name: Spirit bruiser
     damage: spirit
@@ -3552,11 +3553,10 @@ Silver:
   - tank/frontline
   tier: D
   trend: rising
-  why: 'Front-line gun tank who now wins the level-1 trade outright: she takes the
-    full +4% base gun while four of her five listed losing lanes (Lady Geist, Holliday,
-    Haze, Abrams) sit on the exclusion list, and 165s crate respawns feed her heavy-melee
-    sustain route. She still loses the attrition lane to Lady Geist and folds to anti-heal
-    stacking.'
+  why: Front-line gun tank who wins the level-1 trade with the full +4% base gun while
+    four of her five listed losing lanes sit on the exclusion list, and whose objective
+    fights now resolve on bodies — flat 6.5s Rejuvenator, no trailing-team Rift resists.
+    She still loses the attrition lane to Lady Geist and folds to anti-heal stacking.
   core_items:
   - Restorative Shot
   - Melee Lifesteal
@@ -3591,19 +3591,20 @@ Silver:
   - Hunter's Aura no longer shreds through walls; Spirit Shielding 18->15%
   - matches up badly vs Lash and Drifter
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29 Minor: no direct change; not on the base gun exclusion list so she
-    takes the full +4% while Lady Geist, Holliday, Haze and Abrams gain nothing, crate
-    respawn 180->165s raises Tough Crate uptime on her heavy-melee route, and nearby
-    objective share 25->40% pays the body on the structure. D -> C, trend held rising.
+  notes: '11-30: no direct change; the mid-game objective fights her gun-tank body
+    wants now resolve on stats — flat 6.5s crystal drop and no trailing-team Rift
+    resists — and she carries no late-scaler tag, so the deleted stalling tools cost
+    her nothing while they cost farm-then-scale comps time.
+
+
+    11-29 Minor: no direct change; not on the base gun exclusion list so she takes
+    the full +4% while Lady Geist, Holliday, Haze and Abrams gain nothing, crate respawn
+    180->165s raises Tough Crate uptime on her heavy-melee route, and nearby objective
+    share 25->40% pays the body on the structure. D -> C, trend held rising.
+
 
     Minor Update - 11-27-2026 (indirect): Apollo''s Riposte now procs on melee hits
-    (20s cd, longer T2 debuff), making Silver''s heavy-melee trades into him riskier.
-
-    11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible
-    enemies, Tail Whack hits targets in Steam Vents, Boot Kick resumes after Kinetic
-    Carbine. She is not on the excluded gun-carry list, so she gets the +5% bullet
-    damage growth per boon, and three listed losing lanes (Lady Geist, Holliday, Mina)
-    took direct nerfs — held D, trend stable -> rising.'
+    (20s cd, longer T2 debuff), making Silver''s heavy-melee trades into him riskier.'
   builds:
   - name: Gun tank
     damage: gun
@@ -3661,12 +3662,12 @@ Celeste:
   - mobile assassin
   - late scaler
   tier: C
-  trend: stable
-  why: Flying spirit burster whose income route just got refunded — Medium Haunt 71->85
-    with 1.5%/min growth and faster respawns pays the AoE clear that funds her — and
-    whose Radiant Daggers amp now applies to flat spirit damage, so the one-rotation
-    kill is real. Silver's +4% base gun and denser crates keep the anti-air tax on,
-    and her pick range still has not recovered.
+  trend: falling
+  why: Flying spirit burster whose refunded Haunt income and Radiant Daggers flat-damage
+    amp still buy a real one-rotation kill, but she is a late scaler in a patch that
+    deleted both stalling levers, so an ahead team's Mid-Boss converts into a push
+    window before her ramp arrives. Silver's grounding anti-air tax and the anti-heal
+    stack on her sustain shell are still her ceilings.
   core_items:
   - Extra Regen
   - High-Velocity Rounds
@@ -3698,20 +3699,20 @@ Celeste:
   - Ivy — out-sustains her burst window
   - Lash / Calico — mobile initiators that close and survive
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29 Minor: no direct change; richer, faster Haunt cycle refunds the AoE
-    camp clear the 11-26 Haunt buff taxed, and she is not on the exclusion list so
-    she takes +4% base gun (small on a spirit build). Silver — her grounding counter
-    — gained both, so the anti-air tax is unchanged. Held C/stable.
+  notes: '11-30 Minor: no direct change; the flat 6.5s Rejuvenator (lead-scaled delay
+    deleted) and the removed trailing-team Unstable Rift resists are exactly the two
+    comeback lenses her late-scaler ramp wanted — C held, trend stable -> falling.
+
+    11-29 Minor: no direct change; richer, faster Haunt cycle refunds the AoE camp
+    clear the 11-26 Haunt buff taxed, and she is not on the exclusion list so she
+    takes +4% base gun (small on a spirit build). Silver — her grounding counter —
+    gained both, so the anti-air tax is unchanged. Held C/stable.
 
     11-26 Minor: Radiant Daggers'' spirit amp now applies to flat spirit damage (Stalker
     etc.) and Light Eater hits enemies inside Steam Vents — two fixes, no numbers
     moved. The amp rework plus 8% base HP off raises her burst ceiling while Cheat
     Death/Dispel Magic cooldowns lengthen; harder Haunts keep the jungle closed to
-    her — held D, trend falling -> stable.
-
-    11-04 Minor: measured C -> B post-patch. Dazzling Trick T3 silence +1.25->+0.75s,
-    Radiant Daggers 30->25m and 7->6% spirit amp, Shining Wonder slow -32->-28%, cooldown
-    160->170s, bounce 15.5->15m, T2 +90->+80 — every pick tool shrank at once.'
+    her — held D, trend falling -> stable.'
   builds:
   - name: Spirit sustain-burst carrier
     damage: spirit
@@ -3766,11 +3767,11 @@ Rat King:
   - lane bully
   tier: S
   trend: stable
-  why: Frontline brawler whose banner still forces the hub fights, but he is on the
-    base gun exclusion list, so every non-excluded laner now out-trades him by 4%
-    while his only compensation is a 165s crate cycle that breaks even around 25 minutes.
-    Lane and Haunt income come first; treat crate sweeps as a mid-game line, not the
-    opening route.
+  why: Frontline brawler whose banner forces the telegraphed hub fights at Sunken
+    Plaza and Bell Tower — and those fights now decide Mid-Boss outright, since the
+    Rejuvenator converts in a flat 6.5s with no lead penalty. He still eats the 4%
+    base-gun exclusion tax and lives off a 165s crate cycle that only breaks even
+    around 25 minutes, so lane and Haunt income come first.
   core_items:
   - Monster Rounds
   - High-Velocity Rounds
@@ -3790,6 +3791,8 @@ Rat King:
     guaranteed ~58-soul crates
   - Forced telegraphed hub fights at Sunken Plaza/Bell Tower — banner ult adds move
     speed, slow immunity and DR
+  - Mid-Boss converts in a flat 6.5s regardless of net-worth lead — his banner window
+    covers the entire Rejuvenator drop
   - Gun-carry meta — Rat Swarm's bullet-resist shred and Royal Pestments deflect punish
     Venator/Silver/Paradox
   - Heavy-Melee Cauldrons and Healing Snacks 10->14% keep his frontline brawl ticking
@@ -3799,19 +3802,20 @@ Rat King:
   - Silence/CC (Silence Wave, Silencer) denying banner and barrier
   - Anti-heal (Healbane, Decay) against his regen stacking
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29 Minor: newly on the base gun exclusion list — he misses the +4% every
-    non-excluded laner gains; crate respawn 180->165s raises Tough Crate uptime but
-    only partly repays the 11-26 payout cut (crossover ~25 min), and the nearby objective
-    share 25->40% pays the hub fights his banner forces. S held, trend rising -> stable.
+  notes: '11-30 Minor: no direct change; a flat 6.5s Rejuvenator with no lead penalty
+    makes the pit his banner already forces convert deterministically, and no trailing-team
+    Rift resists means contested objectives go to the committed front — stage the
+    Mid-Boss instead of waiting for a pick. S held, trend stable.
+
+    11-29 Minor: newly on the base gun exclusion list — he misses the +4% every non-excluded
+    laner gains; crate respawn 180->165s raises Tough Crate uptime but only partly
+    repays the 11-26 payout cut (crossover ~25 min), and the nearby objective share
+    25->40% pays the hub fights his banner forces. S held, trend rising -> stable.
 
     11-26 Minor: Rule, Ratannia! knockup +35% and banner move speed 4m->5m, Royal
     Pestments T2 bullet return 15->20% plus the >250-damage shotgun fix. Heavy crates
     46+3.6/min -> 36+4.0/min cuts his crate route ~12% until the ~25-minute crossover
-    — held S/rising.
-
-    11-04 Minor: measured S -> A post-patch. Bullet damage 5.7->5.8, ammo 24->26,
-    Rule, Ratannia! move speed +3->+4m and T1 now -25s cooldown; Scrap Grenade fuse-extension
-    0.4->0.25s makes the melee-fuse trick less reliable.'
+    — held S/rising.'
   builds:
   - name: Gun bruiser
     damage: gun
@@ -3868,10 +3872,10 @@ Baba:
   - initiator
   tier: S
   trend: rising
-  why: S-tier frontline whose resist wall has been trimmed three patches running,
-    but light melee now carries spirit damage (26+0.32, 35% of heavy), so every melee
-    trade and crate clear adds damage, and Feed The Birds casts while she melees.
-    Still folds to stacked anti-heal and to channel interrupts on her ult.
+  why: Bulky spirit bruiser whose regen wall plus AoE hex/silence is built to stand
+    in a Mid-Boss pit that now converts in a flat 6.5s, with light melee carrying
+    spirit damage on every trade and crate clear. Still folds to stacked anti-heal
+    and to channel interrupts on her ult.
   core_items:
   - Extra Charge
   - Extra Regen
@@ -3892,6 +3896,8 @@ Baba:
     plus a regen stack
   - Forced, telegraphed hub fights at Sunken Plaza and Bell Tower reward her AoE hex
     and silence on grouped enemies
+  - Mid-Boss converts in a flat 6.5s with no lead penalty and the trailing team no
+    longer gets Rift resists — contests resolve on the committed frontline, her shape
   - Global slows -20% / air drag 35% favor grounded bruisers over flyers
   - Heavy-Melee Cauldrons and Healing Snacks 10->14%
   - Crate respawn 180->165s and richer Haunt bounties on her camp-clear route
@@ -3904,21 +3910,20 @@ Baba:
   - 'Burst/mobile gun pressure she can''t out-poke: Holliday, Wraith; Plated Armor
     and Bullet Resilience vs her gun damage'
   last_changed_patch: Minor Update - 11-29-2026
-  notes: '11-29 Minor: Granny Long Legs light melee now deals 26+0.32 spirit (35%
-    of heavy) and Feed The Birds can be cast while meleeing; crate respawn 180->165s
-    plus Medium Haunt 71->85 feed her camp-clear, and Kelvin''s move speed 6.7->6.5m
-    with ramping Arctic Beam slow trims a listed sustain counter. S held, trend rising.
+  notes: '11-30 Minor: no direct change; Mid-Boss now converts in a flat 6.5s with
+    no net-worth scaling and the trailing team loses Rift resists, so her regen-wall
+    pit fight and AoE hex/silence decide objective contests on bodies rather than
+    stats — S held, trend rising.
+
+    11-29 Minor: Granny Long Legs light melee now deals 26+0.32 spirit (35% of heavy)
+    and Feed The Birds can be cast while meleeing; crate respawn 180->165s plus Medium
+    Haunt 71->85 feed her camp-clear, and Kelvin''s move speed 6.7->6.5m with ramping
+    Arctic Beam slow trims a listed sustain counter. S held, trend rising.
 
     11-27 Minor: Threadsap 12+0.26->18+0.3 per bullet and 28->26s cooldown (~50% more
     poke), Granny Long Legs spirit scaling 0.6->0.9 with 32->30s and 0.1s faster playout,
     base bullet resist -7%->-4%, Feed The Birds T1 +4->+5m. Compensation for the 11-26
-    resist-wall trims — S held, trend falling -> rising.
-
-    11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap
-    16->10s (T2 +8->+6s) but 8->12 damage per bullet; Granny Long Legs now stuns her
-    when parried and heavy melee no longer hits through walls; Feed The Birds 450->650
-    max damage, 18->20m, time-to-max 3.5->4s and blocked by invulnerable/unstoppable
-    targets. Kelvin and Holliday nerfs offset — held S, trend falling.'
+    resist-wall trims — S held, trend falling -> rising.'
   builds:
   - name: Cooldown caster
     damage: spirit
@@ -3965,10 +3970,11 @@ Solomon:
   - poke/siege
   tier: C
   trend: stable
-  why: Zone-control support whose Bishop is the damage and who now gets paid for standing
-    on the structure he sieges — nearby objective share 25->40% plus a full +4% base
-    gun. Rat King's slide onto the exclusion list opens a lane he used to lose, but
-    Celeste still gains, so the floor does not move.
+  why: Zone-control support whose rooks set and hold the pit, and a flat 6.5s crystal
+    converts that setup faster than the lead-scaled drop did — while the removed Rift
+    resists mean contested objectives resolve on who arrived positioned. Rat King's
+    exclusion-list slide opens a lane he used to lose, but Celeste still gains, so
+    the floor does not move.
   core_items:
   - Extra Spirit
   - Mystic Expansion
@@ -3998,21 +4004,22 @@ Solomon:
   - Unstoppable ignoring rook immobilize; Knockdown on the cast
   - Rat King (A, stable) and Celeste spirit burst closing into his zone (35% losses)
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29 Minor: no direct change; not on the exclusion list so he takes +4%
-    base gun into the HVR/Opening Rounds lane, crate respawn 180->165s raises Tough
-    Crate uptime, and nearby objective share 25->40% pays him for the structure fights
-    his rooks set up. Rat King now misses the +4% (a listed loss), Celeste gains —
-    C held, stable.
+  notes: '11-30 Minor: no direct change; rooks set and hold the pit and a flat 6.5s
+    crystal converts his setup, while removed trailing-team Rift resists push objective
+    contests toward pre-positioned zone control — C held, stable (low-confidence KB
+    read).
+
+    11-29 Minor: no direct change; not on the exclusion list so he takes +4% base
+    gun into the HVR/Opening Rounds lane, crate respawn 180->165s raises Tough Crate
+    uptime, and nearby objective share 25->40% pays him for the structure fights his
+    rooks set up. Rat King now misses the +4% (a listed loss), Celeste gains — C held,
+    stable.
 
     11-26 Minor: Setup Bishop T2 opens the second-bishop recast without a recall,
     Rook Battery survives Paradox Time Wall and Violet''s Living Ink and reflects
     off heavy crates; Move King and Move Piece now grant Spellslinger/Radiant Regeneration
     charges, making a charge item testable. Rat King and Celeste both got stronger
-    — held C/stable.
-
-    11-04 Minor: no direct change; Baba (spirit-resist scaling 0.7->0.5, melee -10%)
-    and Celeste (silence/cast range/ult) were nerfed, but Rat King — his other listed
-    loss — was buffed, so the floor rises without a tier move — held D/stable.'
+    — held C/stable.'
   builds:
   - name: Spirit cooldown control
     damage: spirit
@@ -4066,12 +4073,11 @@ Deadman Danny:
   - mobile assassin
   - burst caster
   tier: S
-  trend: stable
-  why: Spirit mark-burster whose income route is the one that got richer — Spirit
-    AoE clear on a Haunt cycle paying 71->85 with faster respawns — and who takes
-    the full +4% base gun while keeping the marks. The three straight Strix Salvo
-    cuts and 6.5m Chimera radius still cap the dive, and the respawn ramp now starting
-    at 0% net-worth lead makes a whiffed dive costlier.
+  trend: falling
+  why: Spirit mark-burster on the meta's richest income route (Spirit AoE clear on
+    a 71->85 Haunt cycle) with the full +4% base gun, but both trailing-side objective
+    levers are gone, so his dives now convert kills and no longer flip a losing Mid-Boss
+    or Rift. The 0-20% net-worth respawn ramp still taxes a whiffed dive.
   core_items:
   - High-Velocity Rounds
   - Extra Spirit
@@ -4108,21 +4114,21 @@ Deadman Danny:
   - 'Late payoff vs tempo: Boundless Spirit''s ~47-min average buy arrives after the
     game usually ends'
   last_changed_patch: Minor Update - 11-26-2026
-  notes: '11-29 Minor: no direct change; Medium Haunt 71->85 with 1.5%/min growth
-    and faster respawns refund his Spirit AoE clear, he is not on the exclusion list
-    so he takes +4% base gun, and +25 base HP is a small buffer. The respawn ramp
-    moving 15-30% -> 0-20% richer taxes his committed dives. S held, trend falling
-    -> stable.
+  notes: '11-30 Minor: no direct change; the trailing-side objective playbook his
+    committed dives exploit shrank — no Rift resists for the team behind and a flat
+    6.5s Mid-Boss — while kill gold, camp payouts and pick tools are untouched. S
+    held, trend stable -> falling.
+
+    11-29 Minor: no direct change; Medium Haunt 71->85 with 1.5%/min growth and faster
+    respawns refund his Spirit AoE clear, he is not on the exclusion list so he takes
+    +4% base gun, and +25 base HP is a small buffer. The respawn ramp moving 15-30%
+    -> 0-20% richer taxes his committed dives. S held, trend falling -> stable.
 
     11-26 Minor: Strix Salvo cooldown 25->26s and spirit scaling 0.681->0.62, Chimera
     Mk1 radius 8m->6.5m with a shorter air return after impact; Jettison Fuel and
     Strix Salvo now grant Spellslinger/Radiant Regeneration charges, and Close The
     Deal shows a health bar on low-HP enemies. Express Shot''s growth cut trims the
-    hybrid line — S -> A, trend falling.
-
-    11-04 Minor: measured B -> S post-patch. Close The Deal execute +75->+55%, Strix
-    Salvo spirit scaling -8%, Chimera Mk1 T2 heal 150->125 and heal scaling 2.0->1.7
-    — the dive-pick pays less and the mark no longer finishes targets above half HP.'
+    hybrid line — S -> A, trend falling.'
   builds:
   - name: Spirit mark burst
     damage: spirit

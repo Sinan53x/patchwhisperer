@@ -1,0 +1,51 @@
+{
+ "hero_updates": {
+  "Celeste": {
+   "trend": "falling",
+   "why": "Flying spirit burster whose refunded Haunt income and Radiant Daggers flat-damage amp still buy a real one-rotation kill, but she is a late scaler in a patch that deleted both stalling levers, so an ahead team's Mid-Boss converts into a push window before her ramp arrives. Silver's grounding anti-air tax and the anti-heal stack on her sustain shell are still her ceilings.",
+   "notes": "11-30 Minor: no direct change; the flat 6.5s Rejuvenator (lead-scaled delay deleted) and the removed trailing-team Unstable Rift resists are exactly the two comeback lenses her late-scaler ramp wanted — C held, trend stable -> falling.\n11-29 Minor: no direct change; richer, faster Haunt cycle refunds the AoE camp clear the 11-26 Haunt buff taxed, and she is not on the exclusion list so she takes +4% base gun (small on a spirit build). Silver — her grounding counter — gained both, so the anti-air tax is unchanged. Held C/stable.\n11-26 Minor: Radiant Daggers' spirit amp now applies to flat spirit damage (Stalker etc.) and Light Eater hits enemies inside Steam Vents — two fixes, no numbers moved. The amp rework plus 8% base HP off raises her burst ceiling while Cheat Death/Dispel Magic cooldowns lengthen; harder Haunts keep the jungle closed to her — held D, trend falling -> stable."
+  },
+  "Rat King": {
+   "why": "Frontline brawler whose banner forces the telegraphed hub fights at Sunken Plaza and Bell Tower — and those fights now decide Mid-Boss outright, since the Rejuvenator converts in a flat 6.5s with no lead penalty. He still eats the 4% base-gun exclusion tax and lives off a 165s crate cycle that only breaks even around 25 minutes, so lane and Haunt income come first.",
+   "enabled_by": [
+    "Tough Crate routes needing heavy melee — 116 heavy melee, 800 HP, 2.0 regen open guaranteed ~58-soul crates",
+    "Forced telegraphed hub fights at Sunken Plaza/Bell Tower — banner ult adds move speed, slow immunity and DR",
+    "Mid-Boss converts in a flat 6.5s regardless of net-worth lead — his banner window covers the entire Rejuvenator drop",
+    "Gun-carry meta — Rat Swarm's bullet-resist shred and Royal Pestments deflect punish Venator/Silver/Paradox",
+    "Heavy-Melee Cauldrons and Healing Snacks 10->14% keep his frontline brawl ticking"
+   ],
+   "notes": "11-30 Minor: no direct change; a flat 6.5s Rejuvenator with no lead penalty makes the pit his banner already forces convert deterministically, and no trailing-team Rift resists means contested objectives go to the committed front — stage the Mid-Boss instead of waiting for a pick. S held, trend stable.\n11-29 Minor: newly on the base gun exclusion list — he misses the +4% every non-excluded laner gains; crate respawn 180->165s raises Tough Crate uptime but only partly repays the 11-26 payout cut (crossover ~25 min), and the nearby objective share 25->40% pays the hub fights his banner forces. S held, trend rising -> stable.\n11-26 Minor: Rule, Ratannia! knockup +35% and banner move speed 4m->5m, Royal Pestments T2 bullet return 15->20% plus the >250-damage shotgun fix. Heavy crates 46+3.6/min -> 36+4.0/min cuts his crate route ~12% until the ~25-minute crossover — held S/rising."
+  },
+  "Baba": {
+   "why": "Bulky spirit bruiser whose regen wall plus AoE hex/silence is built to stand in a Mid-Boss pit that now converts in a flat 6.5s, with light melee carrying spirit damage on every trade and crate clear. Still folds to stacked anti-heal and to channel interrupts on her ult.",
+   "enabled_by": [
+    "Tough Crates need heavy melee and Haunts group-and-sustain-check — Baba clears both with Granny Long Legs (heavy 0.9 spirit scaling, light now 35% of heavy) plus a regen stack",
+    "Forced, telegraphed hub fights at Sunken Plaza and Bell Tower reward her AoE hex and silence on grouped enemies",
+    "Mid-Boss converts in a flat 6.5s with no lead penalty and the trailing team no longer gets Rift resists — contests resolve on the committed frontline, her shape",
+    "Global slows -20% / air drag 35% favor grounded bruisers over flyers",
+    "Heavy-Melee Cauldrons and Healing Snacks 10->14%",
+    "Crate respawn 180->165s and richer Haunt bounties on her camp-clear route"
+   ],
+   "notes": "11-30 Minor: no direct change; Mid-Boss now converts in a flat 6.5s with no net-worth scaling and the trailing team loses Rift resists, so her regen-wall pit fight and AoE hex/silence decide objective contests on bodies rather than stats — S held, trend rising.\n11-29 Minor: Granny Long Legs light melee now deals 26+0.32 spirit (35% of heavy) and Feed The Birds can be cast while meleeing; crate respawn 180->165s plus Medium Haunt 71->85 feed her camp-clear, and Kelvin's move speed 6.7->6.5m with ramping Arctic Beam slow trims a listed sustain counter. S held, trend rising.\n11-27 Minor: Threadsap 12+0.26->18+0.3 per bullet and 28->26s cooldown (~50% more poke), Granny Long Legs spirit scaling 0.6->0.9 with 32->30s and 0.1s faster playout, base bullet resist -7%->-4%, Feed The Birds T1 +4->+5m. Compensation for the 11-26 resist-wall trims — S held, trend falling -> rising."
+  },
+  "Solomon": {
+   "why": "Zone-control support whose rooks set and hold the pit, and a flat 6.5s crystal converts that setup faster than the lead-scaled drop did — while the removed Rift resists mean contested objectives resolve on who arrived positioned. Rat King's exclusion-list slide opens a lane he used to lose, but Celeste still gains, so the floor does not move.",
+   "notes": "11-30 Minor: no direct change; rooks set and hold the pit and a flat 6.5s crystal converts his setup, while removed trailing-team Rift resists push objective contests toward pre-positioned zone control — C held, stable (low-confidence KB read).\n11-29 Minor: no direct change; not on the exclusion list so he takes +4% base gun into the HVR/Opening Rounds lane, crate respawn 180->165s raises Tough Crate uptime, and nearby objective share 25->40% pays him for the structure fights his rooks set up. Rat King now misses the +4% (a listed loss), Celeste gains — C held, stable.\n11-26 Minor: Setup Bishop T2 opens the second-bishop recast without a recall, Rook Battery survives Paradox Time Wall and Violet's Living Ink and reflects off heavy crates; Move King and Move Piece now grant Spellslinger/Radiant Regeneration charges, making a charge item testable. Rat King and Celeste both got stronger — held C/stable."
+  },
+  "Deadman Danny": {
+   "trend": "falling",
+   "why": "Spirit mark-burster on the meta's richest income route (Spirit AoE clear on a 71->85 Haunt cycle) with the full +4% base gun, but both trailing-side objective levers are gone, so his dives now convert kills and no longer flip a losing Mid-Boss or Rift. The 0-20% net-worth respawn ramp still taxes a whiffed dive.",
+   "notes": "11-30 Minor: no direct change; the trailing-side objective playbook his committed dives exploit shrank — no Rift resists for the team behind and a flat 6.5s Mid-Boss — while kill gold, camp payouts and pick tools are untouched. S held, trend stable -> falling.\n11-29 Minor: no direct change; Medium Haunt 71->85 with 1.5%/min growth and faster respawns refund his Spirit AoE clear, he is not on the exclusion list so he takes +4% base gun, and +25 base HP is a small buffer. The respawn ramp moving 15-30% -> 0-20% richer taxes his committed dives. S held, trend falling -> stable.\n11-26 Minor: Strix Salvo cooldown 25->26s and spirit scaling 0.681->0.62, Chimera Mk1 radius 8m->6.5m with a shorter air return after impact; Jettison Fuel and Strix Salvo now grant Spellslinger/Radiant Regeneration charges, and Close The Deal shows a health bar on low-HP enemies. Express Shot's growth cut trims the hybrid line — S -> A, trend falling."
+  }
+ },
+ "change_log": [
+  "Celeste: trend stable -> falling (flat 6.5s Rejuvenator + removed Rift resists delete both stalling levers a late scaler wants)",
+  "Celeste: why and notes rewritten; 11-30 line added, 11-04 line dropped",
+  "Rat King: why and notes updated (banner hub fights now decide a flat-6.5s Mid-Boss; no trailing-side Rift resists)",
+  "Rat King: enabled_by gains 'banner window covers the whole 6.5s Rejuvenator drop'",
+  "Baba: why and notes updated (regen-wall pit fight decides contested Mid-Boss/Rift on bodies); trend kept rising",
+  "Baba: enabled_by gains flat-6.5s Mid-Boss / no-Rift-resist frontline line",
+  "Solomon: why and notes updated (rooks set the pit, flat 6.5s converts setup); trend kept stable at 0.4 confidence",
+  "Deadman Danny: trend stable -> falling (trailing-side objective steal-and-flip route shrank; kill gold and camps untouched)"
+ ]
+}
