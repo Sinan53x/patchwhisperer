@@ -3,6 +3,7 @@
 import re
 from datetime import UTC, date, datetime
 from functools import partial
+from typing import Literal
 
 from pydantic import BaseModel
 
@@ -46,6 +47,12 @@ _TIER_RANK = {tier: i for i, tier in enumerate(_TIER_ORDER)}
 _MOVED_RANK = {"up": 0, None: 1, "down": 2}
 _BIG_KIND_LABEL = {"hero": "Hero", "item": "Item", "system": "Map & economy"}
 _SHEET_PREFIX = {"hero": "hero", "item": "item", "system": "sys"}
+_PATCH_KIND = {
+    "hotfix": "hotfix",
+    "minor": "minor",
+    "significant": "significant",
+    "major": "major",
+}
 _TEMPO = {
     "toward_tempo": ("Games shift toward early tempo", -1),
     "toward_scaling": ("Games shift toward late scaling", 1),
@@ -105,6 +112,14 @@ class HeroCardView(BaseModel):
     board_group: str | None = None
     chevrons: int = 0
     kind_word: str = ""
+
+
+class CastHeroView(BaseModel):
+    slug: str
+    name: str
+    initials: str
+    portrait: str | None = None
+    effect: Literal["up", "down", "neutral"] = "neutral"
 
 
 class HeroGroupView(BaseModel):
@@ -175,6 +190,15 @@ class TempoView(BaseModel):
     why: str = ""
 
 
+class ChangeCountsView(BaseModel):
+    buffed: int = 0
+    nerfed: int = 0
+    reworked: int = 0
+    adjusted: int = 0
+    items: int = 0
+    systems: int = 0
+
+
 
 class TierHeroView(BaseModel):
     slug: str
@@ -236,14 +260,31 @@ class PatchPageModel(BaseModel):
     archetypes: list[ArchetypeView] = []
     game_plan: str = ""
     counts_line: str = ""
+    counts: ChangeCountsView
+    cast: list[CastHeroView] = []
+    buffed: int = 0
+    nerfed: int = 0
+    kind: str = "minor"
+    date_iso: str | None = None
+    day: str = ""
+    month_year: str = ""
 
 
 class ArchiveEntry(BaseModel):
     patch_id: str
     title: str
     date_display: str
+    date_iso: str | None = None
     headline: str
     label: str
+    kind: str = "minor"
+    day: str = ""
+    month_year: str = ""
+    cast: list[CastHeroView] = []
+    cast_more: int = 0
+    buffed: int = 0
+    nerfed: int = 0
+    badge: str | None = None
 
 
 class RungView(BaseModel):
@@ -275,6 +316,8 @@ class SeasonPageModel(BaseModel):
     patch_id: str
     title: str
     season_name: str
+    season_name_display: str = ""
+    headline_display: str = ""
     date_display: str
     starts_display: str
     ends_display: str
@@ -377,20 +420,42 @@ def _rungs(ranks: list[dict], bundle: SeasonBundle) -> list[RungView]:
 
 def fmt_date(iso: str) -> str:
     """'2026-11-05' -> 'Nov 5, 2026'; passes through anything unparseable."""
-    try:
-        d = date.fromisoformat(iso.strip())
-    except ValueError:
-        return iso
-    return f"{d:%b} {d.day}, {d:%Y}"
+    d = _parse_date(iso)
+    return f"{d:%b} {d.day}, {d:%Y}" if d else iso
+
+
+def _date_parts(d: date | datetime) -> tuple[str, str]:
+    return f"{d.day:02d}", f"{d:%b} {d:%Y}"
 
 
 def _parse_date(iso: str | None) -> date | None:
     if not iso:
         return None
+    text = iso.strip()
     try:
-        return date.fromisoformat(iso.strip())
+        return date.fromisoformat(text)
+    except ValueError:
+        pass
+    try:
+        return datetime.fromisoformat(text).date()
     except ValueError:
         return None
+
+
+def _season_start_date(bundle: SeasonBundle) -> date | None:
+    return _parse_date(bundle.starts) or _parse_date(bundle.date)
+
+
+def _valid_date_display(d: date | None) -> str:
+    return f"{d:%b} {d.day}, {d:%Y}" if d else ""
+
+
+def _unbreak_season_number(text: str) -> str:
+    return re.sub(
+        r"\bSeason (\d+)\b",
+        lambda m: f"Season\u00a0{m.group(1)}",
+        text or "",
+    )
 
 
 def _season_left(starts: date | None, ends: date | None, today: date) -> tuple[str, int]:
@@ -410,7 +475,8 @@ def _season_left(starts: date | None, ends: date | None, today: date) -> tuple[s
 def build_season_model(
     bundle: SeasonBundle, patch_id: str, today: date, ranks: list[dict] | None = None
 ) -> SeasonPageModel:
-    starts = _parse_date(bundle.starts or bundle.date)
+    starts = _season_start_date(bundle)
+    published = _parse_date(bundle.date) or starts
     ends = _parse_date(bundle.ends)
     left, elapsed = _season_left(starts, ends, today)
     rules = [_rule_view(r) for r in bundle.rules]
@@ -418,9 +484,11 @@ def build_season_model(
         patch_id=patch_id,
         title=bundle.title,
         season_name=bundle.season_name or bundle.title,
-        date_display=fmt_date(bundle.date or bundle.starts),
-        starts_display=fmt_date(bundle.starts or bundle.date),
-        ends_display=fmt_date(bundle.ends) if bundle.ends else "",
+        season_name_display=_unbreak_season_number(bundle.season_name or bundle.title),
+        headline_display=_unbreak_season_number(bundle.headline),
+        date_display=_valid_date_display(published),
+        starts_display=_valid_date_display(starts),
+        ends_display=_valid_date_display(ends),
         ends_line=(
             f"ended {fmt_date(bundle.ends)}"
             if ends and ends <= today
@@ -531,6 +599,21 @@ def _note_text(change: Change) -> str:
     return text
 
 
+def _delta_amount(amount: str, up: bool) -> str:
+    approximate = amount.startswith(("~", "≈"))
+    core = amount[1:].lstrip() if approximate else amount
+    if not core:
+        return amount
+    if core[0] in "+-−":
+        sign, core = core[0], core[1:]
+    else:
+        sign = "+" if up else "-"
+    if approximate:
+        sign = "−" if sign in ("-", "−") else "+"
+        return f"~{sign}{core}"
+    return f"{sign}{core}"
+
+
 def _driving_deltas(lines: list[str]) -> list[DeltaView]:
     deltas = []
     for line in lines:
@@ -542,7 +625,7 @@ def _driving_deltas(lines: list[str]) -> list[DeltaView]:
             value = f"{m['old']} → {m['new'].rstrip('.,;')}"
         else:
             by = m["by"].rstrip(".,;")
-            value = by if by[0] in "+-" else f"{'+' if up else '-'}{by}"
+            value = _delta_amount(by, up)
         deltas.append(
             DeltaView(
                 label=re.sub(r"\s*\(.*?\)", "", m["label"]),
@@ -763,29 +846,60 @@ def _big_changes(
     return views
 
 
+def _hero_note_counts(heroes: list[HeroCardView]) -> dict[str, int]:
+    counts = {
+        key: 0
+        for key, _, _ in _HERO_GROUPS
+        if key not in ("indirect", "unchanged")
+    }
+    for hero in heroes:
+        if hero.board_group in counts:
+            counts[hero.board_group] += 1
+    return counts
 
 
+def _cast_heroes(heroes: list[HeroCardView]) -> list[CastHeroView]:
+    direct = [h for h in heroes if h.in_notes]
+    direct.sort(key=lambda h: _MAGNITUDE_RANK.get(h.magnitude, 4))
+    return [
+        CastHeroView(
+            slug=h.slug,
+            name=h.name,
+            initials=h.initials,
+            portrait=h.portrait,
+            effect=h.direction,
+        )
+        for h in direct
+    ]
 
-def _counts_line(
-    heroes: list[HeroCardView],
+
+def _change_counts(
+    hero_counts: dict[str, int],
     item_groups: list[ItemGroupView],
     small_items: list[ItemCardView],
     systems: list[SystemView],
     small_systems: list[SystemView],
-) -> str:
+) -> ChangeCountsView:
+    return ChangeCountsView(
+        buffed=hero_counts["buff"],
+        nerfed=hero_counts["nerf"],
+        reworked=hero_counts["rework"],
+        adjusted=hero_counts["adjusted"],
+        items=len(small_items) + sum(len(g.items) for g in item_groups),
+        systems=len(systems) + len(small_systems),
+    )
+
+
+def _counts_line(counts: ChangeCountsView) -> str:
     parts = []
-    for key, label, _ in _HERO_GROUPS:
-        if key in ("indirect", "unchanged"):
-            continue
-        n = sum(1 for h in heroes if h.board_group == key)
+    for key, field in (("buff", "buffed"), ("nerf", "nerfed"), ("rework", "reworked"), ("adjusted", "adjusted")):
+        n = getattr(counts, field)
         if n:
-            parts.append(f"{n} {label.lower()}")
-    n_items = len(small_items) + sum(len(g.items) for g in item_groups)
-    if n_items:
-        parts.append(f"{n_items} item{'s' if n_items != 1 else ''}")
-    n_systems = len(systems) + len(small_systems)
-    if n_systems:
-        parts.append(f"{n_systems} map & economy")
+            parts.append(f"{n} {field}")
+    if counts.items:
+        parts.append(f"{counts.items} item{'s' if counts.items != 1 else ''}")
+    if counts.systems:
+        parts.append(f"{counts.systems} map & economy")
     return " · ".join(parts)
 
 
@@ -1019,6 +1133,9 @@ def build_page_model(
     small_systems = [s for s in systems if s.magnitude in ("minor", "none")]
     systems = [s for s in systems if s.magnitude not in ("minor", "none")]
 
+    hero_counts = _hero_note_counts(heroes)
+    counts = _change_counts(hero_counts, item_groups, small_items, systems, small_systems)
+    day, month_year = _date_parts(patch.date)
     return PatchPageModel(
         patch_id=analysis.patch_id,
         title=analysis.patch_title or patch.title,
@@ -1041,7 +1158,13 @@ def build_page_model(
         systems=systems,
         small_systems=small_systems,
         game_plan=analysis.synthesis.meta_thesis.new,
-        counts_line=_counts_line(
-            heroes, item_groups, small_items, systems, small_systems
-        ),
+        counts_line=_counts_line(counts),
+        counts=counts,
+        cast=_cast_heroes(heroes),
+        buffed=counts.buffed,
+        nerfed=counts.nerfed,
+        date_iso=patch.date.date().isoformat(),
+        kind=_PATCH_KIND.get(analysis.synthesis.patch_size, "minor"),
+        day=day,
+        month_year=month_year,
     )

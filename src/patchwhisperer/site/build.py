@@ -19,7 +19,9 @@ from patchwhisperer.parse.models import Patch
 from patchwhisperer.site.art import DEFAULT_CACHE_DIR, SiteArt
 from patchwhisperer.site.page import (
     ArchiveEntry,
-    _parse_date,
+    PatchPageModel,
+    _date_parts,
+    _season_start_date,
     build_page_model,
     build_season_model,
     fmt_date,
@@ -101,7 +103,7 @@ def _season_dirs(kb: Path) -> list[tuple[Path, SeasonBundle]]:
 
 
 def _season_start(bundle: SeasonBundle) -> date | None:
-    return _parse_date(bundle.starts) or _parse_date(bundle.date)
+    return _season_start_date(bundle)
 
 
 def _reset_on(patch: Patch, season_starts: list[date], today: date) -> str | None:
@@ -111,6 +113,43 @@ def _reset_on(patch: Patch, season_starts: list[date], today: date) -> str | Non
         default=None,
     )
     return f"{hit:%b} {hit.day}" if hit else None
+
+
+def _patch_archive_entry(page: PatchPageModel, patch_id: str) -> ArchiveEntry:
+    return ArchiveEntry(
+        patch_id=patch_id,
+        title=page.title,
+        date_display=page.date_display,
+        date_iso=page.date_iso,
+        headline=page.headline,
+        label=page.patch_size,
+        kind=page.kind,
+        day=page.day,
+        month_year=page.month_year,
+        cast=page.cast[:4],
+        cast_more=max(0, len(page.cast) - 4),
+        buffed=page.buffed,
+        nerfed=page.nerfed,
+    )
+
+
+def _season_archive_entry(
+    bundle: SeasonBundle, patch_id: str, badge: str | None
+) -> ArchiveEntry:
+    started = _season_start(bundle)
+    day, month_year = _date_parts(started) if started else ("", "")
+    return ArchiveEntry(
+        patch_id=patch_id,
+        title=bundle.title or bundle.season_name,
+        date_display=fmt_date(started.isoformat()) if started else "",
+        date_iso=started.isoformat() if started else None,
+        headline=bundle.headline,
+        label="Ranked season",
+        kind="season",
+        day=day,
+        month_year=month_year,
+        badge=badge,
+    )
 
 
 def _season_banner(
@@ -206,14 +245,12 @@ def build_site(
             dest.mkdir(parents=True, exist_ok=True)
             html = patch_tpl.render(page=page, rel="../../", **asset_v)
             (dest / "index.html").write_text(html)
+            archive_entry = _patch_archive_entry(page, patch_dir.name)
             archive_entries.append(
-                ((patch.date.isoformat(), patch_dir.name), ArchiveEntry(
-                    patch_id=patch_dir.name,
-                    title=page.title,
-                    date_display=page.date_display,
-                    headline=page.headline,
-                    label=page.patch_size,
-                ))
+                (
+                    (archive_entry.date_iso or "", patch_dir.name),
+                    archive_entry,
+                )
             )
             pages += 1
 
@@ -235,6 +272,7 @@ def build_site(
         )
 
     ranks = art.rank_badges() if seasons else []
+    top_badge = ranks[-1].get("icon") if ranks else None
     for season_dir, bundle in seasons:
         page = build_season_model(bundle, season_dir.name, today, ranks)
         dest = out / "patches" / season_dir.name
@@ -242,24 +280,28 @@ def build_site(
         (dest / "index.html").write_text(
             season_tpl.render(page=page, rel="../../", **asset_v)
         )
+        archive_entry = _season_archive_entry(bundle, season_dir.name, top_badge)
         archive_entries.append(
-            ((bundle.date or bundle.starts, season_dir.name), ArchiveEntry(
-                patch_id=season_dir.name,
-                title=bundle.title or bundle.season_name,
-                date_display=fmt_date(bundle.date or bundle.starts),
-                headline=bundle.headline,
-                label="Ranked season",
-            ))
+            (
+                (archive_entry.date_iso or "", season_dir.name),
+                archive_entry,
+            )
         )
         pages += 1
 
+    ordered_entries = [
+        e for _, e in sorted(
+            archive_entries, key=lambda t: t[0], reverse=True
+        )
+    ]
+    valid_dates = [
+        date.fromisoformat(e.date_iso) for e in ordered_entries if e.date_iso
+    ]
+    oldest = min(valid_dates, default=None)
     (out / "patches" / "index.html").write_text(
         archive_tpl.render(
-            entries=[
-                e for _, e in sorted(
-                    archive_entries, key=lambda t: t[0], reverse=True
-                )
-            ],
+            entries=ordered_entries,
+            archive_since=f"{oldest:%b} {oldest.day}" if oldest else "",
             rel="../",
             **asset_v,
         )

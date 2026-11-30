@@ -133,6 +133,7 @@
   /* tier list / what changed boards */
 
   var boardButtons = document.querySelectorAll("[data-board]");
+  var tierKey = document.querySelector(".tier-key");
   var board = read(BOARD_KEY) === "changes" ? "changes" : "tier";
 
   function applyBoard() {
@@ -142,6 +143,7 @@
     document.querySelectorAll("[data-board-pane]").forEach(function (p) {
       p.hidden = p.getAttribute("data-board-pane") !== board;
     });
+    if (tierKey) tierKey.hidden = board !== "tier";
   }
 
   var rankButtons = document.querySelectorAll("[data-rank]");
@@ -212,7 +214,15 @@
           g.hidden = n === 0 || (!mine && g.hasAttribute("data-pool-only"));
           paneAny = paneAny || (n > 0 && !g.hidden);
           var c = g.querySelector("[data-count]");
-          if (c) c.textContent = n;
+          if (c) {
+            var singular = c.getAttribute("data-singular");
+            if (singular) {
+              var plural = c.getAttribute("data-plural") || singular + "s";
+              c.textContent = n + " " + (n === 1 ? singular : plural);
+            } else {
+              c.textContent = n;
+            }
+          }
         });
         if (!pane.hidden) any = any || paneAny;
       });
