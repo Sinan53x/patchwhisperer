@@ -1,0 +1,104 @@
+{
+ "hero_updates": {
+  "Haze": {
+   "why": "Tempo gun carry whose Fixation burst is intact but who is now two patches running outside carry gun scaling (+5% per-boon on 11-26, +4% base gun here), so every lane opponent's baseline rises while hers holds. A richer Haunt cycle and trooper siege also pay farming and pushing more than the pick-and-farm-carry line she leans on.",
+   "notes": "Minor Update - 11-29-2026 (indirect): excluded from the +4% base gun damage a second patch running, so lane opponents gained 4% base damage and she did not; +25 base HP is a small buffer on a low-HP carry and the 40% nearby objective share devalues the farm-while-the-team-pushes pattern.\nMinor Update - 11-26-2026 (indirect): excluded from the +5% per-boon bullet growth, orb drop 45->42m with 7% less pickup range, Capacitor shock 43->37 and Cheat Death 90->105s — stay on the Fixation single-target core longer instead of pivoting to Ricochet/Capacitor.\nHalloween 2026 + Gameplay Update (10-30, direct): Smoke Bomb T3 no longer dispels undispellable debuffs (e.g. Specter Crash), and Return Fire now returns Fixation damage plus shows its 10% bullet resist on the tooltip, handing frontline tanks the anti-Haze slot they were already buying; Bullet Resilience 30->35% adds a second cheap answer.\nRole reframed per reader: farm-carry is meta-dependent, not her identity — historically a Smoke Bomb roamer/ganker on isolated targets, and T4 weakness gates the late-scaler label."
+  },
+  "Holliday": {
+   "why": "Mobile lasso assassin with a thin magazine (8 rounds) and no carry-scaling pass — excluded from the +4% base gun while the heroes she lanes against took it. Her picks still pay, but with the respawn ramp starting at 0% net worth her early kill gold now buys her a longer death timer.",
+   "notes": "Minor Update - 11-29-2026 (indirect): excluded from the +4% base gun while lane opponents gained it; the respawn ramp moving from 15-30% to 0-20% richer makes a pick-while-ahead playstyle costlier on death, and +25 base HP is only a small buffer.\nMinor Update - 11-26-2026 (direct): ammo 10->8, bullet damage per boon 1.144->1.05 and Crackshot spirit scaling 1.116->0.9 thin her pick burst; she is also excluded from the +5% per-boon bullet growth, so Extra Charge/Rapid Recharge reload uptime outranks raw damage. Richer first blood (125->175) still rewards her pick playstyle.\nMinor Update - 11-04-2026 (indirect): Mo & Krill — a matchup she currently wins (~52%) — got Sand Blast T2 to -28% slow/-28% dash distance (from -24%/-26%), Burrow radius +0.5m and Combo HP per kill 40->50, so the point-blank lockdown she plays into often got stronger. She buys no Healbane, so the item change does nothing for her."
+  },
+  "Bebop": {
+   "trend": "stable",
+   "why": "Single-target hook initiator who now wins the level-1 trade for free (+4% base gun, not on the exclusion list) and whose Kelvin lane got softer with the move-speed and Arctic Beam changes. His real problems are untouched: souls sit in spread corridors, Steam Vents hand hooked targets a disengage, and the hook combo still procs Light Melee value.",
+   "notes": "Minor Update - 11-29-2026 (indirect): not on the 11-hero exclusion list, so the +4% base gun is a free lane-trade and gun-build gain, and Kelvin (47%, one of his worst lanes) lost 0.2m move speed plus Arctic Beam's slow starting at 25% and ramping over 2.5s; the hook's spirit procs still pay Light Melee value and spread-corridor farm is untouched.\nMinor Update - 11-26-2026 (direct): Grapple Arm counts as Light Melee for Spirit Strike/Spirit Snatch/Melee Lifesteal/Lifestrike instead of full Heavy Melee value, thinning the hook combo's item damage; orb drop 45m->42m and 7% smaller pickup range push laners into hook range, a partial offset.\nShh... This Won't Hurt a Bit. (10-20, indirect): Steam Vents give every hooked target a free disengage he cannot chase, and a spread corridor farm offers a single-target hook nothing to punish."
+  },
+  "Grey Talon": {
+   "trend": "stable",
+   "why": "Poke carry who takes the +4% base gun he isn't excluded from and gets free structure pressure from trooper siege, so his max-range lane game now converts into map damage without standing in range. The Abrams (37%) and Yamato (38%) lanes remain unwinnable and Steam Vents still hand divers a free approach on an immobile flyer.",
+   "notes": "Minor Update - 11-29-2026 (indirect): takes the +4% base gun (not on the exclusion list) and troopers ramping to +25% structure damage off crashing waves give his poke/siege free pressure; Abrams (37%) is excluded from the gun buff and Kelvin (43%) lost 0.2m move speed with Arctic Beam's slow front-loaded to 25%.\nMinor Update - 11-26-2026 (indirect): Sharpshooter falloff 20->18% trims his gun-poke capstone in the same patch orb drop fell 45m->42m with 7% less pickup range; he is not on the excluded list, so he still gets the +5% per-boon bullet growth.\nShh... This Won't Hurt a Bit. (10-20, indirect): Steam Vents give roamers a free approach on an immobile flyer, and Healing Snacks blunt the poke he turns into lane leads; no camp or crate route suits him."
+  },
+  "Ivy": {
+   "trend": "stable",
+   "why": "Best peel in the game plus a 53.7% support win rate, and the +4% base gun lands squarely on her Monster Rounds/Titanic/Tesla core while +25 base HP partly refunds the health-per-boon cut. The Seven lane (46%) got worse, not better: the Haunt payout 71->85 funds his one-cycle clear.",
+   "notes": "Minor Update - 11-29-2026 (indirect): +4% base gun (she is not excluded) lands on her primary Gun Ivy core and +25 base HP partly refunds the 11-26 health-per-boon cut; the counterweight is Seven — her 46% lane and the patch's biggest jungle winner — taking the same gun buff.\nMinor Update - 11-26-2026 (direct): Health per boon -6% on top of the global base-HP shift; Stone Form's -25s cooldown moves T2->T3 while the +0.75s stun moves to T2 and T3 spirit scaling drops 1.5->1.2; Air Drop's 300 barrier moves T1->T2. Witchmail's CDR no longer wasted while Air Drop damage-locks her; Capacitor shock 43->37 hits her late gun slot.\nMinor Update - 11-04-2026 (indirect): Healbane stack ceiling 82.2%->72% and 2-stack 57.8%->54.7% partially reverse the 10-30 tether-heal crush; one Healbane on the team is now the right amount. Mo & Krill's Scorn/Burrow buffs make his displacement harder to heal through."
+  },
+  "Warden": {
+   "trend": "falling",
+   "why": "Gun carry whose ult no longer tanks a fight: Last Stand at 70% hero lifesteal, 11m range and 65 DPS means the T2 lifesteal talent is mandatory before he can frontline. He is also two patches off carry gun scaling (excluded from the +4% base gun) and pays a 5.25s stamina cooldown on the resource his no-gap-closer kit survives on.",
+   "core_items": [
+    "High-Velocity Rounds",
+    "Opening Rounds",
+    "Extended Magazine",
+    "Swift Striker",
+    "Extra Stamina",
+    "Titanic Magazine",
+    "Quicksilver Reload",
+    "Fleetfoot",
+    "Shadow Weave",
+    "Spirit Lifesteal"
+   ],
+   "builds": [
+    {
+     "name": "Gun carry",
+     "damage": "gun",
+     "core_items": [
+      "High-Velocity Rounds",
+      "Opening Rounds",
+      "Extended Magazine",
+      "Swift Striker",
+      "Extra Stamina",
+      "Titanic Magazine",
+      "Quicksilver Reload",
+      "Fleetfoot"
+     ],
+     "popularity": "primary",
+     "notes": "Stack weapon tiers to farm fast and stat-check into the mid-game spike. Extra Stamina moves into the core because base stamina cooldown went 4.5->5.25s and his kiting window is one dash shorter; HVR stays a cheap stat-stick at 45% velocity, not poke."
+    },
+    {
+     "name": "Cage bruiser",
+     "damage": "hybrid",
+     "core_items": [
+      "Shadow Weave",
+      "Spirit Lifesteal",
+      "Enduring Speed",
+      "Sprint Boots"
+     ],
+     "popularity": "secondary",
+     "notes": "Shadow Weave is a setup item: +50% ambush weapon damage only reaches full power after 6s of stealth and the fire rate is gone, so pre-commit the stealth before walking to the cage. Take Last Stand T2 first in this shell — the +20% hero lifesteal is the 90% he no longer has by default — and pair with Battle Vest/Bullet Lifesteal, which never turn off."
+    }
+   ],
+   "last_changed_patch": "Minor Update - 11-29-2026",
+   "notes": "Minor Update - 11-29-2026 (direct): Last Stand hero lifesteal 90->70% with T2 adding +20% back, range 12->11m, DPS 70->65 and T2 DPS +50->+40; stamina cooldown 4.5->5.25s. Excluded from the +4% base gun a second straight patch. Take Last Stand T2 before any other talent, and treat the ult as an 11m threat radius — he must commit further in before popping it, so Warp Stone/Fleetfoot repositioning carries the engage.\nMinor Update - 11-26-2026 (direct): Health per boon +8% offsets the global base-HP shift, Willpower T1 adds +50 barrier, Last Stand hero lifesteal 75%->90% and non-hero 10%->15%; excluded from the +5% per-boon bullet growth, a relative loss on a gun carry.\nHalloween 2026: flask 40% faster travel (weapon damage -30% from -25%), Willpower +15->+20% speed, Last Stand T2 +40.5->50 DPS with -40s cooldown; Shadow Weave reworked into a 6s pre-stealth ambush item and HVR velocity 60->45% — kit up, items down, tier holds C."
+  },
+  "Yamato": {
+   "why": "Camp-clear and objective-path champion who is finally paid for that identity: Medium Haunt 71->85 with 10-15s faster respawns and 1.5%/min growth is the best income on the map for a one-cycle clearer. Engage reach is still capped by Flying Slash 23m and Shadow Transformation at T2/160s.",
+   "notes": "Minor Update - 11-29-2026 (indirect): Medium Haunt bounty 71->85 with 1.5%/min growth and 10-15s faster respawns pay her camp-clear identity and +4% base gun (not excluded) feeds her on-hit weave; the respawn ramp now starting at 0% net worth taxes the early kill gold she banks, and Flying Slash is still 23m.\nMinor Update - 11-26-2026 (direct): Shadow Transformation no longer wastes stamina or an air dash and no longer breaks her other abilities as it ends; Mystic Reverb now counts Spellbreaker's reduction, cutting the post-20m Tankbuster/Reverb capstone against Spellbreaker buyers.\nHalloween 2026: Flying Slash 26->23m (T3 +15->+8m) with the mark visible on cast, Shadow Transformation 150->160s and moved to T2, Power Slash +6% spirit scaling. Hunter's Aura LOS gate and Healbane kill-heal 275->170 trim her late spirit line; Torment Pulse +4% melee resist helps her commit."
+  },
+  "Viscous": {
+   "why": "Tank/enabler whose Cube rescue and Splatter poke are intact, with +4% base gun thickening the weapon half of the hybrid shell and +25 base HP a small frontline buffer. Mo & Krill's sustain frontline still outlasts him and none of his listed counters (Lash, Mo & Krill, Drifter, Silver) moved.",
+   "notes": "Minor Update - 11-29-2026 (indirect): not on the exclusion list, so the +4% base gun slightly thickens the weapon half of the Splatter/Punch shell, and +25 base HP is a marginal frontline gain; none of his listed counters (Lash, Mo & Krill, Drifter, Silver) changed, and the richer Haunt cycle does nothing for a hero who doesn't route camps.\nMinor Update - 11-26-2026 (direct): 10% headshot resist, Puddle Punch hits under low ceilings and in Steam Vents, Goo Ball/Splatter no longer bounce off curbs and small ledges; alt-fire ammo 5->4 and Express Shot secondary-fire growth -10% trim the weapon half of his hybrid shell.\nHalloween 2026: Splatter T1 +36->+45 damage and +5% alt-fire damage growth per boon, Goo Ball melee/Ethereal Shift exploit during cast delay fixed; Express Shot secondary-fire -5% sits in his core. Tier holds B."
+  },
+  "Pocket": {
+   "why": "Spirit carry with a slow Affliction ramp whose worst lane (Kelvin, 38%) just got softer: -0.2m move speed and Arctic Beam's slow/DPS now starting at 25% and ramping over 2.5s. He still folds to anything that out-ranges or sticks to a low-HP caster, and his splash clear captures only a fraction of the new Haunt income.",
+   "notes": "Minor Update - 11-29-2026 (indirect): Kelvin (his 38% lane) lost 0.2m move speed and had Arctic Beam's slow/DPS reworked to start at 25% and ramp over 2.5s, and +4% base gun plus +25 HP are worth more on a low-HP caster; his clear is Monster Rounds/Cultist Sacrifice splash, not a one-cycle camp engine, so the richer Haunt cycle pays him a fraction of Seven's gain.\nMinor Update - 11-26-2026 (indirect): Dispel Magic 45->52s removes the second cleanse from the cloak-skirmish shell, Majestic Leap can no longer be reactivated while Cursed, Spirit Burn 8->7s trims the Affliction late slot, and comeback souls -5% with a richer first kill erodes the slow-economy ramp.\n11-04: no direct change; Celeste's silence T3 +1.25->+0.75s, Radiant Daggers 30->25m and Shining Wonder 160->170s soften his worst lane."
+  },
+  "Mirage": {
+   "trend": "stable",
+   "why": "Split-push hybrid whose sidelane pressure finally converts: after 10 minutes his crashing waves chip structures on their own and the 40% nearby objective share pays him directly for soloing a Walker. He still folds to silence-lock tanks and mobile assassins, and Dispel Magic at 52s leaves one cleanse per fight.",
+   "notes": "Minor Update - 11-29-2026 (indirect): the split-push identity finally converts — troopers ramp from +0% at 10m to +25% objective damage at 30m, and the nearby objective share rose 25->40%, so the solo finisher keeps far more of a Guardian or Walker kill. Push waves one crash earlier and rotate instead of holding the lane; +4% base gun (not excluded) helps the attack-speed variant.\nMinor Update - 11-26-2026: Dust Devil cooldown now starts immediately and resumes after Kinetic Carbine, Traveler alt-cast targets his healing area (uptime QoL); Dispel Magic 45->52s costs his near-universal core a cleanse, and base HP -8% hurts a thin body.\nShh... This Won't Hurt a Bit. (10-20, indirect): souls moved off the lanes into corridors and shared objectives, so split-push converts to less income; Steam Vents give roamers a free approach on his map-play."
+  }
+ },
+ "change_log": [
+  "Haze: why + notes updated (excluded from +4% base gun second patch running; 40% nearby objective share devalues farm-while-team-pushes)",
+  "Holliday: why + notes updated (excluded from +4% base gun; 0-20% respawn ramp taxes early pick gold)",
+  "Bebop: trend falling -> stable; why + notes updated (+4% base gun off exclusion list, Kelvin lane softer; hook problems untouched)",
+  "Grey Talon: trend falling -> stable; why + notes updated (+4% base gun, free structure pressure from trooper siege, Abrams/Kelvin lanes relatively better)",
+  "Ivy: trend falling -> stable; why + notes updated (+4% base gun on gun core, +25 HP refunds health-per-boon cut; Seven lane worse from Haunt payout)",
+  "Warden: trend rising -> falling; why + notes rewritten; core_items + Extra Stamina; builds replaced (Gun carry gains Extra Stamina, Cage bruiser takes Last Stand T2 first); last_changed_patch set",
+  "Yamato: why + notes updated (Haunt 71->85 and faster respawns pay camp clear; respawn ramp taxes early kill gold; 23m Flying Slash still caps her)",
+  "Viscous: why + notes updated (+4% base gun thickens weapon half; counters unchanged)",
+  "Pocket: why + notes updated (Kelvin 38% lane softened by move-speed and Arctic Beam ramp; splash clear gets only a fraction of Haunt income)",
+  "Mirage: trend falling -> stable; why + notes updated (trooper siege + 40% nearby objective share make split-push convert; rotate off wave crash, solo Walkers)"
+ ]
+}

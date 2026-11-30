@@ -1,0 +1,65 @@
+{
+ "hero_updates": {
+  "Silver": {
+   "why": "Front-line gun tank who now wins the level-1 trade outright: she takes the full +4% base gun while four of her five listed losing lanes (Lady Geist, Holliday, Haze, Abrams) sit on the exclusion list, and 165s crate respawns feed her heavy-melee sustain route. She still loses the attrition lane to Lady Geist and folds to anti-heal stacking.",
+   "enabled_by": [
+    "frontline/tank archetype up (Heavy-Melee Cauldrons, Healing Snacks 10->14%)",
+    "Weighted Bola grounded interrupt (anti-air)",
+    "gun-cycle smoothing (dash/light melee don't break cycle)",
+    "health/boon and sprint buffs",
+    "front-line initiators who start fights for her (Dynamo, Apollo, Lash)",
+    "base gun +4% applies to her while four listed losing lanes (Lady Geist, Holliday, Haze, Abrams) are excluded",
+    "Tough Crate respawn 180->165s on her Melee Lifesteal route"
+   ],
+   "notes": "11-29 Minor: no direct change; not on the base gun exclusion list so she takes the full +4% while Lady Geist, Holliday, Haze and Abrams gain nothing, crate respawn 180->165s raises Tough Crate uptime on her heavy-melee route, and nearby objective share 25->40% pays the body on the structure. D -> C, trend held rising.\nMinor Update - 11-27-2026 (indirect): Apollo's Riposte now procs on melee hits (20s cd, longer T2 debuff), making Silver's heavy-melee trades into him riskier.\n11-26 Minor: fix-driven up. Lycan Claws and Go For The Throat now hit invisible enemies, Tail Whack hits targets in Steam Vents, Boot Kick resumes after Kinetic Carbine. She is not on the excluded gun-carry list, so she gets the +5% bullet damage growth per boon, and three listed losing lanes (Lady Geist, Holliday, Mina) took direct nerfs — held D, trend stable -> rising."
+  },
+  "Celeste": {
+   "why": "Flying spirit burster whose income route just got refunded — Medium Haunt 71->85 with 1.5%/min growth and faster respawns pays the AoE clear that funds her — and whose Radiant Daggers amp now applies to flat spirit damage, so the one-rotation kill is real. Silver's +4% base gun and denser crates keep the anti-air tax on, and her pick range still has not recovered.",
+   "notes": "11-29 Minor: no direct change; richer, faster Haunt cycle refunds the AoE camp clear the 11-26 Haunt buff taxed, and she is not on the exclusion list so she takes +4% base gun (small on a spirit build). Silver — her grounding counter — gained both, so the anti-air tax is unchanged. Held C/stable.\n11-26 Minor: Radiant Daggers' spirit amp now applies to flat spirit damage (Stalker etc.) and Light Eater hits enemies inside Steam Vents — two fixes, no numbers moved. The amp rework plus 8% base HP off raises her burst ceiling while Cheat Death/Dispel Magic cooldowns lengthen; harder Haunts keep the jungle closed to her — held D, trend falling -> stable.\n11-04 Minor: measured C -> B post-patch. Dazzling Trick T3 silence +1.25->+0.75s, Radiant Daggers 30->25m and 7->6% spirit amp, Shining Wonder slow -32->-28%, cooldown 160->170s, bounce 15.5->15m, T2 +90->+80 — every pick tool shrank at once."
+  },
+  "Rat King": {
+   "trend": "stable",
+   "why": "Frontline brawler whose banner still forces the hub fights, but he is on the base gun exclusion list, so every non-excluded laner now out-trades him by 4% while his only compensation is a 165s crate cycle that breaks even around 25 minutes. Lane and Haunt income come first; treat crate sweeps as a mid-game line, not the opening route.",
+   "notes": "11-29 Minor: newly on the base gun exclusion list — he misses the +4% every non-excluded laner gains; crate respawn 180->165s raises Tough Crate uptime but only partly repays the 11-26 payout cut (crossover ~25 min), and the nearby objective share 25->40% pays the hub fights his banner forces. S held, trend rising -> stable.\n11-26 Minor: Rule, Ratannia! knockup +35% and banner move speed 4m->5m, Royal Pestments T2 bullet return 15->20% plus the >250-damage shotgun fix. Heavy crates 46+3.6/min -> 36+4.0/min cuts his crate route ~12% until the ~25-minute crossover — held S/rising.\n11-04 Minor: measured S -> A post-patch. Bullet damage 5.7->5.8, ammo 24->26, Rule, Ratannia! move speed +3->+4m and T1 now -25s cooldown; Scrap Grenade fuse-extension 0.4->0.25s makes the melee-fuse trick less reliable."
+  },
+  "Baba": {
+   "last_changed_patch": "Minor Update - 11-29-2026",
+   "why": "S-tier frontline whose resist wall has been trimmed three patches running, but light melee now carries spirit damage (26+0.32, 35% of heavy), so every melee trade and crate clear adds damage, and Feed The Birds casts while she melees. Still folds to stacked anti-heal and to channel interrupts on her ult.",
+   "enabled_by": [
+    "Tough Crates need heavy melee and Haunts group-and-sustain-check — Baba clears both with Granny Long Legs (heavy 0.9 spirit scaling, light now 35% of heavy) plus a regen stack",
+    "Forced, telegraphed hub fights at Sunken Plaza and Bell Tower reward her AoE hex and silence on grouped enemies",
+    "Global slows -20% / air drag 35% favor grounded bruisers over flyers",
+    "Heavy-Melee Cauldrons and Healing Snacks 10->14%",
+    "Crate respawn 180->165s and richer Haunt bounties on her camp-clear route"
+   ],
+   "notes": "11-29 Minor: Granny Long Legs light melee now deals 26+0.32 spirit (35% of heavy) and Feed The Birds can be cast while meleeing; crate respawn 180->165s plus Medium Haunt 71->85 feed her camp-clear, and Kelvin's move speed 6.7->6.5m with ramping Arctic Beam slow trims a listed sustain counter. S held, trend rising.\n11-27 Minor: Threadsap 12+0.26->18+0.3 per bullet and 28->26s cooldown (~50% more poke), Granny Long Legs spirit scaling 0.6->0.9 with 32->30s and 0.1s faster playout, base bullet resist -7%->-4%, Feed The Birds T1 +4->+5m. Compensation for the 11-26 resist-wall trims — S held, trend falling -> rising.\n11-26 Minor: spirit resist scaling 0.05->0.02, move speed 6.5->6.4m, Threadsap 16->10s (T2 +8->+6s) but 8->12 damage per bullet; Granny Long Legs now stuns her when parried and heavy melee no longer hits through walls; Feed The Birds 450->650 max damage, 18->20m, time-to-max 3.5->4s and blocked by invulnerable/unstoppable targets. Kelvin and Holliday nerfs offset — held S, trend falling."
+  },
+  "Solomon": {
+   "why": "Zone-control support whose Bishop is the damage and who now gets paid for standing on the structure he sieges — nearby objective share 25->40% plus a full +4% base gun. Rat King's slide onto the exclusion list opens a lane he used to lose, but Celeste still gains, so the floor does not move.",
+   "notes": "11-29 Minor: no direct change; not on the exclusion list so he takes +4% base gun into the HVR/Opening Rounds lane, crate respawn 180->165s raises Tough Crate uptime, and nearby objective share 25->40% pays him for the structure fights his rooks set up. Rat King now misses the +4% (a listed loss), Celeste gains — C held, stable.\n11-26 Minor: Setup Bishop T2 opens the second-bishop recast without a recall, Rook Battery survives Paradox Time Wall and Violet's Living Ink and reflects off heavy crates; Move King and Move Piece now grant Spellslinger/Radiant Regeneration charges, making a charge item testable. Rat King and Celeste both got stronger — held C/stable.\n11-04 Minor: no direct change; Baba (spirit-resist scaling 0.7->0.5, melee -10%) and Celeste (silence/cast range/ult) were nerfed, but Rat King — his other listed loss — was buffed, so the floor rises without a tier move — held D/stable."
+  },
+  "Deadman Danny": {
+   "trend": "stable",
+   "why": "Spirit mark-burster whose income route is the one that got richer — Spirit AoE clear on a Haunt cycle paying 71->85 with faster respawns — and who takes the full +4% base gun while keeping the marks. The three straight Strix Salvo cuts and 6.5m Chimera radius still cap the dive, and the respawn ramp now starting at 0% net-worth lead makes a whiffed dive costlier.",
+   "notes": "11-29 Minor: no direct change; Medium Haunt 71->85 with 1.5%/min growth and faster respawns refund his Spirit AoE clear, he is not on the exclusion list so he takes +4% base gun, and +25 base HP is a small buffer. The respawn ramp moving 15-30% -> 0-20% richer taxes his committed dives. S held, trend falling -> stable.\n11-26 Minor: Strix Salvo cooldown 25->26s and spirit scaling 0.681->0.62, Chimera Mk1 radius 8m->6.5m with a shorter air return after impact; Jettison Fuel and Strix Salvo now grant Spellslinger/Radiant Regeneration charges, and Close The Deal shows a health bar on low-HP enemies. Express Shot's growth cut trims the hybrid line — S -> A, trend falling.\n11-04 Minor: measured B -> S post-patch. Close The Deal execute +75->+55%, Strix Salvo spirit scaling -8%, Chimera Mk1 T2 heal 150->125 and heal scaling 2.0->1.7 — the dive-pick pays less and the mark no longer finishes targets above half HP."
+  },
+  "Violet": {
+   "notes": "11-29 Minor: no direct change; Medium Haunt 71->85 with 1.5%/min growth and faster respawns raise her AoE spirit clear income, crate respawn 180->165s supports the heavy-melee crate route she opens without a gun build, and nearby objective share 25->40% pays the Bell Tower/Sunken Plaza zone fights she wants. Baba's new light-melee spirit damage strengthens a listed frontline loss (41%). Held C/stable.\n11-27 Minor: no direct change; Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling strengthen a listed frontline loss (41% vs Baba), the only cross-hero pressure on her — held D, trend stable.\n11-04 Minor: no direct change; Healbane's stacked heal-cut ceiling 82.2->72% is the one item-side relief for her Radiant Regeneration/Mystic Regeneration/Healing Booster stack, while Baba's resist/melee cuts soften a listed loss and Rat King's buffs worsen another — held B, trend falling -> stable."
+  },
+  "Nurse Harrow": {
+   "trend": "stable",
+   "why": "Marksman-healer pinned to the Titanic Magazine mag-dump by -30% bullet velocity, and that close-range build is exactly where the +4% base gun and +25 HP land; Vindicta and Holliday, two of her four listed losses, sit on the exclusion list. Still 0 base regen on a 730-HP frame with no dash.",
+   "notes": "11-29 Minor: no direct change; not on the exclusion list so she takes the full +4% base gun on her mag-dump primary while Vindicta and Holliday gain nothing, and +25 base HP is a real buffer on a 0-regen 730-HP frame. The -30% bullet velocity from 11-26 is unchanged. A held, trend falling -> stable.\n11-26 Minor: bullet velocity -30% with steeper long-range falloff and Leech Therapy projectile speed -15%; Healing Needles no longer grants a Spellslinger/Radiant Regeneration charge. She is not on the excluded list, so she keeps the +5% bullet damage growth per boon, and health snacks 180->120s blunt the lane tax — A -> B, trend stable -> falling.\n11-04 Minor: B held. Bullet damage +8%, Lurking Terrors fear buildup 2->1.75s and vertical angle 50->65% — faster, wider lockdown steadies a falling A-tier; single-source anti-heal still answers her healing-based sustain."
+  }
+ },
+ "change_log": [
+  "Silver: why rewritten (full +4% base gun vs four excluded losing lanes, 165s crates); enabled_by +base gun and crate uptime; notes line added. D -> C, trend held rising.",
+  "Celeste: why rewritten (Haunt refund for AoE clear, +4% gun, Silver still buffed); notes line added. Trend held stable.",
+  "Rat King: trend rising -> stable (newly on base gun exclusion list; crate reprieve only partial); why rewritten around the gun-race loss and 25-min crate crossover; notes line added.",
+  "Baba: direct buffs recorded — light melee 26+0.32 spirit, Feed The Birds casts while meleeing; why, enabled_by and notes updated, last_changed_patch set. Trend held rising.",
+  "Solomon: why updated (Rat King now excluded, Celeste still gains); notes line added. Trend held stable.",
+  "Deadman Danny: trend falling -> stable (Haunt refund + full +4% gun offset by the 0%-start respawn tax); why rewritten; notes line added.",
+  "Violet: notes line added (Haunt income, 165s crates, 40% objective share, Baba buff hurts a listed loss). Trend held stable, why unchanged.",
+  "Nurse Harrow: trend falling -> stable (full +4% gun on mag-dump primary while Vindicta/Holliday excluded, +25 HP); why rewritten; notes line added."
+ ]
+}
