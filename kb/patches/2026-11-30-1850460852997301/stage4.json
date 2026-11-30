@@ -1,0 +1,157 @@
+{
+ "patch_size": "significant",
+ "size_why": "No map or objective rework, but the soul economy moves: Medium Haunt bounty 71->85 with faster respawns and 1.5%/min growth, objective bounty share 25->40%, troopers sieging structures after 10m, plus a broadened respawn tax and a net-worth-scaled Mid-Boss. That is a change in where souls come from and how leads are capped, not just tuning.",
+ "headline": "The jungle pays again, creep waves break structures on their own, and the team that gets ahead now pays a respawn tax for it.",
+ "meta_thesis": {
+  "previous": "Games were won by whoever opened the fight: damage amps fed every damage type, base HP was 8% lower, anti-burst items sat on long cooldowns, and the jungle was a sustain grind with thin comeback gold.",
+  "new": "Souls move out of hero contact and into PvE and structures: a richer, faster Haunt cycle plus trooper siege damage make farming and pushing the reliable income plan, while a respawn tax that starts at 0% net worth and a Mid-Boss that handicaps the leader cap the team that converts it. Fights still reward the opener, but the map clock now decides who is rich enough to take them.",
+  "relationship": "shift",
+  "why": "Medium Haunt 71->85 with 1.5%/min growth and 10-15s faster respawns, objective nearby share 25->40%, and troopers dealing up to +25% to objectives after 10m all raise non-combat income; the respawn ramp moving from 15-30% to 0-20% richer and the Mid-Boss roar scaling to 60% HP when ahead 15% are the brakes on it."
+ },
+ "winners": [
+  {
+   "hero": "Seven",
+   "why": "Medium Haunt 71->85, respawns 290->280s and 1.5%/min growth are pure profit for the fastest one-cycle clearer, refunding the 11-26 Haunt clear tax.",
+   "indirect": true
+  },
+  {
+   "hero": "Drifter",
+   "why": "Richer Haunts, crates at 165s on his heavy-melee route, and Warden (41%) and Kelvin (43%) both nerfed in lanes he loses.",
+   "indirect": true
+  },
+  {
+   "hero": "Baba",
+   "why": "Granny Long Legs light melee now deals 26+0.32 spirit (35% of heavy) and Feed The Birds casts while meleeing, on top of the S-tier wall she already was.",
+   "indirect": false
+  },
+  {
+   "hero": "Silver",
+   "why": "Takes the full +4% base gun while four of her five losing lanes (Lady Geist, Holliday, Haze, Abrams) sit on the exclusion list, plus denser crates.",
+   "indirect": true
+  },
+  {
+   "hero": "Graves",
+   "why": "Trooper siege partly refunds the 11-26 ghoul objective-damage cut and the 40% nearby share pays her directly for soloing a Walker.",
+   "indirect": true
+  }
+ ],
+ "losers": [
+  {
+   "hero": "Warden",
+   "why": "Last Stand hero lifesteal 90->70%, range 12->11m, DPS 70->65 and stamina cooldown 4.5->5.25s in one patch, and he is excluded from the +4% base gun.",
+   "indirect": false
+  },
+  {
+   "hero": "Kelvin",
+   "why": "Move speed 6.7->6.5m and Arctic Beam's slow and DPS now start at 25% and ramp over 2.5s, gutting his first-contact peel.",
+   "indirect": false
+  },
+  {
+   "hero": "Venator",
+   "why": "Second straight patch excluded from carry gun scaling (per-boon growth on 11-26, base gun +4% now) with no item compensation in an empty item list.",
+   "indirect": true
+  },
+  {
+   "hero": "Vyper",
+   "why": "On the exclusion list as a pure gun carry, so her lane opponents gain 4% base damage and she does not, and the respawn tax now starts at 0% net worth.",
+   "indirect": true
+  },
+  {
+   "hero": "Haze",
+   "why": "Excluded from the +4% base gun a second patch running while her lane opponents gained it and +25 HP.",
+   "indirect": true
+  }
+ ],
+ "non_obvious_calls": [
+  {
+   "claim": "The +4% base gun damage is a targeted lane-trade nerf, not a global buff: the 11-name exclusion list is the point.",
+   "why": "The five newly added names (Vyper, Kelvin, Lady Geist, Abrams, Rat King) are Valve admitting they already win the level-1 trade, so the patch narrows their edge instead of extending it.",
+   "confidence": 0.7
+  },
+  {
+   "claim": "Objective nearby bounty 25->40% kills the 'team takes the Walker, carry farms jungle' division of labour.",
+   "why": "The finisher now keeps 40% of the bounty, so solo pushers (Mirage, Graves) get paid directly and the farming teammate gets less than before.",
+   "confidence": 0.65
+  },
+  {
+   "claim": "Trooper siege damage makes lane defence a standing obligation rather than a decision.",
+   "why": "Troopers ramp from +0% at 10m to +25% to objectives at 30m, so a lane left unattended loses structures without a hero ever touching it.",
+   "confidence": 0.6
+  },
+  {
+   "claim": "The respawn tax broadening is a comeback lever with no new income attached, and it hits mobile assassins hardest.",
+   "why": "The ramp now starts at 0% richer instead of 15%, so an assassin who banks early kill gold pays a longer death timer the moment they are above the enemy average.",
+   "confidence": 0.6
+  },
+  {
+   "claim": "Mid-Boss is now a comeback objective, not a win-more objective.",
+   "why": "When ahead 15% the roar triggers at 60% HP and the rejuv crystal timer runs 9s instead of 7.5s, giving the behind team three extra seconds to deny it.",
+   "confidence": 0.55
+  }
+ ],
+ "uncertainties": [
+  "Whether the richer Haunt cycle actually shortens games or just feeds the same one-cycle clearers who were already farming it.",
+  "Whether the respawn tax broadening is felt at all or is cosmetic outside of high-net-worth carries.",
+  "How far Warden actually falls: the T2 +20% hero lifesteal restores most of the 90->70% cut, so the real loss may be the 1m range and the stamina cooldown.",
+  "Whether Silver's +4% base gun is enough to move her off D or just narrows the gap.",
+  "Whether the 40% nearby objective share is large enough to change rotations or only shifts a few hundred souls."
+ ],
+ "what_to_watch": [
+  "Seven's win rate and pick rate in week one — the cleanest read on whether the jungle refund is real.",
+  "Whether split pushers (Mirage, Graves) climb, which would confirm trooper siege plus the 40% share is a real win condition.",
+  "Warden's win rate after the Last Stand nerf, and whether builders move T2 to the front of the talent order.",
+  "Mid-Boss contest and Rejuv denial rates — if the 60% roar threshold is being exploited, the handicap is working.",
+  "Lane win rates for the 11 excluded heroes versus the rest, to test the targeted-nerf read on the base gun change."
+ ],
+ "biggest_changes": [
+  {
+   "kind": "system",
+   "subject": "Jungle economy (Haunts)",
+   "title": "Jungle pays 20% more and respawns faster",
+   "why": "Medium Haunt bounty 71->85 with 1.5%/min growth and 10-15s faster respawns makes a full camp cycle the best income on the map.",
+   "effect": "up"
+  },
+  {
+   "kind": "system",
+   "subject": "Objectives (Trooper siege damage)",
+   "title": "Creep waves now break structures after 10 minutes",
+   "why": "Troopers ramp from +0% at 10m to +25% damage to objectives at 30m, so an unattended lane loses structures on its own.",
+   "effect": "up"
+  },
+  {
+   "kind": "system",
+   "subject": "Objective bounty distribution",
+   "title": "Objective bounty now pays whoever is standing there",
+   "why": "Nearby bounty share rose 25%->40%, so the solo finisher keeps far more of a Guardian or Walker kill.",
+   "effect": "up"
+  },
+  {
+   "kind": "system",
+   "subject": "Respawn / anti-snowball",
+   "title": "Being ahead now costs you a longer respawn",
+   "why": "The extra respawn timer now ramps from 0% to 20% richer instead of 15% to 30%, so nearly anyone on the winning team pays it.",
+   "effect": "down"
+  },
+  {
+   "kind": "system",
+   "subject": "Mid-Boss",
+   "title": "Mid-Boss handicaps the team that is ahead",
+   "why": "When ahead 15% the roar triggers at 60% HP and the rejuv crystal timer runs 9s instead of 7.5s.",
+   "effect": "neutral"
+  },
+  {
+   "kind": "system",
+   "subject": "Base gun damage (global, with exclusion list)",
+   "title": "Base gun damage up 4%, but not for 11 heroes",
+   "why": "Every hero except an 11-name list gains 4% base gun damage, so the excluded gun and melee bullies fall behind in lane trades.",
+   "effect": "up"
+  },
+  {
+   "kind": "hero",
+   "subject": "Warden",
+   "title": "Warden's Last Stand loses its fight sustain",
+   "why": "Hero lifesteal 90%->70%, range 12m->11m and DPS 70->65, with T2's new +20% lifesteal only buying the old value back.",
+   "effect": "down"
+  }
+ ]
+}

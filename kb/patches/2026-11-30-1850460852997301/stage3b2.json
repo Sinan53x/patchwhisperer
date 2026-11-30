@@ -1,0 +1,317 @@
+{
+ "heroes": [
+  {
+   "hero": "Bebop",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Bebop is not on the 11-hero exclusion list, so the +4% base gun damage is a free lane-trade and gun-build gain while Holliday, Vyper and Wraith sit it out.",
+    "Kelvin — one of his five worst measured lanes at 47% — lost 0.2m move speed and had Arctic Beam's slow reworked to start at 25% of full value, so the dive-and-hook lane got softer.",
+    "Base gun +4% does nothing for the hook combo's spirit procs (Spirit Strike/Spirit Snatch already downgraded to Light Melee value on 11-26)."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Free 4% base gun and a weaker Kelvin lane; the hook and spread-corridor farming problem are untouched.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Calico",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She collects the +4% base gun damage (not on the exclusion list), but her primary melee-spirit shell (Melee Lifesteal/Spirit Strike/Cold Front) barely uses right-click.",
+    "Apollo's Riposte knockback lost horizontal distance (airtime unchanged), so the melee-proc parry that punishes her dive displaces her less — a small relief, not a lane flip.",
+    "Mobile assassin archetype is read down: the extra respawn time now starts at 0% net worth lead, so a kill-gold assassin pays a longer death timer the moment she is ahead."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Patch is a rounding error for her melee-spirit build; the respawn tax is the only real pressure.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Grey Talon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is not on the gun-damage exclusion list, so he takes the +4% base gun damage his max-range poke is built on.",
+    "Troopers deal 0% -> 25% more to objectives from 10m to 30m, and poke/siege is read up: he can pressure Guardians while the wave does the damage without standing in range.",
+    "Base health +25 is worth the most on low-HP flyers and buys him one extra hit in the first waves.",
+    "Both of his worst measured lanes are stable or relatively better: Abrams (37%) is excluded from the +4% gun damage, Kelvin (43%) lost move speed and had Arctic Beam's slow ramp reworked."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "+4% base gun and free structure pressure from waves; the Abrams and Yamato lanes are still unwinnable.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mo & Krill",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He takes the +4% base gun damage and +25 base health, but both are noise on a 25-ammo spirit tank whose damage is Scorn/Burrow.",
+    "Tank/frontline is read up on the richer Haunt cycle and 165s crate respawn, but nothing in his Spirit bruiser build actually routes camps or heavy-melee crates.",
+    "None of his five measured losses (Lash, Abrams, Bebop, Shiv, Haze) changed this patch, so the frontline pecking order is untouched."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Nothing moves for him: +4% gun is cosmetic on a spirit frontline and his losing lanes are unchanged.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Shiv",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "No item changes this patch, so his Radiant Regeneration/Mystic Regeneration/Spirit Lifesteal shell is exactly as trimmed by 10-30 — no further loss and no refund.",
+    "He gains the +4% base gun damage as a non-excluded hero, but his damage is Serrated Knives rage, not right-click.",
+    "Tank/frontline archetype is up on sustain-vs-Haunts and crate uptime, which is a rounding error for a bruiser with no farm route."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Patch passes him by: no kit or item movement, still the same 45.6% D-tier knife bruiser.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Ivy",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The +4% base gun damage lands directly on her primary Gun Ivy core (Monster Rounds/Extended Magazine/Titanic/Tesla) and she is not on the exclusion list.",
+    "+25 base health partially refunds the health-per-boon cut she took on 11-26, small but it is the exact stat that hurt her.",
+    "Counterweight: Seven — a measured 46% loss for her — is the patch's biggest jungle winner (Medium Haunt 71 -> 85, faster respawns, 1.5%/min growth) and also takes the +4% base gun."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Gun Ivy quietly gains 4% base gun and 25 HP; her Seven lane got worse from the Haunt payout.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Warden",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "moderate",
+   "confidence": 0.62,
+   "direct_reasons": [
+    "Last Stand hero lifesteal 90% -> 70% removes the fight-sustain that made him A-tier rising on 11-26; T2's new +20% only buys the old value back after the talent.",
+    "Last Stand range 12m -> 11m, base DPS 70 -> 65 and T2 DPS +50 -> +40 all shorten the ult's kill window in the same patch.",
+    "Stamina cooldown 4.5s -> 5.25s is a ~17% slower regen on the kiting resource his no-gap-closer kit survives on."
+   ],
+   "indirect_reasons": [
+    "He is on the 11-hero exclusion list, so he misses the +4% base gun damage that casters, tanks and supports in his lanes just picked up — a second straight relative loss for a gun carry.",
+    "+25 base health does almost nothing for a hero who already stacks +8% health per boon."
+   ],
+   "build_changes": [
+    "Take Last Stand T2 before any other talent: the +20% hero lifesteal restores the 90% he no longer has by default.",
+    "Value stamina items higher (Extra Stamina, Kinetic Dash) now that base stamina cooldown is 5.25s — his kiting window is one dash shorter.",
+    "Treat Last Stand as a 11m threat radius: he must commit further in before popping it, so Warp Stone/Fleetfoot repositions matter more than ult range."
+   ],
+   "tier_before": "A",
+   "tier_after": "B",
+   "one_liner": "Last Stand lifesteal 90->70% and 1m shorter: T2 is now mandatory for the ult to tank anything.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "Stamina cooldown",
+     "old": "4.5s",
+     "new": "5.25s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Ult range",
+     "old": "12m",
+     "new": "11m",
+     "text": null,
+     "effect": "bad",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Ult DPS",
+     "old": "70",
+     "new": "65",
+     "text": null,
+     "effect": "bad",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "Hero lifesteal",
+     "old": "90%",
+     "new": "70%",
+     "text": null,
+     "effect": "bad",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "T2 lifesteal",
+     "old": null,
+     "new": null,
+     "text": "+20% hero lifesteal added",
+     "effect": "good",
+     "ability": "Last Stand"
+    },
+    {
+     "label": "T2 DPS",
+     "old": "+50",
+     "new": "+40",
+     "text": null,
+     "effect": "bad",
+     "ability": "Last Stand"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Yamato",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71 -> 85 with 1.5%/min growth and 10-15s faster respawns is a direct income buff to the camp-clear identity her kit is built on.",
+    "The +4% base gun damage feeds her primary on-hit line (Mystic Shot/Restorative Shot/Spirit Strike weave) rather than a pure gun build, so it is a real but small gain.",
+    "Mobile assassin archetype is read down: the broadened respawn tax from 0% net worth lead makes her early kill gold cost more on death."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Richer Haunt cycle pays her camp clear, but 23m Flying Slash reach still caps her at D.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lash",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is not on the exclusion list, so the +4% base gun damage props up the Gun Lash variant (Headshot Booster/Headhunter/Sharpshooter) that is still near half his games.",
+    "Mobile assassin is read down: the extra respawn time now ramps from 0% net worth lead, so the kill-gold lead his Ground Strike picks generate raises his own death tax.",
+    "Seven — a measured 49% loss for him — is the patch's biggest jungle winner and also takes the +4% base gun, growing a lane he already loses."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Gun Lash gets 4% base damage; the only real cost is a longer respawn timer once he is ahead.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Viscous",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is not on the exclusion list, so the +4% base gun damage slightly thickens the weapon half of his spirit-hybrid shell (High-Velocity Rounds/Mystic Shot/Express Shot).",
+    "+25 base health and the tank/frontline archetype read-up (sustain into the richer Haunt cycle) are marginal for a hero who does not route camps.",
+    "None of his listed counters (Lash, Mo & Krill, Drifter, Silver) changed, so his worst interactions are frozen."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "A 4% base gun bump on the weakest half of his hybrid shell; Cube play is unchanged.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Pocket",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Kelvin — his worst measured lane at 38% — lost 0.2m move speed and had Arctic Beam's slow/fire-rate ramp reworked to start at 25% of full value, so the lane that ended him has less stick.",
+    "The +4% base gun damage and +25 base health are both worth more on a low-HP spirit carry than on the tanks in the patch, though Affliction is the damage.",
+    "Spirit carry is read up on the richer Haunt cycle, but his clear is Monster Rounds/Cultist Sacrifice splash, not a one-cycle camp engine — he gets a fraction of Seven's gain."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "His worst lane (Kelvin, 38%) got trimmed; the Affliction ramp still arrives too late for this tempo.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mirage",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Troopers now deal +0% at 10m ramping to +25% to objectives at 30m, so his pushed sidelane waves crack Guardians and Walkers without him — the split-push archetype is read up moderate.",
+    "Objective nearby bounty share 25% -> 40% pays the hero who actually solos a Walker; that is his entire map plan, and the old 'team takes it, carry farms' split no longer dilutes him.",
+    "He is not on the exclusion list, so +4% base gun damage helps the attack-speed variant (Monster Rounds/Kinetic Dash/Titanic/Ricochet).",
+    "Warden — named among the ranged gun carries that beat him — ate a moderate Last Stand nerf (lifesteal 90->70%, range 12->11m)."
+   ],
+   "build_changes": [
+    "Push waves one wave earlier than usual: after 10m a lane you leave keeps dealing structure damage, so rotate off the crash instead of holding it.",
+    "Solo the Walker rather than joining a five-man: the 40% nearby share now pays the finisher, not the group."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Split-push finally converts: his waves chip structures and he keeps 40% of the Walker bounty.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

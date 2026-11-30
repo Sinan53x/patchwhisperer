@@ -1,0 +1,309 @@
+{
+ "heroes": [
+  {
+   "hero": "Vyper",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Vyper is on the 11-name base gun damage exclusion list, so the +4% goes to her lane opponents and not to a pure gun carry.",
+    "Reading the list as intent, she is one of the five newly added names — Valve already rates her level-1 trade, which is why she does not get the buff.",
+    "Medium Haunt bounty 71->85 and 165s crates do little for a gun build with no heavy melee on the crate route.",
+    "The respawn tax now starts at 0% net worth lead, so a dive carry who banks early kill gold pays a longer death timer."
+   ],
+   "build_changes": [
+    "Do not plan to win the level-1 trade on base damage; play for the Close Quarters/Rapid Rounds spike instead.",
+    "Split Shot is the only thing that makes the richer Haunt cycle worth taking between waves — sweep camps instead of contesting a lane you now lose on paper."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Off the +4% base gun list while her lane opponents get it — the level-1 trade gets harder.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Sinclair",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is not excluded from the +4% base gun damage, so his ~79% HVR/Opening Rounds lane opener gets the full buff.",
+    "Flat +25 base HP is worth most on a low-HP caster frame that dies to one burst rotation.",
+    "Troopers now deal up to +25% to objectives after 10m, and Vexing Bolt already does full structure damage — his siege is wave-backed now.",
+    "The patch still pushes tempo, which works against a kit whose engage arrives late."
+   ],
+   "build_changes": [
+    "Keep the cheap HVR/Opening Rounds package but drop it at the spirit pivot as before — the buff only funds lane, not a gun line."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Collects the +4% gun and +25 HP, but his kit still arrives late for a faster clock.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mina",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She collects the +4% base gun damage and +25 HP that 11 heroes, including Warden, do not get.",
+    "Medium Haunt bounty 71->85 with 1.5%/min growth pays her grouped-camp AoE clear on the route she already runs.",
+    "Warden — a listed loss at 43% — took stamina cooldown 4.5->5.25s, Last Stand range 12->11m, DPS 70->65 and hero lifesteal 90->70%.",
+    "The respawn tax starting at 0% net worth lead is a small tax on the early pick gold her dive earns."
+   ],
+   "build_changes": [
+    "No swap: Dispel Magic at 52s is still a single cleanse per fight, so plan the dive around one dispel rather than two."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Warden's Last Stand nerf eases a losing lane; the gun and HP nudges are gravy.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Drifter",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.65,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is not on the base gun exclusion list, a small gain on the only ranged item in his core (Stalker) and on lane trades.",
+    "Medium Haunt bounty 71->85 with faster respawns rewards a bruiser who clears camps at full HP off Melee Lifesteal.",
+    "Crate respawn 180->165s thickens the heavy-melee crate route only he and a few others can take.",
+    "Warden (41%, his worst lane) lost Last Stand lifesteal 90->70%, 1m range, 5 DPS and 0.75s of stamina cooldown; Kelvin (43%) lost 0.2m move speed and his Arctic Beam slow now starts at 25% and ramps over 2.5s.",
+    "Apollo's Riposte knockback covers less horizontal ground for the same airtime, softening the melee-proc tax on his brawl."
+   ],
+   "build_changes": [
+    "Sweep Tough Crates between Haunt pulls on the 165s timer — it is now a scheduled income line, not an opportunistic one.",
+    "Keep Melee Lifesteal first; the harder camps make sustain the farm stat, not damage."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Richer Haunts, faster crates, and Warden/Kelvin nerfs land squarely on his losing lanes.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Venator",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Venator is on the 11-name base gun damage exclusion list — the second straight patch he misses carry gun scaling after the +5% per-boon growth exclusion.",
+    "His gun-bruiser core (Close Quarters, Battle Vest, Bullet Lifesteal, Berserker) has no item compensation; this patch's item list is empty.",
+    "Nearby objective bounty share 25->40% rewards the hero who finishes the structure, which is a small help to his grenade/zone push.",
+    "The respawn tax now starting at 0% net worth lead hits a well-farming front-liner."
+   ],
+   "build_changes": [
+    "Lean the lane on Weakening Headshot and Battle Vest rather than base gun damage — you can no longer out-trade on raw bullet baseline.",
+    "Hold the Grenade pivot; the anti-tank finisher is unaffected by the gun exclusion."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Second patch excluded from carry gun scaling; his lane damage falls further behind.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Victor",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not excluded from the +4% base gun damage, so his HVR/Opening Rounds weapon-tempo start (40% share, best WR cluster) gets stronger.",
+    "Medium Haunt bounty 71->85 with 1.5%/min growth pays a sustain frontline that clears camps without backing.",
+    "Flat +25 base HP is negligible on a tank but costs him nothing.",
+    "Mid-Boss now roars at 60% HP and hands a 9s crystal timer to the team that is ahead, which is a small brake on the leads his grind-down shell builds."
+   ],
+   "build_changes": [
+    "Take the richer Haunt cycle on rotation; Torment Pulse/Escalating Exposure clear it at full HP, so the +20% Medium Haunt bounty is nearly free income."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Untouched, and the richer jungle pays a frontline that clears it at full HP.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paige",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She is not on the exclusion list, so the +4% base gun damage partly repays the 10-30 bullet 35->32 cut on the hero whose identity is lane pressure.",
+    "Crate respawn 180->165s makes her ~2:30 crate route slightly denser on the same 36+4.0/min payout.",
+    "Troopers deal up to +25% to objectives after 10m, so the lane pressure she wins now converts into structure damage without her standing there.",
+    "The respawn tax starting at 0% net worth lead barely touches a support who rarely tops the net-worth chart."
+   ],
+   "build_changes": [
+    "The HVR/Opening Rounds opener is stronger again — keep buying both, and keep the crate sweep timed to the shorter respawn."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "The +4% base gun repays her 10-30 bullet cut; lane pressure stays top tier.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "The Doorman",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He buys no weapon items, so the +4% base gun damage he is eligible for is close to dead weight while casters who open HVR bank it.",
+    "Medium Haunt bounty 71->85 and 1.5%/min growth help the charge-AoE Bell build clear the richer cycle.",
+    "Flat +25 base HP is worth more on his low-HP frame than on a tank.",
+    "The clock gets faster (Haunt income, trooper siege damage) while his setup still arrives late — the tempo shift is against him."
+   ],
+   "build_changes": [
+    "Extra Charge/Rapid Recharge stay core for Bell, not for the Door Recall rotation that lost charge refunding on 11-26."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No weapon items to use the +4%, and the faster clock still beats his setup.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Billy",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Billy is on the 11-name +4% base gun exclusion list, a real cost for a point-blank lane bully whose damage is Close Quarters gun plus melee.",
+    "Crate respawn 180->165s feeds his heavy-melee route along with the richer Haunt cycle.",
+    "Warden (41%, his worst lane) lost Last Stand lifesteal 90->70%, 1m range, 5 DPS and gained 0.75s stamina cooldown; Kelvin (40%) lost 0.2m move speed and his Arctic Beam slow now starts at 25% and ramps.",
+    "The respawn tax now starting at 0% net worth lead taxes the early lane lead he converts.",
+    "Paige, a listed loss at 47%, got the +4% base gun he did not."
+   ],
+   "build_changes": [
+    "Shift lane value off base gun onto Blasted uptime and Spirit Snatch conversions; the exclusion narrows the free right-click trade."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Off the gun list, but Warden and Kelvin both got nerfed in lanes he loses.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Graves",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She is not on the exclusion list, so her gun gets the +4% base damage on top of the +5% per-boon growth she already kept.",
+    "Troopers deal +0%->+25% to objectives after 10m, which partly refunds the 11-26 ghoul -25% objective damage on her split push.",
+    "Nearby objective bounty share 25->40% pays her directly for soloing a Walker — exactly the split-push pattern her kit runs.",
+    "The respawn tax now ramping from 0% net worth lead means the richest carry on the winning team pays the longest death timer.",
+    "None of her mobile-assassin counters (Holliday, Lash, Yamato, Calico, Drifter) were weakened, and Mina got slightly better."
+   ],
+   "build_changes": [
+    "Time the Jar of Dead wave with the post-10m trooper siege and take the Walker yourself for the 40% nearby share instead of splitting it.",
+    "Do not chain crate routes at low HP — Barrel Mimic and her two-stamina frame still punish it."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Split push pays more from trooper siege and solo bounty, but her lead now pays respawn tax.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Apollo",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [
+    "Riposte's knockback loses horizontal distance with airtime unchanged, so the parry buys the same time but displaces the parried target less."
+   ],
+   "indirect_reasons": [
+    "He is not on the base gun exclusion list, but his primary spirit build buys no weapon items, so the +4% base gun damage is near-worthless to him while enemy laners bank it.",
+    "Flat +25 base HP and the richer Haunt cycle (Medium Haunt 71->85) are small positives for a frontline that wants longer fights.",
+    "Vyper, whom his Riposte counters, gets slightly more freedom to dive now that the knockback covers less ground."
+   ],
+   "build_changes": [
+    "Nothing to swap — Riposte is still the melee-trade tool; just expect to chase a step further after a successful parry."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Riposte pushes less horizontally for the same airtime; a small trim on his lane tool.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Knockback",
+     "old": null,
+     "new": null,
+     "text": "Less horizontal distance, airtime unchanged",
+     "effect": "bad",
+     "ability": "Riposte"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Rem",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not excluded from the +4% base gun damage, so his HVR/Opening Rounds lane package gets a small lift.",
+    "Medium Haunt bounty 71->85 and faster respawns make the harder camps worth healing through, and a percent-max-HP heal gains value exactly where the team bleeds HP.",
+    "Flat +25 base HP matters most on his low-HP frame.",
+    "Nothing here addresses his only measured loss (Haze 46%), and the tempo shift still ends fights before his sustain pays."
+   ],
+   "build_changes": [
+    "Heal your jungler through the richer Haunt cycle rather than only lane — the percent-max-HP heal is now a farm-enabler, not just a lane tool."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Harder camps make his max-HP heal worth more; he still loses the heal slot to Ivy.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

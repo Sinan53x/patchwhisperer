@@ -1,0 +1,158 @@
+{
+ "systems_changed": [
+  {
+   "system": "Jungle economy (Haunts)",
+   "change_summary": "Haunts pay more and come back faster: Medium Haunt bounty 71->85 (+20%), growth per minute 1.08%->1.5% (~9.5% more at 30 min), Medium/Hard respawns cut 10-15s, and Haunted Souls secure rate +7%. One full jungle cycle is now the best souls-per-minute source on the map that does not require hero contact.",
+   "driving_changes": [
+    "Haunts bounty growth per minute increased from 1.08% to 1.5% (~9.5% more souls per haunt when killed at 30 min)",
+    "Medium Haunts bounty increased from 71 to 85",
+    "Medium Haunts bounty respawn time reduced from 290s to 280s",
+    "Hard Haunts bounty respawn time reduced from 335s to 320s",
+    "Haunted Souls secure rate increased by 7%"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Farming the jungle is a real income plan again, partially refunding the 11-26 Haunt buff (+30% ability damage, +10% spirit resist) that taxed camp clearers. The +7% secure rate also lowers the cost of a sloppy clear and shrinks the window for enemies to deny Haunted Souls."
+  },
+  {
+   "system": "Crates / breakables",
+   "change_summary": "Tough Crates respawn 180s->165s, roughly +9% crate uptime on the 36+4.0/min payout. Small, but it is pure Heavy-Melee-gated income that stacks on top of the richer Haunt cycle.",
+   "driving_changes": [
+    "Crates: Respawn time reduced from 180s to 165s"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Heavy-melee heroes get a slightly denser farm route; the crates are now worth sweeping on the way between camps rather than only when convenient."
+  },
+  {
+   "system": "Objective bounty distribution",
+   "change_summary": "The share of objective bounty paid to nearby heroes rose 25%->40%. Income from a Guardian/Walker now concentrates on whoever is actually standing there instead of spreading across the team.",
+   "driving_changes": [
+    "Objectives nearby bounty split share increased from 25% to 40% (for example a solo player killing a walker gets a bigger share of the bounty now)"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Punishes the teammate farming jungle while the team takes a Walker and rewards the player who breaks off to finish structures, especially the solo laner. Expect more contested objective timings and less value in 'team takes objective, carry farms' division of labour."
+  },
+  {
+   "system": "Objectives (Trooper siege damage)",
+   "change_summary": "Troopers deal +0% at 10m ramping to +25% to objectives at 30m (Patron excluded). Creep waves now crack Guardians and Walkers on their own.",
+   "driving_changes": [
+    "Troopers now deal increased damage to objectives after 10m, ramping from +0% at 10m to +25% at 30m (does not apply to the Patron)"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Leaving a lane unattended past 10m loses structures without a hero ever touching them; pushing waves is now objective pressure. Secondarily it means a team can chip structures while fighting elsewhere, so the map clock speeds up and defence becomes a standing obligation rather than a decision."
+  },
+  {
+   "system": "Respawn / anti-snowball",
+   "change_summary": "The extra respawn time for players above the enemy team's average net worth now ramps from 0% to 20% richer instead of 15% to 30%. Nearly anyone on the winning team now pays the tax, and it hits maximum at a much smaller lead.",
+   "driving_changes": [
+    "Extra respawn time for players richer than the enemy team's average net worth now ramps from 0% to 20% richer (instead of 15% to 30%, reminder that this doesn't kick in until 10m and ramps up fully by 25m)"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "The leading team's carry dying is now expensive almost from the moment they pull ahead, so post-10m deaths punish the team that is winning, not just the one that is far ahead. Trade-focused play while ahead gets riskier; the correction is a straight comeback lever with no new income attached."
+  },
+  {
+   "system": "Mid-Boss",
+   "change_summary": "Roar HP threshold and rejuv crystal timer now scale with net worth lead: behind 15% -> roar at 10% HP, 6s timer; ahead 15% -> roar at 60% HP, 9s timer; even stays 30% / 7.5s. The boss fights back harder against the richer team and hands them a longer, more contestable drop.",
+   "driving_changes": [
+    "Mid-Boss: Roar HP threshold and rejuv crystal drop timer now depend on the net worth lead of the team, ranging from -15% to +15% NW. When behind 15% the roar is at 10% and timer at 6s. When ahead 15% the roar is at 60% and timer at 9s. Still at 30% and 7.5s when teams are even.",
+    "Mid-Boss: The HUD health bar now has a marker showing the health at which your team will trigger the roar."
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Mid-Boss becomes a comeback objective: the team that is ahead eats an early, disruptive roar and gives the behind team three extra seconds to reach and deny the Rejuv. The HUD marker is pure QoL, but it lets a team time a burst to skip the roar window they see coming."
+  },
+  {
+   "system": "Base gun damage (global, with exclusion list)",
+   "change_summary": "Base gun damage +4% for every hero except an 11-name list. That list covers the six carries already excluded from per-boon bullet growth in 11-26 (Haze, Holliday, Venator, Vindicta, Warden, Wraith) plus Vyper, Kelvin, Lady Geist, Abrams and Rat King. This is not a flat buff; it is a relative shift away from the gun/melee lane bullies.",
+   "driving_changes": [
+    "Base gun damage increased by 4% (except for Haze, Holliday, Venator, Vindicta, Warden, Wraith, Vyper, Kelvin, Lady Geist, Abrams and Rat King)"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Lane trading swings toward the casters, tanks and supports who got the 4%: they last-hit and harass better while the 11 excluded heroes trade from a baseline that has now been passed twice. Reading the list as intent, the five new exclusions (Vyper, Kelvin, Lady Geist, Abrams, Rat King) are the heroes Valve judged to be winning the level-1 trade check already."
+  },
+  {
+   "system": "Base health",
+   "change_summary": "Flat +25 base health, a token walk-back of the -8% base HP cut from 11-26. Because it is flat and not percentage, it is a level-1 buffer that fades as boons stack.",
+   "driving_changes": [
+    "Base health increased by 25"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Worth roughly 4% of a level-1 HP bar on the lowest-HP heroes and under 2% on a tank, so it mostly buys low-HP casters and flyers one extra hit in the first two waves and does essentially nothing after the lane phase."
+  },
+  {
+   "system": "Matchmaking / ranked access",
+   "change_summary": "Ranked hero unlock cost cut 35->30 points. No in-game consequence, only a wider and faster-arriving ranked hero pool.",
+   "driving_changes": [
+    "Points required to unlock a hero for Ranked reduced from 35 to 30"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Slightly more off-pool picks in ranked and less pre-queue friction; expect a marginal dip in average hero mastery for the first week after the patch."
+  }
+ ],
+ "tempo_shift": {
+  "direction": "toward_tempo",
+  "confidence": 0.55,
+  "why": "Soul income is up on every non-combat source (Medium Haunts +20%, growth to 1.5%/min, crates, 40% objective share) and Troopers crack structures on their own after 10m, so games should shorten. But the broadened respawn tax from 0% richer and the Mid-Boss handicap on the leader are deliberate brakes, so this is a faster clock that caps runaway leads rather than a pure snowball patch."
+ },
+ "archetype_effects": [
+  {
+   "archetype": "split pusher",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Troopers +0->+25% objective damage after 10m plus the 25%->40% nearby bounty share means soloing a Walker pays the pusher directly instead of spreading it."
+  },
+  {
+   "archetype": "spirit carry",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Medium Haunt bounty 71->85 with faster respawns and 1.5%/min growth is a direct refund of the 11-26 Haunt clear tax on the heroes who one-cycle camps (Seven, McGinnis, Infernus)."
+  },
+  {
+   "archetype": "burst caster",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "They collect the +4% base gun damage and +25 HP that the 11 excluded heroes do not, improving last-hits and level-1 trades without touching ability damage."
+  },
+  {
+   "archetype": "tank/frontline",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Sustain shells clear the richer Haunt cycle without backing, and the 165s crate respawn feeds the heavy-melee heroes who can break them; Baba and Mo & Krill also get the +4% base gun while Abrams is excluded."
+  },
+  {
+   "archetype": "gun carry",
+   "direction": "down",
+   "magnitude": "minor",
+   "why": "Haze, Holliday, Venator, Vindicta and Wraith miss the +4% base gun damage a second patch running while their lane opponents gained it and +25 HP."
+  },
+  {
+   "archetype": "lane bully",
+   "direction": "down",
+   "magnitude": "minor",
+   "why": "The strongest lane bullies sit on the exclusion list (Holliday, Vyper, Wraith, Lady Geist, Abrams), so the patch narrows their trade edge rather than extending it."
+  },
+  {
+   "archetype": "poke/siege",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Troopers chipping objectives after 10m lets a poke comp pressure structures from range while the wave does the damage, and Grey Talon is not on the gun-damage exclusion list."
+  },
+  {
+   "archetype": "mobile assassin",
+   "direction": "down",
+   "magnitude": "minor",
+   "why": "The respawn tax now starts at 0% net worth lead, so an assassin who gets early kill gold pays a longer death timer the moment they are above the enemy average."
+  },
+  {
+   "archetype": "late scaler",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "why": "The richer, faster-respawning jungle raises their income curve, but Trooper siege damage and the Mid-Boss handicap shorten the window in which a late build pays off."
+  },
+  {
+   "archetype": "support/healer",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "why": "Kelvin is off the gun-damage list and nothing touches heal output; the 40% nearby objective share only slightly favours supports who are present at structure kills."
+  }
+ ],
+ "intent_read": "Valve is moving soul income out of hero kills and passive lane farm and into the jungle and structures, then taxing the team that converts those souls into a lead. The Mid-Boss handicap and the respawn-timer broadening are explicit comeback brakes on a leader, while the 11-name gun-damage exclusion list reads as a targeted lane-trade correction so the same gun and melee bullies do not compound a second baseline buff."
+}

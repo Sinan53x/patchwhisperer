@@ -1,0 +1,226 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not on the base gun damage exclusion list, so she takes the full +4% base gun damage on a gun-primary build.",
+    "Four of her five losing lanes (Lady Geist, Holliday, Haze, Abrams) are on that exclusion list and gain nothing, so the trade gap narrows.",
+    "Crate respawn 180->165s raises Tough Crate uptime on the heavy-melee route her Melee Lifesteal/Stalker core already runs.",
+    "Objective nearby bounty share 25->40% pays the frontline who actually stands on the Walker instead of the carry farming jungle.",
+    "Troopers now deal +0->+25% to objectives after 10m, so her lane push converts to structure damage without committing."
+   ],
+   "build_changes": [
+    "No swap needed: the +4% base gun rewards the existing Restorative Shot/Point Blank gun-tank core over the Cold Front utility splash.",
+    "Keep Hunter's Aura as an LOS-fight item only; the buff does not restore its through-wall shred."
+   ],
+   "tier_before": "D",
+   "tier_after": "C",
+   "one_liner": "Takes the +4% base gun four of her losing lanes miss, plus denser crates — the gun tank finally gains ground.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71->85 with 1.5%/min growth and faster respawns refunds the AoE camp clear the 11-26 Haunt buff taxed.",
+    "Not on the exclusion list, so she takes +4% base gun damage, though her damage is spirit and the gain is small.",
+    "Silver — her grounding counter — gains the +4% base gun and denser crates, so the anti-air tax on her gets no relief.",
+    "Base health +25 is a level-1 buffer on a low-HP flyer and fades once boons stack."
+   ],
+   "build_changes": [
+    "Torment Pulse/Greater Expansion AoE clear is worth more now — take the jungle route earlier than the 11-26 read suggested.",
+    "Spirit Lifesteal + Torment Pulse stays the sustain layer; nothing here revives Radiant Regeneration."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Richer Haunts refund her AoE farm and she takes the +4% gun, but Silver's buff keeps the anti-air tax on.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "On the base gun damage exclusion list, so he misses the +4% every non-excluded laner gains — a relative loss for a gun-primary bruiser.",
+    "Crate respawn 180->165s partially repays the 11-26 crate payout cut on his heavy-melee route.",
+    "Objective nearby bounty share 25->40% pays him for the hub fights his banner ult forces.",
+    "Kelvin's Arctic Beam slow now starts at 25% and ramps over 2.5s instead of starting high, softening a listed sustain counter.",
+    "The respawn tax now starts at 0% net worth lead, so his frontline deaths cost more once his team is ahead."
+   ],
+   "build_changes": [
+    "Crate sweeps are a live mid-game line again at 165s respawns, but keep lane and Haunt income first until the ~25-minute crossover.",
+    "No item swap; the gun-bruiser core is untouched, he just trades from a baseline everyone else moved past."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Excluded from the +4% base gun while his lane opponents gain it; faster crates only partly repay the S-tier bruiser.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.7,
+   "direct_reasons": [
+    "Granny Long Legs light melee now deals 26+0.32 spirit damage, 35% of the heavy-melee value, adding spirit damage to every melee trade and crate clear.",
+    "Feed The Birds can be cast while meleeing, removing the window where she had to stand still mid-channel."
+   ],
+   "indirect_reasons": [
+    "Crate respawn 180->165s raises uptime on the Tough Crates her heavy melee opens.",
+    "Medium Haunt bounty 71->85 with faster respawns feeds the Granny Long Legs + regen camp clear she already runs.",
+    "Not on the exclusion list, so she takes +4% base gun damage, minor on a spirit build.",
+    "Kelvin's move speed 6.7->6.5m and ramping Arctic Beam slow trim one of the sustain supports that neutralizes her grind."
+   ],
+   "build_changes": [
+    "Light melee is now a real damage button, not just a crate opener — weave it between Threadsap casts instead of holding for heavy.",
+    "Feed The Birds is safer to cast inside a brawl; stop treating it as a standoff-only tool."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Light melee adds spirit damage and she can melee during Feed The Birds — the S-tier tank trades better.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Light melee",
+     "old": null,
+     "new": null,
+     "text": "Now also deals spirit damage (35% of heavy)",
+     "effect": "good",
+     "ability": "Granny Long Legs"
+    },
+    {
+     "label": "Cast freedom",
+     "old": null,
+     "new": null,
+     "text": "Can melee while casting",
+     "effect": "good",
+     "ability": "Feed The Birds"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not on the exclusion list, so he takes +4% base gun damage, which mostly props up his HVR/Opening Rounds lane crutch.",
+    "Crate respawn 180->165s raises uptime on the 58-soul Tough Crates his 116 heavy melee opens.",
+    "Objective nearby bounty share 25->40% pays the zone controller who is actually standing at the structure.",
+    "Base health +25 is a small buffer on a low-HP support and does nothing after lane phase."
+   ],
+   "build_changes": [
+    "None — the Superior Cooldown/Greater Expansion/Compress Cooldown core is untouched; the gun lane stays a crutch, not a carry path."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Takes the +4% base gun, +25 HP and faster crates — small help for a C-tier zone support with no real change.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71->85 with 1.5%/min growth and faster respawns feeds his spirit AoE camp clear, his listed fastest income route.",
+    "Not on the exclusion list: +4% base gun damage helps the hybrid charged-shot line and lane poke.",
+    "The respawn tax now starts at 0% net worth lead, so an assassin holding early kill gold pays longer death timers on a whiffed dive.",
+    "Silver — his grounding counter — gains the +4% base gun and denser crates, so the anti-air answer got better, not worse."
+   ],
+   "build_changes": [
+    "Lean on the Mystic Burst/Mystic Expansion AoE clear earlier; the Express Shot hybrid line stays the weaker path.",
+    "Reactive Barrier and Grit stay glued in — the wider respawn tax makes a bad dive costlier."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Richer Haunt camps refund his AoE farm and he takes the +4% gun, but the wider respawn tax punishes his dives.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71->85 and faster respawns raise the value of her AoE spirit clear, her listed fastest income.",
+    "Crate respawn 180->165s raises uptime on the Tough Crates her 116 heavy melee opens without a gun build.",
+    "Objective nearby bounty share 25->40% pays her for the Bell Tower/Sunken Plaza zone fights she wants to force.",
+    "Baba's Granny Long Legs and Feed The Birds buffs add to the frontline HP stacks her DoT cannot chew through.",
+    "The +4% base gun damage does essentially nothing for a spirit-only kit."
+   ],
+   "build_changes": [
+    "None — Superior Cooldown/Boundless Spirit remain the only purchases above her baseline; Tankbuster stays the mid-game slot into the frontline meta."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Haunt income and faster crates feed her AoE clear; the +4% gun does nothing for a spirit-only kit.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not on the exclusion list: +4% base gun damage lands on her mag-dump gun primary, the build that actually carries her.",
+    "Vindicta and Holliday, two of her four losing lanes, are on the exclusion list and gain nothing from the 4%.",
+    "Ivy, another listed loss, is not excluded and takes the +4% base gun.",
+    "Objective nearby bounty share 25->40% pays the healer who stands with the team at structure kills.",
+    "Base health +25 is a real buffer on a 0-regen 730-HP frame."
+   ],
+   "build_changes": [
+    "No swap; the +4% base gun slightly raises the value of Titanic Magazine uptime over the spirit cooldown line.",
+    "Keep playing close — the -30% bullet velocity from 11-26 is unchanged."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "The +4% base gun lands on her mag-dump primary while Vindicta and Holliday stay excluded — a quiet lane gain.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "watch",
+   "one_liner": "Second patch outside carry gun scaling; lane trades keep thinning.",
+   "direct": "No direct changes.",
+   "indirect": "He is on the 11-name exclusion list again, so every non-excluded lane opponent gets +4% base gun he does not — his gun-bruiser core gets no item compensation in an empty item list. The 25->40% objective share is a small gift to his grenade zone push.",
+   "build_adjustments": [
+    "Win lane on Weakening Headshot and Battle Vest, not raw bullet baseline.",
+    "Hold the Grenade pivot; the anti-tank finisher is untouched by the exclusion."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Haze",
+   "verdict": "watch",
+   "one_liner": "Everyone else's gun baseline rose again; hers didn't.",
+   "direct": "No direct changes.",
+   "indirect": "Excluded from the +4% base gun a second patch running while her lane opponents took it plus +25 HP — a pure relative loss on a hero whose whole identity is the auto attack. The 40% nearby objective share also devalues farming while the team takes a Walker.",
+   "build_adjustments": [],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "watch",
+   "one_liner": "A Card Trick T3 rate buff doesn't repair the 11-26 kiting gutting.",
+   "direct": "Card Trick T3 now also grants +8% card generation, a late ability-cycle buff.",
+   "indirect": "She is on the exclusion list while lane opponents gained +4% base gun; +25 base HP is a thin buffer on a low-HP carry. Nothing in the item pool moved to help her.",
+   "build_adjustments": [
+    "Card Trick T3 is now a real pickup on the spirit on-hit line; still take the gun core first."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Warden",
+   "verdict": "watch",
+   "one_liner": "Last Stand lifesteal 90->70% and 1m shorter: T2 is now mandatory.",
+   "direct": "Hero lifesteal 90->70%, range 12->11m, base DPS 70->65 and T2 DPS +50->+40 all shrink the same ult, and stamina cooldown 4.5->5.25s is ~17% slower kiting. The new T2 +20% hero lifesteal only buys back what he just lost.",
+   "indirect": "He is on the exclusion list, so casters and tanks in his lane took +4% base gun he did not. +25 base HP is noise next to his +8% health per boon.",
+   "build_adjustments": [
+    "Take Last Stand T2 before any other talent.",
+    "Value Extra Stamina/Kinetic Dash higher now that base stamina cooldown is 5.25s.",
+    "Treat the ult as an 11m commit; Warp Stone/Fleetfoot repositions matter more than ult range."
+   ],
+   "confidence": 0.62
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "keep",
+   "one_liner": "Nothing moved for him — still the same 45.6% knife bruiser.",
+   "direct": "No direct changes.",
+   "indirect": "No item changes, so his regen/lifesteal shell is exactly as trimmed by 11-26 — no further loss and no refund. He collects the +4% base gun as a non-excluded hero, but his damage is Serrated Knives rage, not right-click.",
+   "build_adjustments": [],
+   "confidence": 0.4
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "keep",
+   "one_liner": "Richer Haunt cycle pays her camp clear; 23m Flying Slash still caps her.",
+   "direct": "No direct changes.",
+   "indirect": "Medium Haunt 71->85 with 1.5%/min growth and 10-15s faster respawns is straight income to her farm identity, and she takes the +4% base gun on her on-hit weave. The respawn tax starting at 0% net worth lead taxes her early kill gold.",
+   "build_adjustments": [],
+   "confidence": 0.4
+  },
+  {
+   "hero": "Mina",
+   "verdict": "keep",
+   "one_liner": "Warden's nerf eases a losing lane; gun and HP nudges are gravy.",
+   "direct": "No direct changes.",
+   "indirect": "She takes +4% base gun and +25 HP that 11 heroes including Warden did not; Warden (43%, a listed loss) lost lifesteal, range, DPS and stamina. Richer Haunts pay her AoE clear, though the respawn tax now starts at 0% lead and pricier deaths on a dive hero.",
+   "build_adjustments": [
+    "No swap: Dispel Magic at 52s is still one cleanse per fight, so plan the dive around one."
+   ],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "watch",
+   "one_liner": "+4% gun helps the demoted carbine line, not the build she plays.",
+   "direct": "No direct changes.",
+   "indirect": "Not on the exclusion list so she gains +4% base gun, but her primary ability-burst path barely uses bullets. The broadened respawn tax (0-20%) makes her pick-gold deaths costlier.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "watch",
+   "one_liner": "Split-push finally converts: waves chip structures and he keeps 40%.",
+   "direct": "No direct changes.",
+   "indirect": "Troopers ramp to +25% damage vs objectives after 10m, so lanes he leaves crack Guardians and Walkers on their own, and the 25->40% nearby bounty share pays the solo finisher instead of the group. He also takes the +4% base gun on the attack-speed variant.",
+   "build_adjustments": [
+    "Rotate off the wave crash one wave earlier than usual — the lane keeps hitting the structure after you leave.",
+    "Solo the Walker instead of joining a five-man; the finisher now keeps 40%."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "Jungle pays again and he's off the exclusion list — small real gains.",
+   "direct": "No direct changes.",
+   "indirect": "Medium Haunt 71->85 with 1.5%/min growth and faster respawns refunds the 11-26 camp-clear tax on his one-cycle burn, and he takes +4% base gun and +25 HP. The tempo shift toward faster games trims his late-scaler window.",
+   "build_adjustments": [
+    "Farm the richer Haunt cycle harder before the 20m spike; the jungle now funds Dashfernus."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "watch",
+   "one_liner": "Off the gun list and taxed harder for dying with pick gold.",
+   "direct": "No direct changes.",
+   "indirect": "Excluded from the +4% base gun while her lane opponents gained it, and the respawn ramp now starts at 0% net worth lead — her whole style banks kill gold, so her deaths cost a longer timer than before.",
+   "build_adjustments": [],
+   "confidence": 0.5
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "keep",
+   "one_liner": "Richer Haunts, faster crates, and Warden/Kelvin nerfs land on his losing lanes.",
+   "direct": "No direct changes.",
+   "indirect": "Haunt 71->85 with faster respawns rewards a bruiser who clears at full HP off Melee Lifesteal, crate respawn 180->165s thickens his heavy-melee route, and Warden (41%) and Kelvin (43%) — two of his worst lanes — both ate nerfs.",
+   "build_adjustments": [
+    "Sweep Tough Crates between Haunt pulls on the 165s timer; it is now a scheduled income line.",
+    "Keep Melee Lifesteal first — the harder camps make sustain the farm stat."
+   ],
+   "confidence": 0.65
+  },
+  {
+   "hero": "Billy",
+   "verdict": "keep",
+   "one_liner": "Off the gun list, but Warden and Kelvin got nerfed in his losing lanes.",
+   "direct": "No direct changes.",
+   "indirect": "He is on the +4% base gun exclusion list, a real cost for a point-blank Close Quarters bully, while Paige (47%) took it. Offsetting: Warden (41%) and Kelvin (40%) lost Last Stand stats and Arctic Beam ramp, and crates at 165s feed his heavy-melee route.",
+   "build_adjustments": [
+    "Shift lane value off the free right-click onto Blasted uptime and Spirit Snatch conversions."
+   ],
+   "confidence": 0.6
+  }
+ ]
+}

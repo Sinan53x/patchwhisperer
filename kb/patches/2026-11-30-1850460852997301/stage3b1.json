@@ -1,0 +1,303 @@
+{
+ "heroes": [
+  {
+   "hero": "Infernus",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71->85 with faster respawns and 1.5%/min growth refunds the 11-26 camp-clear tax on his one-cycle burn clear.",
+    "He is not on the gun-damage exclusion list, so he takes the +4% base gun damage and +25 base HP.",
+    "Tempo shift toward faster games trims his late-scaler window."
+   ],
+   "build_changes": [
+    "Farm the richer Haunt cycle harder before the 20m spike; the jungle now pays for the Dashfernus core."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Jungle pays again and he's off the gun exclusion list — small but real gains.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Seven",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.65,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Medium Haunt bounty 71->85, respawns 290->280s and 1.5%/min growth are pure profit for the fastest one-cycle clearer.",
+    "Objective nearby bounty share 25->40% slightly devalues his farm-while-team-takes-objective pattern.",
+    "Broadened respawn tax (0-20% instead of 15-30%) makes his deaths as the richest player costlier."
+   ],
+   "build_changes": [
+    "Prioritize the Haunt cycle over early skirmishes; Monster Rounds/Cultist Sacrifice pay more per camp again."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "The jungle tax is refunded — Seven's farm engine is the best income plan on the map again.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vindicta",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Excluded from the +4% base gun damage a second patch running while her lane opponents gained it.",
+    "+25 base HP is a token buffer on a low-HP flyer.",
+    "Trooper siege damage after 10m lets waves pressure structures she used to chip from range."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Another patch where every other gun hero's baseline rises and hers doesn't.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lady Geist",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Richer, faster Haunt cycle feeds her Monster Rounds/sustain clear.",
+    "Tank/frontline archetype up: sustain shells clear camps without backing.",
+    "Excluded from the +4% base gun damage, a small relative loss on her gun-bruiser build."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Jungle income up suits her sustain shell; the gun exclusion barely dents an S-tier bruiser.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Abrams",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Crates respawn 180->165s densifies the heavy-melee crate route only he and other melee tanks can sweep.",
+    "Richer Haunt cycle suits his Siphon sustain clear.",
+    "Excluded from the +4% base gun damage, a small relative loss."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Faster crate respawns and a richer jungle feed his uncontestable melee farm route.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Wraith",
+   "in_notes": true,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [
+    "Card Trick T3 now also adds +8% card generation rate, a late-game buff to her ability cycle."
+   ],
+   "indirect_reasons": [
+    "Excluded from the +4% base gun damage while lane opponents gained it.",
+    "+25 base HP is a small buffer on a low-HP carry."
+   ],
+   "build_changes": [
+    "Card Trick T3 is now worth taking on the spirit on-hit line; still not a reason to skip the gun core."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "A token Card Trick T3 buff doesn't undo the 11-26 gutting; still a weaker carry.",
+   "verdict": "watch",
+   "rows": [
+    {
+     "label": "T3",
+     "old": null,
+     "new": null,
+     "text": "+8% card generation rate",
+     "effect": "good",
+     "ability": "Card Trick"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "McGinnis",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not on the gun-damage exclusion list, so she takes +4% base gun damage for the gun-turret line.",
+    "Richer Haunt cycle rewards turrets clearing grouped camps from cover.",
+    "Objective nearby bounty share 25->40% and trooper siege damage reward her presence at structure kills."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Gun-turret line gets the +4% base gun and the richer jungle suits her cover-clear.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paradox",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Not on the gun-damage exclusion list, so she takes +4% base gun damage — but her primary ability-burst build barely uses it.",
+    "Broadened respawn tax (0-20%) makes her pick-gold deaths costlier.",
+    "+25 base HP is a small buffer on a low-HP picker."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "The +4% gun helps the demoted carbine line, not the ability-burst build she actually plays.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Dynamo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Objective nearby bounty share 25->40% rewards the initiator who is actually at the structure kill.",
+    "Not on the gun-damage exclusion list, so he takes +4% base gun damage and +25 base HP.",
+    "Broadened respawn tax barely touches a support who sits below average net worth."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Objective bounty now pays the player standing there — good for a teamfight initiator.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Kelvin",
+   "in_notes": true,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [
+    "Move speed 6.7m->6.5m slows his rotations.",
+    "Arctic Beam slow and fire-rate slow now start at 25% and ramp over 2.5s, fixing a bug that had them starting far higher — a real nerf to first-contact slow.",
+    "Arctic Beam DPS now ramps 25%->100% over 2.5s, rewarding a held beam."
+   ],
+   "indirect_reasons": [
+    "Excluded from the +4% base gun damage.",
+    "Richer Haunt cycle raises dome/sustain value.",
+    "Objective nearby bounty share 25->40% rewards his presence at structure fights."
+   ],
+   "build_changes": [
+    "Treat Arctic Beam as a sustained slow, not a first-hit peel; hold the beam 2.5s to reach full slow."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Beam slow now starts weak and he's slower, but the dome and jungle value hold him at S.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Move speed",
+     "old": "6.7m",
+     "new": "6.5m",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "DPS ramp",
+     "old": null,
+     "new": null,
+     "text": "Ramps 25%->100% over 2.5s",
+     "effect": "good",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "Slow ramp",
+     "old": null,
+     "new": null,
+     "text": "Starts at 25%, ramps over 2.5s",
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Haze",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Excluded from the +4% base gun damage a second patch running while every non-excluded hero gained it.",
+    "+25 base HP is a small buffer on a low-HP carry.",
+    "Objective nearby bounty share 25->40% devalues the farm-while-team-takes-objective pattern."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "A",
+   "one_liner": "Every other gun hero's baseline rose again; Haze's didn't.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Holliday",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Excluded from the +4% base gun damage while lane opponents gained it.",
+    "Broadened respawn tax (0-20% instead of 15-30%) makes her kill-gold deaths costlier.",
+    "+25 base HP is a small buffer."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Excluded from the gun buff and taxed harder for being ahead — her pick style pays more for dying.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

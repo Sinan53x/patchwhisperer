@@ -1,0 +1,38 @@
+{
+ "fixes": [
+  {
+   "hero": "Kelvin",
+   "issue": "The DPS-ramp row (and its 'rewarding a held beam' reason) is marked good, but Arctic Beam now starts at 25% of its DPS and only reaches full after 2.5s, so first-contact damage is strictly worse for Kelvin.",
+   "change_kind": "nerf",
+   "change_size": "minor",
+   "verdict": null,
+   "one_liner": "Beam opens at 25% DPS and 25% slow and he's 0.2m slower — his first-contact pressure is worse, but the dome keeps him at S.",
+   "rows": [
+    {
+     "label": "Move speed",
+     "old": "6.7m",
+     "new": "6.5m",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "DPS ramp",
+     "old": null,
+     "new": null,
+     "text": "Ramps 25% to 100% over 2.5s of contact",
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    },
+    {
+     "label": "Slow ramp",
+     "old": null,
+     "new": null,
+     "text": "Starts at 25% of full value, ramps over 2.5s",
+     "effect": "bad",
+     "ability": "Arctic Beam"
+    }
+   ]
+  }
+ ]
+}
