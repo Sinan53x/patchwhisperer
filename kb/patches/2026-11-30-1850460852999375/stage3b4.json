@@ -1,0 +1,170 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mid-Boss Rejuvenator now drops on a flat 6.5s with no net-worth scaling, so the team that commits bodies to the pit converts first — that is a frontline tank's job, not a roamer's.",
+    "Trailing teams no longer get resists at Unstable Rift, which removes the comeback-fight lever and rewards the side that already stands on the objective.",
+    "She carries no late-scaler tag, so the two deleted stalling tools cost her nothing while they cost farm-then-scale comps time."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct change; the flat 6.5s Mid-Boss crystal and lost Rift resists favour the frontline body that starts the pit.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She is a listed late scaler and both stalling tools are gone — the lead-scaled crystal delay and the trailing-team Rift resists — so an ahead team's Mid-Boss turns into a push window sooner.",
+    "Mobile assassins lose the trailing-side steal playbook, which is where her dive-and-burst pattern used to convert a losing objective fight.",
+    "No item moved for her spirit sustain-burst shell (Extra Regen/Mystic Regeneration/Torment Pulse), so this is purely the systems squeeze."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Two comeback levers gone while she is a late scaler — less time for her ramp to arrive.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The Rejuvenator dropping at a fixed 6.5s (no lead penalty, 1s faster) rewards the team that stages the pit — his banner already forces exactly those telegraphed hub fights at Sunken Plaza and Bell Tower.",
+    "Trailing-team Rift resists removed means contested objectives resolve toward the stronger, more committed frontline, which is his DR/move-speed banner window.",
+    "Tank/frontline archetype rises on both changes; no item in his gun-bruiser core moved."
+   ],
+   "build_changes": [
+    "Stage Mid-Boss rather than waiting for a pick: the crystal now converts in 6.5s flat, so the banner window covers the whole drop."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Banner hub fights now decide Mid-Boss: a fixed 6.5s crystal means the committed body wins the pit.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Fixed 6.5s Rejuvenator with no net-worth scaling turns the Mid-Boss into a commitment check — her regen wall plus AoE hex/silence is built for standing in that pit.",
+    "No trailing-team resists at Unstable Rift means the fight resolves on bodies and positioning, not on a defensive stat grant to the team that is behind.",
+    "Tank/frontline archetype up on both changes; nothing in her cooldown-caster core moved."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Frontline brawler gains from the deterministic Mid-Boss window; no direct change, still an S-tier body.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype up: rooks set and hold the pit, and the crystal now drops in a flat 6.5s regardless of the gold graph, so his setup converts faster.",
+    "Rift resists for the trailing team are gone, so his zone-control contest is decided by who arrived set up — his preferred shape.",
+    "Low confidence: his KB read is thin (0.4) and no item in his spirit/cooldown shell moved."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Initiator up: his rooks set the pit and the crystal converts in a flat 6.5s.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile assassins lose value: no Rift resists for the trailing team and a faster, deterministic Mid-Boss shrink the trailing-side contest playbook his committed dives exploit.",
+    "Late scaler pressure is unchanged but the stalling tools that let games stretch toward his Boundless Spirit timing are gone.",
+    "His spirit mark-burst core (HVR, Mystic Burst/Expansion, Tankbuster) took no item change, so the hit is purely systems."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Mobile assassins lose the comeback steal playbook — dives still pay, but the trailing-team objective flip is gone.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Negative: she is a listed late scaler, and both stalling levers (lead-scaled crystal delay, trailing-team Rift resists) are removed while her cooldown/regen ramp lands after 24 minutes.",
+    "Positive: initiator archetype up — a vision-blocking silence zone on a telegraphed hub fight at Bell Tower/Sunken Plaza now decides a pit that converts in 6.5s.",
+    "No item in her spirit caster core moved this patch."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Late-scaler stall tools trimmed, offset by zone fights mattering more — a wash on a 48% caster.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Untouched: the Mid-Boss and Rift changes do not reach her mag-dump support line.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

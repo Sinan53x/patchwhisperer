@@ -1,0 +1,879 @@
+{
+ "heroes": [
+  {
+   "hero": "Infernus",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late-scaler archetype is down: the lead-scaled Rejuvenator delay (up to 9s) and the trailing team's Unstable Rift resists both got removed, and his burn build is a slow-fight, buy-time plan.",
+    "He is not on any note line and no item moved, so this is a relative slip only — the Dashfernus and burn-gun cores are untouched."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Untouched, but the two comeback levers he leaned on are gone — a small relative trim on an already sub-50% hero.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Seven",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator/frontline archetypes are up: the Rejuvenator crystal now drops on a flat 6.5s with no lead penalty, so the team that stages the Mid-Boss pit converts faster — Static Charge/Storm Cloud is exactly that setup.",
+    "His late-scaler label takes a small hit from the same changes, but his income is farm tempo, not stalling, so the drag nets out."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Still the best farmer on the map; the faster pit conversion actually suits his teamfight ult.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vindicta",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Completely untouched — no note lines, no item movement, no archetype shift, so she neither gains nor loses ground here.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lady Geist",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype up: with a fixed, one-second-faster crystal drop, the frontline that commits bodies to the Mid-Boss is what converts — her Soul Exchange brawl is that fight.",
+    "Late-scaler archetype down: both comeback levers (Rift resists, lead-scaled crystal delay) are gone, so a farm-then-scale shell has less time bought for it."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Her objective brawl is worth more, her scaling window worth slightly less — nets out at the top of the tier list.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Abrams",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is both the initiator and tank/frontline archetypes the patch favours: the crystal now drops on 6.5s regardless of net-worth lead, so the side that starts the pit gets paid before a late rotating enemy arrives.",
+    "Unstable Rift no longer gives the trailing team resists, so contested Rifts resolve toward the stronger frontline — his Siphon brawl is that frontline."
+   ],
+   "build_changes": [
+    "Commit to the Mid-Boss pit rather than slow-playing it; there is no longer a longer crystal window to stall out, and Siphon sustain is what holds the pit."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Quiet winner of the objective changes: start the pit, convert in 6.5s, and Rift fights now go to the beefier front.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Wraith",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late-scaler archetype is down — the lead-scaled crystal delay and the trailing team's Rift resists were both stalling tools, and a 49% fire-rate carry has the least slack to lose them.",
+    "No note line and no item change; her 11-26 kiting cuts and gun-scaling exclusion still define her, so this is a relative drift only."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Nothing hit her directly; she just drifts a hair further behind as the objective layer gets less forgiving for scalers.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "McGinnis",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype up: turret and wall zoning is precisely what wins a pit fight that now converts on a flat, faster 6.5s timer instead of a lead-scaled one.",
+    "With trailing-team Rift resists gone, contested Rifts resolve to the side with bodies in the zone — her turret stack supplies that."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Turret zone at the objective is worth a touch more now that whoever starts the pit converts faster.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paradox",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "As an initiator she technically benefits from the faster, lead-independent crystal drop, but a 46.9% hero with a gutted carbine burst is not fixed by an objective timer."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "The initiator side of the patch is a rounding error on a hero that still has no burst to convert a pick with.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Dynamo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype up: the Mid-Boss crystal now drops on a flat 6.5s with no lead penalty, so the team that sets the pit first converts and the enemy has one less second to arrive — Singularity is that setup.",
+    "Removing the trailing team's Unstable Rift resists means a behind team can no longer brawl even at the objective, so his AoE engage on a Rift contest converts more often."
+   ],
+   "build_changes": [
+    "Objective-fight setup items (Unstoppable/Debuff Reducer on the channel, Refresher) tick up in value: the crystal window is now fixed, so a clean Singularity on the pit is the whole play."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "The patch turned objectives into commitment checks, and a clean channel on the pit now converts on a flat 6.5s.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Kelvin",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "His late-scaler label takes a small hit as both comeback levers (Rift resists, lead-scaled crystal delay) were trimmed, but Frozen Shelter's own stall is untouched — nothing in this patch touched what makes him strong."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Unchanged at the top: the removed comeback tools were generic, not his dome, and nothing else moved.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Haze",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The tempo read is toward_tempo: with the lead-scaled crystal delay and the trailing team's Rift resists gone, an ahead team converts objectives faster — that is the lane-lead conversion her tempo gun-carry pattern lives on.",
+    "No direct or item change; the 11-26 per-boon and 11-29 base-gun exclusions that hold her scaling back are still in place."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Leads stick a little harder this patch, which is the one thing a tempo gun carry wants; her scaling problems are untouched.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Holliday",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile-assassin archetype down: the shorter Mid-Boss conversion and the removal of trailing-team Rift resists shrink the contest-and-steal playbook roamers use.",
+    "Initiator archetype up: lasso picks into a pre-staged pit or hub fight are exactly the setup the fixed 6.5s crystal rewards — the two roughly cancel."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Slightly worse at stealing objectives, slightly better at starting the fight that wins them — a wash.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Bebop",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype gains from the Mid-Boss Rejuvenator crystal now dropping on a fixed 6.5s that no longer reads the gold graph — the team that sets the pit first converts and the enemy has less collapse time, which is exactly what a hook-first engage buys.",
+    "Tempo shift toward tempo (comeback levers trimmed at objectives) suits a pick hero who converts a single hook into a numbers advantage rather than a scaling race."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Hook picks into a faster, deterministic Mid-Boss pit get a little better; still a C-tier coin flip.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Calico",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tempo shift toward tempo helps her early-snowball dive, but the mobile-assassin archetype is flagged down: the removed trailing-team Rift resists and the shorter crystal window shrink the contest-from-behind playbook where roamers get picks.",
+    "The two effects roughly cancel — she gains on the front end of the game and loses on the objective-steal end."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Tempo helps the dive, the smaller roamer steal window hurts it — a wash at C.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Grey Talon",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.3,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Nothing in this patch touches the max-range poke game; still the same C-tier lane bully.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mo & Krill",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Both his archetypes move up: tank/frontline is favored by the fixed, 1s-faster Rejuvenator drop because pit fights reward bodies already committed to the Mid-Boss rather than a late rotation, and initiator gets the same benefit.",
+    "Removed trailing-team Rift resists make contested Rifts resolve toward the stronger frontline more often — the side he is standing on."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Objective fights now reward committed frontline bodies; a small tailwind for a C-tier tank.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Shiv",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline is flagged up on the deterministic Mid-Boss pit, but mobile assassin is flagged down on the shrunken Rift contest — his two archetypes pull opposite ways.",
+    "At 45.7% with a D-tier read, neither minor lever changes his standing."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Frontline up, assassin down — net nothing for a hero already sitting at the bottom.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Ivy",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Stripping the trailing team's Rift resists removes the even-brawl-from-behind that a heal/peel support is what makes winnable — a small tax on her fight-while-behind pattern.",
+    "Her gun/sustain core and the 51.6% snapshot are untouched, so nothing offsets it in the other direction."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Unchanged hero, slightly worse at the one thing a healer enables: contesting objectives from behind.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Warden",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late scaler archetype is flagged down: both stalling tools — the lead-extended crystal delay and the trailing-team Rift resists — are gone, so an ahead team's Mid-Boss converts into a push with fewer ways for his slow curve to buy time.",
+    "That compounds his own 11-29 Last Stand and stamina nerfs; a falling A-tier gun carry loses the stall half of its plan."
+   ],
+   "build_changes": [
+    "Value repositioning over stalling: Fleetfoot/Warp Stone class engage tools matter more when there is no long objective delay to play around."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Two patches into a nerf run, the systems just deleted the stalling his late curve lived on.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Yamato",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile assassin archetype is flagged down — the shrunken contest window at Rift and Mid-Boss removes the steal-and-pick route roamers use to convert a losing game.",
+    "No camp or item change here offsets it; the 11-29 Haunt payout she was profiting from is a prior patch, not this one."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "The objective-steal window she lives in got a little smaller; still D without new income.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lash",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype up: Death Slam setup on a fixed 6.5s crystal punishes a team that has to rotate in late, and the pit is the fight he wants.",
+    "Offset by the mobile-assassin down-tag: the trailing-side steal and pick routes around objectives shrank, and he is the highest-pick hero in the snapshot, so the ceiling matters less than the floor."
+   ],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Objective fights are more his shape now, even as the roamer steal routes got thinner.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Viscous",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.3,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype gets the minor lift from committed pit fights and Rift contests resolving toward the stronger body.",
+    "It is a tailwind on an unchanged kit at 45.6% — not enough to move a D-tier."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Small frontline tailwind, no kit help — still D and still outlasted by real tanks.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Pocket",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Both his carry archetypes are tagged down: late scaler loses the two stalling tools (lead-scaled crystal delay, trailing Rift resists) and mobile assassin loses the contest window.",
+    "At 44.3% the tempo shift is the wrong direction for a hero whose whole plan is reaching an Affliction window."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "A slow-scaling caster in a patch that just made objectives convert faster: wrong direction.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mirage",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.3,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late scaler down-tag: with the crystal delay and Rift resists gone, the ahead team ends games faster and there are fewer long split-push games for his sidelane plan to mature in.",
+    "Unchanged kit and items; nothing new supports the D-tier read."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Faster objective conversion means fewer long split-push games; the tailwind he needed did not come.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vyper",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Nothing in 11-30 touches her — still a curve-dependent Close Quarters carry with the same exclusion problem.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Sinclair",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mid-Boss Rejuvenator is now a fixed 6.5s drop (from 7.5s, no net-worth-lead scaling), so an ahead team converts the pit before his stolen-kit value lands.",
+    "Unstable Rift no longer gives the trailing team resists, removing the one defensive lever that let a low-HP burst caster contest an objective while behind."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No lines of his own; the faster, deterministic Mid-Boss just squeezes the late window his copy kit needs.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mina",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The mobile-assassin contest playbook shrinks (no Rift resists for the trailing team), which trims where a dive assassin steals objectives.",
+    "The same changes push the game toward tempo, and tempo/snowball early picks are her listed enabler — roughly a wash."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Untouched; the tempo tilt trades her Rift-contest value for slightly better early snowball — a wash.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Drifter",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline ticks up: the fixed 6.5s Rejuvenator drop rewards the side that already committed bodies to the Mid-Boss pit, which is his melee brawl.",
+    "Mobile assassin ticks down: with no trailing-team Rift resists, the behind-side objective contest he dives into resolves toward the stronger team."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "No kit change; the faster Mid-Boss rewards committed front-line bodies, which is how he already plays.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Venator",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline ticks up: the deterministic, 1s-faster Rejuvenator drop favours the front-loaded stat-check fights his gun-bruiser shell wants at Mid-Boss.",
+    "Rift resists are gone for the trailing team, so contested objective fights resolve toward the side that can stand in them — his one clear strength."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No changes; the fixed Mid-Boss timer slightly favours his body-on-objective stat-check, nothing more.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Victor",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline and initiator both tick up: with the lead-scaled crystal delay gone and the drop cut to 6.5s, a sustain frontline that already holds the pit converts its lead faster.",
+    "Removing trailing-team Rift resists means contested objective fights go to the side that can outlast them, which is exactly his regen/Torment Pulse shell."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Untouched and still the best sustain front line — the deterministic Mid-Boss converts his grind-down leads faster.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paige",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No changes at all this patch — she stays the default lane-winning support at 56%.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "The Doorman",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.35,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator ticks up on paper — the fixed 6.5s crystal rewards the side that sets the pit first, which is his Doorway-isolate strength.",
+    "But the same flattening speeds objective conversion, and his Bell/Doorway payoff is exactly the late-arriving engage the tempo shift punishes; the two roughly cancel."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No lines for him; he still sets up objectives well but the clock between Mid-Boss kill and buff got shorter.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Billy",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline ticks up: the fixed, 1s-faster Rejuvenator drop (7.5->6.5s, no lead scaling) rewards the team already committed to the pit, and lane-bully leads now convert without the old leader brake.",
+    "No trailing-team Rift resists means the behind side cannot brawl even at the objective, so his early lead is harder to flip."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Untouched; the front-loaded Mid-Boss pit suits the lane-bully frontline he already plays.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Graves",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late scaler ticks down: the Rejuvenator crystal now drops on a fixed 6.5s instead of stretching with the killer's net-worth lead, so a lead no longer buys the trailing comp the extra collapse window it used to.",
+    "With no trailing-team Rift resists, an ahead team's Midnight objective fight resolves toward the stronger side, one fewer stall for a ~25-minute split-push comp."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No kit change, but two of the stalling levers she leaned on are gone — still the top win rate at 57%.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Apollo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator and tank/frontline both tick up: the fixed 6.5s Rejuvenator drop rewards starting the Mid-Boss pit first, which his lane-bully engage does.",
+    "Trailing-team Rift resists are gone, so the behind side wins fewer objective brawls — the fights his spirit frontline wants."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "No direct change; initiator and frontline both nudged up with the deterministic Mid-Boss, so his brawl gains a hair.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rem",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Nothing in 11-30 for him — still the heal-slot understudy behind the S-tier supports.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mid-Boss Rejuvenator now drops on a flat 6.5s with no net-worth scaling, so the team that commits bodies to the pit converts first — that is a frontline tank's job, not a roamer's.",
+    "Trailing teams no longer get resists at Unstable Rift, which removes the comeback-fight lever and rewards the side that already stands on the objective.",
+    "She carries no late-scaler tag, so the two deleted stalling tools cost her nothing while they cost farm-then-scale comps time."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No direct change; the flat 6.5s Mid-Boss crystal and lost Rift resists favour the frontline body that starts the pit.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "She is a listed late scaler and both stalling tools are gone — the lead-scaled crystal delay and the trailing-team Rift resists — so an ahead team's Mid-Boss turns into a push window sooner.",
+    "Mobile assassins lose the trailing-side steal playbook, which is where her dive-and-burst pattern used to convert a losing objective fight.",
+    "No item moved for her spirit sustain-burst shell (Extra Regen/Mystic Regeneration/Torment Pulse), so this is purely the systems squeeze."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Two comeback levers gone while she is a late scaler — less time for her ramp to arrive.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The Rejuvenator dropping at a fixed 6.5s (no lead penalty, 1s faster) rewards the team that stages the pit — his banner already forces exactly those telegraphed hub fights at Sunken Plaza and Bell Tower.",
+    "Trailing-team Rift resists removed means contested objectives resolve toward the stronger, more committed frontline, which is his DR/move-speed banner window.",
+    "Tank/frontline archetype rises on both changes; no item in his gun-bruiser core moved."
+   ],
+   "build_changes": [
+    "Stage Mid-Boss rather than waiting for a pick: the crystal now converts in 6.5s flat, so the banner window covers the whole drop."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Banner hub fights now decide Mid-Boss: a fixed 6.5s crystal means the committed body wins the pit.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Fixed 6.5s Rejuvenator with no net-worth scaling turns the Mid-Boss into a commitment check — her regen wall plus AoE hex/silence is built for standing in that pit.",
+    "No trailing-team resists at Unstable Rift means the fight resolves on bodies and positioning, not on a defensive stat grant to the team that is behind.",
+    "Tank/frontline archetype up on both changes; nothing in her cooldown-caster core moved."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Frontline brawler gains from the deterministic Mid-Boss window; no direct change, still an S-tier body.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype up: rooks set and hold the pit, and the crystal now drops in a flat 6.5s regardless of the gold graph, so his setup converts faster.",
+    "Rift resists for the trailing team are gone, so his zone-control contest is decided by who arrived set up — his preferred shape.",
+    "Low confidence: his KB read is thin (0.4) and no item in his spirit/cooldown shell moved."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Initiator up: his rooks set the pit and the crystal converts in a flat 6.5s.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile assassins lose value: no Rift resists for the trailing team and a faster, deterministic Mid-Boss shrink the trailing-side contest playbook his committed dives exploit.",
+    "Late scaler pressure is unchanged but the stalling tools that let games stretch toward his Boundless Spirit timing are gone.",
+    "His spirit mark-burst core (HVR, Mystic Burst/Expansion, Tankbuster) took no item change, so the hit is purely systems."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Mobile assassins lose the comeback steal playbook — dives still pay, but the trailing-team objective flip is gone.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Negative: she is a listed late scaler, and both stalling levers (lead-scaled crystal delay, trailing-team Rift resists) are removed while her cooldown/regen ramp lands after 24 minutes.",
+    "Positive: initiator archetype up — a vision-blocking silence zone on a telegraphed hub fight at Bell Tower/Sunken Plaza now decides a pit that converts in 6.5s.",
+    "No item in her spirit caster core moved this patch."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Late-scaler stall tools trimmed, offset by zone fights mattering more — a wash on a 48% caster.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Untouched: the Mid-Boss and Rift changes do not reach her mag-dump support line.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

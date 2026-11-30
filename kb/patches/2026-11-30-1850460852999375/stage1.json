@@ -1,0 +1,55 @@
+{
+ "systems_changed": [
+  {
+   "system": "Objectives — Mid-Boss / Rejuvenator",
+   "change_summary": "The Rejuvenator crystal now drops on a fixed 6.5s timer regardless of the killing team's net-worth lead, replacing a lead-scaled timer that stretched to 9s when a team was ahead 15%. How much time sits between the Mid-Boss kill and the buff going live no longer reads the gold graph at all.",
+   "driving_changes": [
+    "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+    "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "The late-November design used crystal timing as a soft brake on the leader — the ahead team waited longer and gave the trailing team a collapse window. That brake is gone and the window is one second tighter, so the team that stages the pit first converts faster and the enemy has less time to arrive; Mid-Boss becomes a commitment/vision check rather than a rubber band."
+  },
+  {
+   "system": "Comeback — Unstable Rift",
+   "change_summary": "The trailing team no longer gets bonus resists during an Unstable Rift contest. The Rift keeps its deficit-scaled soul value and faster secure, but the defensive combat lever that let a behind team actually win the fight for it is removed.",
+   "driving_changes": [
+    "Unstable Rift: The trailing team no longer gains resists"
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "A team that is behind can still be paid more for an Unstable Rift, but it can no longer brawl even at the objective while behind — it must win the fight on positioning or numbers, or concede. Contested Rifts now resolve toward the stronger team more often, so the Rift's comeback value drops from 'flip the fight' to 'get paid if you survive the fight'."
+  }
+ ],
+ "tempo_shift": {
+  "direction": "toward_tempo",
+  "confidence": 0.65,
+  "why": "Both changes delete levers that helped the trailing side at objectives: the lead-scaled crystal delay and the Rift resists. The remaining comeback pressure sits almost entirely on souls (0-20% respawn tax, deficit-scaled secure, tick souls to the two lowest-econ players), while objective conversion — the thing that actually ends games — got faster and symmetric. Small numbers, but they are reworks, not tuning."
+ },
+ "archetype_effects": [
+  {
+   "archetype": "initiator",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "A fixed, 1s-faster Rejuvenator drop (7.5->6.5s, no lead penalty) rewards the team that sets up and starts the Mid-Boss pit, with less reaction time for a collapsing enemy."
+  },
+  {
+   "archetype": "tank/frontline",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Pit fights are front-loaded and the shorter, deterministic crystal window favours the side that has already committed bodies to the Mid-Boss rather than the side rotating in late."
+  },
+  {
+   "archetype": "late scaler",
+   "direction": "down",
+   "magnitude": "minor",
+   "why": "Two stalling tools are gone — trailing-team Rift resists and the lead-extended crystal delay — so an ahead team's Mid-Boss now converts into a push window with fewer ways for a scaling comp to buy time."
+  },
+  {
+   "archetype": "mobile assassin",
+   "direction": "down",
+   "magnitude": "minor",
+   "why": "Shorter Mid-Boss conversion plus no Rift resists on defence shrink the trailing team's contest playbook, which is where roamers traditionally steal objectives and picks off isolated crystal carriers."
+  }
+ ],
+ "intent_read": "Valve is trimming the comeback layer it stacked in late November. The lead-scaled crystal and the Rift resists both made objective fights feel mushy and gave the trailing team value for merely arriving; flattening the crystal to a fast, symmetric 6.5s and stripping the Rift resists turns objectives back into a commitment check and moves the entire comeback burden onto souls, where it is legible and skill-gated."
+}

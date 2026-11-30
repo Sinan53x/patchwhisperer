@@ -1,0 +1,130 @@
+{
+ "patch_size": "minor",
+ "size_why": "Three lines, all systems: the lead-scaled Rejuvenator crystal becomes a flat 6.5s drop and the trailing team loses Unstable Rift resists. No hero or item touched, and the raw delta is one second plus one resist grant, so this is relative drift between objective-first and farm-then-scale comps rather than a new way to play.",
+ "headline": "Both comeback brakes at objectives are gone: whoever starts the Mid-Boss converts in 6.5s no matter the gold graph.",
+ "meta_thesis": {
+  "previous": "Souls have moved out of hero contact into PvE and structures, with conversion capped by two brakes — a 0-20% respawn tax and a Mid-Boss that handicaps the leading team.",
+  "new": "The Mid-Boss brake is deleted: the crystal drops in a flat 6.5s regardless of lead, so an ahead team's pit converts deterministically, and the trailing team can no longer win the Rift fight on free resists. Comeback now runs almost entirely through souls and positioning, not through objective contests.",
+  "relationship": "shift",
+  "why": "The lead-scaled crystal (7.5-9s) and the Unstable Rift resists were the two levers that let a behind team get value for arriving at an objective; removing both moves the entire comeback burden onto souls while conversion gets faster and symmetric."
+ },
+ "winners": [
+  {
+   "hero": "Victor",
+   "why": "Untouched S-tier sustain frontline: a pit he already holds now pays out on a flat 6.5s instead of waiting out a lead penalty.",
+   "indirect": true
+  },
+  {
+   "hero": "Baba",
+   "why": "Regen wall plus AoE hex/silence is built to stand in the pit, and Rift contests now resolve on bodies rather than a defensive stat grant.",
+   "indirect": true
+  },
+  {
+   "hero": "Rat King",
+   "why": "His banner already forces the hub fight at Sunken Plaza and Bell Tower, and the crystal now converts entirely inside that window.",
+   "indirect": true
+  },
+  {
+   "hero": "Dynamo",
+   "why": "A clean Singularity on a fixed 6.5s drop is the whole play now that the enemy gets one less second and no lead-scaled delay.",
+   "indirect": true
+  },
+  {
+   "hero": "Abrams",
+   "why": "Siphon sustain holds the pit fight the patch rewards, and contested Rifts go to the beefier front.",
+   "indirect": true
+  }
+ ],
+ "losers": [
+  {
+   "hero": "Celeste",
+   "why": "Flagged late scaler and mobile assassin while both stalling levers vanish — less time for her ramp and no free-resist brawl to flip a losing Rift.",
+   "indirect": true
+  },
+  {
+   "hero": "Warden",
+   "why": "Two patches into his 11-29 Last Stand and stamina nerfs, the systems just deleted the stalling his slow curve played around.",
+   "indirect": true
+  },
+  {
+   "hero": "Graves",
+   "why": "Still the top win rate, but a ~25-minute split-push comp loses both ways of buying time against an ahead Mid-Boss.",
+   "indirect": true
+  },
+  {
+   "hero": "Sinclair",
+   "why": "His copy kit needs the late window, and the Rift resists were the one lever that let a low-HP burst caster contest an objective while behind.",
+   "indirect": true
+  },
+  {
+   "hero": "Deadman Danny",
+   "why": "Committed dives still pay, but the trailing-side steal-and-pick route at objectives is exactly what this patch shrank.",
+   "indirect": true
+  }
+ ],
+ "non_obvious_calls": [
+  {
+   "claim": "The Mid-Boss line is bigger than 'one second faster' — a team ahead 15% used to wait up to 9s and now waits 6.5s, so the ahead team gains 2.5s of collapse denial, not 1s.",
+   "why": "The old timer scaled with the killing team's net-worth lead; flattening it removes the rubber band entirely rather than trimming it.",
+   "confidence": 0.65
+  },
+  {
+   "claim": "Removing Rift resists hurts zone controllers who pre-position (McGinnis turrets, Solomon rooks) less than it helps them — the fight is decided by who arrived set up.",
+   "why": "No defensive stat grant means the trailing team must win on bodies and positioning, which is precisely a setup kit's shape.",
+   "confidence": 0.5
+  },
+  {
+   "claim": "Graves at 57% stays a top pick despite the late-scaler down-tag; this patch changed the stall around her comp pattern, not her numbers.",
+   "why": "No hero or item line touches her — treat the direction as relative drift, and keep flagging the KB/snapshot win-rate conflict.",
+   "confidence": 0.45
+  },
+  {
+   "claim": "The real loser is the objective-steal playbook, not dive in general: roamer picks still convert, only the Rift/Mid-Boss flip got worse.",
+   "why": "Both changes touch defensive and timing levers at objectives, while kill gold, camp payouts and pick tools are untouched.",
+   "confidence": 0.55
+  }
+ ],
+ "uncertainties": [
+  "Whether one second and one resist grant actually move Mid-Boss contest and Rift flip rates, or are felt only by teams already losing.",
+  "Whether the Rift resists were load-bearing for specific comps (low-HP casters) rather than a general trailing-team crutch.",
+  "Whether the tempo read holds given the soul-based comeback levers (0-20% respawn tax, deficit-scaled secure, tick souls) were left fully intact.",
+  "The Graves 57% snapshot still conflicts with the KB's 48.5% / 21% — unresolved and it colours the loser list."
+ ],
+ "what_to_watch": [
+  "Mid-Boss kill-to-contest rate and how often the pit is started before the enemy rotates — does the flat 6.5s actually force earlier commits?",
+  "Trailing-team win rate on contested Unstable Rifts — a clean test of whether the resists mattered.",
+  "Victor, Baba and Rat King win/pick rates — confirmation that frontline pit-holders are the structural winners.",
+  "Warden's tier after a third consecutive negative patch — does his talent order shift away from stalling tools?",
+  "Split-push heroes (Graves, Mirage, Silver) win rates — if they hold, trooper siege still outweighs the lost stall."
+ ],
+ "biggest_changes": [
+  {
+   "kind": "system",
+   "subject": "Mid-Boss",
+   "title": "Rejuvenator crystal always drops in 6.5 seconds",
+   "why": "The drop no longer scales with net-worth lead, so a team ahead 15% converts 2.5s faster than the old 9s window.",
+   "effect": "up"
+  },
+  {
+   "kind": "system",
+   "subject": "Unstable Rift",
+   "title": "Trailing team no longer gets resists at Rift",
+   "why": "A behind team keeps the bigger payout but can no longer brawl even at the objective.",
+   "effect": "down"
+  },
+  {
+   "kind": "hero",
+   "subject": "Victor",
+   "title": "Best sustain front line in a pit-fight patch",
+   "why": "Untouched, and a 6.5s flat crystal converts the grind-down lead his frontline already builds.",
+   "effect": "up"
+  },
+  {
+   "kind": "hero",
+   "subject": "Warden",
+   "title": "Third straight patch against his late-game plan",
+   "why": "On top of 11-29's Last Stand cuts, the stalling he scaled into no longer exists.",
+   "effect": "down"
+  }
+ ]
+}

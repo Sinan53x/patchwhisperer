@@ -1,0 +1,124 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "keep",
+   "one_liner": "Body-on-pit bruiser is the shape this patch rewards, even if his lane damage still lags.",
+   "direct": "No direct changes.",
+   "indirect": "The crystal now drops in a flat 6.5s, so the team already standing in the Mid-Boss pit converts without a lead penalty — that is his stat-check. With no trailing-side Rift resists, contested objectives resolve toward the beefier front rather than the behind team.",
+   "build_adjustments": [],
+   "confidence": 0.4
+  },
+  {
+   "hero": "Haze",
+   "verdict": "keep",
+   "one_liner": "Leads stick harder now, which is the one thing a tempo gun carry wants.",
+   "direct": "No direct changes.",
+   "indirect": "Deleting the lead-scaled crystal delay and the trailing team's Rift resists tilts the objective layer toward whoever is ahead — her lane-lead conversion pattern. Her per-boon and base-gun exclusions from 11-26/11-29 are untouched, so nothing fixes her scaling.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "keep",
+   "one_liner": "Nothing hit her; she just drifts a hair further behind as objectives get less forgiving.",
+   "direct": "No direct changes.",
+   "indirect": "A flat 6.5s crystal and no Rift resists for the trailing team remove two buy-time levers a late-scaler fire-rate carry leans on. Relative drift only — no note line and no item moved.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Warden",
+   "verdict": "watch",
+   "one_liner": "Third patch against him, and the systems just deleted the stalling his late curve lived on.",
+   "direct": "No direct changes this patch; he is still carrying the 11-29 Last Stand lifesteal 90->70%, 12->11m range, 70->65 DPS and stamina cooldown 4.5->5.25s.",
+   "indirect": "The lead-extended crystal delay and the trailing-side Rift resists were both stalling tools; with them gone an ahead Mid-Boss converts into a push with fewer windows for his slow curve. Nothing offsets it.",
+   "build_adjustments": [
+    "Take Last Stand T2 before any other talent — the +20% hero lifesteal is the 90% he no longer has",
+    "Buy Fleetfoot/Warp Stone instead of stalling tools; repositioning carries the engage now"
+   ],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "keep",
+   "one_liner": "Frontline up, assassin down — net nothing for a hero already at the bottom.",
+   "direct": "No direct changes.",
+   "indirect": "The deterministic Mid-Boss pit flags his frontline up, but the shrunken steal-and-contest window flags his mobile-assassin half down. At 45.7% and D-tier, neither lever moves his standing.",
+   "build_adjustments": [],
+   "confidence": 0.35
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "keep",
+   "one_liner": "The objective-steal window she lives in got a little smaller; still D without new income.",
+   "direct": "No direct changes.",
+   "indirect": "No trailing-team Rift resists means her behind-side steal route at objectives resolves toward the stronger team. The richer Haunt payouts she profits from are the 11-29 patch, not this one.",
+   "build_adjustments": [],
+   "confidence": 0.35
+  },
+  {
+   "hero": "Mina",
+   "verdict": "keep",
+   "one_liner": "Tempo tilt trades her Rift-contest value for slightly better snowball — a wash.",
+   "direct": "No direct changes.",
+   "indirect": "No Rift resists for the trailing team trims where a dive assassin steals objectives, but the same changes push the game toward the tempo/early-pick meta that is her listed enabler. Roughly cancels.",
+   "build_adjustments": [],
+   "confidence": 0.4
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "keep",
+   "one_liner": "The initiator side of this patch is a rounding error on a hero with no burst.",
+   "direct": "No direct changes.",
+   "indirect": "A faster, lead-independent crystal technically helps an initiator who sets the pit fight, but a 46.9% hero with a gutted carbine burst does not get fixed by an objective timer.",
+   "build_adjustments": [],
+   "confidence": 0.4
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "keep",
+   "one_liner": "Faster objective conversion means fewer long split-push games; no tailwind arrived.",
+   "direct": "No direct changes.",
+   "indirect": "With the crystal delay and Rift resists gone, an ahead team ends games sooner and his sidelane plan gets less time to mature. The 11-29 trooper/objective-share buffs he likes are still in force.",
+   "build_adjustments": [],
+   "confidence": 0.3
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "The two comeback levers his burn build leaned on are gone — a small relative trim.",
+   "direct": "No direct changes.",
+   "indirect": "The lead-scaled Rejuvenator delay and the trailing team's Rift resists were both buy-time tools, and his burn plan is a slow-fight plan. No item moved, so the Dashfernus and burn-gun cores are intact.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "keep",
+   "one_liner": "Slightly worse at stealing objectives, slightly better at starting the fight that wins them.",
+   "direct": "No direct changes.",
+   "indirect": "No Rift resists and a shorter crystal shrink the contest-and-steal route roamers use, but lasso picks into a pre-staged pit fight at a fixed 6.5s is exactly the setup this patch pays. The two cancel.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "keep",
+   "one_liner": "The faster Mid-Boss rewards committed front-line bodies, which is how he already plays.",
+   "direct": "No direct changes.",
+   "indirect": "A flat, 1s-faster crystal favours the team already committed inside the pit — his melee brawl. His dive half loses value now that a behind-side objective contest resolves toward the stronger team.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  },
+  {
+   "hero": "Billy",
+   "verdict": "keep",
+   "one_liner": "The front-loaded Mid-Boss pit suits the lane-bully frontline he already runs.",
+   "direct": "No direct changes.",
+   "indirect": "Lane-bully leads convert without the old leader brake, and with no trailing-side Rift resists the behind team cannot brawl even at the objective — his early lead is harder to flip.",
+   "build_adjustments": [],
+   "confidence": 0.45
+  }
+ ]
+}

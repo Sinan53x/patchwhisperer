@@ -1,0 +1,54 @@
+{
+ "gid": "1850460852999375",
+ "title": "Minor Update - 11-30-2026",
+ "date": "2026-11-30T15:23:43Z",
+ "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999375",
+ "author": "IceFrog",
+ "changes": [
+  {
+   "section": "General",
+   "entity_type": "unknown",
+   "entity_id": null,
+   "entity_name": "Mid-Boss",
+   "ability": null,
+   "tier": null,
+   "field": null,
+   "old": null,
+   "new": null,
+   "raw": "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
+   "direction": "rework",
+   "resolved": false
+  },
+  {
+   "section": "General",
+   "entity_type": "unknown",
+   "entity_id": null,
+   "entity_name": "Mid-Boss",
+   "ability": null,
+   "tier": null,
+   "field": null,
+   "old": "7.5s",
+   "new": "6.5s",
+   "raw": "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s",
+   "direction": "neutral",
+   "resolved": false
+  },
+  {
+   "section": "General",
+   "entity_type": "unknown",
+   "entity_id": null,
+   "entity_name": "Unstable Rift",
+   "ability": null,
+   "tier": null,
+   "field": null,
+   "old": null,
+   "new": null,
+   "raw": "Unstable Rift: The trailing team no longer gains resists",
+   "direction": "rework",
+   "resolved": false
+  }
+ ],
+ "kind": "balance",
+ "digest_summary": "",
+ "new_heroes": []
+}

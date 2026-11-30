@@ -1,0 +1,243 @@
+{
+ "heroes": [
+  {
+   "hero": "Infernus",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late-scaler archetype is down: the lead-scaled Rejuvenator delay (up to 9s) and the trailing team's Unstable Rift resists both got removed, and his burn build is a slow-fight, buy-time plan.",
+    "He is not on any note line and no item moved, so this is a relative slip only — the Dashfernus and burn-gun cores are untouched."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Untouched, but the two comeback levers he leaned on are gone — a small relative trim on an already sub-50% hero.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Seven",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator/frontline archetypes are up: the Rejuvenator crystal now drops on a flat 6.5s with no lead penalty, so the team that stages the Mid-Boss pit converts faster — Static Charge/Storm Cloud is exactly that setup.",
+    "His late-scaler label takes a small hit from the same changes, but his income is farm tempo, not stalling, so the drag nets out."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Still the best farmer on the map; the faster pit conversion actually suits his teamfight ult.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vindicta",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Completely untouched — no note lines, no item movement, no archetype shift, so she neither gains nor loses ground here.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lady Geist",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype up: with a fixed, one-second-faster crystal drop, the frontline that commits bodies to the Mid-Boss is what converts — her Soul Exchange brawl is that fight.",
+    "Late-scaler archetype down: both comeback levers (Rift resists, lead-scaled crystal delay) are gone, so a farm-then-scale shell has less time bought for it."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Her objective brawl is worth more, her scaling window worth slightly less — nets out at the top of the tier list.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Abrams",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "He is both the initiator and tank/frontline archetypes the patch favours: the crystal now drops on 6.5s regardless of net-worth lead, so the side that starts the pit gets paid before a late rotating enemy arrives.",
+    "Unstable Rift no longer gives the trailing team resists, so contested Rifts resolve toward the stronger frontline — his Siphon brawl is that frontline."
+   ],
+   "build_changes": [
+    "Commit to the Mid-Boss pit rather than slow-playing it; there is no longer a longer crystal window to stall out, and Siphon sustain is what holds the pit."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Quiet winner of the objective changes: start the pit, convert in 6.5s, and Rift fights now go to the beefier front.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Wraith",
+   "in_notes": false,
+   "direction": "down",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Late-scaler archetype is down — the lead-scaled crystal delay and the trailing team's Rift resists were both stalling tools, and a 49% fire-rate carry has the least slack to lose them.",
+    "No note line and no item change; her 11-26 kiting cuts and gun-scaling exclusion still define her, so this is a relative drift only."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Nothing hit her directly; she just drifts a hair further behind as the objective layer gets less forgiving for scalers.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "McGinnis",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype up: turret and wall zoning is precisely what wins a pit fight that now converts on a flat, faster 6.5s timer instead of a lead-scaled one.",
+    "With trailing-team Rift resists gone, contested Rifts resolve to the side with bodies in the zone — her turret stack supplies that."
+   ],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Turret zone at the objective is worth a touch more now that whoever starts the pit converts faster.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paradox",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.4,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "As an initiator she technically benefits from the faster, lead-independent crystal drop, but a 46.9% hero with a gutted carbine burst is not fixed by an objective timer."
+   ],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "The initiator side of the patch is a rounding error on a hero that still has no burst to convert a pick with.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Dynamo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator archetype up: the Mid-Boss crystal now drops on a flat 6.5s with no lead penalty, so the team that sets the pit first converts and the enemy has one less second to arrive — Singularity is that setup.",
+    "Removing the trailing team's Unstable Rift resists means a behind team can no longer brawl even at the objective, so his AoE engage on a Rift contest converts more often."
+   ],
+   "build_changes": [
+    "Objective-fight setup items (Unstoppable/Debuff Reducer on the channel, Refresher) tick up in value: the crystal window is now fixed, so a clean Singularity on the pit is the whole play."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "The patch turned objectives into commitment checks, and a clean channel on the pit now converts on a flat 6.5s.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Kelvin",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "His late-scaler label takes a small hit as both comeback levers (Rift resists, lead-scaled crystal delay) were trimmed, but Frozen Shelter's own stall is untouched — nothing in this patch touched what makes him strong."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Unchanged at the top: the removed comeback tools were generic, not his dome, and nothing else moved.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Haze",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The tempo read is toward_tempo: with the lead-scaled crystal delay and the trailing team's Rift resists gone, an ahead team converts objectives faster — that is the lane-lead conversion her tempo gun-carry pattern lives on.",
+    "No direct or item change; the 11-26 per-boon and 11-29 base-gun exclusions that hold her scaling back are still in place."
+   ],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Leads stick a little harder this patch, which is the one thing a tempo gun carry wants; her scaling problems are untouched.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Holliday",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile-assassin archetype down: the shorter Mid-Boss conversion and the removal of trailing-team Rift resists shrink the contest-and-steal playbook roamers use.",
+    "Initiator archetype up: lasso picks into a pre-staged pit or hub fight are exactly the setup the fixed 6.5s crystal rewards — the two roughly cancel."
+   ],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Slightly worse at stealing objectives, slightly better at starting the fight that wins them — a wash.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}
