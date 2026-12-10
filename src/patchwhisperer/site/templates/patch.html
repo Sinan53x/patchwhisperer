@@ -259,7 +259,7 @@
     {%- if page.tier_boards|length > 1 %}
     <div class="segmented rank-switch no-js-hide" role="group" aria-label="Rank">
       {%- for board in page.tier_boards %}
-      <button type="button" data-rank="{{ board.key }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ board.label }}</button>
+      <button type="button" data-rank="{{ board.key }}"{% if board.key == 'meta' %} class="rank-opt" title="Opt-in lens: win rate blended with pick + ban presence"{% endif %} aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ board.label }}</button>
       {%- endfor %}
     </div>
     {%- endif %}
@@ -273,10 +273,11 @@
       </div>
       <div class="tier-tiles">
         {%- for h in row.heroes %}
-        <a class="tile tier-tile" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}{% if h.badge_word %}, {{ h.badge_word }}{% endif %}">
-          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}<b aria-hidden="true">{{ h.was }}</b></span>{% endif %}</span>
+        <a class="tile tier-tile{% if h.uncertain %} uncertain{% endif %}" href="#hero-{{ h.slug }}" data-sheet="hero-{{ h.slug }}" data-slug="{{ h.slug }}" data-verdict="{{ h.verdict or '' }}" aria-label="{{ h.name }}, tier {{ row.tier }}{% if h.uncertain %} (uncertain){% endif %}{% if h.win_rate %}, {{ h.win_rate }} win rate{% endif %}{% if h.presence %}, in {{ h.presence }} of games{% endif %}{% if h.moved %}, moved {{ h.moved }} from {{ h.was }}{% endif %}{% if h.archetype %}, {{ h.archetype }}{% endif %}{% if h.badge_word %}, {{ h.badge_word }}{% endif %}">
+          <span class="tile-art">{{ face(h.name, h.initials, h.portrait, h.badge_class) }}{% if h.moved %}<span class="tier-moved {{ h.moved }}" role="img" title="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}" aria-label="{{ 'Up' if h.moved == 'up' else 'Down' }} from {{ h.was }}">{{ '▲' if h.moved == 'up' else '▼' }}<b aria-hidden="true">{{ h.was }}</b></span>{% endif %}{% if h.uncertain %}<span class="tier-unsure" aria-hidden="true" title="Small or noisy sample — tier may shift">?</span>{% endif %}</span>
           <span class="tile-name">{{ h.name }}</span>
-          {%- if h.win_rate %}<span class="tier-wr">{{ h.win_rate }}</span>{% endif %}
+          {%- if h.win_rate %}<span class="tier-wr"{% if h.presence %} title="Win rate · Presence (pick + ban)"{% endif %}>{{ h.win_rate }}{% if h.presence %}<span class="tier-pres">{{ h.presence }} seen</span>{% endif %}</span>{% endif %}
+          {%- if h.archetype %}<span class="arch-badge" title="{{ h.archetype_detail or h.archetype }}">{{ h.archetype }}</span>{% endif %}
         </a>
         {%- endfor %}
       </div>
@@ -285,6 +286,28 @@
     <p class="tier-note muted">{{ board.note }}</p>
     </div>
     {%- endfor %}
+    {%- if page.tier_boards and page.tier_boards[0].key != 'estimate' %}
+    <details class="how-tiers">
+      <summary>How tiers work</summary>
+      <div class="how-tiers-body">
+        <p><b>Shrunk win rates.</b> A hero with few games is pulled toward the band average (empirical Bayes), by as much as the data says heroes really differ. Small samples can't fake an S.</p>
+        <p><b>Z-score cuts.</b> Tiers cut on how far that shrunk win rate sits from the band mean, in standard deviations: S at +1.0, A at +0.3, B at −0.5, C at −1.5, D below. The sheet shows each hero's 80% range. A <span class="tier-unsure-demo" aria-hidden="true">?</span> marks a hero more likely outside its tier than in it, or with under 150 games.</p>
+        <p><b>Arrows mean a real move.</b> A ▲ or ▼ shows only when the win-rate change since the last patch is at least two standard errors (|z| ≥ 2). Smaller changes are noise, and the sheet says so.</p>
+        <p><b>Presence</b> is pick rate plus ban rate: how often a hero shapes a game, picked or banned.</p>
+        <p><b>Badges</b> are measured, and most heroes earn none:</p>
+        <ul>
+          <li><b>Ban Magnet</b>: banned at least twice as often as the average Ascendant+ hero.</li>
+          <li><b>Specialist</b>: pilots with 100+ games on the hero win clearly more than newcomers, well beyond the usual gap.</li>
+          <li><b>Pubstomper</b>: above average overall, but loses win rate as rank climbs.</li>
+          <li><b>Sleeper</b>: S or A tier at high rank while few play or ban it.</li>
+          <li><b>Staple</b>: among the most present Ascendant+ heroes and still winning at least the average.</li>
+        </ul>
+        {%- if page.tier_boards|selectattr('key', 'equalto', 'meta')|list %}
+        <p><b>Meta power is opt-in.</b> It adds Ascendant+ presence to win rate. Against past patches that blend predicted Valve's nerfs better than win rate alone, but it measures meta pressure, partly popularity, not how often a hero wins. The win-rate bands stay the default.</p>
+        {%- endif %}
+      </div>
+    </details>
+    {%- endif %}
   </div>
 
   <div class="board-pane" id="changes-board" data-board-pane="changes">
@@ -415,6 +438,7 @@
       {{ face(h.name, h.initials, h.portrait, h.badge_class) }}
       <div class="sheet-title">
         <div class="hero-line"><h3>{{ h.name }}</h3>{% if h.tier_chip %}<span class="tier-chip">{{ h.tier_chip }}</span>{% endif %}{% if h.kind_word %}<span class="stamp {% if h.board_group == 'buff' %}stamp-buff{% elif h.board_group == 'nerf' %}stamp-nerf{% elif h.board_group == 'rework' %}stamp-rework{% else %}stamp-minor{% endif %} sheet-direction">{{ h.kind_word }}</span>{% endif %}<span class="sheet-verdict badge {{ h.badge_class }}">{{ h.badge_word }}</span></div>
+        {%- if h.archetype %}<p class="sheet-arch"><span class="arch-badge">{{ h.archetype }}</span> <span class="muted">{{ h.archetype_detail }}</span></p>{% endif %}
         {%- if not h.in_notes %}<p class="kind-line">Not in the notes</p>{% endif %}
         <p class="muted one-liner">{{ h.one_liner }}</p>
       </div>
@@ -422,9 +446,10 @@
     {%- if h.tier_stats %}
     <dl class="tier-stats">
       {%- for t in h.tier_stats %}
-      <div><dt>{{ t.label }}</dt><dd><b class="t-{{ t.tier|lower }}">{{ t.tier }}</b> {{ t.win_rate }} win rate · {{ t.games }}{% if t.delta %} · <span class="e-{{ t.delta_effect }}">{{ t.delta }}</span>{% endif %}</dd></div>
+      <div><dt>{{ t.label }}</dt><dd><b class="t-{{ t.tier|lower }}">{{ t.tier }}</b>{% if t.uncertain %} <span class="tier-unsure-demo" title="Small or noisy sample — tier may shift">?</span>{% endif %} {{ t.win_rate }} win rate{% if t.interval %} <span class="muted" title="80% range of the shrunk win rate">({{ t.interval }})</span>{% endif %} · {{ t.games }}{% if t.presence %} · {{ t.presence }}{% endif %}{% if t.delta %} · {% if t.delta_significant %}<b class="e-{{ t.delta_effect }}">{{ t.delta }}</b>{% else %}<span class="muted">{{ t.delta }}</span>{% endif %}{% endif %}</dd></div>
       {%- endfor %}
     </dl>
+    {%- if h.verdict_from %}<p class="verdict-from muted">Keep, watch or bench reads from the {{ h.verdict_from }} tier.</p>{% endif %}
     {%- endif %}
     {%- if h.in_notes and h.groups %}{{ rows(h.groups) }}{% endif %}
     {%- if h.indirect_reasons %}

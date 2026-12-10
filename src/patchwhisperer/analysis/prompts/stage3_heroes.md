@@ -18,7 +18,7 @@ Patch: {{patch_title}} ({{patch_date}})
 
 {{heroes_kb}}
 
-## Win/pick-rate snapshot (last 14 days before this patch, ranked matches, high-rank filter)
+## Win/pick-rate snapshot (last 14 days before this patch, ranked matches, all ranks; tier and 80% CI are measured)
 
 {{snapshot}}
 
@@ -32,7 +32,7 @@ Produce an entry for **each hero listed above, and only those heroes**. For each
 
 - direct changes (kit, stats, talents) and their magnitude relative to how the hero is actually played (a nerf to an ability nobody maxes is minor);
 - indirect effects from the item analysis (core items buffed/nerfed, build paths changed) and from the systems analysis (archetype up/down, tempo shift);
-- the prior state: tier, trend, win rate. A hero at 54%+ win rate absorbing a moderate nerf is likely still strong; a hero at 47% taking the same nerf drops out.
+- the prior state: tier, trend, win rate. Read win rate against the rest of the snapshot, not a fixed bar: a hero near the top of the measured spread absorbing a moderate nerf is likely still strong; one near the bottom taking the same nerf drops out. A tier marked `?` or a wide interval is a weak prior, so lean on the kit and build reasoning instead.
 - **cross-hero effects**: changes to *other* heroes matter. If a hero who counters this one (see `matchups.loses_to`, `countered_by`) got stronger or gained a tool that specifically punishes this hero (anti-air, anti-heal, silence, grounding), that is an indirect nerf; if a counter got weaker, an indirect buff. Name the other hero and the mechanic.
 - **builds, not just kits**: judge a change against the hero's actual `builds` (gun vs spirit, primary vs niche). A nerf to an item only the niche build buys is minor; a nerf to the primary build's core item is not.
 - **map and objectives**: for content/map updates, judge how the kit interacts with the new soul sources and fight locations (camp clear speed and AoE vs grouped Haunts, heavy melee for Tough Crates, mobility between districts, verticality for Bell Tower, stamina for Sunken Plaza, sustain vs harder camps, invisibility/vision for Steam Vents, split-push vs more spread-out objectives).

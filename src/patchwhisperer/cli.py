@@ -26,6 +26,7 @@ from patchwhisperer.analysis.pipeline import (
 )
 from patchwhisperer.analysis.render import render_markdown
 from patchwhisperer.analysis.schemas import DistilledSource, SeedKB
+from patchwhisperer.analysis.tiers import pre_patch_snapshot
 from patchwhisperer.kb.schema import HeroState, ItemState
 from patchwhisperer.kb.store import KBStore, slugify
 from patchwhisperer.parse.entities import EntityIndex
@@ -161,19 +162,7 @@ def analyze(
         post, index, kb, llm, notes=notes.read_text() if notes else None
     )
     api = DeadlockAPI()
-    min_unix = int(post.date.timestamp()) - 14 * 86400
-    stats = api.hero_stats(min_unix=min_unix, max_unix=int(post.date.timestamp()))
-    name_by_id = {h["id"]: h["name"] for h in api.heroes()}
-    total = sum(s["matches"] for s in stats) or 1
-    snap = {
-        name_by_id.get(s["hero_id"], str(s["hero_id"])): {
-            "hero_id": s["hero_id"],
-            "matches": s["matches"],
-            "win_rate": s["wins"] / s["matches"] if s["matches"] else 0.0,
-            "pick_rate": s["matches"] / (total / 12),
-        }
-        for s in stats
-    }
+    snap = pre_patch_snapshot(api, post.date.timestamp())
     sync_kb_matchups(kb, api)
     pool_list = [
         p.strip() for p in (pool or config.DEFAULT_POOL).split(",") if p.strip()

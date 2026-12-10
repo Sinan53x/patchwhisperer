@@ -5,6 +5,8 @@ from pathlib import Path
 import httpx
 from pydantic import BaseModel
 
+from patchwhisperer.analysis.tiers import ranked_snapshot
+
 BASE = "https://api.deadlock-api.com"
 CACHE_DIR = Path.home() / ".cache" / "patchwhisperer"
 
@@ -21,6 +23,10 @@ class ItemUsage(BaseModel):
 class Counters(BaseModel):
     beats: list[tuple[str, float, int]] = []
     loses_to: list[tuple[str, float, int]] = []
+
+
+def _params(**params) -> dict:
+    return {k: v for k, v in params.items() if v is not None}
 
 
 class DeadlockAPI:
@@ -59,37 +65,54 @@ class DeadlockAPI:
         min_average_badge: int | None = None,
         match_mode: str | None = None,
         max_average_badge: int | None = None,
+        bucket: str | None = None,
+        min_hero_matches: int | None = None,
+        min_hero_matches_total: int | None = None,
+        hero_matches_total_buckets: str | None = None,
     ) -> list[dict]:
-        params: dict = {"min_unix_timestamp": min_unix}
-        if match_mode is not None:
-            params["match_mode"] = match_mode
-        if max_average_badge is not None:
-            params["max_average_badge"] = max_average_badge
-        if max_unix is not None:
-            params["max_unix_timestamp"] = max_unix
-        if min_average_badge is not None:
-            params["min_average_badge"] = min_average_badge
+        """Per-hero player-slot aggregates. `bucket="avg_badge"` splits rows by the
+        match's average badge (rank tier * 10 + subtier). `hero_matches_total_buckets`
+        (e.g. "1,25,100") splits rows by each player's lifetime games on the hero,
+        each row's `bucket` being the lower bound."""
+        params = _params(
+            min_unix_timestamp=min_unix,
+            max_unix_timestamp=max_unix,
+            min_average_badge=min_average_badge,
+            max_average_badge=max_average_badge,
+            match_mode=match_mode,
+            bucket=bucket,
+            min_hero_matches=min_hero_matches,
+            min_hero_matches_total=min_hero_matches_total,
+            hero_matches_total_buckets=hero_matches_total_buckets,
+        )
         return self._get("/v1/analytics/hero-stats", **params)
 
-    def snapshot(self, days: int = 14, min_average_badge: int = 100) -> dict[str, dict]:
-        stats = self.hero_stats(
-            min_unix=int(time.time()) - days * 86400,
+    def hero_ban_stats(
+        self,
+        min_unix: int,
+        max_unix: int | None = None,
+        min_average_badge: int | None = None,
+        max_average_badge: int | None = None,
+        match_mode: str | None = None,
+    ) -> list[dict]:
+        """Rows of {hero_id, bucket, bans, matches}; `matches` counts games with ban
+        data, so a hero's ban rate is bans / matches."""
+        params = _params(
+            min_unix_timestamp=min_unix,
+            max_unix_timestamp=max_unix,
             min_average_badge=min_average_badge,
+            max_average_badge=max_average_badge,
+            match_mode=match_mode,
         )
-        name_by_id = {h["id"]: h["name"] for h in self.heroes()}
-        total_matches = sum(s["matches"] for s in stats)
-        total_players = total_matches / 12 if total_matches else 1
-        snap: dict[str, dict] = {}
-        for s in stats:
-            name = name_by_id.get(s["hero_id"], str(s["hero_id"]))
-            matches = s["matches"]
-            snap[name] = {
-                "hero_id": s["hero_id"],
-                "matches": matches,
-                "win_rate": s["wins"] / matches if matches else 0.0,
-                "pick_rate": matches / total_players if total_players else 0.0,
-            }
-        return snap
+        data = self._get("/v1/analytics/hero-ban-stats", **params)
+        return data if isinstance(data, list) else []
+
+    def snapshot(self, days: int = 14, min_average_badge: int = 100) -> dict[str, dict]:
+        return ranked_snapshot(
+            self,
+            min_unix=int(time.time()) - days * 86400,
+            min_badge=min_average_badge,
+        )
 
     def hero_build_stats(self, hero_id: int) -> list[dict]:
         # NOTE: returns per-build aggregates (hero_build_id, wins, losses,

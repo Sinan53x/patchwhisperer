@@ -33,6 +33,24 @@ def test_snapshot_table():
     assert lines[2].startswith("B | 50.0 | 10.0 | 50")
 
 
+def test_snapshot_table_shows_measured_columns_when_present():
+    snap = {
+        "A": {
+            "hero_id": 1, "matches": 100, "win_rate": 0.6, "pick_rate": 0.2,
+            "tier": "S", "ci_low": 0.55, "ci_high": 0.62, "uncertain": False,
+            "presence": 0.35, "primary_badge": "Ban Magnet",
+        },
+        "B": {
+            "hero_id": 2, "matches": 50, "win_rate": 0.5, "pick_rate": 0.1,
+            "tier": "B", "ci_low": 0.45, "ci_high": 0.55, "uncertain": True,
+        },
+    }
+    lines = ctx.snapshot_table(snap).splitlines()
+    assert lines[0] == "hero | WR% | PR% | matches | tier | 80% CI | presence% | badge"
+    assert lines[1] == "A | 60.0 | 20.0 | 100 | S | 55.0-62.0 | 35.0 | Ban Magnet"
+    assert lines[2] == "B | 50.0 | 10.0 | 50 | B? | 45.0-55.0 | - | -"
+
+
 def test_items_kb_unknown(tmp_path):
     from patchwhisperer.kb.store import KBStore
 

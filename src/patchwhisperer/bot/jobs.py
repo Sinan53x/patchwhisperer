@@ -13,6 +13,7 @@ from patchwhisperer.analysis.pipeline import (
 )
 from patchwhisperer.analysis.roster import RosterResult, sync_roster
 from patchwhisperer.analysis.season import extract_season
+from patchwhisperer.analysis.tiers import pre_patch_snapshot
 from patchwhisperer.bot import state
 from patchwhisperer.kb.git import git_commit_kb, git_sync, kb_commit_message
 from patchwhisperer.kb.store import KBStore
@@ -38,21 +39,6 @@ class PostResult:
     patch_id: str
     kind: str  # analyzed | hotfix | hero_release | ranked_season
     kb_updated: bool = False
-
-
-def _snapshot_for(date_ts: float, api: DeadlockAPI) -> dict:
-    stats = api.hero_stats(min_unix=int(date_ts) - 14 * 86400, max_unix=int(date_ts))
-    name_by_id = {h["id"]: h["name"] for h in api.heroes()}
-    total = sum(s["matches"] for s in stats) or 1
-    return {
-        name_by_id.get(s["hero_id"], str(s["hero_id"])): {
-            "hero_id": s["hero_id"],
-            "matches": s["matches"],
-            "win_rate": s["wins"] / s["matches"] if s["matches"] else 0.0,
-            "pick_rate": s["matches"] / (total / 12),
-        }
-        for s in stats
-    }
 
 
 def analyze_and_post(
@@ -129,7 +115,7 @@ def analyze_and_post(
         patch_id = patch_id_of(patch)
         hotfix = patch.is_hotfix()
         api = api or DeadlockAPI()
-        snapshot = _snapshot_for(post.date.timestamp(), api)
+        snapshot = pre_patch_snapshot(api, post.date.timestamp())
         sync_kb_matchups(kb, api)
         if pool is None:
             pool = state.pool_all(db)

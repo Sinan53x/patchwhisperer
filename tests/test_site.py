@@ -1020,8 +1020,9 @@ def test_measured_tiers_override_the_ai_read_everywhere():
         bands=[
             _band("ranked", {hero: HeroTier(
                 tier="S", prev_tier="B", win_rate=0.6, matches=1000,
-                pick_rate=0.2, delta=0.03,
+                pick_rate=0.2, delta=0.03, delta_z=2.4, delta_significant=True,
             )}),
+            # a legacy band (no z): the verdict stays on all ranks
             _band("high", {hero: HeroTier(
                 tier="D", win_rate=0.4, matches=500, pick_rate=0.2,
             )}),
@@ -1035,9 +1036,10 @@ def test_measured_tiers_override_the_ai_read_everywhere():
     assert top.heroes[0].win_rate == "60.0%"
     assert high.rows[0].tier == "D"
     card = next(h for h in page.heroes if h.name == hero)
-    assert card.verdict == "keep"
+    assert (card.verdict, card.verdict_from) == ("keep", "ranked")
     assert [s.tier for s in card.tier_stats] == ["S", "D"]
     assert card.tier_stats[0].delta == "+3.0 since the patch"
+    assert card.tier_stats[0].delta_effect == "good"
 
 
 def test_too_few_post_patch_games_falls_back_to_pre_patch_data_and_says_so():
@@ -1198,3 +1200,249 @@ def test_comparison_keeps_two_weeks_after_an_old_patch():
     api = _WindowAPI(pre_matches=120_000)
     build_snapshot(api, PATCH_UNIX, prev_patch_unix=PATCH_UNIX - 40 * 86400)
     assert {low for low, high in api.calls if high} == {TWO_WEEKS_BEFORE}
+
+
+# -- measured tiers: honest statistics, presence, archetypes, meta lens ------
+
+LIVE_LABELS = {
+    "ranked": "All ranks",
+    "high": "Ascendant+",
+    "eternus": "Eternus",
+    "experienced": "Experienced pilots",
+}
+
+
+def _live_stat(win_rate, presence=None, **extra):
+    """A hero as the current tiers.py writes it: z and interval measured,
+    presence known when the band has ban data."""
+    fields = {
+        "tier": "B", "win_rate": win_rate, "matches": 4000, "pick_rate": 0.2,
+        "post_win_rate": win_rate, "z": 0.0, "ci_low": win_rate - 0.01,
+        "ci_high": win_rate + 0.01, "presence": presence,
+        "ban_rate": None if presence is None else 0.02,
+    }
+    return HeroTier(**(fields | extra))
+
+
+def _live_band(key, heroes, post_patch=True):
+    return TierBand(
+        key=key, label=LIVE_LABELS.get(key, key), post_patch=post_patch,
+        matches=40_000, heroes=heroes,
+    )
+
+
+def _live_snapshot(high_heroes, ranked_heroes=None):
+    ranked_heroes = ranked_heroes or high_heroes
+    return _snap(
+        _live_band("ranked", ranked_heroes),
+        _live_band("high", high_heroes),
+        _live_band("eternus", high_heroes),
+        _live_band("experienced", high_heroes),
+    )
+
+
+ROSTER = ["Infernus", "Abrams", "Wraith", "Vindicta", "Seven", "Haze"]
+
+
+def _roster(presence=True):
+    return {
+        name: _live_stat(0.47 + 0.01 * i, presence=(0.6 - 0.1 * i) if presence else None)
+        for i, name in enumerate(ROSTER)
+    }
+
+
+def _tile(page, board_key, name):
+    board = next(b for b in page.tier_boards if b.key == board_key)
+    return next(h for r in board.rows for h in r.heroes if h.name == name)
+
+
+@pytest.mark.parametrize(
+    ("significant", "arrow"), [(True, ("down", "A")), (False, (None, None))]
+)
+def test_tier_arrow_needs_a_significant_win_rate_change(significant, arrow):
+    heroes = _roster()
+    heroes["Wraith"] = heroes["Wraith"].model_copy(
+        update={"tier": "C", "prev_tier": "A", "delta": -0.03,
+                "delta_z": -2.5 if significant else -1.2,
+                "delta_significant": significant}
+    )
+    page = _fixture_page(tiers=_live_snapshot(heroes))
+    wraith = _tile(page, "ranked", "Wraith")
+    assert (wraith.moved, wraith.was) == arrow
+
+
+def test_legacy_tiers_without_significance_draw_no_arrows():
+    legacy = {"Wraith": HeroTier(
+        tier="C", prev_tier="A", win_rate=0.45, matches=900, pick_rate=0.1, delta=-0.03,
+    )}
+    page = _fixture_page(tiers=_snap(_live_band("ranked", legacy)))
+    wraith = _tile(page, "ranked", "Wraith")
+    assert (wraith.moved, wraith.was) == (None, None)
+    stat = next(h for h in page.heroes if h.name == "Wraith").tier_stats[0]
+    # significance unknown: shown plainly, neither colored nor called noise
+    assert (stat.delta, stat.delta_effect) == ("-3.0 since the patch", "neutral")
+
+
+def test_sheet_stat_shows_interval_presence_bans_and_noise():
+    heroes = _roster()
+    heroes["Abrams"] = heroes["Abrams"].model_copy(update={
+        "win_rate": 0.526, "ci_low": 0.512, "ci_high": 0.540,
+        "presence": 0.54, "ban_rate": 0.07, "delta": 0.009, "delta_z": 1.1,
+        "uncertain": True,
+    })
+    page = _fixture_page(tiers=_live_snapshot(heroes))
+    stat = next(h for h in page.heroes if h.name == "Abrams").tier_stats[0]
+    assert stat.win_rate == "52.6%"
+    assert stat.interval == "51.2–54.0%"
+    assert stat.presence == "54% seen (7% banned)"
+    assert stat.delta == "+0.9 since the patch, within noise"
+    assert (stat.delta_effect, stat.delta_significant) == ("neutral", False)
+    assert stat.uncertain
+
+
+def test_low_ban_rate_is_left_out_of_presence():
+    page = _fixture_page(tiers=_live_snapshot(_roster()))
+    stat = next(h for h in page.heroes if h.name == "Infernus").tier_stats[0]
+    assert stat.presence == "60% seen"
+
+
+def test_tiles_carry_presence_uncertainty_and_one_archetype():
+    heroes = _roster()
+    heroes["Seven"] = heroes["Seven"].model_copy(update={
+        "uncertain": True,
+        "badges": ["Ban Magnet", "High-Elo Staple"],
+        "primary_badge": "Ban Magnet",
+        "badge_detail": "Banned in 21% of Ascendant+ games, 3.1x the average hero",
+    })
+    heroes["Haze"] = heroes["Haze"].model_copy(update={
+        "badges": ["High-Elo Staple"], "primary_badge": "High-Elo Staple",
+        "badge_detail": "Picked or banned in 60% of Ascendant+ games",
+    })
+    page = _fixture_page(tiers=_live_snapshot(heroes))
+    seven = _tile(page, "high", "Seven")
+    assert (seven.win_rate, seven.presence) == ("51.0%", "20%")
+    assert seven.uncertain
+    assert seven.archetype == "Ban Magnet"
+    assert seven.archetype_detail.startswith("Banned in 21%")
+    assert _tile(page, "high", "Haze").archetype == "Staple"
+    assert not _tile(page, "high", "Infernus").uncertain
+    card = next(h for h in page.heroes if h.name == "Seven")
+    assert (card.archetype, card.archetype_detail) == (seven.archetype, seven.archetype_detail)
+
+
+def test_verdict_reads_a_confident_ascendant_tier():
+    high = _roster()
+    high["Infernus"] = high["Infernus"].model_copy(update={"tier": "D", "z": -1.8})
+    ranked = _roster()
+    ranked["Infernus"] = ranked["Infernus"].model_copy(update={"tier": "S", "z": 1.4})
+    page = _fixture_page(tiers=_live_snapshot(high, ranked))
+    card = next(h for h in page.heroes if h.name == "Infernus")
+    assert (card.verdict, card.verdict_from) == ("bench", "Ascendant+")
+
+
+@pytest.mark.parametrize("why", ["uncertain", "pre_patch"])
+def test_verdict_falls_back_to_all_ranks(why):
+    high = _roster()
+    high["Infernus"] = high["Infernus"].model_copy(
+        update={"tier": "D", "z": -1.8, "uncertain": why == "uncertain"}
+    )
+    ranked = _roster()
+    ranked["Infernus"] = ranked["Infernus"].model_copy(update={"tier": "S", "z": 1.4})
+    tiers = _snap(
+        _live_band("ranked", ranked),
+        _live_band("high", high, post_patch=why != "pre_patch"),
+    )
+    card = next(h for h in _fixture_page(tiers=tiers).heroes if h.name == "Infernus")
+    assert (card.verdict, card.verdict_from) == ("keep", "All ranks")
+
+
+def test_all_four_bands_then_the_opt_in_meta_board():
+    page = _fixture_page(tiers=_live_snapshot(_roster()))
+    assert [b.label for b in page.tier_boards] == [
+        "All ranks", "Ascendant+", "Eternus", "Experienced pilots", "Meta power",
+    ]
+    meta = page.tier_boards[-1]
+    assert meta.key == "meta"
+    assert "Opt-in meta lens: blends Ascendant+ win rate and pick+ban presence" in meta.note
+    assert "Pure win-rate bands remain the default." in meta.note
+
+
+def test_meta_board_orders_by_blended_score_not_win_rate():
+    win_rate = dict(zip(ROSTER, [0.51, 0.50, 0.52, 0.53, 0.54, 0.55]))
+    heroes = {
+        name: _live_stat(win_rate[name], presence=0.9 if name == "Infernus" else 0.1)
+        for name in ROSTER
+    }
+    page = _fixture_page(tiers=_live_snapshot(heroes))
+
+    def order(key):
+        board = next(b for b in page.tier_boards if b.key == key)
+        return [h.name for r in board.rows for h in r.heroes if h.name in ROSTER]
+
+    # Infernus barely wins but is in 90% of games: near last on win rate,
+    # first (and S) on the meta lens
+    assert order("high")[-2:] == ["Infernus", "Abrams"]
+    assert order("meta")[0] == "Infernus"
+    meta = next(b for b in page.tier_boards if b.key == "meta")
+    assert (meta.rows[0].tier, [h.name for h in meta.rows[0].heroes]) == ("S", ["Infernus"])
+    assert _tile(page, "meta", "Infernus").moved is None
+
+
+def test_no_meta_board_without_presence():
+    page = _fixture_page(tiers=_live_snapshot(_roster(presence=False)))
+    assert "meta" not in [b.key for b in page.tier_boards]
+
+
+def test_band_notes_name_each_bands_games():
+    for key, who in [
+        ("ranked", "ranked games"),
+        ("high", "Ascendant and Eternus games"),
+        ("eternus", "Eternus games"),
+        ("experienced", "100+ games on the hero"),
+    ]:
+        band = _live_band(key, {})
+        assert who in _band_note(band, "Dec 1")
+    reset = _band_note(_live_band("eternus", {}), "Dec 1", reset_on="Nov 30")
+    assert "Ranks were reset on Nov 30." in reset
+
+
+def _render_with_tiers(tmp_path, snapshot):
+    kb = _copy_kb(tmp_path)
+    patch_dir = kb / "patches" / PATCH_DIR.name
+    (patch_dir / "tiers.json").write_text(snapshot.model_dump_json())
+    out = tmp_path / "dist"
+    build_site(kb=kb, out=out, api=FakeAPI(), cache_dir=tmp_path / "cache", fetch=ok_fetch)
+    return patch_html(out)
+
+
+def test_measured_page_renders_honest_tiles_and_methodology(tmp_path):
+    heroes = _roster()
+    heroes["Seven"] = heroes["Seven"].model_copy(update={
+        "uncertain": True, "badges": ["Ban Magnet"], "primary_badge": "Ban Magnet",
+        "badge_detail": "Banned in 21% of Ascendant+ games",
+    })
+    html = _render_with_tiers(tmp_path, _live_snapshot(heroes))
+    assert 'data-rank="meta" class="rank-opt"' in html
+    assert 'class="tile tier-tile uncertain"' in html
+    assert 'title="Small or noisy sample — tier may shift"' in html
+    assert 'title="Win rate · Presence (pick + ban)"' in html
+    assert '<span class="arch-badge" title="Banned in 21% of Ascendant+ games">Ban Magnet</span>' in html
+    assert '<details class="how-tiers">' in html
+    assert "|z| ≥ 2" in html
+    assert "Meta power is opt-in." in html
+    board = html[html.index('id="tier-board"'):html.index('id="changes-board"')]
+    assert board.index("tier-note") < board.index("how-tiers")
+
+
+def test_legacy_page_has_no_meta_lens_or_presence(tmp_path):
+    legacy = {"Infernus": HeroTier(tier="A", win_rate=0.52, matches=900, pick_rate=0.1)}
+    html = _render_with_tiers(tmp_path, _snap(_live_band("ranked", legacy)))
+    assert 'data-rank="meta"' not in html
+    assert "tier-pres" not in html
+    assert "Meta power is opt-in." not in html
+    assert '<details class="how-tiers">' in html
+
+
+def test_estimate_board_has_no_methodology(built):
+    out, _ = built
+    assert "how-tiers" not in patch_html(out)

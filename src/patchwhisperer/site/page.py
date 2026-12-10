@@ -15,7 +15,12 @@ from patchwhisperer.analysis.schemas import (
     SeasonRule,
     SeasonVerdict,
 )
-from patchwhisperer.analysis.tiers import HeroTier, TierBand, TierSnapshot
+from patchwhisperer.analysis.tiers import (
+    HeroTier,
+    TierBand,
+    TierSnapshot,
+    meta_power_band,
+)
 from patchwhisperer.kb.store import slugify
 from patchwhisperer.parse.models import Change, Direction, EntityType, Patch
 
@@ -85,8 +90,13 @@ class TierStatView(BaseModel):
     tier: str
     win_rate: str
     games: str
+    # 80% interval of the shrunk win rate the tier is cut on
+    interval: str | None = None
+    presence: str | None = None
     delta: str | None = None
     delta_effect: str = "neutral"
+    delta_significant: bool = False
+    uncertain: bool = False
 
 
 class HeroCardView(BaseModel):
@@ -104,6 +114,10 @@ class HeroCardView(BaseModel):
     one_liner: str = ""
     tier_chip: str | None = None
     tier_stats: list[TierStatView] = []
+    archetype: str | None = None
+    archetype_detail: str | None = None
+    # label of the tier band the verdict reads from; None for the AI estimate
+    verdict_from: str | None = None
     tier_after: str = "?"
     tier_before: str = "?"
     groups: list[RowGroupView] = []
@@ -211,7 +225,11 @@ class TierHeroView(BaseModel):
     moved: str | None = None
     was: str | None = None
     win_rate: str | None = None
-    sort_win_rate: float = 0.0
+    presence: str | None = None
+    archetype: str | None = None
+    archetype_detail: str | None = None
+    uncertain: bool = False
+    sort_score: float = 0.0
 
 
 class TierRowView(BaseModel):
@@ -696,22 +714,69 @@ def _measured_verdict(tier: str) -> str:
     return {"S": "keep", "A": "keep", "D": "bench"}.get(tier, "watch")
 
 
+def _verdict_source(
+    tiers: TierSnapshot | None, hero: str
+) -> tuple[TierBand, HeroTier] | None:
+    """The band a hero's keep/watch/bench verdict reads from: Ascendant+ when
+    it is measured since the patch with a confident tier, else all ranks.
+    Snapshots older than the uncertainty measure (no z) stay on all ranks."""
+    if not tiers or not tiers.bands:
+        return None
+    by_key = {b.key: b for b in tiers.bands}
+    high = by_key.get("high")
+    stat = high.heroes.get(hero) if high and high.post_patch else None
+    if high and stat and stat.z is not None and not stat.uncertain:
+        return high, stat
+    fallback = by_key.get("ranked", tiers.bands[0])
+    stat = fallback.heroes.get(hero)
+    return (fallback, stat) if stat else None
+
+
 def _pct(value: float) -> str:
     return f"{value * 100:.1f}%"
 
 
+_ARCHETYPE_WORD = {"High-Elo Staple": "Staple"}
+BAN_RATE_SHOWN = 0.05
+
+
+def _archetype(stat: HeroTier | None) -> tuple[str | None, str | None]:
+    if stat is None or not stat.primary_badge:
+        return None, None
+    return _ARCHETYPE_WORD.get(stat.primary_badge, stat.primary_badge), stat.badge_detail
+
+
+def _presence(stat: HeroTier) -> str | None:
+    if stat.presence is None:
+        return None
+    seen = f"{stat.presence * 100:.0f}% seen"
+    if stat.ban_rate is not None and stat.ban_rate >= BAN_RATE_SHOWN:
+        seen += f" ({stat.ban_rate * 100:.0f}% banned)"
+    return seen
+
+
 def _tier_stat(band: TierBand, stat: HeroTier) -> TierStatView:
-    delta = effect = None
+    delta, effect = None, "neutral"
     if stat.delta is not None:
         delta = f"{stat.delta * 100:+.1f} since the patch"
-        effect = "good" if stat.delta > 0 else "bad" if stat.delta < 0 else "neutral"
+        if stat.delta_significant:
+            effect = "good" if stat.delta > 0 else "bad" if stat.delta < 0 else "neutral"
+        elif stat.delta_z is not None:
+            delta += ", within noise"
+    interval = None
+    if stat.ci_low is not None and stat.ci_high is not None:
+        interval = f"{stat.ci_low * 100:.1f}–{stat.ci_high * 100:.1f}%"
     return TierStatView(
         label=band.label,
         tier=stat.tier,
         win_rate=_pct(stat.win_rate),
         games=f"{stat.matches:,} games",
+        interval=interval,
+        presence=_presence(stat),
         delta=delta,
-        delta_effect=effect or "neutral",
+        delta_effect=effect,
+        delta_significant=stat.delta_significant,
+        uncertain=stat.uncertain,
     )
 
 
@@ -723,12 +788,18 @@ def _measured_rows(heroes: list[HeroCardView], band: TierBand) -> list[TierRowVi
             by_tier.setdefault("?", []).append(_tier_hero(h, None, None))
             continue
         moved = None
-        if stat.prev_tier and stat.prev_tier != stat.tier:
+        # Only a statistically real move earns an arrow; tier-edge jitter doesn't.
+        if stat.prev_tier and stat.prev_tier != stat.tier and stat.delta_significant:
             rising = _TIER_RANK[stat.tier] < _TIER_RANK[stat.prev_tier]
             moved = "up" if rising else "down"
         view = _tier_hero(h, moved, stat.prev_tier if moved else None)
         view.win_rate = _pct(stat.win_rate)
-        view.sort_win_rate = stat.win_rate
+        if stat.presence is not None:
+            view.presence = f"{stat.presence * 100:.0f}%"
+        view.archetype, view.archetype_detail = _archetype(stat)
+        view.uncertain = stat.uncertain
+        # the meta lens orders by its blended score, the WR bands by win rate
+        view.sort_score = stat.z if band.key == "meta" and stat.z is not None else stat.win_rate
         by_tier.setdefault(stat.tier, []).append(view)
     rows = [
         TierRowView(tier=tier, heroes=by_tier[tier])
@@ -738,15 +809,29 @@ def _measured_rows(heroes: list[HeroCardView], band: TierBand) -> list[TierRowVi
     if "?" in by_tier:
         rows.append(TierRowView(tier="Unrated", heroes=by_tier["?"]))
     for row in rows:
-        row.heroes.sort(key=lambda h: (-h.sort_win_rate, h.name))
+        row.heroes.sort(key=lambda h: (-h.sort_score, h.name))
     return rows
 
 
 EARLY_SAMPLE_MATCHES = 30_000
 
 
+_BAND_WHO = {
+    "ranked": "ranked games",
+    "eternus": "Eternus games",
+    "experienced": "Ascendant and Eternus games by players with 100+ games on the hero",
+}
+META_NOTE = (
+    "Opt-in meta lens: blends Ascendant+ win rate and pick+ban presence "
+    "(z(WR) + z(presence)). Pure win-rate bands remain the default."
+)
+
+
 def _band_note(band: TierBand, updated: str, reset_on: str | None = None) -> str:
-    who = "ranked games" if band.key == "ranked" else "Ascendant and Eternus games"
+    who = _BAND_WHO.get(band.key, "Ascendant and Eternus games")
+    if band.key == "meta":
+        when = "since the patch" if band.post_patch else "from before the patch"
+        return f"{META_NOTE} Measured from {band.matches:,} {who} {when}, updated {updated}."
     if band.post_patch:
         early = (
             " Still an early sample, so expect tiers to move."
@@ -755,7 +840,7 @@ def _band_note(band: TierBand, updated: str, reset_on: str | None = None) -> str
         )
         reset = (
             f" Ranks were reset on {reset_on}."
-            if reset_on and band.key == "high"
+            if reset_on and band.key != "ranked"
             else ""
         )
         return (
@@ -785,6 +870,11 @@ def _tier_boards(
     updated = f"{datetime.fromtimestamp(tiers.generated_at, UTC):%b} " + str(
         datetime.fromtimestamp(tiers.generated_at, UTC).day
     )
+    bands = list(tiers.bands)
+    high = next((b for b in bands if b.key == "high"), None)
+    meta = meta_power_band(high) if high else None
+    if meta:
+        bands.append(meta)
     return [
         TierBoardView(
             key=band.key,
@@ -792,7 +882,7 @@ def _tier_boards(
             note=_band_note(band, updated, reset_on),
             rows=_measured_rows(heroes, band),
         )
-        for band in tiers.bands
+        for band in bands
     ]
 
 
@@ -934,7 +1024,6 @@ def build_page_model(
     not_heroes = {
         c.entity_name for c in live_changes if c.entity_type == EntityType.unknown
     } - direct
-    primary = tiers.bands[0].heroes if tiers and tiers.bands else {}
     if analysis.heroes:
         for entry in analysis.heroes.heroes:
             if entry.hero in not_heroes:
@@ -953,8 +1042,10 @@ def build_page_model(
                     )
                 )
                 continue
-            measured = primary.get(entry.hero)
+            source = _verdict_source(tiers, entry.hero)
+            measured = source[1] if source else None
             verdict = _measured_verdict(measured.tier) if measured else entry.verdict
+            archetype, archetype_detail = _archetype(measured)
             word, css, rank = _badge(verdict, entry.direction)
             icon_for = partial(art.ability_icon, entry.hero)
             groups = _row_groups(entry.rows, icon_for)
@@ -983,6 +1074,9 @@ def build_page_model(
                         for band in (tiers.bands if tiers else [])
                         if entry.hero in band.heroes
                     ],
+                    archetype=archetype,
+                    archetype_detail=archetype_detail,
+                    verdict_from=source[0].label if source else None,
                     badge_word=word,
                     badge_class=css,
                     pool_rank=rank,

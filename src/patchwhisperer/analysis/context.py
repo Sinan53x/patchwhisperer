@@ -115,13 +115,32 @@ def items_kb(kb: KBStore, names: list[str]) -> str:
     return "\n".join(out) if out else "(none)"
 
 
+def _pct(x: float) -> str:
+    return f"{x * 100:.1f}"
+
+
+# Optional columns, shown only when some hero carries the field; a legacy
+# {win_rate, pick_rate, matches} snapshot renders exactly as before.
+_EXTRA_COLUMNS = (
+    ("tier", "tier", lambda s: s["tier"] + ("?" if s.get("uncertain") else "")),
+    ("ci_low", "80% CI", lambda s: f"{_pct(s['ci_low'])}-{_pct(s['ci_high'])}"),
+    ("presence", "presence%", lambda s: _pct(s["presence"])),
+    ("primary_badge", "badge", lambda s: s["primary_badge"]),
+)
+
+
 def snapshot_table(snapshot: dict) -> str:
     rows = sorted(snapshot.items(), key=lambda kv: kv[1]["win_rate"], reverse=True)
-    lines = ["hero | WR% | PR% | matches"]
+    extras = [
+        c for c in _EXTRA_COLUMNS if any(s.get(c[0]) is not None for _, s in rows)
+    ]
+    lines = [" | ".join(["hero", "WR%", "PR%", "matches", *(c[1] for c in extras)])]
     for name, s in rows:
-        lines.append(
-            f"{name} | {s['win_rate'] * 100:.1f} | {s['pick_rate'] * 100:.1f} | {s['matches']}"
-        )
+        cells = [name, _pct(s["win_rate"]), _pct(s["pick_rate"]), str(s["matches"])]
+        cells += [fmt(s) if s.get(key) is not None else "-" for key, _, fmt in extras]
+        lines.append(" | ".join(cells))
+    if any(c[0] == "tier" for c in extras):
+        lines.append("(tier? = the measured tier is more likely wrong than right)")
     return "\n".join(lines)
 
 
