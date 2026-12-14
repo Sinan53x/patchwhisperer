@@ -1309,12 +1309,26 @@
  "synthesis": {
   "patch_size": "significant",
   "size_why": "No map or objective rework, but the soul economy moves: Medium Haunt bounty 71->85 with faster respawns and 1.5%/min growth, objective bounty share 25->40%, troopers sieging structures after 10m, plus a broadened respawn tax and a net-worth-scaled Mid-Boss. That is a change in where souls come from and how leads are capped, not just tuning.",
-  "headline": "The jungle pays again, creep waves break structures on their own, and the team that gets ahead now pays a respawn tax for it.",
+  "headline": "A side Walker pays you more, and your wave can help take it.",
   "meta_thesis": {
    "previous": "Games were won by whoever opened the fight: damage amps fed every damage type, base HP was 8% lower, anti-burst items sat on long cooldowns, and the jungle was a sustain grind with thin comeback gold.",
-   "new": "Souls move out of hero contact and into PvE and structures: a richer, faster Haunt cycle plus trooper siege damage make farming and pushing the reliable income plan, while a respawn tax that starts at 0% net worth and a Mid-Boss that handicaps the leader cap the team that converts it. Fights still reward the opener, but the map clock now decides who is rich enough to take them.",
+   "new": "Turn a won lane into a Walker while the enemy rotates away. Richer Haunts give you a fallback when pushing would expose you to a costly death.",
    "relationship": "shift",
-   "why": "Medium Haunt 71->85 with 1.5%/min growth and 10-15s faster respawns, objective nearby share 25->40%, and troopers dealing up to +25% to objectives after 10m all raise non-combat income; the respawn ramp moving from 15-30% to 0-20% richer and the Mid-Boss roar scaling to 60% HP when ahead 15% are the brakes on it."
+   "why": "Medium Haunt 71->85 with 1.5%/min growth and 10-15s faster respawns, objective nearby share 25->40%, and troopers dealing up to +25% to objectives after 10m all raise non-combat income; the respawn ramp moving from 15-30% to 0-20% richer and the Mid-Boss roar scaling to 60% HP when ahead 15% are the brakes on it.",
+   "plays": [
+    {
+     "title": "Push with the wave",
+     "advice": "After ten minutes, troopers start hitting structures harder. If defenders show across the map, escort your wave and take the larger nearby share of the Walker bounty."
+    },
+    {
+     "title": "Farm between pushes",
+     "advice": "When defenders disappear, back off into a nearby camp. Medium Haunts now pay 85 souls each, but their abilities still hit harder after the previous update."
+    },
+    {
+     "title": "Leave before the collapse",
+     "advice": "If you’re richer than the enemy average, dying on a second push can cost extra respawn time. Spend the Walker bounty before forcing another fight."
+    }
+   ]
   },
   "winners": [
    {
@@ -1414,30 +1428,30 @@
   "biggest_changes": [
    {
     "kind": "system",
-    "subject": "Jungle economy (Haunts)",
-    "title": "Jungle pays 20% more and respawns faster",
-    "why": "Medium Haunt bounty 71->85 with 1.5%/min growth and 10-15s faster respawns makes a full camp cycle the best income on the map.",
+    "subject": "Objective bounty distribution",
+    "title": "Nearby players split a bigger share",
+    "why": "The nearby share rose from 25% to 40%, so a solo Walker take puts more souls into one player’s build.",
     "effect": "up"
    },
    {
     "kind": "system",
     "subject": "Objectives (Trooper siege damage)",
-    "title": "Creep waves now break structures after 10 minutes",
-    "why": "Troopers ramp from +0% at 10m to +25% damage to objectives at 30m, so an unattended lane loses structures on its own.",
+    "title": "Escort your wave into the next structure",
+    "why": "Trooper bonus damage to objectives ramps from 0% at 10 minutes to 25% at 30 minutes, excluding the Patron.",
     "effect": "up"
    },
    {
     "kind": "system",
-    "subject": "Objective bounty distribution",
-    "title": "Objective bounty now pays whoever is standing there",
-    "why": "Nearby bounty share rose 25%->40%, so the solo finisher keeps far more of a Guardian or Walker kill.",
+    "subject": "Jungle economy (Haunts)",
+    "title": "Medium Haunts pay more and return sooner",
+    "why": "Each pays 85 souls, up from 71, and respawns after 280 seconds instead of 290.",
     "effect": "up"
    },
    {
     "kind": "system",
     "subject": "Respawn / anti-snowball",
     "title": "Being ahead now costs you a longer respawn",
-    "why": "The extra respawn timer now ramps from 0% to 20% richer instead of 15% to 30%, so nearly anyone on the winning team pays it.",
+    "why": "From 10 minutes onward, extra respawn time starts building as soon as you out-earn the enemy team’s average.",
     "effect": "down"
    },
    {

@@ -13,7 +13,10 @@ Live site: https://patch-whisperer.plaid-earth.workers.dev
 
 `pw site build` turns each analyzed patch in `kb/patches/` into a static page:
 
-- **Biggest changes**: the handful of changes that matter most.
+- **The meta** connects the latest changes with earlier patches and explains
+  up to three decisions for your next match. Each recommendation names the
+  mechanic that makes it worth considering.
+- **Biggest changes** covers the specific changes in this patch.
 - **Tier list**: hero tiers measured from match data, not model opinion
   (`analysis/tiers.py`). Two bands: All ranks and High rank (Ascendant and
   Eternus games). Post-patch games are compared against games since the previous
@@ -22,7 +25,7 @@ Live site: https://patch-whisperer.plaid-earth.workers.dev
   match data at all, it falls back to an AI estimate from the notes.
 - **Your pool**: a hero picker stored in the browser (localStorage). Highlights
   how your heroes fared without any account or login.
-- **Game plan**: a pace gauge (early tempo vs. late scaling) and a "Who it
+- **Pace & archetypes**: a pace gauge (early tempo vs. late scaling) and a "Who it
   favors" list of archetypes.
 - **Items**: item changes grouped by category.
 - **Map & economy**: system-level changes.

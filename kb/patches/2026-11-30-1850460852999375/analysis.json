@@ -5,28 +5,28 @@
   "systems_changed": [
    {
     "system": "Objectives — Mid-Boss / Rejuvenator",
-    "change_summary": "The Rejuvenator crystal now drops on a fixed 6.5s timer regardless of the killing team's net-worth lead, replacing a lead-scaled timer that stretched to 9s when a team was ahead 15%. How much time sits between the Mid-Boss kill and the buff going live no longer reads the gold graph at all.",
+    "change_summary": "The Rejuvenator crystal drops 6.5 seconds after Mid-Boss dies, regardless of net worth. The November 29 roar threshold still scales with the lead.",
     "driving_changes": [
      "Mid-Boss: Rejuvenator crystal drop time no longer depends on the net worth lead of the team that killed the Mid-Boss",
      "Mid-Boss: Rejuvenator crystal drop time reduced from 7.5s to 6.5s"
     ],
     "magnitude": "moderate",
-    "effect_on_play": "The late-November design used crystal timing as a soft brake on the leader — the ahead team waited longer and gave the trailing team a collapse window. That brake is gone and the window is one second tighter, so the team that stages the pit first converts faster and the enemy has less time to arrive; Mid-Boss becomes a commitment/vision check rather than a rubber band."
+    "effect_on_play": "At a 15% lead, the wait fell from 9 seconds to 6.5. At a 15% deficit it rose from 6 to 6.5. Check respawns before starting and guard the crystal until someone claims it."
    },
    {
     "system": "Comeback — Unstable Rift",
-    "change_summary": "The trailing team no longer gets bonus resists during an Unstable Rift contest. The Rift keeps its deficit-scaled soul value and faster secure, but the defensive combat lever that let a behind team actually win the fight for it is removed.",
+    "change_summary": "The trailing team loses bonus resists at Unstable Rift. The November 26 capture speed and trooper count bonuses still scale with the deficit.",
     "driving_changes": [
      "Unstable Rift: The trailing team no longer gains resists"
     ],
     "magnitude": "minor",
-    "effect_on_play": "A team that is behind can still be paid more for an Unstable Rift, but it can no longer brawl even at the objective while behind — it must win the fight on positioning or numbers, or concede. Contested Rifts now resolve toward the stronger team more often, so the Rift's comeback value drops from 'flip the fight' to 'get paid if you survive the fight'."
+    "effect_on_play": "When behind, use the faster capture to finish an open Rift before opponents arrive. If they’re already there, wait for a teammate to give you a numbers advantage."
    }
   ],
   "tempo_shift": {
    "direction": "toward_tempo",
    "confidence": 0.65,
-   "why": "Both changes delete levers that helped the trailing side at objectives: the lead-scaled crystal delay and the Rift resists. The remaining comeback pressure sits almost entirely on souls (0-20% respawn tax, deficit-scaled secure, tick souls to the two lowest-econ players), while objective conversion — the thing that actually ends games — got faster and symmetric. Small numbers, but they are reworks, not tuning."
+   "why": "Rift fights are harder from behind. A leading team also waits less time for the crystal, though the roar can still warn opponents early."
   },
   "archetype_effects": [
    {
@@ -54,7 +54,7 @@
     "why": "Shorter Mid-Boss conversion plus no Rift resists on defence shrink the trailing team's contest playbook, which is where roamers traditionally steal objectives and picks off isolated crystal carriers."
    }
   ],
-  "intent_read": "Valve is trimming the comeback layer it stacked in late November. The lead-scaled crystal and the Rift resists both made objective fights feel mushy and gave the trailing team value for merely arriving; flattening the crystal to a fast, symmetric 6.5s and stripping the Rift resists turns objectives back into a commitment check and moves the entire comeback burden onto souls, where it is legible and skill-gated."
+  "intent_read": "The changes favor teams that set up early. The trailing team can still use faster Rift capture and an earlier warning when the leading team attempts Mid-Boss."
  },
  "items": {
   "items": [],
@@ -434,7 +434,7 @@
     ],
     "tier_before": "A",
     "tier_after": "A",
-    "one_liner": "Two patches into a nerf run, the systems just deleted the stalling his late curve lived on.",
+    "one_liner": "After the November 29 Last Stand nerf, losing bonus Rift resists makes it harder to fight from behind.",
     "verdict": "watch",
     "rows": [],
     "change_kind": "none",
@@ -728,7 +728,7 @@
     "build_changes": [],
     "tier_before": "S",
     "tier_after": "S",
-    "one_liner": "No kit change, but two of the stalling levers she leaned on are gone — still the top win rate at 57%.",
+    "one_liner": "Graves can still pressure structures with stronger trooper waves, but she has less time to rotate after an enemy Mid-Boss kill when behind.",
     "verdict": "keep",
     "rows": [],
     "change_kind": "none",
@@ -942,12 +942,26 @@
  "synthesis": {
   "patch_size": "minor",
   "size_why": "Three lines, all systems: the lead-scaled Rejuvenator crystal becomes a flat 6.5s drop and the trailing team loses Unstable Rift resists. No hero or item touched, and the raw delta is one second plus one resist grant, so this is relative drift between objective-first and farm-then-scale comps rather than a new way to play.",
-  "headline": "Both comeback brakes at objectives are gone: whoever starts the Mid-Boss converts in 6.5s no matter the gold graph.",
+  "headline": "An early lead now carries more weight at Rift and Mid-Boss.",
   "meta_thesis": {
-   "previous": "Souls have moved out of hero contact into PvE and structures, with conversion capped by two brakes — a 0-20% respawn tax and a Mid-Boss that handicaps the leading team.",
-   "new": "The Mid-Boss brake is deleted: the crystal drops in a flat 6.5s regardless of lead, so an ahead team's pit converts deterministically, and the trailing team can no longer win the Rift fight on free resists. Comeback now runs almost entirely through souls and positioning, not through objective contests.",
-   "relationship": "shift",
-   "why": "The lead-scaled crystal (7.5-9s) and the Unstable Rift resists were the two levers that let a behind team get value for arriving at an objective; removing both moves the entire comeback burden onto souls while conversion gets faster and symmetric."
+   "previous": "Early kills and solo Walkers paid more, but a leading team had to wait longer for the Rejuvenator.",
+   "new": "The last two economy updates rewarded first kills and solo Walker pushes. Now the team playing from behind loses its bonus resists at Rift, and the team ahead gets a shorter wait for the Rejuvenator.",
+   "relationship": "continuation",
+   "why": "The first-kill bonus increased on November 26 and the nearby objective share rose on November 29. November 30 removes trailing Rift resists and the extra crystal delay for leaders, while preserving faster Rift capture for teams behind.",
+   "plays": [
+    {
+     "title": "Push before rotating",
+     "advice": "After ten minutes, troopers deal increasing damage to structures. If you have time before Rift, send a wave toward a Walker so a defender has to choose where to go."
+    },
+    {
+     "title": "Get to Rift early",
+     "advice": "If you’re behind, you still capture faster. Start an open Rift before opponents arrive. If they’re already there, wait for a numbers advantage to offset the lost resists."
+    },
+    {
+     "title": "Move on the roar",
+     "advice": "When the enemy leads by 15%, Mid-Boss roars at 60% health. Use that warning to rotate. Waiting for the kill leaves only 6.5 seconds before the crystal drops, down from nine."
+    }
+   ]
   },
   "winners": [
    {
@@ -1035,37 +1049,23 @@
    "Mid-Boss kill-to-contest rate and how often the pit is started before the enemy rotates — does the flat 6.5s actually force earlier commits?",
    "Trailing-team win rate on contested Unstable Rifts — a clean test of whether the resists mattered.",
    "Victor, Baba and Rat King win/pick rates — confirmation that frontline pit-holders are the structural winners.",
-   "Warden's tier after a third consecutive negative patch — does his talent order shift away from stalling tools?",
+   "Does Warden take Last Stand T2 earlier after the November 29 lifesteal change?",
    "Split-push heroes (Graves, Mirage, Silver) win rates — if they hold, trooper siege still outweighs the lost stall."
   ],
   "biggest_changes": [
    {
     "kind": "system",
-    "subject": "Mid-Boss",
-    "title": "Rejuvenator crystal always drops in 6.5 seconds",
-    "why": "The drop no longer scales with net-worth lead, so a team ahead 15% converts 2.5s faster than the old 9s window.",
-    "effect": "up"
+    "subject": "Unstable Rift",
+    "title": "Trailing team no longer gets resists at Rift",
+    "why": "You still get faster capture and extra troopers when behind, so scout for an open Rift before committing to a fight.",
+    "effect": "down"
    },
    {
     "kind": "system",
-    "subject": "Unstable Rift",
-    "title": "Trailing team no longer gets resists at Rift",
-    "why": "A behind team keeps the bigger payout but can no longer brawl even at the objective.",
-    "effect": "down"
-   },
-   {
-    "kind": "hero",
-    "subject": "Victor",
-    "title": "Best sustain front line in a pit-fight patch",
-    "why": "Untouched, and a 6.5s flat crystal converts the grind-down lead his frontline already builds.",
-    "effect": "up"
-   },
-   {
-    "kind": "hero",
-    "subject": "Warden",
-    "title": "Third straight patch against his late-game plan",
-    "why": "On top of 11-29's Last Stand cuts, the stalling he scaled into no longer exists.",
-    "effect": "down"
+    "subject": "Mid-Boss",
+    "title": "Rejuvenator crystal always drops in 6.5 seconds",
+    "why": "At a 15% lead the wait after the kill falls from 9s to 6.5s, but the roar still warns opponents at 60% health.",
+    "effect": "neutral"
    }
   ]
  },
@@ -1101,7 +1101,7 @@
    {
     "hero": "Warden",
     "verdict": "watch",
-    "one_liner": "Third patch against him, and the systems just deleted the stalling his late curve lived on.",
+    "one_liner": "After the Last Stand nerf, pick your fights carefully when contesting Rift from behind.",
     "direct": "No direct changes this patch; he is still carrying the 11-29 Last Stand lifesteal 90->70%, 12->11m range, 70->65 DPS and stamina cooldown 4.5->5.25s.",
     "indirect": "The lead-extended crystal delay and the trailing-side Rift resists were both stalling tools; with them gone an ahead Mid-Boss converts into a push with fewer windows for his slow curve. Nothing offsets it.",
     "build_adjustments": [

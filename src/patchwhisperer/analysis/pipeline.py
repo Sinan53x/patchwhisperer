@@ -352,20 +352,8 @@ def run_analysis(
         items = None
         heroes = None
         s1 = s2 = s3m = HOTFIX_SKIPPED
-        synthesis = _run_stage(
-            llm,
-            kb,
-            patch_id,
-            4,
-            "stage4_synthesis",
-            Synthesis,
-            **common,
-            change_counts=ctx.change_counts(patch),
-            meta_md=meta_md,
-            stage1_json=s1,
-            stage2_json=s2,
-            stage3_movers_json=s3m,
-        )
+        # With stages 1–3 skipped, these are the only notes the writer sees.
+        notes = [c for c in patch.changes if not c.mode_only]
     else:
         systems = _run_stage(
             llm,
@@ -408,21 +396,23 @@ def run_analysis(
             llm, kb, patch_id, h_changes, s1, s2, snap_txt, common
         )
         s3m = ctx.stage3_movers_json(heroes)
+        notes = sys_changes
 
-        synthesis = _run_stage(
-            llm,
-            kb,
-            patch_id,
-            4,
-            "stage4_synthesis",
-            Synthesis,
-            **common,
-            change_counts=ctx.change_counts(patch),
-            meta_md=meta_md,
-            stage1_json=s1,
-            stage2_json=s2,
-            stage3_movers_json=s3m,
-        )
+    synthesis = _run_stage(
+        llm,
+        kb,
+        patch_id,
+        4,
+        "stage4_synthesis",
+        Synthesis,
+        **common,
+        change_counts=ctx.change_counts(patch),
+        notes="\n".join(c.raw for c in notes) or "(none)",
+        meta_md=meta_md,
+        stage1_json=s1,
+        stage2_json=s2,
+        stage3_movers_json=s3m,
+    )
 
     pool_verdicts = None
     if pool:
@@ -494,6 +484,7 @@ def run_kb_update(patch: Patch, kb: KBStore, bundle: AnalysisBundle, llm) -> KBU
         "stage6_kb_update",
         KBUpdate,
         **common,
+        notes="\n".join(c.raw for c in ctx.system_changes(patch)) or "(none)",
         stage4_json=stage4_json,
         stage3_movers_json=ctx.stage3_movers_json(bundle.heroes),
         stage2_json=stage2_json,

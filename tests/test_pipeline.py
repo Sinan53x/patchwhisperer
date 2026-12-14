@@ -69,6 +69,8 @@ def test_full_run(kb, fake_llm, entity_index):
     for n in (1, 2, 4, 5, 6):
         assert (pdir / f"stage{n}.json").exists()
         assert (pdir / f"stage{n}.prompt.md").exists()
+    for n in (4, 6):
+        assert patch.changes[0].raw in (pdir / f"stage{n}.prompt.md").read_text()
     # stage 3 runs in batches; the merged analysis is still stage3.json
     assert (pdir / "stage3.json").exists()
     assert (pdir / "stage3b1.prompt.md").exists()
@@ -180,7 +182,9 @@ def test_hotfix_path(kb, fake_llm, entity_index):
     assert bundle.kb_update is None
     pdir = kb.patch_dir(bundle.patch_id)
     assert (pdir / "stage4.json").exists()
-    assert "(hotfix: stage skipped)" in (pdir / "stage4.prompt.md").read_text()
+    prompt = (pdir / "stage4.prompt.md").read_text()
+    assert "(hotfix: stage skipped)" in prompt
+    assert "Wraith: x" in prompt
 
 
 def test_schema_nonempty_validators():

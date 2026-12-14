@@ -19,6 +19,8 @@ def render_markdown(bundle: AnalysisBundle) -> str:
         f"**Now:** {mt.new}\n\n"
         f"*{mt.relationship.capitalize()}* — {mt.why}"
     )
+    if mt.plays:
+        parts.append("\n".join(f"- **{p.title}** {p.advice}" for p in mt.plays[:3]))
 
     if bundle.pool and bundle.pool.verdicts:
         lines = ["## Your pool"]

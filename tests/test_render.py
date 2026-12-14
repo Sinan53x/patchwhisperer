@@ -8,6 +8,7 @@ from patchwhisperer.analysis.schemas import (
     AnalysisBundle,
     ItemAnalysis,
     KBUpdate,
+    MetaPlay,
     PoolVerdicts,
     Synthesis,
 )
@@ -46,6 +47,14 @@ def test_markdown_sections():
     assert "## Notable items" in md
     assert "## What to watch" in md
     assert "## KB changes" in md
+
+
+def test_markdown_includes_tactical_advice():
+    bundle = _bundle()
+    bundle.synthesis.meta_thesis.plays = [
+        MetaPlay(title="Hold the wave", advice="Punish the pickup.")
+    ]
+    assert "**Hold the wave** Punish the pickup." in render_markdown(bundle)
 
 
 def test_demo_bundle_markdown_covers_pool():

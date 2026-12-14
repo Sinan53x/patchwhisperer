@@ -10,6 +10,7 @@ from pydantic import BaseModel
 from patchwhisperer.analysis.schemas import (
     AnalysisBundle,
     ChangeRow,
+    MetaThesis,
     ResetStep,
     SeasonBundle,
     SeasonRule,
@@ -276,7 +277,7 @@ class PatchPageModel(BaseModel):
     small_systems: list[SystemView] = []
     tempo: TempoView | None = None
     archetypes: list[ArchetypeView] = []
-    game_plan: str = ""
+    meta_thesis: MetaThesis
     counts_line: str = ""
     counts: ChangeCountsView
     cast: list[CastHeroView] = []
@@ -1251,7 +1252,7 @@ def build_page_model(
         small_items=small_items,
         systems=systems,
         small_systems=small_systems,
-        game_plan=analysis.synthesis.meta_thesis.new,
+        meta_thesis=analysis.synthesis.meta_thesis,
         counts_line=_counts_line(counts),
         counts=counts,
         cast=_cast_heroes(heroes),

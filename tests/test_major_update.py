@@ -250,6 +250,8 @@ def test_creator_sources_in_stage1_prompt(kb, fake_llm):
     )
     prompt = (kb.patch_dir(bundle.patch_id) / "stage1.prompt.md").read_text()
     assert "map claim here" in prompt
+    synthesis = (kb.patch_dir(bundle.patch_id) / "stage4.prompt.md").read_text()
+    assert "map claim here" not in synthesis
 
 
 def test_creator_sources_none_when_empty(kb, fake_llm):

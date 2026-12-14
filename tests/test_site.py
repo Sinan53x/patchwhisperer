@@ -12,6 +12,7 @@ from patchwhisperer.analysis.schemas import (
     ArchetypeEffect,
     BigChange,
     HeroEntry,
+    MetaPlay,
     SeasonBundle,
 )
 from patchwhisperer.analysis.tiers import (
@@ -485,16 +486,43 @@ def test_sections_render_in_priority_order(built):
     html = patch_html(out)
     order = [
         html.index(f'id="{s}"')
-        for s in ("biggest", "heroes", "plan", "items", "systems")
+        for s in ("meta", "biggest", "heroes", "plan", "items", "systems")
     ]
     assert order == sorted(order)
 
 
-def test_game_plan_and_counts_line():
+def test_legacy_thesis_and_counts_line():
     page = _fixture_page()
-    assert page.game_plan == "Leads must convert."
+    html = render(page)
+    assert html.count("Leads must convert.") == 1
+    assert 'class="meta-plays"' not in html
     # infernus is only indirectly affected, so "buffed" counts note-kind only
     assert page.counts_line == "2 nerfed · 4 items · 2 map & economy"
+
+
+def test_meta_plays_render_without_systems_on_hotfix():
+    def hotfix(analysis, patch):
+        analysis.systems = None
+        meta = analysis.synthesis.meta_thesis
+        meta.plays = [
+            MetaPlay(title="Hold the wave", advice="Trade with your troopers."),
+            MetaPlay(title="Pick & push", advice="Check respawns first."),
+        ]
+
+    html = render(_fixture_page(hotfix))
+    assert 'href="#meta"' in html and 'id="plan"' not in html
+    intro = html.split('id="meta"', 1)[1].split("</section>", 1)[0]
+    assert intro.index("Hold the wave") < intro.index("Pick &amp; push")
+    assert "Check respawns first." in intro
+    assert "href=" not in intro
+
+
+def test_no_empty_meta_section_or_nav_link():
+    page = _fixture_page()
+    page.meta_thesis.new = ""
+    html = render(page)
+    assert 'id="meta"' not in html and 'href="#meta"' not in html
+    assert 'class="gauge"' in html
 
 
 def test_lede_counts_expose_the_full_change_shape():

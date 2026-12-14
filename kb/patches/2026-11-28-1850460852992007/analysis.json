@@ -6,7 +6,7 @@
   "tempo_shift": {
    "direction": "neutral",
    "confidence": 0.9,
-   "why": "No General/systems lines, no item changes, and only two hero-kit edits (Apollo, Baba), so nothing moves soul income, objective value, respawn, movement or jungle risk. The tempo read from 11-26 (thin catch-up, richer first blood, burst-favored) carries over unchanged."
+   "why": "No General/systems lines, no item changes, and only two hero-kit edits (Apollo, Baba), so nothing moves soul income, objective value, respawn, movement or jungle risk. The tempo read from 11-26 (thin catch-up, the larger bonus for each player’s first kill, burst-favored) carries over unchanged."
   },
   "archetype_effects": [],
   "intent_read": "A pure hero-kit cleanup patch: Valve is trimming two specific kits (Apollo, Baba) rather than steering the game, which is consistent with letting the 11-26 systems shake out before the next measured read. Nothing here changes where souls come from or where fights happen, so any archetype movement this week is hero-specific, not systemic."
@@ -892,12 +892,22 @@
  "synthesis": {
   "patch_size": "hotfix",
   "size_why": "Ten lines, all of them hero-kit edits on two heroes (Apollo, Baba) — no systems, no items, no map. The label undersells it only because Baba was already S-tier and her main poke got roughly 50% stronger.",
-  "headline": "Baba, already the best frontline in the game, got her poke and her heavy melee buffed; Apollo's parry now punishes melee hits.",
+  "headline": "Baba hits harder from range, and Apollo’s Riposte now triggers on melee hits.",
   "meta_thesis": {
    "previous": "Whoever opens the fight wins: damage amps feed every damage type, base HP fell 8%, anti-burst and anti-CC cooldowns went up, catch-up gold is thinner, and the six dedicated gun carries lost per-boon growth.",
-   "new": "Structurally unchanged — the 11-26 burst-favored, thin-catch-up tempo still stands untested. The only movement is at the edges: the S-tier resist-wall frontline now also deals damage, and the melee bruiser archetype 11-26 promoted picks up a new tax in Apollo's Riposte.",
+   "new": "The economy is unchanged, but two lane matchups play differently. Apollo can punish melee attacks more often, while Baba can wear opponents down before they get close.",
    "relationship": "continuation",
-   "why": "No soul income, objective, respawn, movement or jungle line moved, so nothing re-prices tempo. Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling, plus Riposte's melee proc, are kit-level edits inside the existing meta."
+   "why": "No soul income, objective, respawn, movement or jungle line moved, so nothing re-prices tempo. Baba's Threadsap 12->18 and Granny Long Legs 0.6->0.9 scaling, plus Riposte's melee proc, are kit-level edits inside the existing meta.",
+   "plays": [
+    {
+     "title": "Bait Riposte",
+     "advice": "Against Apollo, draw out Riposte before committing to melee. It now triggers on melee hits and comes back in 20 seconds."
+    },
+    {
+     "title": "Pressure each pickup",
+     "advice": "As Baba, use Threadsap when opponents step up for souls. Its base spirit damage per bullet rose from 12 to 18, and the cooldown is two seconds shorter."
+    }
+   ]
   },
   "winners": [
    {

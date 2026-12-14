@@ -119,11 +119,17 @@ class HeroAnalysis(BaseModel):
         return [h for h in self.heroes if h.direction != "neutral"]
 
 
+class MetaPlay(BaseModel):
+    title: str = Field(min_length=1)
+    advice: str = Field(min_length=1)
+
+
 class MetaThesis(BaseModel):
     previous: str = ""
     new: str = ""
     relationship: Literal["continuation", "shift", "reversal"] = "continuation"
     why: str = ""
+    plays: list[MetaPlay] = []
 
 
 class Mover(BaseModel):

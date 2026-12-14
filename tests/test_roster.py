@@ -50,6 +50,11 @@ def kb(tmp_path, entity_index):
         if n in known
     }
     store.save_heroes(heroes)
+    # A future hero may already be listed as an item buyer in the live KB.
+    items = store.load_items()
+    for item in items.values():
+        item.bought_by = [name for name in item.bought_by if name in known]
+    store.save_items(items)
     return store
 
 

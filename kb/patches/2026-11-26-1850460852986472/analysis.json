@@ -15,14 +15,14 @@
    },
    {
     "system": "Early-kill and comeback economy",
-    "change_summary": "First blood is worth more, comeback souls are trimmed ~5%, and the redistribution of a leading player's comeback souls now scales from 0% at team average to 80% at 20% above it instead of a flat 70%.",
+    "change_summary": "Each player’s first kill bonus rises from 125 to 175 souls. Comeback souls fall by about 5%, with up to 80% of a richer player’s share going to their two poorest teammates.",
     "driving_changes": [
      "First kill bonus for each player increased from 125 to 175 souls",
      "Comeback souls from all sources reduced by ~5%",
      "Players above their own team's average net worth have a portion of their comeback souls redirected... scales from 0% at the team average up to 80% at 20% above it (previously a flat 70%...)"
     ],
     "magnitude": "moderate",
-    "effect_on_play": "Snowballing is cheaper and the trailing team's catch-up is slower; the one buff is that a fed player on a losing team keeps more of their own comeback souls, so the carry recovers rather than the two poorest."
+    "effect_on_play": "Press an early advantage. If you’re 20% above your own team’s average net worth, most of your comeback souls now go to teammates. Expect your poorer allies to recover first."
    },
    {
     "system": "Soul orb and healing orb pickup",
@@ -165,7 +165,7 @@
     "archetype": "mobile assassin",
     "direction": "up",
     "magnitude": "minor",
-    "why": "Richer first blood (175) plus the amp rework raise pick-off value, though the air-jump drag nerf trims escape tech."
+    "why": "The 175-soul first kill bonus for each player plus the amp rework raise pick-off value, though the air-jump drag nerf trims escape tech."
    },
    {
     "archetype": "poke/siege",
@@ -198,7 +198,7 @@
     "why": "Faster health-snack respawns help sustain, but nothing in the systems layer moves heal throughput."
    }
   ],
-  "intent_read": "Valve is tightening the early game: squishier bases, richer first blood and trimmed comeback levers push teams to convert leads before the trailing side recovers, while the per-boon bullet growth and stronger permanent buffs keep the late game from flattening. The Haunt and Midboss changes read as making jungle and the central objective riskier, team-oriented commitments rather than solo-farm or solo-cheese lines."
+  "intent_read": "Valve is tightening the early game: squishier bases, the larger bonus for each player’s first kill and trimmed comeback levers push teams to convert leads before the trailing side recovers, while the per-boon bullet growth and stronger permanent buffs keep the late game from flattening. The Haunt and Midboss changes read as making jungle and the central objective riskier, team-oriented commitments rather than solo-farm or solo-cheese lines."
  },
  "items": {
   "items": [
@@ -1418,7 +1418,7 @@
      "She is excluded from the +5% bullet growth per boon — a relative loss to every other gun hero.",
      "Orb drop 42m and 7% pickup cut hurt her farm-carry line.",
      "Capacitor shock damage 43->37 trims her Ricochet late pivot.",
-     "8% lower base HP and the Cheat Death cooldown nerf hurt her survivability; richer first blood helps her roamer/ganker mode."
+     "8% lower base HP and the Cheat Death cooldown nerf hurt her survivability; the larger bonus for each player’s first kill helps her roamer/ganker mode."
     ],
     "build_changes": [
      "Ricochet/Capacitor pivot is weaker — stay on the Fixation single-target core longer.",
@@ -1445,7 +1445,7 @@
     ],
     "indirect_reasons": [
      "She is excluded from the +5% bullet growth per boon.",
-     "Richer first blood (125->175) rewards her pick-off playstyle.",
+     "The larger bonus for each player’s first kill (125 to 175 souls) rewards her pick-off playstyle.",
      "Damage-amp rework raises her Mystic Burst spirit burst; 8% lower base HP hurts her commit-heavy entry."
     ],
     "build_changes": [
@@ -2380,7 +2380,7 @@
     "direct_reasons": [],
     "indirect_reasons": [
      "The 45m->42m orb drop plus 7% reduced pickup range cut the max-range farm her High-Velocity Rounds/Opening Rounds lane poke is built on.",
-     "First blood 125->175 souls and trimmed comeback souls reward the lane lead she converts, but troopers hitting heroes 10% harder make the dives she enables riskier.",
+     "An extra 50 souls for each player’s first kill and fewer comeback souls reward the lane lead she converts, but troopers hitting heroes 10% harder make the dives she enables riskier.",
      "Her listed Holliday loss took ammo 10->8, bullet damage per boon 1.144->1.05 and Crackshot spirit scaling 1.116->0.9.",
      "Slowing Hex and Knockdown numbers are untouched; the charge-item re-pointing skipped her."
     ],
@@ -3270,12 +3270,26 @@
  "synthesis": {
   "patch_size": "major",
   "size_why": "The damage-amp/penalty rework (amps now apply to all weapon, melee and spirit damage including flat item and ability damage, stacking diminishingly) plus moving 8% of base HP into boons rewrites the math of every trade in the game — that is a systems rework, not tuning. The hero count is large but most of it is small; the systems layer is what moves tiers.",
-  "headline": "Fights got shorter and the jungle got meaner: burst up, anti-burst down, one-cycle camp clearing taxed, and only six heroes missed the new per-boon gun growth.",
+  "headline": "Your first kill pays more, and enemies have to step closer to collect souls.",
   "meta_thesis": {
    "previous": "Games were won by converting a lead into Guardians and Walkers before the comeback economy paid, off-lane Haunt farm funded both sides, and trimmed anti-heal stacking made the mid-fight longer while the outlier frontlines got shaved.",
-   "new": "Fights are now decided by who opens: amps hit all damage, base HP is 8% lower, and the two items that answered burst and CC both got longer cooldowns. The jungle is a sustain grind instead of a one-cycle farm, and the pure gun carries lost their private per-boon growth, so hybrid bruisers convert the lead the trimmed comeback economy no longer refunds.",
+   "new": "Lower starting health and a bigger first-kill bonus reward early aggression. Troopers also hit heroes 10% harder, so the size of each wave matters when you commit to a fight.",
    "relationship": "shift",
-   "why": "The tempo direction is the same (first kill 125->175, comeback souls -5%, Rift trailing max moved to a 20% deficit) but the 11-04 story of a longer mid-fight reverses: damage-amp stacking now feeds flat ability and item damage, base health falls 8%, and Cheat Death 90->105s plus Dispel Magic 45->52s remove the reset buttons that made long fights survivable."
+   "why": "The tempo direction is the same (first kill 125->175, comeback souls -5%, Rift trailing max moved to a 20% deficit) but the 11-04 story of a longer mid-fight reverses: damage-amp stacking now feeds flat ability and item damage, base health falls 8%, and Cheat Death 90->105s plus Dispel Magic 45->52s remove the reset buttons that made long fights survivable.",
+   "plays": [
+    {
+     "title": "Check the wave first",
+     "advice": "Clear enemy troopers before diving. Their extra damage can swing a close fight, especially before boons restore the health lost at the start."
+    },
+    {
+     "title": "Contest ground orbs",
+     "advice": "Ground pickup range shrank by 7%. If an opponent has to leave cover to collect souls, use that moment to trade."
+    },
+    {
+     "title": "Track the next cleanse",
+     "advice": "Dispel Magic now takes 52 seconds to recharge, up from 45. If an enemy used it in the last fight, you have seven extra seconds to catch them with a debuff."
+    }
+   ]
   },
   "winners": [
    {
@@ -3370,6 +3384,13 @@
   "biggest_changes": [
    {
     "kind": "system",
+    "subject": "Soul orb and healing orb pickup",
+    "title": "Ground orbs pull players closer to the wave",
+    "why": "Orb drop range fell from 45m to 42m and ground pickup range shrank 7%, exposing opponents who step up for souls.",
+    "effect": "neutral"
+   },
+   {
+    "kind": "system",
     "subject": "Damage amp and penalty stacking",
     "title": "Damage amps now boost all damage types",
     "why": "Amps and penalties apply to weapon, melee and spirit damage including flat item and ability damage, raising burst ceilings for every caster and assassin.",
@@ -3402,13 +3423,6 @@
     "title": "Wraith loses move speed, regen and card generation",
     "why": "Move speed 7.2m->6.8m, sprint 1.6m->1.2m, regen 2->1, Card Trick generation -20% and Full Auto T3 scaling 0.045->0.03.",
     "effect": "down"
-   },
-   {
-    "kind": "hero",
-    "subject": "Venator",
-    "title": "Venator traps can't be shot before they arm",
-    "why": "Hex-Lined Snap Trap is immune to weapon-damage abilities until armed, deleting the counterplay he lost a tier to.",
-    "effect": "up"
    },
    {
     "kind": "system",
@@ -3542,7 +3556,7 @@
     "verdict": "watch",
     "one_liner": "Magazine and per-boon gun damage both cut; her pick burst is thinner.",
     "direct": "Ammo 10->8, bullet damage per boon 1.144->1.05, Crackshot spirit scaling 1.116->0.9.",
-    "indirect": "She is excluded from the +5% bullet growth, but richer first blood (125->175) and the amp rework on Mystic Burst reward her pick playstyle.",
+    "indirect": "She is excluded from the +5% bullet growth, but the larger bonus for each player’s first kill (125->175) and the amp rework on Mystic Burst reward her pick playstyle.",
     "build_adjustments": [
      "Buy Extra Charge/Rapid Recharge over raw damage — the magazine cut makes reload uptime the constraint.",
      "Shift value toward the spirit-pick line over the gun hybrid."

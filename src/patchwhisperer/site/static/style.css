@@ -319,7 +319,6 @@ button { font: inherit; color: inherit; }
   right: 0;
   left: 0;
 }
-.board-sub { margin: -6px 0 18px; max-width: 54em; font-size: 14px; }
 
 .btn {
   padding: 7px 14px 6px;
@@ -588,7 +587,7 @@ button { font: inherit; color: inherit; }
 
 /* biggest changes */
 
-.big-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.big-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; }
 .big-briefs {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -734,13 +733,43 @@ a.big-card { transition: background-color 150ms ease, box-shadow 150ms ease, tra
   .big-brief .big-rank { font-size: 38px; }
 }
 
-/* game plan */
+/* the meta */
 
 .plan-text {
-  max-width: 56em;
-  margin-bottom: 18px;
+  max-width: 60em;
   font-size: 15.5px;
   line-height: 1.55;
+  text-wrap: pretty;
+}
+.meta-plays {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
+  column-gap: 40px;
+  margin-top: 20px;
+  font-size: 14px;
+  text-wrap: pretty;
+}
+.meta-plays > div + div {
+  margin-left: -20px;
+  padding-left: 20px;
+  border-left: 1px solid var(--line-strong);
+}
+.meta-plays dt {
+  margin-bottom: 5px;
+  color: var(--accent);
+  font: 800 17px/1.2 var(--font-display);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+@media (max-width: 740px) {
+  .meta-plays { display: block; }
+  .meta-plays > div + div {
+    margin: 14px 0 0;
+    padding: 14px 0 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
 }
 
 .pace {
