@@ -1,0 +1,121 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "keep",
+   "one_liner": "Untouched; still 45.3% D-tier and still waiting on carry gun scaling, but nothing got worse.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects: every 12-19 line is Street Brawl-only, so his gun-bruiser core and the ranked item pool are unchanged.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Haze",
+   "verdict": "keep",
+   "one_liner": "S-tier 54.6% Fixation carry untouched; the weak Ricochet/Capacitor T4 pivot is still her only cap.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the Street Brawl item reworks (Shadow Strike, Echo Shard, Disarming Hex) do not reach her ranked gun core.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "keep",
+   "one_liner": "No main-game change; still a 46.6% D-tier fire-rate carry with nothing fixed or worsened.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the mode-local item changes do not touch Quicksilver Reload or her fire-rate line.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Warden",
+   "verdict": "keep",
+   "one_liner": "A-tier gun carry untouched; Last Stand T2 and the Extra Stamina core remain the plan.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; no main-game item or system lever moved, so his 11-29 nerfs are neither compounded nor offset.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "keep",
+   "one_liner": "D-tier bruiser untouched in ranked; the new Shadow Strike melee shred is Street Brawl-only.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects in ranked; Shadow Strike's melee-ability spirit-resist shred would suit his kit but is mode-local, so his sustain build is unchanged.",
+   "build_adjustments": [],
+   "confidence": 0.88
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "keep",
+   "one_liner": "C-tier on-hit assassin untouched; no main-game item or system change reaches her proc build.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the Street Brawl item reworks do not alter her Spirit Strike/Spirit Snatch core or her ranked standing.",
+   "build_adjustments": [],
+   "confidence": 0.88
+  },
+  {
+   "hero": "Mina",
+   "verdict": "keep",
+   "one_liner": "Street Brawl-only Rake heal and bat-count buffs; ranked still 44.6% D-tier with no change.",
+   "direct": "Street Brawl-only: Rake heal per kill 25->50 and Nox Nostra starting bats 75->100, doubling skirmish sustain in that mode only.",
+   "indirect": "No meaningful indirect effects in ranked; no main-game item or system moved, so her spirit-burst build and 44.6% win rate are unchanged.",
+   "build_adjustments": [],
+   "confidence": 0.85
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "keep",
+   "one_liner": "D-tier 46.6% pick initiator untouched; the ability-burst line is still the only path worth committing to.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the Street Brawl Echo Shard cooldown cut does not apply to her ranked Echo Shard bomb line.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "keep",
+   "one_liner": "D-tier split-pusher untouched; sidelane plan and spirit-amp core carry the same value as yesterday.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; no main-game objective, economy or item lever moved, so his 11-29 push income structure is intact.",
+   "build_adjustments": [],
+   "confidence": 0.88
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "B-tier burn carry untouched; Dashfernus and the burn-gun plan are exactly as they were.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the hotfix is Street Brawl-only, so his spirit-dash core and Escalating Exposure capstone are unchanged.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "keep",
+   "one_liner": "D-tier 46.9% lasso assassin untouched; charge-spirit pick build keeps the same value.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the mode-local item reworks do not touch Extra Charge, Rapid Recharge or her duration/cooldown finishers.",
+   "build_adjustments": [],
+   "confidence": 0.9
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "keep",
+   "one_liner": "A-tier 51.9% blind-pick bruiser untouched; the melee-friendly Shadow Strike rework is Street Brawl-only.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects in ranked; Shadow Strike's new melee-ability shred and unconditional next-melee empower would fit his kit but do not apply outside Street Brawl.",
+   "build_adjustments": [],
+   "confidence": 0.88
+  },
+  {
+   "hero": "Billy",
+   "verdict": "keep",
+   "one_liner": "C-tier 48.9% lane bully untouched; no main-game change to his brawl or his bad lanes.",
+   "direct": "No direct changes.",
+   "indirect": "No meaningful indirect effects; the Street Brawl item reworks do not reach his Close Quarters/Spirit Snatch core or his ranked matchup spread.",
+   "build_adjustments": [],
+   "confidence": 0.88
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "patch_size": "hotfix",
+ "size_why": "All 27 changes are Street Brawl-only; no main-game economy, objective, item or hero lever moved, so the ranked meta is untouched.",
+ "headline": "No main-game decision changes: this hotfix only reshapes Street Brawl item upgrades and three hero kits.",
+ "meta_thesis": {
+  "previous": "Early kills and nearby objective bounties reward lane pressure; a lead can press Rift without trailing resists, and teams behind capture faster.",
+  "new": "Unchanged in ranked: the 11-30 tempo thesis still holds because every 12-19 change is Street Brawl-only. In Street Brawl, enhanced item upgrades shift from cooldown spam toward duration, healing and defense, while Graves's summon cycle slows.",
+  "relationship": "continuation",
+  "why": "No systems, economy, objective or main-game item or hero numbers moved; the only drivers are mode-local Street Brawl item reworks and Graves, McGinnis and Bebop tweaks."
+ },
+ "winners": [
+  {
+   "hero": "Bebop",
+   "why": "Street Brawl only: Sticky Bomb bonus damage rises to 1.3% on hit and 3.25% on kill, raising his burst in that mode.",
+   "indirect": false
+  },
+  {
+   "hero": "Abrams",
+   "why": "Street Brawl only, indirect: Shadow Strike now applies spirit-resist shred on melee abilities and always empowers the next melee, giving heavy-melee builds a real debuff option.",
+   "indirect": true
+  },
+  {
+   "hero": "Calico",
+   "why": "Street Brawl only, indirect: the melee-spirit assassin can trigger Shadow Strike's new melee-ability shred and unconditional next-melee empower.",
+   "indirect": true
+  },
+  {
+   "hero": "Apollo",
+   "why": "Street Brawl only, indirect: Riposte melee procs can trigger Shadow Strike's new melee-ability shred.",
+   "indirect": true
+  }
+ ],
+ "losers": [
+  {
+   "hero": "Graves",
+   "why": "Street Brawl only: Borrowed Decree ghoul health falls from 180 (+8 per boon) to 135 (+6 per boon) and cooldown rises 140s to 200s; enhanced Echo Shard only partly offsets it.",
+   "indirect": false
+  },
+  {
+   "hero": "McGinnis",
+   "why": "Street Brawl only: Mini Turret lifetime drops 35s to 20s, cutting turret uptime by 43%.",
+   "indirect": false
+  },
+  {
+   "hero": "Vindicta",
+   "why": "Street Brawl only, indirect: Seraphim Wings loses its airborne damage reduction, weakening flyer defensive builds.",
+   "indirect": true
+  }
+ ],
+ "non_obvious_calls": [
+  {
+   "claim": "The entire patch is mode-local; the main-game tier list and item priority do not move.",
+   "why": "Every item and hero line sits under Street Brawl, and the systems sections are empty.",
+   "confidence": 0.95
+  },
+  {
+   "claim": "Shadow Strike is the biggest Street Brawl item change, not the cooldown trims.",
+   "why": "Its spirit-resist shred was fixed to apply at all, now triggers on melee abilities and no longer requires invisibility for the next-melee bonus.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "Cursed Relic, Rescue Beam and Disarming Hex are a coordinated shift away from enhanced cooldown spam.",
+   "why": "Each trades enhanced cooldown reduction for duration, max-health healing or bullet-resist shred, changing single-use upgrade value.",
+   "confidence": 0.8
+  },
+  {
+   "claim": "Graves's Street Brawl nerf is partly offset by enhanced Echo Shard, but not reversed.",
+   "why": "Echo Shard now cuts the additional imbued ability's cooldown by 50%, while Borrowed Decree loses ghoul health and gains 60s cooldown.",
+   "confidence": 0.7
+  }
+ ],
+ "uncertainties": [
+  "Whether Seraphim Wings losing airborne damage reduction matters depends on how often Street Brawl flyers actually build it.",
+  "Shadow Strike's new melee-ability trigger is strong on paper, but its Street Brawl purchase rate is unknown.",
+  "Graves's enhanced Echo Shard offset may not compensate for the Borrowed Decree ghoul and cooldown cuts in practice.",
+  "No main-game data should move, but any accidental cross-mode effect would need immediate verification."
+ ],
+ "what_to_watch": [
+  "Street Brawl pick and win rates for Bebop, Graves and McGinnis after the mode-local changes.",
+  "Shadow Strike purchase rate and whether melee-ability heroes adopt it over invisibility-only items.",
+  "Enhanced upgrade choices for Cursed Relic, Rescue Beam and Disarming Hex in Street Brawl.",
+  "Confirm ranked queues show no change in item priority or hero tiers from this hotfix."
+ ],
+ "biggest_changes": [
+  {
+   "kind": "hero",
+   "subject": "Graves",
+   "title": "Street Brawl Borrowed Decree ghouls and cooldown cut",
+   "why": "Ghoul health falls from 180 (+8 per boon) to 135 (+6 per boon) and cooldown rises 140s to 200s.",
+   "effect": "down"
+  },
+  {
+   "kind": "hero",
+   "subject": "McGinnis",
+   "title": "Street Brawl Mini Turret lifetime cut",
+   "why": "Mini Turret lifetime drops from 35s to 20s.",
+   "effect": "down"
+  },
+  {
+   "kind": "hero",
+   "subject": "Bebop",
+   "title": "Street Brawl Sticky Bomb damage raised",
+   "why": "Bonus damage rises from 1% to 1.3% on hit and 2.5% to 3.25% on kill.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Shadow Strike",
+   "title": "Street Brawl spirit-resist shred now works on melee",
+   "why": "The shred now applies, triggers on melee abilities and always empowers the next melee.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Echo Shard",
+   "title": "Street Brawl enhanced Echo Shard cooldown cut",
+   "why": "Enhanced Echo Shard now cuts the additional imbued ability's cooldown by 50%.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Disarming Hex",
+   "title": "Street Brawl enhanced Disarming Hex anti-gun rework",
+   "why": "Enhanced Disarming Hex trades -8s cooldown for -15% bullet resist and +2s duration.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Seraphim Wings",
+   "title": "Street Brawl Seraphim Wings loses airborne defense",
+   "why": "No damage reduction while airborne.",
+   "effect": "down"
+  }
+ ]
+}

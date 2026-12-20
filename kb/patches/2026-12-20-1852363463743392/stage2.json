@@ -1,0 +1,225 @@
+{
+ "items": [
+  {
+   "item": "Seraphim Wings",
+   "direction": "nerf",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: Seraphim Wings loses its airborne damage reduction, so flyers and mobility builds lose a defensive rider; no main-game effect and no KB core holder.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Airborne defense",
+     "old": null,
+     "new": null,
+     "text": "No damage reduction while airborne",
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Celestial Blessing",
+   "direction": "nerf",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: base cooldown rises 30s to 40s and enhanced cooldown reduction is halved, cutting uptime and making the enhanced upgrade less attractive; no main-game change.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "30s",
+     "new": "40s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Enhanced cooldown reduction",
+     "old": "-20s",
+     "new": "-10s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Haunting Shot",
+   "direction": "nerf",
+   "magnitude": "minor",
+   "summary": "Street Brawl-only: cooldown rises 2.5s to 3s, lowering repeat-fire uptime; no main-game effect.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "2.5s",
+     "new": "3s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Shadow Strike",
+   "direction": "buff",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: the spirit-resist shred now actually applies, triggers on melee abilities, and no longer requires invisibility for the next-melee bonus, so melee/ability users get a real debuff option; no main-game change.",
+   "affected_heroes": [],
+   "build_shift": "In Street Brawl, Shadow Strike now competes as a melee-ability debuff rather than an invisibility-only pick.",
+   "rows": [
+    {
+     "label": "Spirit resist reduction",
+     "old": null,
+     "new": null,
+     "text": "Fixed not applying at all",
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Trigger",
+     "old": null,
+     "new": null,
+     "text": "Now applies on melee abilities",
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Empower window",
+     "old": null,
+     "new": null,
+     "text": "Always empowers next melee, not only invisibility",
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Electric Slippers",
+   "direction": "buff",
+   "magnitude": "minor",
+   "summary": "Street Brawl-only: uphill sliding removes a terrain gate for slide-based escape and chase routes; no main-game effect.",
+   "affected_heroes": [],
+   "build_shift": "",
+   "rows": [
+    {
+     "label": "Slide",
+     "old": null,
+     "new": null,
+     "text": "Can now slide uphill",
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Cursed Relic",
+   "direction": "rework",
+   "magnitude": "minor",
+   "summary": "Street Brawl-only: enhanced Cursed Relic trades 20s of cooldown reduction for +0.5s duration, shifting from spam to a longer single debuff; no main-game change.",
+   "affected_heroes": [],
+   "build_shift": "Enhanced upgrade priority shifts from cooldown spam toward duration.",
+   "rows": [
+    {
+     "label": "Enhanced duration",
+     "old": "+0.25s",
+     "new": "+0.75s",
+     "text": null,
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Enhanced cooldown",
+     "old": "-40s",
+     "new": "-20s",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Rescue Beam",
+   "direction": "rework",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: enhanced Rescue Beam drops -45s cooldown and +15% healing for +30% max-health healing, better on tanky targets and worse for repeat saves; no main-game change.",
+   "affected_heroes": [],
+   "build_shift": "Enhanced upgrade shifts from cooldown/healing to max-health scaling.",
+   "rows": [
+    {
+     "label": "Enhanced effect",
+     "old": "-45s cooldown, +15% healing",
+     "new": "+30% max health healing",
+     "text": null,
+     "effect": "neutral",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Disarming Hex",
+   "direction": "buff",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: enhanced Disarming Hex trades 8s cooldown reduction for double bullet-resist shred and +2s duration, better against gun carries but worse for repeat casts; no main-game change.",
+   "affected_heroes": [],
+   "build_shift": "Enhanced upgrade shifts from cooldown to anti-gun-carry shred and duration.",
+   "rows": [
+    {
+     "label": "Enhanced cooldown",
+     "old": "-8s",
+     "new": "Removed",
+     "text": null,
+     "effect": "bad",
+     "ability": null
+    },
+    {
+     "label": "Enhanced bullet resist",
+     "old": "-7%",
+     "new": "-15%",
+     "text": null,
+     "effect": "good",
+     "ability": null
+    },
+    {
+     "label": "Enhanced duration",
+     "old": null,
+     "new": null,
+     "text": "Adds +2s duration",
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  },
+  {
+   "item": "Echo Shard",
+   "direction": "buff",
+   "magnitude": "moderate",
+   "summary": "Street Brawl-only: enhanced Echo Shard now also cuts the additional imbued ability's cooldown by 50%, strengthening cooldown-reset builds; main-game unchanged. Graves is the only KB core holder.",
+   "affected_heroes": [
+    {
+     "hero": "Graves",
+     "relationship": "core",
+     "effect": "up",
+     "why": "Echo Shard is core in her summoner/cooldown spirit build, and the enhanced -50% cooldown on the additional imbued ability improves summon/cooldown spam."
+    }
+   ],
+   "build_shift": "No main-game build shift; within Street Brawl, enhanced Echo Shard competes harder for the Spirit T4 slot in cooldown builds.",
+   "rows": [
+    {
+     "label": "Enhanced cooldown",
+     "old": null,
+     "new": null,
+     "text": "Additional imbued ability cooldown -50%",
+     "effect": "good",
+     "ability": null
+    }
+   ]
+  }
+ ],
+ "notable_item_stories": [
+  "All nine item changes are Street Brawl-only; no main-game item priority or build path moves.",
+  "Within Street Brawl, Cursed Relic, Rescue Beam and Disarming Hex all trade enhanced cooldown reduction for duration/healing/defense, a consistent shift from spam upgrades to single-use impact."
+ ]
+}

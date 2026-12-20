@@ -1,0 +1,284 @@
+{
+ "heroes": [
+  {
+   "hero": "Vyper",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No main-game change; still a 47.8% curve-dependent gun carry with no new tools.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Sinclair",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "No main-game change; still D-tier at 46.1% with a shrinking late window.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mina",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.85,
+   "direct_reasons": [
+    "Street Brawl-only: Rake heal per kill 25->50 doubles her skirmish sustain in that mode.",
+    "Street Brawl-only: Nox Nostra starting bat count 75->100 gives more opening resource."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Street Brawl-only Rake heal and bat-count buffs; main game still 44.6% D-tier.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Heal per kill",
+     "old": "25",
+     "new": "50",
+     "text": null,
+     "effect": "good",
+     "ability": "Rake"
+    },
+    {
+     "label": "Starting bats",
+     "old": "75",
+     "new": "100",
+     "text": null,
+     "effect": "good",
+     "ability": "Nox Nostra"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Drifter",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Untouched; still the 51.9% blind-pickable melee bruiser at 48.5% pick rate.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Venator",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Untouched; still 45.3% and still missing carry gun scaling for a third patch.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Victor",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Untouched; still S-tier at 53.0% and the body shape objective fights reward.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paige",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.85,
+   "direct_reasons": [
+    "Street Brawl-only: Bookwyrm radius 4m->3m shrinks the zone she wins lane with in that mode.",
+    "Street Brawl-only: Bookwyrm burn duration 3s->1.5s halves the damage window."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Street Brawl-only Bookwyrm radius and burn cuts; main game still S-tier at 56.4%.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Radius",
+     "old": "4m",
+     "new": "3m",
+     "text": null,
+     "effect": "bad",
+     "ability": "Bookwyrm"
+    },
+    {
+     "label": "Burn duration",
+     "old": "3s",
+     "new": "1.5s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Bookwyrm"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "The Doorman",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.85,
+   "direct_reasons": [
+    "Street Brawl-only: Doorway cooldown 45s->30s is a 33% uptime gain on his isolate tool in that mode."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Street Brawl-only Doorway cooldown 45s->30s; main game still 45.5% D-tier.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Cooldown",
+     "old": "45s",
+     "new": "30s",
+     "text": null,
+     "effect": "good",
+     "ability": "Doorway"
+    }
+   ],
+   "change_kind": "buff",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Billy",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Untouched; still a 48.9% lane-bully frontline, rising but below .500.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Graves",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.8,
+   "direct_reasons": [
+    "Street Brawl-only: Borrowed Decree ghoul health 180 (+8 per boon)->135 (+6 per boon) cuts summon durability.",
+    "Street Brawl-only: Borrowed Decree cooldown 140s->200s slows her summon cycle."
+   ],
+   "indirect_reasons": [
+    "Street Brawl-only: enhanced Echo Shard now also cuts the additional imbued ability's cooldown by 50%, partly offsetting the Borrowed Decree nerf in her summoner/cooldown build.",
+    "Street Brawl-only: Bebop, her 45% loss, got Sticky Bomb bonus damage on hit and kill."
+   ],
+   "build_changes": [
+    "In Street Brawl, lean on the enhanced Echo Shard upgrade (now -50% cooldown on the additional imbued ability) since Borrowed Decree ghouls are weaker and slower."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Street Brawl-only Borrowed Decree ghoul and cooldown nerfs; main game still S-tier at 56.9%.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Ghoul health",
+     "old": "180 (+8 per boon)",
+     "new": "135 (+6 per boon)",
+     "text": null,
+     "effect": "bad",
+     "ability": "Borrowed Decree"
+    },
+    {
+     "label": "Cooldown",
+     "old": "140s",
+     "new": "200s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Borrowed Decree"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "major"
+  },
+  {
+   "hero": "Apollo",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Untouched; still a 49.7% rising lane-bully initiator with Riposte melee procs.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rem",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.88,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Untouched; still 46.8% D-tier support, rising on the richer jungle.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

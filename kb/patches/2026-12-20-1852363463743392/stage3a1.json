@@ -1,0 +1,22 @@
+{
+ "fixes": [
+  {
+   "hero": "McGinnis",
+   "issue": "Mini Turret lifetime 35s->20s is a 43% uptime cut, which is moderate rather than minor (the same entry rates The Doorman's smaller 33% cooldown cut as moderate).",
+   "change_kind": null,
+   "change_size": "moderate",
+   "verdict": null,
+   "one_liner": "Street Brawl-only Mini Turret lifetime cut 35s to 20s (43% less uptime); main-game turret zoning untouched, still B-tier.",
+   "rows": null
+  },
+  {
+   "hero": "Solomon",
+   "issue": "Setup Bishop move cooldown 3s->5s (67% longer) combined with tile steps 2->1 is a moderate nerf, not minor.",
+   "change_kind": null,
+   "change_size": "moderate",
+   "verdict": null,
+   "one_liner": null,
+   "rows": null
+  }
+ ]
+}

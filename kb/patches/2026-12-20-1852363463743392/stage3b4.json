@@ -1,0 +1,188 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Nothing moved for her in ranked; still the C-tier gun tank the 11-30 objective meta favours.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Untouched in ranked; still a C-tier late scaler waiting on a tempo meta that keeps closing early.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.88,
+   "direct_reasons": [
+    "All three lines are Street Brawl-only, so ranked Rat King is untouched.",
+    "In that mode Rat Swarm duration 6s->4s and Rule, Ratannia! cooldown 180s->200s with duration 9s->7s cut his banner window and swarm uptime."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Street Brawl only: Rat Swarm and banner ult trimmed; ranked S-tier unchanged at 56% WR.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Swarm duration",
+     "old": "6s",
+     "new": "4s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Rat Swarm"
+    },
+    {
+     "label": "Ult cooldown",
+     "old": "180s",
+     "new": "200s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Rule, Ratannia!"
+    },
+    {
+     "label": "Ult duration",
+     "old": "9s",
+     "new": "7s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Rule, Ratannia!"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "moderate"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No ranked change; still the S-tier regen-wall bruiser at 53.6% and rising.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": true,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.88,
+   "direct_reasons": [
+    "Both lines are Street Brawl-only, so ranked Solomon is untouched.",
+    "In that mode Setup Bishop move cooldown 3s->5s and tile steps 2->1 slow his rook repositioning."
+   ],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Street Brawl only: Setup Bishop moves slower and shorter; ranked Solomon unchanged at 48.5%.",
+   "verdict": "keep",
+   "rows": [
+    {
+     "label": "Move cooldown",
+     "old": "3s",
+     "new": "5s",
+     "text": null,
+     "effect": "bad",
+     "ability": "Setup Bishop"
+    },
+    {
+     "label": "Tile steps",
+     "old": "2",
+     "new": "1",
+     "text": null,
+     "effect": "bad",
+     "ability": "Setup Bishop"
+    }
+   ],
+   "change_kind": "nerf",
+   "change_size": "minor"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Untouched in ranked; A-tier dive-pick holds at 51.2% with the 11-30 objective levers still gone.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "No ranked change; B-tier zone caster sits at 49.2% with her regen stack and Tankbuster untouched.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "none",
+   "confidence": 0.9,
+   "direct_reasons": [],
+   "indirect_reasons": [],
+   "build_changes": [],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Untouched in ranked; A-tier mag-dump healer holds 51.2% with her Titanic core and anti-heal counters unchanged.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

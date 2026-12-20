@@ -1,0 +1,10 @@
+{
+ "systems_changed": [],
+ "tempo_shift": {
+  "direction": "neutral",
+  "confidence": 0.9,
+  "why": "no systems changes — the General/systems sections are empty; this is a Street Brawl hotfix whose item and hero lines apply only to that mode, so main-game soul income, objectives and fight locations are untouched."
+ },
+ "archetype_effects": [],
+ "intent_read": "Valve is doing mode-local cleanup in Street Brawl (nine items, eight heroes) rather than reshaping the main game. No economy, objective, respawn or movement lever moved, so the 11-30 tempo thesis — early kills and Rift pressure over late scaling — stands unchanged."
+}
