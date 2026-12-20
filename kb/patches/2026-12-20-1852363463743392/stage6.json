@@ -1,0 +1,86 @@
+{
+ "meta_md": "# Meta state\nLast patch: Street Brawl Hotfix - 12-19-2026 (2026-12-20)\n\n## Thesis\nRanked is unchanged by the 12-19 Street Brawl hotfix: early kills and nearby objective bounties still reward lane pressure, a lead can press Rift without trailing resists, and teams behind capture faster. The 11-30 tempo thesis holds because no main-game lever moved. In Street Brawl only, enhanced upgrades shift from cooldown spam to duration, healing and defense; Graves's summon cycle slows.\n\n## Economy and systems\n- First kill 175 bonus souls per player. Comeback souls ~5% lower, non-hero cap 30%. At 20% above team average, 80% of comeback souls go to the two poorest teammates.\n- Unstable Rift lost trailing resists. Capture speed and trooper bonuses peak at 20% deficit. Tick souls help the two poorest teammates.\n- Medium Haunts 85 souls, 280s respawn, hard 320s. Bounties grow 1.5%/min. Haunted Souls secure up to 75% faster when trailing, plus 11-29’s 7% increase.\n- Extra respawn time ramps from 10–25m over a 0–20% lead above enemy average net worth. Base 38s at 20m.\n- Mid-Boss 12500 +250/min HP. Roar scales from 10% HP at 15% behind to 60% at 15% ahead. Crystal drops 6.5s after death regardless of lead; guard the claim.\n- Nearby players split 40% of objective bounty. Guardian +10%, Walker +5%. Last-hit the Soul Bag. Rejuvenator splits evenly. Trooper bonus damage vs objectives except Patron ramps 0% at 10m to 25% at 30m.\n- Base HP fell 8% into boons, then rose 25. Bullet growth +5% excludes Haze, Holliday, Venator, Vindicta, Warden, Wraith. Base gun +4% excludes Vyper, Kelvin, Lady Geist, Abrams, Rat King.\n- Amps include flat damage. Cheat Death 105s, Dispel Magic 52s, slows -20%, air drag 0.5. Troopers hit heroes 10% harder. Healing snacks restore 14% max HP; respawn 120s.\n\n## Map\nFour districts and off-lane corridors. Nine Haunt types chase (+30% ability damage, +5% bullet and +10% spirit resist). Heavy melee breaks Tough Crates (36+4/min). Crates respawn in 165s. Orb drop 42m, ground pickup range -7%. Barrel Mimics, Sinner's Sacrifice, Buff Containers grant permanent buffs. Steam Vents grant invisibility and +150% stamina regen. Arch Mother has Sunken Plaza (~5–8m, stamina strip) and theater. Bell Tower (8m+, ~280 souls): one rope, three vaults, map-wide bell. Green lane has a roof/tree above the bridge.\n\n## Archetype standing\n- Lane bullies and burst casters gain from lower starting HP, shorter orb range.\n- Initiators and frontlines can zone opponents off Rift and protect crystal claims.\n- Split pushers gain from stronger waves. Fast clearers farm between pushes.\n- Late scalers risk losing objectives before their builds come online.\n\n## Watchlist\n- Compare contested and uncontested Rift captures by net worth deficit.\n- Track crystal steals by the lead at the Mid-Boss kill.\n- Warden after Last Stand nerfs and Graves across comparable ranks.\n- Street Brawl: Shadow Strike adoption; Graves Borrowed Decree vs enhanced Echo Shard; confirm no ranked leakage.\n- Street Brawl: enhanced upgrade choices for Cursed Relic, Rescue Beam and Disarming Hex.\n\n## Recent history\n- Street Brawl Hotfix - 12-19-2026: Street Brawl-only item reworks and Graves/McGinnis/Bebop tweaks; ranked unchanged.\n- 11-30 removed trailing Rift resists and fixed crystal timing.\n- 11-29 raised Haunt income and nearby bounty share, added trooper siege scaling and changed Mid-Boss warnings.\n- 11-27 strengthened Baba’s poke and Apollo’s Riposte against melee.\n- 11-26 rewarded first kills, cut comeback souls and shortened orb range.",
+ "hero_updates": {},
+ "item_updates": {
+  "Celestial Blessing": {
+   "role": "cooldown support item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: base cooldown 30s->40s and enhanced cooldown reduction -20s->-10s; main game unchanged."
+  },
+  "Cursed Relic": {
+   "role": "debuff spirit item",
+   "bought_by": [],
+   "slot": "Spirit",
+   "tier": 3,
+   "notes": "07-28: lost innate -14% damage output, now applies -25% for 3.25s — the CC/debuff-slop role creators call 'Curse'. Street Brawl-only 12-19: enhanced trades -40s->-20s cooldown for +0.25s->+0.75s duration; main game unchanged."
+  },
+  "Disarming Hex": {
+   "role": "anti-gun debuff item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: enhanced trades -8s cooldown for -15% bullet resist (from -7%) and +2s duration; main game unchanged."
+  },
+  "Echo Shard": {
+   "role": "ability reset item",
+   "bought_by": [
+    "Bebop",
+    "Billy",
+    "Calico",
+    "Celeste",
+    "Graves",
+    "Haze",
+    "Ivy",
+    "Mina",
+    "Mirage",
+    "Paradox",
+    "Pocket",
+    "Sinclair",
+    "The Doorman",
+    "Victor",
+    "Viscous",
+    "Yamato"
+   ],
+   "slot": "Spirit",
+   "tier": 4,
+   "notes": "10-30: post-cast 0.5->0.2s. Only matters where the doubled ability is the finisher (Graves' summon/cooldown cluster); it does not revive lines that already fell out of usage. Street Brawl-only 12-19: enhanced now also cuts the additional imbued ability's cooldown by 50%; main game unchanged."
+  },
+  "Electric Slippers": {
+   "role": "mobility item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: can now slide uphill; main game unchanged."
+  },
+  "Haunting Shot": {
+   "role": "gun active item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: cooldown 2.5s->3s; main game unchanged."
+  },
+  "Rescue Beam": {
+   "role": "support/heal item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: enhanced drops -45s cooldown and +15% healing for +30% max-health healing; main game unchanged."
+  },
+  "Seraphim Wings": {
+   "role": "mobility/defense item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: loses airborne damage reduction; main game unchanged."
+  },
+  "Shadow Strike": {
+   "role": "melee/ability debuff item",
+   "bought_by": [],
+   "notes": "Street Brawl-only 12-19: spirit-resist shred fixed to apply, now triggers on melee abilities and always empowers next melee; main game unchanged."
+  }
+ },
+ "change_log": [
+  "meta.md: last patch updated to Street Brawl Hotfix - 12-19-2026; thesis notes ranked unchanged and Street Brawl-only item/hero shifts.",
+  "meta.md: watchlist added Street Brawl Shadow Strike/Graves and enhanced upgrade checks.",
+  "meta.md: recent history added 12-19 Street Brawl hotfix; dropped 11-04.",
+  "Cursed Relic: notes appended Street Brawl-only enhanced duration/cooldown rework.",
+  "Echo Shard: notes appended Street Brawl-only enhanced -50% additional imbued cooldown.",
+  "Celestial Blessing: added Street Brawl-only cooldown nerf note.",
+  "Disarming Hex: added Street Brawl-only enhanced anti-gun rework note.",
+  "Electric Slippers: added Street Brawl-only uphill slide note.",
+  "Haunting Shot: added Street Brawl-only cooldown nerf note.",
+  "Rescue Beam: added Street Brawl-only enhanced max-health healing note.",
+  "Seraphim Wings: added Street Brawl-only airborne defense removal note.",
+  "Shadow Strike: added Street Brawl-only shred fix/melee trigger note."
+ ]
+}

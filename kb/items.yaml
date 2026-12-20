@@ -289,7 +289,8 @@ Echo Shard:
   tier: 4
   notes: '10-30: post-cast 0.5->0.2s. Only matters where the doubled ability is the
     finisher (Graves'' summon/cooldown cluster); it does not revive lines that already
-    fell out of usage.'
+    fell out of usage. Street Brawl-only 12-19: enhanced now also cuts the additional
+    imbued ability''s cooldown by 50%; main game unchanged.'
 Superior Cooldown:
   name: Superior Cooldown
   role: cooldown item
@@ -797,7 +798,8 @@ Cursed Relic:
   slot: Spirit
   tier: 3
   notes: '07-28: lost innate -14% damage output, now applies -25% for 3.25s — the
-    CC/debuff-slop role creators call ''Curse''.'
+    CC/debuff-slop role creators call ''Curse''. Street Brawl-only 12-19: enhanced
+    trades -40s->-20s cooldown for +0.25s->+0.75s duration; main game unchanged.'
 Frenzy:
   name: Frenzy
   role: low-HP steroid item
@@ -1759,3 +1761,56 @@ Spellslinger / Radiant Regeneration:
     Recall and Healing Needles no longer do. Danny, Mina, Solomon, Venator and Violet
     gain a real reason to buy back in; Doorman and Nurse Harrow lose a cycle. Radiant
     Regeneration''s 10-30 gutting still caps the ceiling.'
+Celestial Blessing:
+  name: Celestial Blessing
+  role: cooldown support item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: base cooldown 30s->40s and enhanced cooldown reduction
+    -20s->-10s; main game unchanged.'
+Disarming Hex:
+  name: Disarming Hex
+  role: anti-gun debuff item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: enhanced trades -8s cooldown for -15% bullet resist
+    (from -7%) and +2s duration; main game unchanged.'
+Electric Slippers:
+  name: Electric Slippers
+  role: mobility item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: can now slide uphill; main game unchanged.'
+Haunting Shot:
+  name: Haunting Shot
+  role: gun active item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: cooldown 2.5s->3s; main game unchanged.'
+Rescue Beam:
+  name: Rescue Beam
+  role: support/heal item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: enhanced drops -45s cooldown and +15% healing for
+    +30% max-health healing; main game unchanged.'
+Seraphim Wings:
+  name: Seraphim Wings
+  role: mobility/defense item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: loses airborne damage reduction; main game unchanged.'
+Shadow Strike:
+  name: Shadow Strike
+  role: melee/ability debuff item
+  bought_by: []
+  slot: null
+  tier: null
+  notes: 'Street Brawl-only 12-19: spirit-resist shred fixed to apply, now triggers
+    on melee abilities and always empowers next melee; main game unchanged.'
