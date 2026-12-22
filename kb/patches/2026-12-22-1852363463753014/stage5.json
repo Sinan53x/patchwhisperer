@@ -1,0 +1,152 @@
+{
+ "verdicts": [
+  {
+   "hero": "Venator",
+   "verdict": "keep",
+   "one_liner": "Unchanged; his stat-check body still fits objective fights, but the lane gun deficit persists.",
+   "direct": "No direct changes.",
+   "indirect": "The flat 6.5s Rejuvenator and no trailing-team Rift resists still reward bodies at objectives, but a third patch without carry gun scaling leaves his lane damage behind the carries he trades with.",
+   "build_adjustments": [
+    "Lean the lane on Weakening Headshot and Battle Vest, not bullet baseline.",
+    "Keep Battle Vest/Bullet Lifesteal/Berserker as the frontline core."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Haze",
+   "verdict": "watch",
+   "one_liner": "Still S-tier on tempo, but the weak T4 gun pivot and missing gun scaling are unfixed.",
+   "direct": "No direct changes.",
+   "indirect": "No item change closes the T4 gun gap (Ricochet/Capacitor) or her two-patch exclusion from carry gun scaling, so her late pivot stays a fallback rather than a win condition.",
+   "build_adjustments": [
+    "Stay on the Fixation single-target core; delay the Ricochet/Capacitor pivot.",
+    "Buy Surge of Power/Burst Fire before Tesla Bullets."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Wraith",
+   "verdict": "bench",
+   "one_liner": "Tempo meta still deletes the buy time her late curve needs; nothing here helps.",
+   "direct": "No direct changes.",
+   "indirect": "The flat 6.5s Mid-Boss crystal and removed trailing Rift resists still shorten the stalling a fire-rate carry has least slack to lose, and she remains outside the +4% base gun.",
+   "build_adjustments": [],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Warden",
+   "verdict": "watch",
+   "one_liner": "Still A-tier, but play him as a repositioning carry, not a staller.",
+   "direct": "No direct changes.",
+   "indirect": "The flat 6.5s Rejuvenator and no trailing Rift resists still remove the stalling his late curve lived on, compounding the 11-29 Last Stand and stamina nerfs.",
+   "build_adjustments": [
+    "Take Last Stand T2 before any other talent.",
+    "Keep Extra Stamina in core; add Fleetfoot/Warp Stone for engage repositioning.",
+    "Treat Last Stand as an 11m threat radius — commit further in before popping it."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Shiv",
+   "verdict": "bench",
+   "one_liner": "Sustain shell still gated in-combat and Healbane kill-heal cut; no fix in sight.",
+   "direct": "No direct changes.",
+   "indirect": "Radiant Regeneration staying in-combat-only and the lower Healbane stack ceiling still leave his regen shell punishable, and Apollo's melee-proc Riposte still taxes a lane he wins.",
+   "build_adjustments": [],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Yamato",
+   "verdict": "keep",
+   "one_liner": "Richer Haunt cycle and +4% base gun still pay her camp-clear weave.",
+   "direct": "No direct changes.",
+   "indirect": "The 11-29 Medium Haunt bounty and faster respawns still fund her on-hit weave, though the flat 6.5s crystal narrows the objective steal-and-pick window.",
+   "build_adjustments": [
+    "Keep the Spirit Strike/Spirit Snatch on-hit core; Healbane into bruisers."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Mina",
+   "verdict": "keep",
+   "one_liner": "Stable; she still collects the +4% base gun and +25 HP her worst lanes don't.",
+   "direct": "No direct changes.",
+   "indirect": "Richer Haunts still pay her grouped-camp AoE clear, and she keeps the +4% base gun and +25 HP while Warden and Lady Geist — two of her worst lanes — do not.",
+   "build_adjustments": [
+    "Keep Dispel Magic and the stamina backbone; one cleanse per fight is the budget."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Paradox",
+   "verdict": "bench",
+   "one_liner": "Carbine burst already trimmed and her worst lane got buffed; nothing recovers it.",
+   "direct": "No direct changes.",
+   "indirect": "Baba — her worst lane at 38% — keeps the 11-27 Threadsap and Granny Long Legs buffs, and the 11-26 Kinetic Carbine cut still leaves the ability-burst line as the only path worth committing to.",
+   "build_adjustments": [
+    "Commit to the ability-burst line: Slowing Hex, Mystic Burst, Tankbuster, Compress Cooldown.",
+    "Do not buy both Sharpshooter and Express Shot."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Mirage",
+   "verdict": "watch",
+   "one_liner": "Split-push income intact, but shorter games give his scaling less time to mature.",
+   "direct": "No direct changes.",
+   "indirect": "The 11-29 trooper siege ramp and 40% nearby objective share still convert his sidelane pressure, but the flat 6.5s crystal and lost trailing Rift resists shorten the games he matures in.",
+   "build_adjustments": [
+    "Push waves one crash earlier and rotate instead of holding the lane.",
+    "Keep Dispel Magic — one cleanse per fight at 52s."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Infernus",
+   "verdict": "keep",
+   "one_liner": "B-tier and stable; the Haunt income refund still pays his one-cycle clear.",
+   "direct": "No direct changes.",
+   "indirect": "The 11-29 Medium Haunt bounty and faster respawns still refund his camp-clear tax, though the flat 6.5s crystal and no trailing Rift resists remove the stalling his burn bought.",
+   "build_adjustments": [
+    "Play Dashfernus — it posts his higher win rates.",
+    "Buy Healbane into healer-heavy comps."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Holliday",
+   "verdict": "keep",
+   "one_liner": "Tempo meta still rewards her picks; the 8-round magazine is the tax.",
+   "direct": "No direct changes.",
+   "indirect": "The 175 first-kill souls and faster Rift capture when behind are untouched, and the 11-26 lower starting HP and shorter orb range still favor her poke; the 0-20% respawn ramp still taxes dying while ahead.",
+   "build_adjustments": [
+    "Buy Extra Charge/Rapid Recharge for reload uptime over raw damage.",
+    "Keep the charge-spirit pick core with Superior Duration/Cooldown finishers."
+   ],
+   "confidence": 0.55
+  },
+  {
+   "hero": "Drifter",
+   "verdict": "keep",
+   "one_liner": "A-tier riser; richer Haunts and 165s crates still fund his melee route.",
+   "direct": "No direct changes.",
+   "indirect": "The 11-29 Haunt cycle and 165s crates still make Tough Crate sweeping a scheduled income line, and Warden and Kelvin — two of his worst lanes — remain nerfed.",
+   "build_adjustments": [
+    "Open Melee Lifesteal/Stalker, then Spirit Strike and Spirit Snatch.",
+    "Bait Apollo's parry before committing Spirit Strike."
+   ],
+   "confidence": 0.6
+  },
+  {
+   "hero": "Billy",
+   "verdict": "keep",
+   "one_liner": "Lane-bully lead still converts; the behind team can't brawl back at Rift.",
+   "direct": "No direct changes.",
+   "indirect": "The flat 6.5s Rejuvenator with no lead delay and no trailing-team Rift resists still make his early brawl lead harder to flip, though his base-gun exclusion still narrows the point-blank trade.",
+   "build_adjustments": [
+    "Keep Close Quarters/Monster Rounds/Grit into Spirit Snatch as the primary line."
+   ],
+   "confidence": 0.55
+  }
+ ]
+}

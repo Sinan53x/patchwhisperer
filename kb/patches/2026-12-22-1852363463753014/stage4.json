@@ -1,0 +1,84 @@
+{
+ "patch_size": "hotfix",
+ "size_why": "Five changes total, one of them an image, with no main-mode systems, item or hero notes: this is a holiday-timed hotfix stacked on the 12-19 Street Brawl hotfix, not a meta event. Change count alone would not decide it, but there is no economy, objective or item lever here to move ranked.",
+ "headline": "Ranked does not move this week — the 11-30 tempo plan still decides games, so play the map, not the patch.",
+ "meta_thesis": {
+  "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix: early kills and nearby objective bounties reward lane pressure, a lead can press Rift without trailing resists, and teams behind capture faster.",
+  "new": "Nothing in the main mode moved, so the same plan holds: trade for the first kill, convert the lead into a Rift capture, and if you fall 20% behind, capture rather than contest farm. The only new variable is the calendar — a holiday-timed drop with five changes and no ranked notes.",
+  "relationship": "continuation",
+  "why": "The 11-26 first-kill bonus and shorter orb range, the 11-29 Haunt income and nearby bounty share, and the 11-30 removal of trailing Rift resists are all untouched. With no item or hero notes there is no counterweight pulling against the tempo read."
+ },
+ "winners": [
+  {
+   "hero": "Calico",
+   "why": "No direct change; the tempo meta (175 first-kill souls, faster Rift capture when behind) is untouched, and Calico is the archetype that turns early skirmishes into map pressure.",
+   "indirect": true
+  },
+  {
+   "hero": "Holliday",
+   "why": "Lane bully with a measured 30-day Ascendant+ win over Mo & Krill; the 11-26 lower starting HP and shorter orb range still favor her poke.",
+   "indirect": true
+  },
+  {
+   "hero": "Ivy",
+   "why": "Measured winner against Mo & Krill and a strong objective/split-push profile; the 11-29 trooper siege scaling and nearby bounty share still reward her map play.",
+   "indirect": true
+  },
+  {
+   "hero": "Yamato",
+   "why": "Measured winner against Mo & Krill; her skirmish tempo and Rift-contest tools are unchanged by this patch.",
+   "indirect": true
+  }
+ ],
+ "losers": [
+  {
+   "hero": "Haze",
+   "why": "Rated too high: T4 gun items are still weak and Venator is the better pick in the farm-carry slot, and no item change here closes that gap.",
+   "indirect": true
+  },
+  {
+   "hero": "Vindicta",
+   "why": "Flyer: Silver's Weighted Bola grounding and the air-drag slow interaction are unchanged, so the anti-air pressure that made S tier doubtful still applies.",
+   "indirect": true
+  },
+  {
+   "hero": "Mo & Krill",
+   "why": "Measured 30-day Ascendant+ data has Mo & Krill losing to Holliday, Ivy, Yamato and Vyper; nothing in this patch changes those matchups.",
+   "indirect": true
+  }
+ ],
+ "non_obvious_calls": [
+  {
+   "claim": "The patch title reads like a content drop, but five changes with one image and no main-mode notes means ranked is untouched — treat it as a hotfix, not an event.",
+   "why": "A content update would carry map, objective or hero notes; none are present, so the tier list should not move on this patch alone.",
+   "confidence": 0.7
+  },
+  {
+   "claim": "Haze stays overrated relative to Venator in the gun-carry slot.",
+   "why": "The weakness is T4 gun item quality, and this patch touches no items, so the reason she is rated too high persists.",
+   "confidence": 0.6
+  },
+  {
+   "claim": "Vindicta's S-tier case stays doubtful even with no direct nerf.",
+   "why": "Cross-hero anti-air (Weighted Bola grounding) and the air-drag slow interaction are unchanged, so flyers keep paying the same tax.",
+   "confidence": 0.55
+  },
+  {
+   "claim": "Calico is the quiet beneficiary of a patch that changes nothing.",
+   "why": "The tempo systems she exploits — first-kill souls, faster capture when behind, no trailing Rift resists — are all still live.",
+   "confidence": 0.5
+  }
+ ],
+ "uncertainties": [
+  "The five changes are not itemized in the notes I was given, so I cannot fully rule out a main-mode tweak hiding among them; my 'ranked unchanged' read is 0.7, not 1.0.",
+  "Whether the holiday timing brings a limited-time mode that splits the queue and distorts pick and win rates for the first week.",
+  "Whether any of the 12-19 Street Brawl item reworks leak into ranked through shared item code."
+ ],
+ "what_to_watch": [
+  "Contested versus uncontested Rift captures by net worth deficit — the 11-30 change is the load-bearing assumption of this thesis.",
+  "Crystal steals by the leading team at the Mid-Boss kill, to confirm the 6.5s drop timer is being guarded.",
+  "Ranked population and pick-rate churn over the holiday week; a queue split would muddy any apparent tier movement.",
+  "Warden after the Last Stand nerfs and Graves across comparable ranks."
+ ],
+ "biggest_changes": []
+}
