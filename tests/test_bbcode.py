@@ -48,3 +48,10 @@ def test_plain_label_headers_start_a_new_section():
         ("Heroes", "Abrams: Base HP up"),
         ("Street Brawl", "Abrams: Base HP down"),
     ]
+
+
+def test_image_tags_are_not_sections_or_text():
+    lines = bbcode_to_lines(_contents("12-22-2026"))
+    assert {section for section, _ in lines} == {"General"}
+    assert not any("[img" in line for _, line in lines)
+    assert any("67 new festive items" in line for _, line in lines)

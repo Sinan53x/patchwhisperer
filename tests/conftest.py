@@ -32,4 +32,5 @@ def load_post(date: str) -> SteamPost:
         url=it["url"],
         author=it["author"],
         contents=it["contents"],
+        tags=it.get("tags") or [],
     )

@@ -3,7 +3,13 @@ import json
 import pytest
 from pydantic import BaseModel
 
-from patchwhisperer.analysis.llm import FakeLLMClient, LLMClient, extract_json
+from patchwhisperer.analysis import llm as llm_module
+from patchwhisperer.analysis.llm import (
+    FakeLLMClient,
+    LLMClient,
+    extract_json,
+    render_prompt,
+)
 
 
 class M(BaseModel):
@@ -159,3 +165,14 @@ def test_double_truncation_raises(monkeypatch, tmp_path):
     with pytest.raises(RuntimeError, match="truncated"):
         llm.complete_json("sys", "user", M, max_tokens=100, raw_path=raw)
     assert raw.read_text() == '{"x": 9'
+
+
+def test_render_prompt_refuses_an_unfilled_placeholder():
+    with pytest.raises(ValueError, match="notes"):
+        render_prompt("stage6_kb_update", patch_title="x")
+
+
+def test_render_prompt_allows_braces_inside_values(tmp_path, monkeypatch):
+    (tmp_path / "p.md").write_text("Notes: {{notes}}")
+    monkeypatch.setattr(llm_module, "PROMPTS_DIR", tmp_path)
+    assert render_prompt("p", notes="use {{this}}") == "Notes: use {{this}}"

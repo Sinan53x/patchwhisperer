@@ -89,3 +89,8 @@ def test_hero_resolution_rate(entity_index):
         unresolved = [c.entity_name for c in hero_lines if not c.resolved]
         rate = 1 - len(unresolved) / len(hero_lines)
         assert rate >= 0.95, f"{date}: {rate:.3f}, unresolved={sorted(set(unresolved))}"
+
+
+def test_short_prose_announcement_with_a_banner_is_not_a_hotfix(entity_index):
+    patch = parse_patch(load_post("12-22-2026"), entity_index)
+    assert not patch.is_hotfix()
