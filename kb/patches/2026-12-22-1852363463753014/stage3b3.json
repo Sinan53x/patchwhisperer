@@ -1,0 +1,282 @@
+{
+ "heroes": [
+  {
+   "hero": "Vyper",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): free weapon items at 7/14/21/28 min and an extra active slot add gun-carry power, but offers are random with a stat penalty.",
+    "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) is a new anti-gun-carry offer.",
+    "Her CC/knockup counters (Lash, Billy, Yamato, Apollo, Dynamo, Mo & Krill, The Doorman) are initiators/mobile assassins the event's active-slot and engage items favour.",
+    "Snow Boots (60% slow resist, 70% knockback/knock-up resist) is a defensive offer she can take to blunt the CC that ends her."
+   ],
+   "build_changes": [
+    "No core change; treat any Broker weapon gift as a bonus slot, not a replacement for Close Quarters/Rapid Rounds."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Gun carry gets random free weapon items and an extra active slot, but her CC counters get tools too.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Sinclair",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): burst casters gain from the extra active slot plus Jack-in-the-Box, Icicle Drop, Christmas Snare and Krampusnacht across the 7-28 min tiers.",
+    "His mobile-diver counters (Lash, Yamato, Holliday, Calico, Drifter) are mobile assassins the event also favours (Gingerbread Man, Dash Away All, Gift Exchange).",
+    "Snow Boots (slow/knock-up resist) is a defensive offer on a low-HP frame that dies to one rotation."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot suits his Spirit Duration shell (Mystic Expansion, Rapid Recharge, Extra Charge)."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Burst caster gets a free active slot and CC tools from the Broker, but his diver counters get the same event.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mina",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): mobile assassins gain from the extra active slot plus Gingerbread Man, Dash Away All, Gift Exchange, Candy Cane Hook and Ghost of Christmas Past.",
+    "Her tank/lockdown counters (Mo & Krill, Billy, Victor) are tank/frontline heroes the event's survivability offers (Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater, Santa's Suit) favour.",
+    "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot fits her Dispel Magic/stamina backbone."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Mobile burst assassin gets free mobility actives from the Broker, but tanks and death-delay items answer her burst.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Drifter",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): tank/frontline and initiator archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+    "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his heavy-melee crate route.",
+    "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) adds a defensive line to his brawl."
+   ],
+   "build_changes": [
+    "No core change; if offered, Boxing Day and Snow Shovel stack onto his Melee Lifesteal/Stalker heavy-melee core."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Melee bruiser gets free heavy-melee rewards (Boxing Day, Snow Shovel) and tank actives from the Broker.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Venator",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): gun carry and tank/frontline archetypes both gain from the extra active slot plus free weapon and vitality offers.",
+    "His mobile-initiator counters (Lash, Yamato) are mobile assassins the event also favours (Gingerbread Man, Dash Away All, Gift Exchange).",
+    "Snow Boots (slow/knock-up resist) and Spiked Eggnog (35% bullet/spirit resist) are defensive offers that suit his stat-check body."
+   ],
+   "build_changes": [
+    "No core change; treat Broker vitality gifts as bonus survivability on the Gun bruiser shell."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Gun-bruiser gets free tank and weapon offers from the Broker, but his mobile-initiator counters get tools too.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Victor",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): tank/frontline archetype gains from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+    "His burst counters (Yamato, Holliday) are mobile assassins the event also favours, and Vindicta (ranged poke) is a poke/siege hero the event mildly helps.",
+    "Snow Boots (60% slow resist, 70% knock-up resist) blunts the CC that peels his frontline."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot fits his Spirit sustain bruiser shell."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Sustain frontline gets free tank actives from the Broker; his burst counters get tools too.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paige",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): support/healer archetype gains from the extra active slot plus Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log.",
+    "Her burst-assassin counters (Yamato, Lash, Holliday) are mobile assassins the event also favours.",
+    "Snow Boots (slow/knock-up resist) on enemies blunts her Slowing Hex/Knockdown lockdown."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot suits her Tempo support shell (Extra Charge, Slowing Hex, Knockdown)."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Lane-winning support gets free support actives from the Broker; her assassin counters get tools too.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "The Doorman",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): initiator and burst caster archetypes gain from the extra active slot plus Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe.",
+    "His dive counters (Yamato, Lash, Apollo, Holliday) are mobile assassins/initiators the event also favours.",
+    "Snow Boots (slow/knock-up resist) on enemies blunts his Bell/CC setup."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot fits his Bell carry shell (Extra Charge, Mystic Expansion, Rapid Recharge)."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Setup initiator gets free engage actives from the Broker, but his dive counters get the same event.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Billy",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): tank/frontline and lane bully archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+    "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his melee-range brawl.",
+    "Snow Boots on enemies blunts his Slowing Hex slow."
+   ],
+   "build_changes": [
+    "No core change; if offered, Boxing Day/Snow Shovel stack onto his Close Quarters/Stalker melee core."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Lane-bully frontline gets free tank actives and heavy-melee rewards from the Broker.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Graves",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): gun carry and split pusher archetypes gain from the extra active slot plus free weapon offers and Snow Day (freezes structures 7s, one per team).",
+    "Return To Sender (bullets reflected 80% while heavy melee/parry) is a new anti-gun-carry offer.",
+    "Her mobile-assassin counters (Holliday, Lash, Yamato, Mina, Calico, Drifter) are mobile assassins the event also favours.",
+    "Snow Boots (slow/knock-up resist) on enemies blunts the slows her split-push shell relies on."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot fits her Summoner/cooldown spirit shell (Echo Shard, Superior Duration)."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Split-pushing gun carry gets free weapon offers and a Snow Day push window, but her assassin counters get tools too.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Apollo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): initiator and tank/frontline archetypes gain from the extra active slot plus Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe.",
+    "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) directly upgrades his Riposte parry.",
+    "Snow Boots (slow/knock-up resist) and Spiked Eggnog (35% bullet/spirit resist) suit his spirit-bruiser frontline."
+   ],
+   "build_changes": [
+    "No core change; if offered, Return To Sender is a strong pick on his Riposte parry."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "Lane-bully initiator gets free engage actives and a parry upgrade (Return To Sender) from the Broker.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rem",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Broker event (temporary): support/healer archetype gains from the extra active slot plus Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log.",
+    "His dive counters (Lash, Drifter, Yamato, Holliday) are mobile assassins/initiators the event also favours.",
+    "Snow Boots (slow/knock-up resist) helps him hold heal range against dive."
+   ],
+   "build_changes": [
+    "No core change; the extra active slot fits his Spirit heal support shell (Extra Charge, Healing Booster, Arcane Surge)."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Heal support gets free support actives from the Broker, but his dive counters get tools too.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

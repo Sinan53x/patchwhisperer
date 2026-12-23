@@ -1,0 +1,279 @@
+{
+ "heroes": [
+  {
+   "hero": "Infernus",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "The Broker holiday event is temporary; its free Tier 1-4 offers and extra active slot add random power to both his gun and spirit-dash lines, with random stat penalties.",
+    "Mobile-assassin archetype gains chase/escape tools (Gingerbread Man at 7 min, Dash Away All at 14 min) but only when offered.",
+    "Late-scaler tag gets little: Tier 4 opens at 28 min and offers are random."
+   ],
+   "build_changes": [
+    "Keep the Dashfernus spirit core and Burn gun core; treat Broker gifts as a bonus slot, not a replacement for Healbane or Spirit Lifesteal."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No direct changes; Broker gifts and extra active slot give his spirit-dash and burn builds a small, random lift.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Seven",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Spirit-carry archetype gets a minor lift from free Broker spirit offers and the extra active slot, but one-of-three offers and random stat penalties add variance.",
+    "Late-scaler tag is barely helped: Tier 4 opens at 28 min and most games end before it.",
+    "No direct changes; his S-tier farm engine is untouched."
+   ],
+   "build_changes": [
+    "Keep the Spirit AoE carry core; do not swap Arcane Surge or Escalating Exposure for a random Broker gift."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No direct changes; Broker spirit gifts are a small random bonus, while Tier 4 at 28 min rarely matters.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Vindicta",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Poke/siege and gun-carry archetypes each get a minor lift from Broker offers (Wish You Were Here at 14 min, Sleigh Bell at 14 min), but offers are random and penalized.",
+    "Snow Boots at 7 min gives 60% slow resist and 70% resistance to knockbacks/knock-ups/pulls, blunting slow-based poke follow-up.",
+    "No direct changes; her exclusion from carry gun scaling still caps her."
+   ],
+   "build_changes": [
+    "Keep the gun-poke core; treat ranged Broker offers as a bonus, not a replacement for High-Velocity Rounds or Sharpshooter."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "No direct changes; random Broker poke tools are minor upside, not a fix for her falling gun-poke line.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lady Geist",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype gains moderate value from Broker vitality offers (Snow Boots at 7 min, Spiked Eggnog at 14 min, Christmas Miracle at 21 min) and the extra active slot.",
+    "Spirit-carry line gets a minor lift from free spirit offers, but random stat penalties keep it from replacing her regen core.",
+    "Late-scaler tag is barely helped: Tier 4 opens at 28 min."
+   ],
+   "build_changes": [
+    "Keep Extra Regen/Mystic Regeneration/Radiant Regeneration; use the extra active slot for a defensive Broker active if offered, not a core swap."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "No direct changes; Broker vitality gifts and extra active slot reinforce her regen frontline, a moderate random lift.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Abrams",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline and initiator archetypes both gain moderate value from Broker vitality/CC offers and the extra active slot.",
+    "Melee/parry system changes add Return To Sender at 14 min (bullet reflection while heavy melee/parry, 1.75s parry hold) and Boxing Day/Snow Shovel at 14 min, rewarding his heavy-melee brawl.",
+    "Random one-of-three offers and stat penalties keep these from being core."
+   ],
+   "build_changes": [
+    "Keep Close Quarters/Monster Rounds/Melee Lifesteal; if offered, Return To Sender at 14 min is a situational parry-brawl add, not a core slot."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "No direct changes; Broker tank and melee/parry gifts suit his brawl, a moderate random lift.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Wraith",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+    "Late-scaler tag is barely helped: Tier 4 opens at 28 min and offers are random.",
+    "No direct changes; her 11-26 kiting gut and gun-scaling exclusion still cap her."
+   ],
+   "build_changes": [
+    "Keep the fire-rate gun core; do not replace Quicksilver Reload or Ricochet with a random Broker gift."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No direct changes; Broker gun gifts are minor random upside for a falling fire-rate carry, not a fix.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "McGinnis",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Tank/frontline archetype gains moderate value from Broker vitality offers and the extra active slot, supporting her turret/wall zone.",
+    "Snow Day at 7 min freezes structures for 7s (resistances change too), a random push/deny lever for her objective siege.",
+    "Poke/siege archetype gets a minor lift from ranged Broker offers, but offers are random."
+   ],
+   "build_changes": [
+    "Keep Monster Rounds/Intensifying Magazine/Heroic Aura; treat Snow Day as a situational objective lever, not a core item."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "No direct changes; Broker tank gifts and Snow Day at 7 min add random objective-zone power to her turret/wall game.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Paradox",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Burst-caster and initiator archetypes gain moderate value from Broker active/CC offers (Jack-in-the-Box at 7 min, Christmas Snare at 21 min) and the extra active slot.",
+    "Poke/siege line gets a minor lift from ranged offers, but random stat penalties keep it from replacing her ability-burst core.",
+    "No direct changes; her 11-26 carbine burst cut still caps the sniper line."
+   ],
+   "build_changes": [
+    "Stay on the ability-burst core (Slowing Hex/Mystic Burst/Tankbuster); use the extra active slot for a Broker CC active if offered."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No direct changes; Broker burst/initiator gifts and extra active slot are a moderate random lift for her ability-burst line.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Dynamo",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Initiator and support/healer archetypes both gain moderate value from Broker active/CC and support offers (Jack-in-the-Box at 7 min, Christmas Snare at 21 min, Jolly Old Elf at 21 min) plus the extra active slot.",
+    "Extra active slot directly supports his Refresher/Warp Stone/Unstoppable active-item spine.",
+    "Random one-of-three offers and stat penalties keep these from being core."
+   ],
+   "build_changes": [
+    "Keep Extra Charge/Arcane Surge/Mystic Expansion; the extra active slot is a direct buff to the Refresher/Unstoppable late spike."
+   ],
+   "tier_before": "A",
+   "tier_after": "A",
+   "one_liner": "No direct changes; Broker initiator/support gifts and extra active slot reinforce his Singularity setup, a moderate random lift.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Kelvin",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Support/healer archetype gains moderate value from Broker support/ally offers (Charity Kettle at 7 min, Jolly Old Elf at 21 min, Warm Mittens at 21 min) and the extra active slot.",
+    "Late-scaler tag is barely helped: Tier 4 opens at 28 min and offers are random.",
+    "No direct changes; his 11-29 move-speed and Arctic Beam ramp changes still define his peel timing."
+   ],
+   "build_changes": [
+    "Keep Extra Regen/Extra Charge/Healing Booster; treat Broker support offers as a bonus, not a replacement for his spirit-heal core."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No direct changes; Broker support/healer gifts and extra active slot are a moderate random lift for his dome/heal game.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Haze",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+    "No direct changes; her two-patch gun-scaling exclusion and weak T4 pivot still cap her."
+   ],
+   "build_changes": [
+    "Keep the Fixation single-target core; do not pivot to a random Broker gun gift over Rapid Rounds or Burst Fire."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "No direct changes; Broker gun gifts and extra active slot are minor random upside for her Fixation carry.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Holliday",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Mobile-assassin and initiator archetypes both gain moderate value from Broker mobility/CC offers (Gingerbread Man at 7 min, Dash Away All at 14 min, Christmas Snare at 21 min) and the extra active slot.",
+    "Random one-of-three offers and stat penalties keep these from being core.",
+    "No direct changes; her 11-26 ammo and Crackshot cuts still thin her pick burst."
+   ],
+   "build_changes": [
+    "Keep Extra Charge/Rapid Recharge/Spirit core; use the extra active slot for a Broker mobility or CC active if offered."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "No direct changes; Broker mobile/initiator gifts and extra active slot are a moderate random lift for her picks.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

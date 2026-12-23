@@ -1,252 +1,1502 @@
 {
  "patch_id": "2026-12-22-1852363463753014",
  "patch_title": "The Broker Arrives for the Holidays...",
- "systems": null,
- "items": null,
- "heroes": null,
- "synthesis": {
-  "patch_size": "hotfix",
-  "size_why": "Five changes total, one of them an image, with no main-mode systems, item or hero notes: this is a holiday-timed hotfix stacked on the 12-19 Street Brawl hotfix, not a meta event. Change count alone would not decide it, but there is no economy, objective or item lever here to move ranked.",
-  "headline": "Ranked does not move this week — the 11-30 tempo plan still decides games, so play the map, not the patch.",
-  "meta_thesis": {
-   "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix: early kills and nearby objective bounties reward lane pressure, a lead can press Rift without trailing resists, and teams behind capture faster.",
-   "new": "Nothing in the main mode moved, so the same plan holds: trade for the first kill, convert the lead into a Rift capture, and if you fall 20% behind, capture rather than contest farm. The only new variable is the calendar — a holiday-timed drop with five changes and no ranked notes.",
-   "relationship": "continuation",
-   "why": "The 11-26 first-kill bonus and shorter orb range, the 11-29 Haunt income and nearby bounty share, and the 11-30 removal of trailing Rift resists are all untouched. With no item or hero notes there is no counterweight pulling against the tempo read."
-  },
-  "winners": [
+ "systems": {
+  "systems_changed": [
    {
-    "hero": "Calico",
-    "why": "No direct change; the tempo meta (175 first-kill souls, faster Rift capture when behind) is untouched, and Calico is the archetype that turns early skirmishes into map pressure.",
-    "indirect": true
+    "system": "Item acquisition and loadout slots",
+    "change_summary": "The Broker opens at 7/14/21/28 minutes in Standard/Ranked, offering one of three free items per tier into four Broker-only slots; players also get one extra active slot. Every gift carries a random single-stat penalty, so the power is real but not a clean core build.",
+    "driving_changes": [
+     "During Standard and Ranked games, The Broker's booth will open at 7 minutes, offering players a selection of one of three Tier 1 items. As the game progresses he will refresh his stock again, offering Tier 2 items at 14 minutes, Tier 3 at 21 minutes, and finally Tier 4 at 28 minutes.",
+     "These gifts from The Broker will slot into four separate Broker-specific item slots. During this period players will temporarily have one more active item slot available.",
+     "Every item also comes with one random penalty to a single stat, and higher tiers cost more."
+    ],
+    "magnitude": "major",
+    "effect_on_play": "Build planning shifts toward timed power spikes and active-item density; players cannot rely on a specific gift, so the event raises variance more than it creates stable builds."
+   },
+   {
+    "system": "Soul economy and redistribution",
+    "change_summary": "Event items add new soul-transfer and comeback channels: Charity Kettle doubles a share of trooper/Haunt souls and pays a poorer teammate, Six Geese A-Laying banks 100 souls/min per teammate, Scrooge's Ledger taxes enemy souls, Secret Santa forces the richest enemy to buy a T3 item, and Naughty List pays 600 souls on a listed kill. These are item-gated and random, not a global income change.",
+    "driving_changes": [
+     "Charity Kettle (vitality, passive): 15% of your trooper and Haunt souls go into a kettle that doubles them. At 500 souls it pays a poorer teammate and you gain 50 permanent max health. [Not in Street Brawl]",
+     "Six Geese A-Laying (spirit, active): Carry an egg per teammate that fills with 100 souls a minute. Hatch them to pay everyone, plus a permanent buff per 80 souls. Until then you deal 12% less damage and honk loudly. [Not in Street Brawl]",
+     "Scrooge's Ledger (weapon, passive): Bullets slowly build debt. When full, the enemy loses 10% bullet resist and you take 15% of the souls they earn for 240s. [Not in Street Brawl]",
+     "Secret Santa (weapon, passive): The richest enemy must buy a Tier 3 item you choose before anything else, and you get it. Until then you deal +30% weapon damage to them. They get a random Tier 3 item back. [Not in Street Brawl. Losing team only]"
+    ],
+    "magnitude": "moderate",
+    "effect_on_play": "Soul leads can be taxed or redistributed, and losing teams get a targeted catch-up lever; because these are random offers with penalties, they add comeback volatility rather than a reliable economy strategy."
+   },
+   {
+    "system": "Objectives and structures",
+    "change_summary": "Snow Day freezes every structure except Patrons for 7s (one per team), and Home for Christmas adds a base teleport channel; structure timing and base access gain new event-only levers. The freeze changes resistances as well as disabling structures, so it can swing objective races.",
+    "driving_changes": [
+     "Snow Day (spirit, active): Freezes every structure on the map except Patrons for 7s. They can't act, but their resistances change too. [One per team]",
+     "Home for Christmas (vitality, active): Stand still to teleport to base. Damage from enemy heroes restarts the channel. Also +30% zipline speed. [Not in Street Brawl]"
+    ],
+    "magnitude": "moderate",
+    "effect_on_play": "Teams can time a structure freeze to force or deny an objective push, and base teleports shorten defense rotations; one-per-team caps the abuse."
+   },
+   {
+    "system": "Movement, slows and crowd control",
+    "change_summary": "Event items add broad anti-CC and repositioning tools: Snow Boots gives 60% slow resist and 70% resistance to knockbacks/knock-ups/pulls, Dash Away All removes stamina cost for jumps/dashes, Gift Exchange swaps allies, and Christmas Snare/North Wind/Rolling Snowball add new control. Slows and forced movement become less deterministic.",
+    "driving_changes": [
+     "Snow Boots (vitality, passive): 60% slow resist, 15% status resist and 70% resistance to knockbacks, knock-ups and pulls.",
+     "Dash Away All (vitality, active): For 5s you and allies within 15m dash 25% faster, and jumps and dashes cost no stamina.",
+     "Christmas Snare (spirit, active): Tangles the first enemy hero hit, and a second one nearby, for 3.5s: 150 spirit damage, a 7m leash and no movement abilities.",
+     "North Wind (spirit, active): Blow a 30m wind cone for 12s. Moving against it is 60% slower, moving with it 40% faster, for both teams. 50% of enemy bullets in it are blown away. [One per team]"
+    ],
+    "magnitude": "moderate",
+    "effect_on_play": "Fights gain more repositioning and CC counterplay; heroes that rely on slows or knockups face more resistance, while mobile and initiator kits get new engage/disengage tools."
+   },
+   {
+    "system": "Melee and parry",
+    "change_summary": "Return To Sender reflects bullets while heavy melee/parry and extends parry hold to 1.75s; Boxing Day and Snow Shovel add heavy-melee rewards; Warm Mittens turns ally melee into a barrier/fire-rate buff. Parry and heavy melee gain new reward and reflection lines.",
+    "driving_changes": [
+     "Return To Sender (vitality, passive): Bullets are reflected for 80% damage while you heavy melee or parry. You can hold your parry for up to 1.75s.",
+     "Boxing Day (weapon, passive): Heavy melee knocks a present out of an enemy hero worth 100 of their souls and +5% permanent melee damage. If they parry, you drop it instead.",
+     "Snow Shovel (weapon, passive): Heavy melee also throws snow up to 14m for 70% of its damage and a 30% slow. A parried snow hit doesn't stun you.",
+     "Warm Mittens (vitality, passive): Melee an ally to give them a 400 barrier and +20% fire rate for 12s and to free them from slows. Heavy melee gives 50% more."
+    ],
+    "magnitude": "moderate",
+    "effect_on_play": "Parry and heavy melee become more valuable as both defensive and utility tools; players must re-check melee timings and parry windows when these offers appear."
+   },
+   {
+    "system": "Reload and alt-fire",
+    "change_summary": "Stocking Stuffer banks bonus rounds on kills for the next reload, and Two Turtle Doves replaces zoom/alt-fire with slower seeking shots. Gun users gain event-only ways to alter reload and alt-fire patterns.",
+    "driving_changes": [
+     "Stocking Stuffer (weapon, passive): Kills add bonus rounds to your next reload, and they deal +50% weapon damage. Reloading early loses them.",
+     "Two Turtle Doves (weapon, passive): Replaces your zoom and alt-fire with slower, stronger shots that release two seeking doves. Each deals 40% weapon damage and slows by 25%."
+    ],
+    "magnitude": "minor",
+    "effect_on_play": "Kill streaks can bank bonus rounds and alt-fire/zoom can be replaced; gun users must adapt reload and aim patterns when offered."
+   },
+   {
+    "system": "Map, jungle and breakables",
+    "change_summary": "Christmas Morning raises crate/statue drop likelihood and rewards drops with healing/move speed; No Peeking hides a present for permanent buffs; Ghost of Christmas Yet To Come marks map quarters for a delayed kill. Breakable farming and map-area control gain event-only value.",
+    "driving_changes": [
+     "Christmas Morning (vitality, passive): Crates and statues are more likely to drop something. Each drop heals you for 40 and gives +3 m/s move speed. Also +4 m/s sprint. [Not in Street Brawl]",
+     "No Peeking (vitality, passive): Hide a present at a marked spot. If no enemy breaks it within 120s, you get 2 of every permanent buff. [Not in Street Brawl]",
+     "Ghost of Christmas Yet To Come (weapon, active): Marks 3 of the map's 4 quarters for one enemy hero. If they stand in a marked quarter after 120s, they die. In marked quarters they can't heal and have -20% bullet resist. [Not in Street Brawl]"
+    ],
+    "magnitude": "moderate",
+    "effect_on_play": "Crate/statue routes and hidden-objective spots become worth contesting, and quarter-marking creates area denial; the value is tied to random offers, not a permanent map change."
+   },
+   {
+    "system": "Vision and information",
+    "change_summary": "Sleigh Bell reveals a marked hero through walls, Naughty List gives through-wall vision on listed killers, and Jack-in-the-Box reveals its target. Ambush and stealth become less safe when these offers are present.",
+    "driving_changes": [
+     "Sleigh Bell (weapon, passive): 3 headshots within 8s mark an enemy hero: revealed through walls for 8s and taking 5 spirit damage per meter moved.",
+     "Naughty List (weapon, passive): Enemies who kill you or a nearby ally are listed for 180s. You deal +80% weapon damage to them, see them through walls nearby, and get 600 souls when they die. [Not in Street Brawl]",
+     "Jack-in-the-Box (spirit, active): Throw a trap that lasts 80s. It deals 120 spirit damage, knocks up for 1s, then reveals the target with -15% spirit resist for 10s."
+    ],
+    "magnitude": "minor",
+    "effect_on_play": "Tracking and reveal tools make flanking and stealth less reliable; the effect is conditional on drawing the item and landing its trigger."
+   },
+   {
+    "system": "Death and respawn",
+    "change_summary": "Snow Angel speeds respawn by 15% and heals nearby allies on death; Christmas Miracle delays death for 2s and resets an ability; Mistletoe can save both linked heroes at 20% health. Death timers and death value become event-modifiable.",
+    "driving_changes": [
+     "Snow Angel (vitality, passive): When you die, allies within 30m of the spot get 100 health regen for 16s. You also respawn 15% faster.",
+     "Christmas Miracle (vitality, passive): When you would die, you can't die for 2s, heal 15% of max health and reset one random ability. 90s cooldown.",
+     "Mistletoe (vitality, active): Link with an ally for 13s: each of you heals when the other does. If one would die while close, you both survive at 20% health instead."
+    ],
+    "magnitude": "minor",
+    "effect_on_play": "Death can be delayed or made less costly, so all-in dives and trades carry more variance; cooldowns and random offers keep it from being a stable respawn strategy."
+   }
+  ],
+  "tempo_shift": {
+   "direction": "neutral",
+   "confidence": 0.55,
+   "why": "No base soul income, objective bounty, respawn timer or map layout changed; the Broker adds fixed-clock free items and an extra active slot, plus item-gated soul transfers and structure freezes. Those add volatility and some comeback/anti-snowball tools, but not a durable tempo or scaling lever."
+  },
+  "archetype_effects": [
+   {
+    "archetype": "gun carry",
+    "direction": "up",
+    "magnitude": "minor",
+    "why": "Free weapon items at 7/14/21/28 and the extra active slot add power, but random single-stat penalties prevent a guaranteed core slot."
+   },
+   {
+    "archetype": "spirit carry",
+    "direction": "up",
+    "magnitude": "minor",
+    "why": "Spirit gifts and active-slot expansion (Advent Calendar, Santa's Workshop, Ghost of Christmas Present) add scaling options, but offers are random and penalized."
+   },
+   {
+    "archetype": "burst caster",
+    "direction": "up",
+    "magnitude": "moderate",
+    "why": "Extra active slot plus Jack-in-the-Box, Icicle Drop, Christmas Snare and Krampusnacht add burst/CC tools from 7-21 minutes."
+   },
+   {
+    "archetype": "tank/frontline",
+    "direction": "up",
+    "magnitude": "moderate",
+    "why": "Vitality gifts (Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater, Santa's Suit) add survivability and anti-CC in the mid/late game."
+   },
+   {
+    "archetype": "lane bully",
+    "direction": "up",
+    "magnitude": "minor",
+    "why": "Tier 1 gifts open at 7 minutes (Christmas Cracker, Lump of Coal, Icicle Rounds) can extend lane pressure, but only one random offer is available."
+   },
+   {
+    "archetype": "late scaler",
+    "direction": "neutral",
+    "magnitude": "minor",
+    "why": "Tier 4 gifts at 28 minutes and Letter to Santa/Stroke of Midnight help, but random offers and penalties make them unreliable and they only open at 28 minutes."
+   },
+   {
+    "archetype": "mobile assassin",
+    "direction": "up",
+    "magnitude": "moderate",
+    "why": "Gingerbread Man, Dash Away All, Gift Exchange, Candy Cane Hook and Ghost of Christmas Past add chase/escape tools; the extra active slot supports them."
+   },
+   {
+    "archetype": "support/healer",
+    "direction": "up",
+    "magnitude": "moderate",
+    "why": "Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log add healing/ally buffs and soul redistribution."
+   },
+   {
+    "archetype": "split pusher",
+    "direction": "up",
+    "magnitude": "minor",
+    "why": "Snow Day can freeze structures for a push window and Home for Christmas/Santa's Sleigh improve rotations, but both are random offers."
+   },
+   {
+    "archetype": "initiator",
+    "direction": "up",
+    "magnitude": "moderate",
+    "why": "Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe add engage/CC tools; the extra active slot raises access."
+   },
+   {
+    "archetype": "poke/siege",
+    "direction": "up",
+    "magnitude": "minor",
+    "why": "Wish You Were Here rewards >18m spirit damage and Sleigh Bell/Icicle Drop/Star of Wonder add ranged pressure, but only when offered."
+   }
+  ],
+  "intent_read": "Valve is using a temporary holiday event to inject free, random, penalized items and an extra active slot, creating short-term build variety and active-item experimentation without touching base economy or hero numbers. The catch (random stat penalties, one-of-three offers, one-per-team caps) is the balancing valve."
+ },
+ "items": {
+  "items": [],
+  "notable_item_stories": []
+ },
+ "heroes": {
+  "heroes": [
+   {
+    "hero": "Infernus",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "The Broker holiday event is temporary; its free Tier 1-4 offers and extra active slot add random power to both his gun and spirit-dash lines, with random stat penalties.",
+     "Mobile-assassin archetype gains chase/escape tools (Gingerbread Man at 7 min, Dash Away All at 14 min) but only when offered.",
+     "Late-scaler tag gets little: Tier 4 opens at 28 min and offers are random."
+    ],
+    "build_changes": [
+     "Keep the Dashfernus spirit core and Burn gun core; treat Broker gifts as a bonus slot, not a replacement for Healbane or Spirit Lifesteal."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No direct changes; Broker gifts and extra active slot give his spirit-dash and burn builds a small, random lift.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Seven",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Spirit-carry archetype gets a minor lift from free Broker spirit offers and the extra active slot, but one-of-three offers and random stat penalties add variance.",
+     "Late-scaler tag is barely helped: Tier 4 only opens at 28 min.",
+     "No direct changes; his S-tier farm engine is untouched."
+    ],
+    "build_changes": [
+     "Keep the Spirit AoE carry core; do not swap Arcane Surge or Escalating Exposure for a random Broker gift."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No direct changes; Broker spirit gifts are a small random bonus, while Tier 4 at 28 min rarely matters.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Vindicta",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Poke/siege and gun-carry archetypes each get a minor lift from Broker offers (Wish You Were Here at 14 min, Sleigh Bell at 14 min), but offers are random and penalized.",
+     "Snow Boots at 7 min gives 60% slow resist and 70% resistance to knockbacks/knock-ups/pulls, blunting slow-based poke follow-up.",
+     "No direct changes; her exclusion from carry gun scaling still caps her."
+    ],
+    "build_changes": [
+     "Keep the gun-poke core; treat ranged Broker offers as a bonus, not a replacement for High-Velocity Rounds or Sharpshooter."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "No direct changes; random Broker poke tools are minor upside, not a fix for her falling gun-poke line.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Lady Geist",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Tank/frontline archetype gains moderate value from Broker vitality offers (Snow Boots at 7 min, Spiked Eggnog at 14 min, Christmas Miracle at 21 min) and the extra active slot.",
+     "Spirit-carry line gets a minor lift from free spirit offers, but random stat penalties keep it from replacing her regen core.",
+     "Late-scaler tag is barely helped: Tier 4 opens at 28 min."
+    ],
+    "build_changes": [
+     "Keep Extra Regen/Mystic Regeneration/Radiant Regeneration; use the extra active slot for a defensive Broker active if offered, not a core swap."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No direct changes; Broker vitality gifts and extra active slot reinforce her regen frontline, a moderate random lift.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Abrams",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Tank/frontline and initiator archetypes both gain moderate value from Broker vitality/CC offers and the extra active slot.",
+     "Melee/parry system changes add Return To Sender at 14 min (bullet reflection while heavy melee/parry, 1.75s parry hold) and Boxing Day/Snow Shovel at 14 min, rewarding his heavy-melee brawl.",
+     "Random one-of-three offers and stat penalties keep these from being core."
+    ],
+    "build_changes": [
+     "Keep Close Quarters/Monster Rounds/Melee Lifesteal; if offered, Return To Sender at 14 min is a situational parry-brawl add, not a core slot."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No direct changes; Broker tank and melee/parry gifts suit his brawl, a moderate random lift.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Wraith",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+     "Late-scaler tag is barely helped: Tier 4 opens at 28 min and offers are random.",
+     "No direct changes; her 11-26 kiting gut and gun-scaling exclusion still cap her."
+    ],
+    "build_changes": [
+     "Keep the fire-rate gun core; do not replace Quicksilver Reload or Ricochet with a random Broker gift."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No direct changes; Broker gun gifts are minor random upside for a falling fire-rate carry, not a fix.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "McGinnis",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Tank/frontline archetype gains moderate value from Broker vitality offers and the extra active slot, supporting her turret/wall zone.",
+     "Snow Day at 7 min freezes structures for 7s (resistances change too), a random push/deny lever for her objective siege.",
+     "Poke/siege archetype gets a minor lift from ranged Broker offers, but offers are random."
+    ],
+    "build_changes": [
+     "Keep Monster Rounds/Intensifying Magazine/Heroic Aura; treat Snow Day as a situational objective lever, not a core item."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No direct changes; Broker tank gifts and Snow Day at 7 min add random objective-zone power to her turret/wall game.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Paradox",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Burst-caster and initiator archetypes gain moderate value from Broker active/CC offers (Jack-in-the-Box at 7 min, Christmas Snare at 21 min) and the extra active slot.",
+     "Poke/siege line gets a minor lift from ranged offers, but random stat penalties keep it from replacing her ability-burst core.",
+     "No direct changes; her 11-26 carbine burst cut still caps the sniper line."
+    ],
+    "build_changes": [
+     "Stay on the ability-burst core (Slowing Hex/Mystic Burst/Tankbuster); use the extra active slot for a Broker CC active if offered."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No direct changes; Broker burst/initiator gifts and extra active slot are a moderate random lift for her ability-burst line.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Dynamo",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Initiator and support/healer archetypes both gain moderate value from Broker active/CC and support offers (Jack-in-the-Box at 7 min, Christmas Snare at 21 min, Jolly Old Elf at 21 min) plus the extra active slot.",
+     "Extra active slot directly supports his Refresher/Warp Stone/Unstoppable active-item spine.",
+     "Random one-of-three offers and stat penalties keep these from being core."
+    ],
+    "build_changes": [
+     "Keep Extra Charge/Arcane Surge/Mystic Expansion; the extra active slot is a direct buff to the Refresher/Unstoppable late spike."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "No direct changes; Broker initiator/support gifts and extra active slot reinforce his Singularity setup, a moderate random lift.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Kelvin",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Support/healer archetype gains moderate value from Broker support/ally offers (Charity Kettle at 7 min, Jolly Old Elf at 21 min, Warm Mittens at 21 min) and the extra active slot.",
+     "Late-scaler tag is barely helped: Tier 4 opens at 28 min and offers are random.",
+     "No direct changes; his 11-29 move-speed and Arctic Beam ramp changes still define his peel timing."
+    ],
+    "build_changes": [
+     "Keep Extra Regen/Extra Charge/Healing Booster; treat Broker support offers as a bonus, not a replacement for his spirit-heal core."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No direct changes; Broker support/healer gifts and extra active slot are a moderate random lift for his dome/heal game.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Haze",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+     "No direct changes; her two-patch gun-scaling exclusion and weak T4 pivot still cap her."
+    ],
+    "build_changes": [
+     "Keep the Fixation single-target core; do not pivot to a random Broker gun gift over Rapid Rounds or Burst Fire."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "No direct changes; Broker gun gifts and extra active slot are minor random upside for her Fixation carry.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
    },
    {
     "hero": "Holliday",
-    "why": "Lane bully with a measured 30-day Ascendant+ win over Mo & Krill; the 11-26 lower starting HP and shorter orb range still favor her poke.",
-    "indirect": true
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Mobile-assassin and initiator archetypes both gain moderate value from Broker mobility/CC offers (Gingerbread Man at 7 min, Dash Away All at 14 min, Christmas Snare at 21 min) and the extra active slot.",
+     "Random one-of-three offers and stat penalties keep these from being core.",
+     "No direct changes; her 11-26 ammo and Crackshot cuts still thin her pick burst."
+    ],
+    "build_changes": [
+     "Keep Extra Charge/Rapid Recharge/Spirit core; use the extra active slot for a Broker mobility or CC active if offered."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "No direct changes; Broker mobile/initiator gifts and extra active slot are a moderate random lift for her picks.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Bebop",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random initiator/burst tools (Jack-in-the-Box from 7 min, Christmas Snare from 21 min), but offers carry random stat penalties."
+    ],
+    "build_changes": [
+     "No core change; treat Broker actives as optional random offers, not replacements for Slowing Hex or Veil Walker."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Temporary Broker actives add hook-combo options, but random offers and penalties keep Bebop a C-tier coin flip.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Calico",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event raises mobile-assassin and melee/parry options: Boxing Day and Snow Shovel from 14 min reward heavy melee, Return To Sender from 14 min reflects bullets during parry, plus an extra active slot; all are random offers with stat penalties."
+    ],
+    "build_changes": [
+     "Keep Melee Lifesteal/Spirit Strike core; if offered, Boxing Day or Snow Shovel can add heavy-melee value without replacing the spirit-proc shell."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Temporary Broker melee/parry gifts and an extra active slot suit Calico's dive, but random penalties cap the gain.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Grey Talon",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random poke/siege tools (Wish You Were Here from 14 min rewards spirit damage beyond 18m; Sleigh Bell from 14 min marks headshots), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "No core change; Wish You Were Here is a random 14-min offer, not a replacement for High-Velocity Rounds or Sharpshooter."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Broker's random long-range gifts slightly help Grey Talon's poke, but the C-tier lane problems remain.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mo & Krill",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random tank/initiator tools (Snow Boots from 7 min, Spiked Eggnog from 14 min, Christmas Miracle from 21 min), but offers are random and carry stat penalties."
+    ],
+    "build_changes": [
+     "No core change; Snow Boots or Spiked Eggnog are optional random offers, not replacements for Torment Pulse or Healbane."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Broker's random tank and initiator gifts help Mo & Krill hold space, but his low spirit scaling still caps him.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Shiv",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random melee/parry and sustain tools (Return To Sender and Boxing Day from 14 min, Christmas Miracle from 21 min), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "Keep Radiant Regeneration/Spirit Lifesteal shell; Return To Sender or Boxing Day are optional random offers, not core."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Temporary Broker melee/parry gifts add options to Shiv's brawl, but random penalties and his C-tier standing hold.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
    },
    {
     "hero": "Ivy",
-    "why": "Measured winner against Mo & Krill and a strong objective/split-push profile; the 11-29 trooper siege scaling and nearby bounty share still reward her map play.",
-    "indirect": true
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random support/healer tools (Charity Kettle from 7 min, Yule Log from 14 min, Warm Mittens from 21 min), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "No core change; Charity Kettle or Warm Mittens are optional random offers, not replacements for Monster Rounds or Titanic Magazine."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's random support gifts and extra active slot suit Ivy's tether/heal game, but they are temporary and penalized.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Warden",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random weapon gifts (Hand Warmers and Stocking Stuffer from 7 min, Sleigh Bell from 14 min), but offers are random and penalized; late-scaler archetype is neutral."
+    ],
+    "build_changes": [
+     "No core change; weapon gifts are optional random offers, not replacements for High-Velocity Rounds or Titanic Magazine."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's random weapon gifts and extra active slot slightly help Warden's gun core, but late-game scaling is unchanged.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
    },
    {
     "hero": "Yamato",
-    "why": "Measured winner against Mo & Krill; her skirmish tempo and Rift-contest tools are unchanged by this patch.",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random mobile-assassin/burst tools (Jack-in-the-Box from 7 min, Icicle Drop from 14 min, Christmas Snare from 21 min), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "No core change; Broker actives are optional random offers, not replacements for Spirit Strike or Spirit Snatch."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's random burst and mobility gifts add options to Yamato's dive, but random penalties keep the gain small.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Lash",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.6,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random initiator/mobile tools (Jack-in-the-Box from 7 min, Christmas Snare and Rolling Snowball from 21 min), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "No core change; Broker actives are optional random offers, not replacements for Mystic Burst or Extra Charge."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Broker's random initiator gifts and extra active slot add to Lash's engage, but he was already S-tier.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Viscous",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random tank/support tools (Snow Boots from 7 min, Spiked Eggnog from 14 min, Warm Mittens from 21 min), but offers are random and penalized."
+    ],
+    "build_changes": [
+     "No core change; Snow Boots or Warm Mittens are optional random offers, not replacements for High-Velocity Rounds or Mystic Burst."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Broker's random tank/support gifts help Viscous's Cube rescue, but random penalties and his C-tier standing limit it.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Pocket",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random burst/mobile tools (Jack-in-the-Box from 7 min, Icicle Drop from 14 min, Christmas Snare from 21 min), but offers are random and penalized; late-scaler archetype is neutral."
+    ],
+    "build_changes": [
+     "No core change; Broker actives are optional random offers, not replacements for Mystic Burst or Cold Front."
+    ],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Broker's random burst gifts give Pocket more pick tools, but his D-tier late-scaler problems remain.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mirage",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and random split-push/weapon tools (Snow Day from 7 min freezes structures, Home for Christmas from 21 min teleports to base), but offers are random and penalized; late-scaler archetype is neutral."
+    ],
+    "build_changes": [
+     "No core change; Snow Day or Home for Christmas are optional random offers, not replacements for Mystic Regeneration or Healbane."
+    ],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Broker's random split-push gifts slightly help Mirage's sidelane plan, but his D-tier late-game clock is unchanged.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Vyper",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): free weapon items at 7/14/21/28 min and an extra active slot add gun-carry power, but offers are random with a stat penalty.",
+     "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) is a new anti-gun-carry offer.",
+     "Her CC/knockup counters (Lash, Billy, Yamato, Apollo, Dynamo, Mo & Krill, The Doorman) are initiators/mobile assassins the event's active-slot and engage items favour.",
+     "Snow Boots (60% slow resist, 70% knockback/knock-up resist) is a defensive offer she can take to blunt the CC that ends her."
+    ],
+    "build_changes": [
+     "No core change; treat any Broker weapon gift as a bonus slot, not a replacement for Close Quarters/Rapid Rounds."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Gun carry gets random free weapon items and an extra active slot, but her CC counters get tools too.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Sinclair",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): burst casters gain from the extra active slot plus Jack-in-the-Box, Icicle Drop, Christmas Snare and Krampusnacht across the 7-28 min tiers.",
+     "His mobile-diver counters (Lash, Yamato, Holliday, Calico, Drifter) are mobile assassins the event also favours (Gingerbread Man, Dash Away All, Gift Exchange).",
+     "Snow Boots (slow/knock-up resist) is a defensive offer on a low-HP frame that dies to one rotation."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot suits his Spirit Duration shell (Mystic Expansion, Rapid Recharge, Extra Charge)."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Burst caster gets a free active slot and CC tools from the Broker, but his diver counters get the same event.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Mina",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): mobile assassins gain from the extra active slot plus Gingerbread Man, Dash Away All, Gift Exchange, Candy Cane Hook and Ghost of Christmas Past.",
+     "Her tank/lockdown counters (Mo & Krill, Billy, Victor) are tank/frontline heroes the event's survivability offers (Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater, Santa's Suit) favour.",
+     "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot fits her Dispel Magic/stamina backbone."
+    ],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Mobile burst assassin gets free mobility actives from the Broker, but tanks and death-delay items answer her burst.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Drifter",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): tank/frontline and initiator archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+     "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his heavy-melee crate route.",
+     "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) adds a defensive line to his brawl."
+    ],
+    "build_changes": [
+     "No core change; if offered, Boxing Day and Snow Shovel stack onto his Melee Lifesteal/Stalker heavy-melee core."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Melee bruiser gets free heavy-melee rewards (Boxing Day, Snow Shovel) and tank actives from the Broker.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Venator",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): gun carry and tank/frontline archetypes both gain from the extra active slot plus free weapon and vitality offers.",
+     "His mobile-initiator counters (Lash, Yamato) are mobile assassins the event also favours (Gingerbread Man, Dash Away All, Gift Exchange).",
+     "Snow Boots (slow/knock-up resist) and Spiked Eggnog (35% bullet/spirit resist) are defensive offers that suit his stat-check body."
+    ],
+    "build_changes": [
+     "No core change; treat Broker vitality gifts as bonus survivability on the Gun bruiser shell."
+    ],
+    "tier_before": "D",
+    "tier_after": "D",
+    "one_liner": "Gun-bruiser gets free tank and weapon offers from the Broker, but his mobile-initiator counters get tools too.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Victor",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): tank/frontline archetype gains from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+     "His burst counters (Yamato, Holliday) are mobile assassins the event also favours, and Vindicta (ranged poke) is a poke/siege hero the event mildly helps.",
+     "Snow Boots (60% slow resist, 70% knock-up resist) blunts the CC that peels his frontline."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot fits his Spirit sustain bruiser shell."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Sustain frontline gets free tank actives from the Broker; his burst counters get tools too.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Paige",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): support/healer archetype gains from the extra active slot plus Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log.",
+     "Her burst-assassin counters (Yamato, Lash, Holliday) are mobile assassins the event also favours.",
+     "Snow Boots (slow/knock-up resist) on enemies blunts her Slowing Hex/Knockdown lockdown."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot suits her Tempo support shell (Extra Charge, Slowing Hex, Knockdown)."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Lane-winning support gets free support actives from the Broker; her assassin counters get tools too.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "The Doorman",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): initiator and burst caster archetypes gain from the extra active slot plus Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe.",
+     "His dive counters (Yamato, Lash, Apollo, Holliday) are mobile assassins/initiators the event also favours.",
+     "Snow Boots (slow/knock-up resist) on enemies blunts his Bell/CC setup."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot fits his Bell carry shell (Extra Charge, Mystic Expansion, Rapid Recharge)."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Setup initiator gets free engage actives from the Broker, but his dive counters get the same event.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Billy",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): tank/frontline and lane bully archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+     "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his melee-range brawl.",
+     "Snow Boots on enemies blunts his Slowing Hex slow."
+    ],
+    "build_changes": [
+     "No core change; if offered, Boxing Day/Snow Shovel stack onto his Close Quarters/Stalker melee core."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Lane-bully frontline gets free tank actives and heavy-melee rewards from the Broker.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Graves",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): gun carry and split pusher archetypes gain from the extra active slot plus free weapon offers and Snow Day (freezes structures 7s, one per team).",
+     "Return To Sender (bullets reflected 80% while heavy melee/parry) is a new anti-gun-carry offer.",
+     "Her mobile-assassin counters (Holliday, Lash, Yamato, Mina, Calico, Drifter) are mobile assassins the event also favours.",
+     "Snow Boots (slow/knock-up resist) on enemies blunts the slows her split-push shell relies on."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot fits her Summoner/cooldown spirit shell (Echo Shard, Superior Duration)."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Split-pushing gun carry gets free weapon offers and a Snow Day push window, but her assassin counters get tools too.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Apollo",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "moderate",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): initiator and tank/frontline archetypes gain from the extra active slot plus Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe.",
+     "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) rewards the same parry timing as his Riposte.",
+     "Snow Boots (slow/knock-up resist) and Spiked Eggnog (35% bullet/spirit resist) suit his spirit-bruiser frontline."
+    ],
+    "build_changes": [
+     "No core change; if offered, Return To Sender fits how he already parries with Riposte."
+    ],
+    "tier_before": "A",
+    "tier_after": "A",
+    "one_liner": "Lane-bully initiator gets free engage actives and a parry item (Return To Sender) from the Broker.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Rem",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Broker event (temporary): support/healer archetype gains from the extra active slot plus Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log.",
+     "His dive counters (Lash, Drifter, Yamato, Holliday) are mobile assassins/initiators the event also favours.",
+     "Snow Boots (slow/knock-up resist) helps him hold heal range against dive."
+    ],
+    "build_changes": [
+     "No core change; the extra active slot fits his Spirit heal support shell (Extra Charge, Healing Booster, Arcane Surge)."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Heal support gets free support actives from the Broker, but his dive counters get tools too.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Silver",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and free random items at 7/14/21/28 min, fitting her active-heavy utility shell (Cold Front, Slowing Hex, Unstoppable).",
+     "Tier 1 Snow Boots (60% slow resist, 70% knockback/knock-up/pull resist) blunts the kiting and CC that counter her frontline.",
+     "Tier 2 Return To Sender reflects bullets while heavy melee/parry and extends parry hold to 1.75s, rewarding her Melee Lifesteal/Stalker heavy-melee route.",
+     "Random single-stat penalties and one-of-three offers keep this from being a reliable core build."
+    ],
+    "build_changes": [
+     "Use the extra active slot for a second defensive active (e.g. Cold Front/Slowing Hex) rather than a new core; treat Broker items as a temporary spike, not a build foundation."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Temporary Broker gifts add an active slot and anti-CC tools to her frontline; still a B-tier stat-check.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Celeste",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add burst/CC options to her spirit shell.",
+     "Tier 1 Snow Boots' 60% slow resist and 70% knock-up/pull resist partly offsets the slows and air drag that tax her flying kit.",
+     "Random penalties and one-of-three offers mean she cannot plan around a specific item."
+    ],
+    "build_changes": [
+     "Use the extra active slot for a spirit active (e.g. Icicle Drop/Christmas Snare) only when offered; keep Spirit Lifesteal/Torment Pulse as the stable sustain core."
+    ],
+    "tier_before": "C",
+    "tier_after": "C",
+    "one_liner": "Broker's extra active slot and spirit actives help her burst, but random offers and her late-scaling problem remain.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Rat King",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and free vitality items (Snow Boots at 7, Spiked Eggnog at 14, Christmas Miracle at 21) that suit his frontline brawling.",
+     "Tier 2 Boxing Day and Snow Shovel reward heavy melee, which his Tough Crate route already uses.",
+     "Random single-stat penalties and one-of-three offers keep the gain volatile."
+    ],
+    "build_changes": [
+     "Keep Monster Rounds/HVR/Opening Rounds as the stable lane core; use the extra active slot for a defensive active only if offered."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Broker's free vitality and heavy-melee gifts reinforce his frontline, but random penalties cap the gain.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Baba",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add to her AoE hex/silence kit.",
+     "Tier 1 Snow Boots' slow/knock-up resistance and Tier 2 Return To Sender's parry reflect support her heavy-melee, regen-wall brawling.",
+     "Random penalties and one-of-three offers mean no guaranteed item."
+    ],
+    "build_changes": [
+     "Keep Extra Charge/Extra Regen/Mystic Regeneration as the stable core; treat Broker spirit actives as temporary fight tools, not replacements."
+    ],
+    "tier_before": "S",
+    "tier_after": "S",
+    "one_liner": "Top-tier Baba gets more active and anti-CC options from the temporary Broker event; still S.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Solomon",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) that fit his cooldown/zone-control shell.",
+     "Tier 2 Santa's Workshop gives spirit and 25% faster active cooldowns, directly supporting his Superior/Compress Cooldown loop.",
+     "Random penalties and one-of-three offers keep the gain unreliable; the KB read is low-confidence."
+    ],
+    "build_changes": [
+     "If Santa's Workshop is offered, lean into active-item cooldown spam; otherwise keep the spirit cooldown core unchanged."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's extra active slot and Santa's Workshop help his cooldown zone control, but offers are random.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Deadman Danny",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.5,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add dive/burst tools to his mark-burst shell.",
+     "Tier 1 Snow Boots' slow resist helps a flyer against the slows that tax his jetpack, but Silver's grounding is unchanged.",
+     "Random penalties and one-of-three offers keep the gain volatile."
+    ],
+    "build_changes": [
+     "Keep HVR/Extra Spirit/Mystic Burst as the stable core; use the extra active slot for a spirit active only when offered."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's extra active slot and spirit actives help his dive burst, but random offers and Silver's grounding remain.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Violet",
+    "in_notes": false,
+    "direction": "neutral",
+    "magnitude": "minor",
+    "confidence": 0.45,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) fit her zone-control shell.",
+     "Tier 2 Santa's Workshop's spirit and 25% faster active cooldowns support her cooldown-gated kit.",
+     "The same event gives dive assassins more mobility tools (Gingerbread Man at 7, Dash Away All at 14, Ghost of Christmas Past at 28), worsening her no-escape problem.",
+     "Random penalties and one-of-three offers keep both sides volatile."
+    ],
+    "build_changes": [
+     "Keep Superior Cooldown/Boundless Spirit as the stable core; if offered, Santa's Workshop is the best fit for her active/cooldown loop."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's active-slot and cooldown gifts help Violet's zone, but extra mobility for divers cuts both ways.",
+    "verdict": "watch",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   },
+   {
+    "hero": "Nurse Harrow",
+    "in_notes": false,
+    "direction": "up",
+    "magnitude": "minor",
+    "confidence": 0.55,
+    "direct_reasons": [],
+    "indirect_reasons": [
+     "Temporary Broker event adds an extra active slot and free weapon items (Hand Warmers at 7, Yule Log at 14) that suit her close-range mag-dump.",
+     "Tier 1 Snow Boots' slow/knock-up resistance and Tier 3 Warm Mittens' ally barrier/fire-rate support her support-healer role.",
+     "Random penalties and one-of-three offers keep the gain unreliable."
+    ],
+    "build_changes": [
+     "Keep Titanic Magazine/Extra Regen as the stable core; use the extra active slot for a defensive/support active only when offered."
+    ],
+    "tier_before": "B",
+    "tier_after": "B",
+    "one_liner": "Broker's extra active slot and weapon/support gifts help her mag-dump, but random offers limit the gain.",
+    "verdict": "keep",
+    "rows": [],
+    "change_kind": "none",
+    "change_size": "none"
+   }
+  ]
+ },
+ "synthesis": {
+  "patch_size": "significant",
+  "size_why": "Sixty-seven free items plus an extra active slot change Standard and Ranked decisions from 7 minutes on, but the event is temporary and offers are random with stat penalties, so no durable tier shift follows.",
+  "headline": "The temporary Broker event adds a free random item at 7/14/21/28 minutes and one extra active slot, so plan around the spike, not a specific item.",
+  "meta_thesis": {
+   "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix; the 11-30 tempo thesis holds because no main-game lever moved.",
+   "new": "While the Broker event runs, every Standard and Ranked game gains a fixed-clock free item at 7/14/21/28 minutes and one extra active slot, so mid-game power spikes and active-item density matter more; random offers and stat penalties keep it from being a stable build.",
+   "relationship": "continuation",
+   "why": "No base soul income, objective bounty, respawn timer or hero number moved; the event overlays volatility and comeback tools (Charity Kettle, Secret Santa) on the existing tempo thesis.",
+   "plays": [
+    {
+     "title": "Take the 7-minute offer before you commit",
+     "advice": "At 7 min, compare the three free T1 offers. Each gift costs you a random stat penalty, and the extra active slot lets you hold an active you'd otherwise skip."
+    },
+    {
+     "title": "Don't rebuild your core around a gift",
+     "advice": "Keep core slots (e.g. Refresher/Unstoppable on Dynamo, Melee Lifesteal on Abrams); Broker items are one-of-three random offers with a stat penalty, so treat them as a bonus."
+    },
+    {
+     "title": "Use Snow Day to create a push window",
+     "advice": "If offered at 7 min, Snow Day freezes every structure except Patrons for 7s (one per team); use it to force or deny a push, not as a guaranteed take."
+    }
+   ]
+  },
+  "winners": [
+   {
+    "hero": "Dynamo",
+    "why": "The extra active slot directly supports his Refresher/Unstoppable active spine, and initiator/support offers (Jack-in-the-Box, Christmas Snare, Jolly Old Elf) fit his setup.",
+    "indirect": true
+   },
+   {
+    "hero": "Abrams",
+    "why": "Return To Sender (80% bullet reflect while heavy melee/parry, 1.75s parry hold) and Boxing Day/Snow Shovel reward his heavy-melee brawl.",
+    "indirect": true
+   },
+   {
+    "hero": "Apollo",
+    "why": "Return To Sender rewards the same parry timing as his Riposte, and initiator actives (Christmas Snare, Krampusnacht) add engage tools.",
+    "indirect": true
+   },
+   {
+    "hero": "Baba",
+    "why": "Already S-tier; Snow Boots' slow/knock-up resist and spirit actives (Jack-in-the-Box, Icicle Drop, Christmas Snare) add to her AoE hex and regen brawl.",
+    "indirect": true
+   },
+   {
+    "hero": "Lash",
+    "why": "Initiator/mobile tools (Jack-in-the-Box, Christmas Snare, Rolling Snowball) plus the extra active slot add to his engage.",
     "indirect": true
    }
   ],
   "losers": [
    {
-    "hero": "Haze",
-    "why": "Rated too high: T4 gun items are still weak and Venator is the better pick in the farm-carry slot, and no item change here closes that gap.",
+    "hero": "Paige",
+    "why": "Snow Boots (60% slow resist, 70% knock-up/pull resist) blunts her Slowing Hex/Knockdown lockdown, and her assassin counters get mobility tools.",
+    "indirect": true
+   },
+   {
+    "hero": "The Doorman",
+    "why": "Snow Boots blunts his Bell/CC setup, and his dive counters (Yamato, Lash, Apollo, Holliday) get the event's mobility tools.",
+    "indirect": true
+   },
+   {
+    "hero": "Mina",
+    "why": "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst, while tank counters get survivability offers.",
     "indirect": true
    },
    {
     "hero": "Vindicta",
-    "why": "Flyer: Silver's Weighted Bola grounding and the air-drag slow interaction are unchanged, so the anti-air pressure that made S tier doubtful still applies.",
-    "indirect": true
-   },
-   {
-    "hero": "Mo & Krill",
-    "why": "Measured 30-day Ascendant+ data has Mo & Krill losing to Holliday, Ivy, Yamato and Vyper; nothing in this patch changes those matchups.",
+    "why": "Snow Boots blunts slow-based poke follow-up, and her random poke offers (Wish You Were Here, Sleigh Bell) are minor.",
     "indirect": true
    }
   ],
   "non_obvious_calls": [
    {
-    "claim": "The patch title reads like a content drop, but five changes with one image and no main-mode notes means ranked is untouched — treat it as a hotfix, not an event.",
-    "why": "A content update would carry map, objective or hero notes; none are present, so the tier list should not move on this patch alone.",
+    "claim": "The extra active slot is the real structural buff, not the random items: it raises active-item density for heroes already on Refresher/Unstoppable/Warp Stone (Dynamo, Paige, Silver) and is guaranteed.",
+    "why": "The slot is always granted during the event, while each gift is one of three random offers with a stat penalty.",
     "confidence": 0.7
    },
    {
-    "claim": "Haze stays overrated relative to Venator in the gun-carry slot.",
-    "why": "The weakness is T4 gun item quality, and this patch touches no items, so the reason she is rated too high persists.",
+    "claim": "Return To Sender is a targeted buff to parry-heavy melee heroes (Abrams, Apollo, Calico, Drifter, Billy), not a general defensive item.",
+    "why": "It reflects 80% bullet damage only while heavy melee or parry and extends parry hold to 1.75s.",
+    "confidence": 0.65
+   },
+   {
+    "claim": "Snow Boots is the sleeper defensive offer: at Tier 1 (7 min) its 60% slow resist and 70% knockback/knock-up/pull resist blunt lockdown heroes more than any damage item.",
+    "why": "It arrives at the first Broker refresh and directly counters the slows and pulls that Paige, The Doorman and Vindicta rely on.",
     "confidence": 0.6
    },
    {
-    "claim": "Vindicta's S-tier case stays doubtful even with no direct nerf.",
-    "why": "Cross-hero anti-air (Weighted Bola grounding) and the air-drag slow interaction are unchanged, so flyers keep paying the same tax.",
-    "confidence": 0.55
-   },
-   {
-    "claim": "Calico is the quiet beneficiary of a patch that changes nothing.",
-    "why": "The tempo systems she exploits — first-kill souls, faster capture when behind, no trailing Rift resists — are all still live.",
-    "confidence": 0.5
+    "claim": "The event's soul items (Charity Kettle, Six Geese A-Laying, Scrooge's Ledger, Secret Santa) add comeback volatility but do not change the 11-30 economy thesis.",
+    "why": "They are random, item-gated offers with stat penalties, not a global income or bounty change.",
+    "confidence": 0.6
    }
   ],
   "uncertainties": [
-   "The five changes are not itemized in the notes I was given, so I cannot fully rule out a main-mode tweak hiding among them; my 'ranked unchanged' read is 0.7, not 1.0.",
-   "Whether the holiday timing brings a limited-time mode that splits the queue and distorts pick and win rates for the first week.",
-   "Whether any of the 12-19 Street Brawl item reworks leak into ranked through shared item code."
+   "Whether the event ends before the next patch; if it ends, all event-driven reads revert.",
+   "How often each of the three offers appears and how large the random stat penalties are in practice (e.g. about 60 health or 6% weapon damage at Tier 1).",
+   "Whether the extra active slot measurably shifts ranked pick rates for active-item-heavy heroes in the first week.",
+   "Whether Snow Day's resistance change makes the structure freeze a net buff or a risk for the team that casts it."
   ],
   "what_to_watch": [
-   "Contested versus uncontested Rift captures by net worth deficit — the 11-30 change is the load-bearing assumption of this thesis.",
-   "Crystal steals by the leading team at the Mid-Boss kill, to confirm the 6.5s drop timer is being guarded.",
-   "Ranked population and pick-rate churn over the holiday week; a queue split would muddy any apparent tier movement.",
-   "Warden after the Last Stand nerfs and Graves across comparable ranks."
+   "Pick and win rate of active-item-heavy heroes (Dynamo, Paige, Silver) during the event window versus before.",
+   "Whether teams contest Rift and other objectives differently when Snow Day is offered.",
+   "Whether the soul-transfer items (Charity Kettle, Secret Santa) show a measurable comeback effect in close games.",
+   "Whether the Broker ends around Christmas and whether the weekend encore happens."
   ],
-  "biggest_changes": []
+  "biggest_changes": [
+   {
+    "kind": "system",
+    "subject": "Item acquisition and loadout slots",
+    "title": "Free timed items and an extra active slot",
+    "why": "The Broker opens at 7/14/21/28 minutes with one of three free items per tier and grants one extra active slot.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Snow Boots",
+    "title": "Tier 1 anti-CC boots at 7 minutes",
+    "why": "60% slow resist and 70% resistance to knockbacks, knock-ups and pulls.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Return To Sender",
+    "title": "Parry reflects bullets at 14 minutes",
+    "why": "Reflects 80% bullet damage while heavy melee or parry and holds parry up to 1.75s.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Snow Day",
+    "title": "Freeze all structures for 7 seconds",
+    "why": "Freezes every structure except Patrons for 7s, one per team, and their resistances change too.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Christmas Snare",
+    "title": "Tangle two heroes for 3.5 seconds",
+    "why": "3.5s tangle with a 7m leash and no movement abilities, plus 150 spirit damage.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Spiked Eggnog",
+    "title": "35% bullet and spirit resist for 10s",
+    "why": "10s of +35% bullet and spirit resist and +35 health regen, at the cost of worse aim.",
+    "effect": "up"
+   },
+   {
+    "kind": "item",
+    "subject": "Christmas Miracle",
+    "title": "Cheat death for 2 seconds at 21 minutes",
+    "why": "When you would die, you can't die for 2s, heal 15% max health and reset one random ability, 90s cooldown.",
+    "effect": "up"
+   }
+  ]
  },
  "pool": {
   "verdicts": [
    {
     "hero": "Venator",
-    "verdict": "keep",
-    "one_liner": "Unchanged; his stat-check body still fits objective fights, but the lane gun deficit persists.",
+    "verdict": "watch",
+    "one_liner": "Broker tank offers help his stat-check body, but mobile initiators get tools too.",
     "direct": "No direct changes.",
-    "indirect": "The flat 6.5s Rejuvenator and no trailing-team Rift resists still reward bodies at objectives, but a third patch without carry gun scaling leaves his lane damage behind the carries he trades with.",
+    "indirect": "The extra active slot and defensive offers (Snow Boots, Spiked Eggnog, Christmas Miracle) suit his frontline body, but Lash and Yamato also get mobility offers, so his counter matchup does not improve.",
     "build_adjustments": [
-     "Lean the lane on Weakening Headshot and Battle Vest, not bullet baseline.",
-     "Keep Battle Vest/Bullet Lifesteal/Berserker as the frontline core."
+     "Keep the Gun bruiser core; take Spiked Eggnog or Snow Boots only as a bonus, not over Battle Vest or Bullet Lifesteal."
     ],
-    "confidence": 0.55
+    "confidence": 0.5
    },
    {
     "hero": "Haze",
-    "verdict": "watch",
-    "one_liner": "Still S-tier on tempo, but the weak T4 gun pivot and missing gun scaling are unfixed.",
+    "verdict": "keep",
+    "one_liner": "Broker gun gifts and extra active slot are minor random upside for her Fixation carry.",
     "direct": "No direct changes.",
-    "indirect": "No item change closes the T4 gun gap (Ricochet/Capacitor) or her two-patch exclusion from carry gun scaling, so her late pivot stays a fallback rather than a win condition.",
+    "indirect": "Free weapon offers and the extra active slot add a small, random lift to her gun core, but stat penalties and one-of-three offers keep it from replacing a real slot.",
     "build_adjustments": [
-     "Stay on the Fixation single-target core; delay the Ricochet/Capacitor pivot.",
-     "Buy Surge of Power/Burst Fire before Tesla Bullets."
+     "Keep the Fixation single-target core; do not swap Rapid Rounds or Burst Fire for a random Broker gun gift."
     ],
-    "confidence": 0.6
+    "confidence": 0.55
    },
    {
     "hero": "Wraith",
-    "verdict": "bench",
-    "one_liner": "Tempo meta still deletes the buy time her late curve needs; nothing here helps.",
+    "verdict": "watch",
+    "one_liner": "Broker gun gifts are minor random upside for a falling fire-rate carry, not a fix.",
     "direct": "No direct changes.",
-    "indirect": "The flat 6.5s Mid-Boss crystal and removed trailing Rift resists still shorten the stalling a fire-rate carry has least slack to lose, and she remains outside the +4% base gun.",
-    "build_adjustments": [],
-    "confidence": 0.55
+    "indirect": "The extra active slot fits her Quicksilver Reload and Dispel Magic shell, and free weapon offers add random upside, but stat penalties prevent a stable core slot.",
+    "build_adjustments": [
+     "Keep the fire-rate gun core; do not replace Quicksilver Reload or Ricochet with a Broker gift."
+    ],
+    "confidence": 0.5
    },
    {
     "hero": "Warden",
     "verdict": "watch",
-    "one_liner": "Still A-tier, but play him as a repositioning carry, not a staller.",
+    "one_liner": "Broker weapon gifts slightly help his gun core, but late-game scaling is unchanged.",
     "direct": "No direct changes.",
-    "indirect": "The flat 6.5s Rejuvenator and no trailing Rift resists still remove the stalling his late curve lived on, compounding the 11-29 Last Stand and stamina nerfs.",
+    "indirect": "Random weapon offers and the extra active slot are a small lift for his gun core; the event does not restore the stalling his late curve lost.",
     "build_adjustments": [
-     "Take Last Stand T2 before any other talent.",
-     "Keep Extra Stamina in core; add Fleetfoot/Warp Stone for engage repositioning.",
-     "Treat Last Stand as an 11m threat radius — commit further in before popping it."
+     "No core change; treat Broker weapon gifts as optional, not replacements for High-Velocity Rounds or Titanic Magazine."
     ],
-    "confidence": 0.6
+    "confidence": 0.5
    },
    {
     "hero": "Shiv",
-    "verdict": "bench",
-    "one_liner": "Sustain shell still gated in-combat and Healbane kill-heal cut; no fix in sight.",
+    "verdict": "keep",
+    "one_liner": "Temporary Broker melee/parry gifts add options to Shiv's brawl, but random penalties hold.",
     "direct": "No direct changes.",
-    "indirect": "Radiant Regeneration staying in-combat-only and the lower Healbane stack ceiling still leave his regen shell punishable, and Apollo's melee-proc Riposte still taxes a lane he wins.",
-    "build_adjustments": [],
-    "confidence": 0.55
+    "indirect": "Return To Sender, Boxing Day and Christmas Miracle are random melee and sustain offers that fit his brawl, but one-of-three offers and stat penalties keep them optional.",
+    "build_adjustments": [
+     "Keep Radiant Regeneration and Spirit Lifesteal; take Return To Sender or Boxing Day only if offered, not as core."
+    ],
+    "confidence": 0.5
    },
    {
     "hero": "Yamato",
     "verdict": "keep",
-    "one_liner": "Richer Haunt cycle and +4% base gun still pay her camp-clear weave.",
+    "one_liner": "Broker burst and mobility gifts add options to Yamato's dive, but random penalties keep gain small.",
     "direct": "No direct changes.",
-    "indirect": "The 11-29 Medium Haunt bounty and faster respawns still fund her on-hit weave, though the flat 6.5s crystal narrows the objective steal-and-pick window.",
+    "indirect": "The extra active slot and random burst/mobility offers (Jack-in-the-Box, Icicle Drop, Christmas Snare) fit her dive, but they are one-of-three and penalized.",
     "build_adjustments": [
-     "Keep the Spirit Strike/Spirit Snatch on-hit core; Healbane into bruisers."
+     "No core change; treat Broker actives as optional, not replacements for Spirit Strike or Spirit Snatch."
     ],
     "confidence": 0.55
    },
    {
     "hero": "Mina",
-    "verdict": "keep",
-    "one_liner": "Stable; she still collects the +4% base gun and +25 HP her worst lanes don't.",
+    "verdict": "watch",
+    "one_liner": "Broker mobility helps her dive, but death-delay offers and tank counters blunt her burst.",
     "direct": "No direct changes.",
-    "indirect": "Richer Haunts still pay her grouped-camp AoE clear, and she keeps the +4% base gun and +25 HP while Warden and Lady Geist — two of her worst lanes — do not.",
+    "indirect": "Mobile offers and the extra active slot fit her dive, but Christmas Miracle and Mistletoe delay death, while tank offers (Spiked Eggnog, Snow Boots) help the frontline she must burst.",
     "build_adjustments": [
-     "Keep Dispel Magic and the stamina backbone; one cleanse per fight is the budget."
+     "No core change; keep the Dispel Magic and stamina backbone and do not rely on a one-rotation kill through Christmas Miracle."
     ],
-    "confidence": 0.55
+    "confidence": 0.5
    },
    {
     "hero": "Paradox",
-    "verdict": "bench",
-    "one_liner": "Carbine burst already trimmed and her worst lane got buffed; nothing recovers it.",
+    "verdict": "watch",
+    "one_liner": "Broker burst/initiator gifts and extra active slot are a moderate random lift for her ability-burst line.",
     "direct": "No direct changes.",
-    "indirect": "Baba — her worst lane at 38% — keeps the 11-27 Threadsap and Granny Long Legs buffs, and the 11-26 Kinetic Carbine cut still leaves the ability-burst line as the only path worth committing to.",
+    "indirect": "The extra active slot and random CC/burst offers (Jack-in-the-Box, Christmas Snare) fit her initiator line, but stat penalties keep them from replacing her ability-burst core.",
     "build_adjustments": [
-     "Commit to the ability-burst line: Slowing Hex, Mystic Burst, Tankbuster, Compress Cooldown.",
-     "Do not buy both Sharpshooter and Express Shot."
+     "Stay on Slowing Hex, Mystic Burst and Tankbuster; use the extra active slot for a Broker CC active if offered."
     ],
-    "confidence": 0.6
+    "confidence": 0.55
    },
    {
     "hero": "Mirage",
     "verdict": "watch",
-    "one_liner": "Split-push income intact, but shorter games give his scaling less time to mature.",
+    "one_liner": "Broker split-push gifts slightly help Mirage's sidelane plan, but his late-game clock is unchanged.",
     "direct": "No direct changes.",
-    "indirect": "The 11-29 trooper siege ramp and 40% nearby objective share still convert his sidelane pressure, but the flat 6.5s crystal and lost trailing Rift resists shorten the games he matures in.",
+    "indirect": "The extra active slot fits his Dispel Magic and Compress Cooldown shell, and Snow Day or Home for Christmas are random split-push offers, but the event does not fix his late-scaling clock.",
     "build_adjustments": [
-     "Push waves one crash earlier and rotate instead of holding the lane.",
-     "Keep Dispel Magic — one cleanse per fight at 52s."
+     "No core change; treat Snow Day or Home for Christmas as optional, not replacements for Mystic Regeneration or Healbane."
     ],
-    "confidence": 0.55
+    "confidence": 0.5
    },
    {
     "hero": "Infernus",
     "verdict": "keep",
-    "one_liner": "B-tier and stable; the Haunt income refund still pays his one-cycle clear.",
+    "one_liner": "Broker gifts and extra active slot give his spirit-dash and burn builds a small, random lift.",
     "direct": "No direct changes.",
-    "indirect": "The 11-29 Medium Haunt bounty and faster respawns still refund his camp-clear tax, though the flat 6.5s crystal and no trailing Rift resists remove the stalling his burn bought.",
+    "indirect": "Free offers and the extra active slot add random power to both his gun and spirit-dash lines; mobility offers (Gingerbread Man, Dash Away All) help chase only when offered, and late-scaler payoff is limited to random Tier 4 at 28 minutes.",
     "build_adjustments": [
-     "Play Dashfernus — it posts his higher win rates.",
-     "Buy Healbane into healer-heavy comps."
+     "Keep the Dashfernus spirit core and Burn gun core; treat Broker gifts as bonus, not replacements for Healbane or Spirit Lifesteal."
     ],
     "confidence": 0.55
    },
    {
     "hero": "Holliday",
-    "verdict": "keep",
-    "one_liner": "Tempo meta still rewards her picks; the 8-round magazine is the tax.",
+    "verdict": "watch",
+    "one_liner": "Broker mobility/CC gifts lift her picks, but Snow Boots can blunt the lasso.",
     "direct": "No direct changes.",
-    "indirect": "The 175 first-kill souls and faster Rift capture when behind are untouched, and the 11-26 lower starting HP and shorter orb range still favor her poke; the 0-20% respawn ramp still taxes dying while ahead.",
+    "indirect": "Random mobility and CC offers (Gingerbread Man, Dash Away All, Christmas Snare) plus the extra active slot fit her pick style, but Snow Boots on enemies resists the pull that starts them.",
     "build_adjustments": [
-     "Buy Extra Charge/Rapid Recharge for reload uptime over raw damage.",
-     "Keep the charge-spirit pick core with Superior Duration/Cooldown finishers."
+     "Keep Extra Charge, Rapid Recharge and the Spirit core; use the extra active slot for a Broker mobility or CC active if offered."
     ],
     "confidence": 0.55
    },
    {
     "hero": "Drifter",
     "verdict": "keep",
-    "one_liner": "A-tier riser; richer Haunts and 165s crates still fund his melee route.",
+    "one_liner": "Melee bruiser gets free heavy-melee rewards and tank actives from the Broker.",
     "direct": "No direct changes.",
-    "indirect": "The 11-29 Haunt cycle and 165s crates still make Tough Crate sweeping a scheduled income line, and Warden and Kelvin — two of his worst lanes — remain nerfed.",
+    "indirect": "Boxing Day and Snow Shovel reward his heavy-melee crate route, Return To Sender adds a parry line, and tank offers (Spiked Eggnog, Christmas Miracle) suit his frontline.",
     "build_adjustments": [
-     "Open Melee Lifesteal/Stalker, then Spirit Strike and Spirit Snatch.",
-     "Bait Apollo's parry before committing Spirit Strike."
+     "No core change; if offered, stack Boxing Day and Snow Shovel onto Melee Lifesteal and Stalker."
     ],
-    "confidence": 0.6
+    "confidence": 0.55
    },
    {
     "hero": "Billy",
     "verdict": "keep",
-    "one_liner": "Lane-bully lead still converts; the behind team can't brawl back at Rift.",
+    "one_liner": "Lane-bully frontline gets free tank actives and heavy-melee rewards from the Broker.",
     "direct": "No direct changes.",
-    "indirect": "The flat 6.5s Rejuvenator with no lead delay and no trailing-team Rift resists still make his early brawl lead harder to flip, though his base-gun exclusion still narrows the point-blank trade.",
+    "indirect": "Tank offers and the extra active slot suit his frontline, and Boxing Day or Snow Shovel reward his melee brawl; Snow Boots on enemies blunts his Slowing Hex slow.",
     "build_adjustments": [
-     "Keep Close Quarters/Monster Rounds/Grit into Spirit Snatch as the primary line."
+     "No core change; if offered, stack Boxing Day or Snow Shovel onto Close Quarters and Stalker."
     ],
-    "confidence": 0.55
+    "confidence": 0.5
    }
   ]
  },
  "kb_update": null,
  "usage": {
-  "prompt_tokens": 19871,
-  "completion_tokens": 10124,
+  "prompt_tokens": 237483,
+  "completion_tokens": 68944,
   "stage_seconds": {
-   "4": 58.374489068984985,
-   "5": 54.02863097190857
+   "1": 203.6885187625885,
+   "2": 0.0,
+   "3b1": 207.42410016059875,
+   "3b2": 208.52153992652893,
+   "3b3": 195.5185947418213,
+   "3b4": 173.05672097206116,
+   "4": 84.49221086502075,
+   "5": 97.7293586730957
   }
  }
 }

@@ -1,0 +1,256 @@
+{
+ "heroes": [
+  {
+   "hero": "Bebop",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random initiator/burst tools (Jack-in-the-Box from 7 min, Christmas Snare from 21 min), but offers carry random stat penalties."
+   ],
+   "build_changes": [
+    "No core change; treat Broker actives as optional random offers, not replacements for Slowing Hex or Veil Walker."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Temporary Broker actives add hook-combo options, but random offers and penalties keep Bebop a C-tier coin flip.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Calico",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event raises mobile-assassin and melee/parry options: Boxing Day and Snow Shovel from 14 min reward heavy melee, Return To Sender from 14 min reflects bullets during parry, plus an extra active slot; all are random offers with stat penalties."
+   ],
+   "build_changes": [
+    "Keep Melee Lifesteal/Spirit Strike core; if offered, Boxing Day or Snow Shovel can add heavy-melee value without replacing the spirit-proc shell."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Temporary Broker melee/parry gifts and an extra active slot suit Calico's dive, but random penalties cap the gain.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Grey Talon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random poke/siege tools (Wish You Were Here from 14 min rewards spirit damage beyond 18m; Sleigh Bell from 14 min marks headshots), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "No core change; Wish You Were Here is a random 14-min offer, not a replacement for High-Velocity Rounds or Sharpshooter."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Broker's random long-range gifts slightly help Grey Talon's poke, but the C-tier lane problems remain.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mo & Krill",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random tank/initiator tools (Snow Boots from 7 min, Spiked Eggnog from 14 min, Christmas Miracle from 21 min), but offers are random and carry stat penalties."
+   ],
+   "build_changes": [
+    "No core change; Snow Boots or Spiked Eggnog are optional random offers, not replacements for Torment Pulse or Healbane."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Broker's random tank and initiator gifts help Mo & Krill hold space, but his low spirit scaling still caps him.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Shiv",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random melee/parry and sustain tools (Return To Sender and Boxing Day from 14 min, Christmas Miracle from 21 min), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "Keep Radiant Regeneration/Spirit Lifesteal shell; Return To Sender or Boxing Day are optional random offers, not core."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Temporary Broker melee/parry gifts add options to Shiv's brawl, but random penalties and his C-tier standing hold.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Ivy",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random support/healer tools (Charity Kettle from 7 min, Yule Log from 14 min, Warm Mittens from 21 min), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "No core change; Charity Kettle or Warm Mittens are optional random offers, not replacements for Monster Rounds or Titanic Magazine."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's random support gifts and extra active slot suit Ivy's tether/heal game, but they are temporary and penalized.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Warden",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random weapon gifts (Hand Warmers and Stocking Stuffer from 7 min, Sleigh Bell from 14 min), but offers are random and penalized; late-scaler archetype is neutral."
+   ],
+   "build_changes": [
+    "No core change; weapon gifts are optional random offers, not replacements for High-Velocity Rounds or Titanic Magazine."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's random weapon gifts and extra active slot slightly help Warden's gun core, but late-game scaling is unchanged.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Yamato",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random mobile-assassin/burst tools (Jack-in-the-Box from 7 min, Icicle Drop from 14 min, Christmas Snare from 21 min), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "No core change; Broker actives are optional random offers, not replacements for Spirit Strike or Spirit Snatch."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's random burst and mobility gifts add options to Yamato's dive, but random penalties keep the gain small.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Lash",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.6,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random initiator/mobile tools (Jack-in-the-Box from 7 min, Christmas Snare and Rolling Snowball from 21 min), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "No core change; Broker actives are optional random offers, not replacements for Mystic Burst or Extra Charge."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Broker's random initiator gifts and extra active slot add to Lash's engage, but he was already S-tier.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Viscous",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random tank/support tools (Snow Boots from 7 min, Spiked Eggnog from 14 min, Warm Mittens from 21 min), but offers are random and penalized."
+   ],
+   "build_changes": [
+    "No core change; Snow Boots or Warm Mittens are optional random offers, not replacements for High-Velocity Rounds or Mystic Burst."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Broker's random tank/support gifts help Viscous's Cube rescue, but random penalties and his C-tier standing limit it.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Pocket",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "moderate",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random burst/mobile tools (Jack-in-the-Box from 7 min, Icicle Drop from 14 min, Christmas Snare from 21 min), but offers are random and penalized; late-scaler archetype is neutral."
+   ],
+   "build_changes": [
+    "No core change; Broker actives are optional random offers, not replacements for Mystic Burst or Cold Front."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Broker's random burst gifts give Pocket more pick tools, but his D-tier late-scaler problems remain.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Mirage",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and random split-push/weapon tools (Snow Day from 7 min freezes structures, Home for Christmas from 21 min teleports to base), but offers are random and penalized; late-scaler archetype is neutral."
+   ],
+   "build_changes": [
+    "No core change; Snow Day or Home for Christmas are optional random offers, not replacements for Mystic Regeneration or Healbane."
+   ],
+   "tier_before": "D",
+   "tier_after": "D",
+   "one_liner": "Broker's random split-push gifts slightly help Mirage's sidelane plan, but his D-tier late-game clock is unchanged.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}

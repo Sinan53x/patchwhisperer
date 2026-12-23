@@ -4,7 +4,7 @@
  "rules": [
   "In Standard and Ranked, the Broker offers one of three items at 7, 14, 21 and 28 minutes, one tier higher each time. In Brawl you get an extra pick each round.",
   "The items cost no souls and go into four separate Broker slots. You also get one extra active item slot during the event.",
-  "Every item also comes with a random stat penalty, such as less health, fire rate or move speed. It grows with the tier: -60 health at Tier 1, -150 at Tier 4."
+  "Every item also comes with one random penalty to a single stat, and higher tiers cost more. For example, about 60 health or 6% weapon damage at Tier 1, and 150 health or 18% weapon damage at Tier 4."
  ],
  "opens": {
   "1": "7 min",

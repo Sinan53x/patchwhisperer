@@ -91,15 +91,20 @@ Infernus:
       Swift Striker/Titanic Magazine — still his weaker-performing item set.
   matchups:
     beats:
-    - Lash
-    loses_to:
-    - Billy
-    - Ivy
-    - Lady Geist
     - Bebop
+    - Pocket
+    - Venator
+    - Warden
     - Mina
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Lash 51%.
-    Worst: Billy 40%, Ivy 43%, Lady Geist 43%, Bebop 46%, Mina 47%.'
+    loses_to:
+    - Ivy
+    - Dynamo
+    - Drifter
+    - Lash
+    - Haze
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
+    56%, Pocket 56%, Venator 54%, Warden 52%, Mina 52%. Worst: Ivy 40%, Dynamo 41%,
+    Drifter 45%, Lash 45%, Haze 45%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -178,20 +183,18 @@ Seven:
       core.
   matchups:
     beats:
-    - Paradox
-    - Mina
-    - Bebop
-    - Abrams
-    - Billy
-    loses_to:
-    - Vindicta
-    - Lady Geist
-    - Kelvin
-    - Haze
+    - Wraith
+    - Pocket
+    - Grey Talon
     - Holliday
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    61%, Mina 58%, Bebop 57%, Abrams 56%, Billy 54%. Worst: Vindicta 45%, Lady Geist
-    45%, Kelvin 45%, Haze 49%, Holliday 50%.'
+    - Nurse Harrow
+    loses_to:
+    - Dynamo
+    - Lady Geist
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
+    65%, Pocket 59%, Grey Talon 58%, Holliday 57%, Nurse Harrow 57%. Worst: Dynamo
+    47%, Lady Geist 49%, Warden 49%.'
   confidence: 0.52
   released_on: null
   provisional: false
@@ -276,20 +279,20 @@ Vindicta:
       game even on the gun build.
   matchups:
     beats:
-    - Shiv
-    - Venator
-    - Seven
-    - Nurse Harrow
-    - Drifter
-    loses_to:
-    - Lady Geist
-    - Kelvin
     - Billy
+    - Paige
+    - Grey Talon
+    - Mina
     - Ivy
-    - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 58%,
-    Venator 56%, Seven 55%, Nurse Harrow 55%, Drifter 54%. Worst: Lady Geist 44%,
-    Kelvin 45%, Billy 46%, Ivy 47%, Haze 48%.'
+    loses_to:
+    - Violet
+    - Rem
+    - Celeste
+    - Drifter
+    - Dynamo
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Billy
+    58%, Paige 54%, Grey Talon 54%, Mina 54%, Ivy 53%. Worst: Violet 40%, Rem 43%,
+    Celeste 44%, Drifter 45%, Dynamo 46%.'
   confidence: 0.63
   released_on: null
   provisional: false
@@ -300,7 +303,7 @@ Lady Geist:
   - tank/frontline
   - late scaler
   - spirit carry
-  tier: S
+  tier: A
   trend: stable
   why: Regen frontline whose Essence Bomb is a follow-up rather than an opener after
     the 11-26 cuts, so the Extra Regen/Mystic Regeneration shell and Soul Exchange
@@ -379,14 +382,20 @@ Lady Geist:
       that stacks the most spirit hardest, so sustain shifts into Spirit Lifesteal.
   matchups:
     beats:
-    - Calico
-    - Silver
-    - Pocket
+    - Mina
     - Venator
-    - Celeste
-    loses_to: []
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Calico
-    64%, Silver 62%, Pocket 62%, Venator 61%, Celeste 60%. Worst: .'
+    - Vindicta
+    - Paradox
+    - Warden
+    loses_to:
+    - Silver
+    - Lash
+    - Paige
+    - Dynamo
+    - Haze
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 55%,
+    Venator 54%, Vindicta 54%, Paradox 53%, Warden 52%. Worst: Silver 44%, Lash 44%,
+    Paige 45%, Dynamo 45%, Haze 47%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -482,20 +491,20 @@ Abrams:
       via Warp Stone/Phantom Strike; the answer to being kited and anti-healed.
   matchups:
     beats:
+    - Pocket
     - Grey Talon
+    - Yamato
     - Venator
-    - Shiv
-    - Mo & Krill
-    - Paradox
-    loses_to:
     - Nurse Harrow
-    - Seven
-    - Kelvin
-    - Lady Geist
-    - Billy
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    63%, Venator 61%, Shiv 58%, Mo & Krill 56%, Paradox 54%. Worst: Nurse Harrow 41%,
-    Seven 44%, Kelvin 46%, Lady Geist 47%, Billy 48%.'
+    loses_to:
+    - Vyper
+    - Apollo
+    - Lash
+    - Dynamo
+    - Mo & Krill
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
+    57%, Grey Talon 56%, Yamato 55%, Venator 55%, Nurse Harrow 54%. Worst: Vyper 43%,
+    Apollo 45%, Lash 46%, Dynamo 47%, Mo & Krill 47%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -505,7 +514,7 @@ Wraith:
   archetypes:
   - gun carry
   - late scaler
-  tier: B
+  tier: C
   trend: falling
   why: Fire-rate gun carry still living with the 11-26 kiting gut and excluded from
     the +4% base gun; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists
@@ -575,20 +584,16 @@ Wraith:
       you're free-hitting.
   matchups:
     beats:
-    - Paradox
     - Mina
-    - Grey Talon
-    - Shiv
-    - Pocket
+    - Drifter
     loses_to:
-    - Lady Geist
-    - Warden
-    - Vyper
-    - Celeste
-    - Kelvin
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    57%, Mina 53%, Grey Talon 53%, Shiv 52%, Pocket 52%. Worst: Lady Geist 42%, Warden
-    42%, Vyper 43%, Celeste 43%, Kelvin 43%.'
+    - Seven
+    - Venator
+    - Silver
+    - Bebop
+    - Shiv
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 55%,
+    Drifter 50%. Worst: Seven 35%, Venator 40%, Silver 43%, Bebop 46%, Shiv 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -598,7 +603,7 @@ McGinnis:
   archetypes:
   - poke/siege
   - tank/frontline
-  tier: B
+  tier: A
   trend: rising
   why: Turret zone controller who clears camps from cover and pays little of the Haunt
     damage; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists now make
@@ -677,11 +682,20 @@ McGinnis:
       Suppressor applies her slow, Medicinal Specter covers extended fights.
   matchups:
     beats:
+    - Silver
+    - Venator
+    - Bebop
     - Shiv
-    - Haze
-    loses_to: []
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Shiv 58%,
-    Haze 52%. Worst: .'
+    - Paradox
+    loses_to:
+    - Paige
+    - Drifter
+    - Lash
+    - Seven
+    - Abrams
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Silver
+    57%, Venator 56%, Bebop 54%, Shiv 54%, Paradox 53%. Worst: Paige 47%, Drifter
+    48%, Lash 48%, Seven 48%, Abrams 49%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -692,7 +706,7 @@ Paradox:
   - burst caster
   - initiator
   - poke/siege
-  tier: D
+  tier: C
   trend: falling
   why: Pick/sniper initiator whose carbine burst was trimmed on top of item nerfs,
     leaving the ability-burst line as the only path worth committing to. Baba — her
@@ -779,20 +793,20 @@ Paradox:
       in the top 15, so treat this as a personal-choice line, not the mainstream path.
   matchups:
     beats:
-    - Pocket
     - Grey Talon
-    - Billy
-    - Bebop
-    - Paige
+    - Yamato
+    - Calico
+    - Holliday
+    - Infernus
     loses_to:
     - Seven
-    - Kelvin
-    - Baba
-    - Lady Geist
-    - Wraith
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    55%, Grey Talon 52%, Billy 52%, Bebop 52%, Paige 51%. Worst: Seven 39%, Kelvin
-    39%, Baba 39%, Lady Geist 42%, Wraith 43%.'
+    - Warden
+    - Apollo
+    - Vyper
+    - Dynamo
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
+    56%, Yamato 53%, Calico 53%, Holliday 53%, Infernus 52%. Worst: Seven 43%, Warden
+    44%, Apollo 44%, Vyper 44%, Dynamo 45%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -877,17 +891,14 @@ Dynamo:
       Superior Cooldown 56.6%).
   matchups:
     beats:
-    - Bebop
-    - Drifter
-    loses_to:
-    - Lady Geist
-    - Haze
-    - Wraith
-    - Abrams
-    - Ivy
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
-    56%, Drifter 53%. Worst: Lady Geist 42%, Haze 46%, Wraith 49%, Abrams 49%, Ivy
-    50%.'
+    - Yamato
+    - Venator
+    - Infernus
+    - Shiv
+    - Billy
+    loses_to: []
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Yamato
+    63%, Venator 61%, Infernus 59%, Shiv 58%, Billy 57%. Worst: .'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -897,7 +908,7 @@ Kelvin:
   archetypes:
   - support/healer
   - late scaler
-  tier: S
+  tier: C
   trend: stable
   why: Support/healer whose dome is still the best objective-fight tool at Bell Tower
     and Sunken Plaza and whose Healing Nova spirit scaling 1.1->1.25 carries his throughput.
@@ -971,20 +982,9 @@ Kelvin:
       Spirit (57.5%) have the best WRs but only ~50% buy rates, so treat as win-more
       rather than core.
   matchups:
-    beats:
-    - Pocket
-    - Paradox
-    - Billy
-    - Drifter
-    - Wraith
-    loses_to:
-    - Holliday
-    - Lady Geist
-    - Haze
-    - Paige
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    62%, Paradox 61%, Billy 60%, Drifter 57%, Wraith 57%. Worst: Holliday 48%, Lady
-    Geist 49%, Haze 49%, Paige 50%.'
+    beats: []
+    loses_to: []
+  matchup_notes: Too few high-rank games to measure matchups right now.
   confidence: 0.55
   released_on: null
   provisional: false
@@ -1064,20 +1064,20 @@ Haze:
       is a fallback when the game stretches, not a win condition.
   matchups:
     beats:
-    - Victor
-    - Calico
-    - Shiv
-    - Silver
+    - Pocket
     - Yamato
+    - Shiv
+    - Grey Talon
+    - Mina
     loses_to:
-    - Lady Geist
-    - Billy
-    - Nurse Harrow
-    - Violet
     - Vyper
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Victor
-    59%, Calico 57%, Shiv 56%, Silver 55%, Yamato 55%. Worst: Lady Geist 42%, Billy
-    47%, Nurse Harrow 47%, Violet 48%, Vyper 48%.'
+    - Dynamo
+    - Victor
+    - Seven
+    - Silver
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
+    63%, Yamato 58%, Shiv 57%, Grey Talon 56%, Mina 55%. Worst: Vyper 42%, Dynamo
+    46%, Victor 47%, Seven 47%, Silver 48%.'
   confidence: 0.68
   released_on: null
   provisional: false
@@ -1172,20 +1172,20 @@ Holliday:
       in the data.
   matchups:
     beats:
-    - Silver
+    - Billy
+    - Pocket
+    - Calico
+    - Grey Talon
+    - Venator
+    loses_to:
+    - Lash
+    - Seven
     - Shiv
     - Apollo
-    - Mina
     - Paradox
-    loses_to:
-    - Lady Geist
-    - Lash
-    - Celeste
-    - Haze
-    - Graves
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Silver
-    61%, Shiv 60%, Apollo 57%, Mina 57%, Paradox 56%. Worst: Lady Geist 44%, Lash
-    49%, Celeste 49%, Haze 49%, Graves 49%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Billy
+    57%, Pocket 57%, Calico 56%, Grey Talon 55%, Venator 54%. Worst: Lash 41%, Seven
+    43%, Shiv 44%, Apollo 45%, Paradox 47%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1279,20 +1279,20 @@ Bebop:
       and it only scales late off Siphon Bullets (28.5 min), so few commit to it.
   matchups:
     beats:
-    - Wraith
-    - Infernus
-    - Pocket
+    - Grey Talon
     - Venator
+    - Billy
     - Celeste
+    - Wraith
     loses_to:
-    - Lady Geist
-    - Seven
-    - Calico
-    - Dynamo
-    - Kelvin
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    54%, Infernus 54%, Pocket 54%, Venator 54%, Celeste 53%. Worst: Lady Geist 42%,
-    Seven 43%, Calico 43%, Dynamo 44%, Kelvin 47%.'
+    - Apollo
+    - Infernus
+    - Silver
+    - McGinnis
+    - Yamato
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
+    56%, Venator 56%, Billy 55%, Celeste 55%, Wraith 54%. Worst: Apollo 43%, Infernus
+    44%, Silver 46%, McGinnis 46%, Yamato 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1301,7 +1301,7 @@ Calico:
   role: mobile assassin
   archetypes:
   - mobile assassin
-  tier: C
+  tier: B
   trend: rising
   why: Melee-spirit assassin whose burst window keeps growing — Leaping Slash hits
     on contact and T3 is +100 damage / 60% CDR — and three of her worst lanes were
@@ -1373,20 +1373,20 @@ Calico:
       deciding lanes.
   matchups:
     beats:
-    - Bebop
-    - Grey Talon
-    - Wraith
-    - Shiv
-    - Drifter
-    loses_to:
-    - Lady Geist
-    - Haze
-    - Lash
-    - Abrams
     - Venator
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
-    57%, Grey Talon 56%, Wraith 53%, Shiv 51%, Drifter 50%. Worst: Lady Geist 36%,
-    Haze 43%, Lash 44%, Abrams 46%, Venator 47%.'
+    - Bebop
+    - Mina
+    - Grey Talon
+    - Silver
+    loses_to:
+    - Apollo
+    - Lash
+    - Seven
+    - Holliday
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    58%, Bebop 54%, Mina 53%, Grey Talon 53%, Silver 52%. Worst: Apollo 42%, Lash
+    43%, Seven 44%, Holliday 44%, Warden 46%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -1487,18 +1487,15 @@ Grey Talon:
       is free and the enemy can't close distance, which is rare at high rank.
   matchups:
     beats:
-    - Venator
     - Pocket
-    - Drifter
     loses_to:
+    - Warden
+    - Mina
+    - Seven
     - Abrams
-    - Yamato
-    - Lady Geist
-    - Kelvin
-    - Calico
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    56%, Pocket 55%, Drifter 50%. Worst: Abrams 37%, Yamato 38%, Lady Geist 43%, Kelvin
-    43%, Calico 44%.'
+    - Bebop
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
+    51%. Worst: Warden 41%, Mina 42%, Seven 42%, Abrams 44%, Bebop 44%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -1582,15 +1579,15 @@ Mo & Krill:
       fights, Tankbuster shreds enemy fronts; luxuries that only pay once the game
       is won on tempo.'
   matchups:
-    beats: []
+    beats:
+    - Abrams
     loses_to:
     - Lash
-    - Abrams
     - Bebop
+    - Paradox
     - Shiv
-    - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Lash 43%, Abrams 44%, Bebop 47%, Shiv 49%, Haze 49%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Abrams
+    53%. Worst: Lash 46%, Bebop 48%, Paradox 49%, Shiv 49%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -1600,7 +1597,7 @@ Shiv:
   archetypes:
   - tank/frontline
   - mobile assassin
-  tier: D
+  tier: C
   trend: falling
   why: The knife exchange still wins (Serrated Knives rage 3.5%->4% current HP, +T3
     spirit scaling) and weaker stacked anti-heal buys back some buffer, but Radiant
@@ -1674,20 +1671,20 @@ Shiv:
       resist is the one piece of the front-line package that improved this patch.
   matchups:
     beats:
-    - Pocket
-    - Grey Talon
-    - Drifter
-    - Paradox
-    - Venator
-    loses_to:
     - Holliday
-    - Lady Geist
-    - Vindicta
+    - Mina
+    - Apollo
+    - Grey Talon
+    - Wraith
+    loses_to:
+    - Dynamo
+    - Haze
+    - Graves
     - McGinnis
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    54%, Grey Talon 53%, Drifter 53%, Paradox 53%, Venator 52%. Worst: Holliday 40%,
-    Lady Geist 42%, Vindicta 42%, McGinnis 42%, Abrams 42%.'
+    - Vyper
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Holliday
+    56%, Mina 55%, Apollo 54%, Grey Talon 54%, Wraith 54%. Worst: Dynamo 42%, Haze
+    43%, Graves 45%, McGinnis 46%, Vyper 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1696,7 +1693,7 @@ Ivy:
   role: support/healer
   archetypes:
   - support/healer
-  tier: A
+  tier: B
   trend: stable
   why: 'Best peel in the game plus a 53.7% support win rate, and the +4% base gun
     lands squarely on her Monster Rounds/Titanic/Tesla core while +25 base HP partly
@@ -1779,20 +1776,20 @@ Ivy:
       buy only when fights are clumped and you already have the gun core.
   matchups:
     beats:
-    - Drifter
-    - Venator
     - Infernus
-    - Grey Talon
-    - Wraith
+    - Warden
+    - Paradox
+    - Shiv
+    - Pocket
     loses_to:
-    - Holliday
+    - Silver
+    - Vindicta
+    - Lash
+    - Dynamo
     - Seven
-    - Graves
-    - Abrams
-    - Vyper
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
-    58%, Venator 57%, Infernus 57%, Grey Talon 56%, Wraith 56%. Worst: Holliday 44%,
-    Seven 46%, Graves 47%, Abrams 47%, Vyper 47%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Infernus
+    60%, Warden 54%, Paradox 54%, Shiv 53%, Pocket 53%. Worst: Silver 45%, Vindicta
+    47%, Lash 48%, Dynamo 48%, Seven 49%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -1802,7 +1799,7 @@ Warden:
   archetypes:
   - gun carry
   - late scaler
-  tier: A
+  tier: B
   trend: falling
   why: Gun carry whose Last Stand still needs T2 lifesteal to frontline and who pays
     a 5.25s stamina cooldown; the flat 6.5s Mid-Boss crystal and removed trailing
@@ -1882,20 +1879,20 @@ Warden:
       Vest/Bullet Lifesteal, which never turn off.'
   matchups:
     beats:
-    - Drifter
-    - Billy
-    - Wraith
-    - Mina
-    - Venator
+    - Grey Talon
+    - Paradox
+    - Yamato
+    - Calico
+    - Pocket
     loses_to:
-    - Seven
-    - Lash
-    - Holliday
+    - Violet
+    - Apollo
+    - Ivy
+    - Dynamo
     - Lady Geist
-    - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
-    59%, Billy 59%, Wraith 58%, Mina 57%, Venator 55%. Worst: Seven 46%, Lash 47%,
-    Holliday 47%, Lady Geist 49%, Haze 49%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
+    59%, Paradox 56%, Yamato 55%, Calico 54%, Pocket 53%. Worst: Violet 43%, Apollo
+    44%, Ivy 46%, Dynamo 47%, Lady Geist 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1905,7 +1902,7 @@ Yamato:
   archetypes:
   - mobile assassin
   - burst caster
-  tier: D
+  tier: B
   trend: falling
   why: Camp-clear on-hit assassin paid by the richer Haunt cycle, but the flat 6.5s
     Mid-Boss crystal and removed trailing Rift resists shrink the objective steal-and-pick
@@ -1988,20 +1985,20 @@ Yamato:
       so treat it as situational, not standard.'
   matchups:
     beats:
-    - Grey Talon
-    - Mina
-    - Wraith
     - Venator
+    - Silver
+    - Pocket
     - Bebop
+    - Vindicta
     loses_to:
-    - Lady Geist
+    - Dynamo
     - Haze
-    - Billy
-    - Ivy
-    - Holliday
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    62%, Mina 55%, Wraith 53%, Venator 53%, Bebop 53%. Worst: Lady Geist 43%, Haze
-    45%, Billy 46%, Ivy 47%, Holliday 47%.'
+    - Apollo
+    - Abrams
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    56%, Silver 55%, Pocket 55%, Bebop 54%, Vindicta 54%. Worst: Dynamo 37%, Haze
+    42%, Apollo 42%, Abrams 45%, Warden 45%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -2011,7 +2008,7 @@ Lash:
   archetypes:
   - mobile assassin
   - initiator
-  tier: A
+  tier: S
   trend: rising
   why: Highest-pick S-tier initiator whose spirit stomp core is untouched and whose
     Death Slam now lifts enemies cleanly off bridges and ledges instead of snagging;
@@ -2087,20 +2084,20 @@ Lash:
       a shared defensive layer over either damage path, not a standalone build.
   matchups:
     beats:
+    - Sinclair
+    - Holliday
+    - Pocket
+    - Mina
     - Venator
-    - Celeste
-    - Mo & Krill
-    - Shiv
-    - Paradox
     loses_to:
-    - Lady Geist
-    - Nurse Harrow
-    - Ivy
-    - Abrams
     - Seven
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    58%, Celeste 57%, Mo & Krill 57%, Shiv 57%, Paradox 56%. Worst: Lady Geist 43%,
-    Nurse Harrow 47%, Ivy 47%, Abrams 48%, Seven 49%.'
+    - Vyper
+    - Dynamo
+    - Violet
+    - Haze
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Sinclair
+    59%, Holliday 59%, Pocket 59%, Mina 58%, Venator 57%. Worst: Seven 48%, Vyper
+    49%, Dynamo 49%, Violet 50%, Haze 50%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2110,7 +2107,7 @@ Viscous:
   archetypes:
   - tank/frontline
   - support/healer
-  tier: D
+  tier: C
   trend: falling
   why: Tank/enabler whose Cube rescue and Splatter poke are intact on a body that
     gains marginally from objective fights now resolving on the frontline. Mo & Krill's
@@ -2187,9 +2184,16 @@ Viscous:
     notes: Cooldown-stacking enabler shell that maximizes Cube uptime and Goo Ball
       resets for coordinated rescue plays.
   matchups:
-    beats: []
-    loses_to: []
-  matchup_notes: Too few high-rank games to measure matchups right now.
+    beats:
+    - Drifter
+    - Paradox
+    loses_to:
+    - Lash
+    - Bebop
+    - Haze
+    - Shiv
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
+    55%, Paradox 53%. Worst: Lash 45%, Bebop 46%, Haze 47%, Shiv 50%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -2281,15 +2285,19 @@ Pocket:
       taken when the enemy comp punishes the all-in.
   matchups:
     beats:
+    - Venator
+    - Shiv
     - Vindicta
+    - Calico
     loses_to:
-    - Kelvin
-    - Lady Geist
-    - Mina
-    - Drifter
-    - Paradox
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Vindicta
-    51%. Worst: Kelvin 38%, Lady Geist 38%, Mina 44%, Drifter 44%, Paradox 45%.'
+    - Haze
+    - Seven
+    - Lash
+    - Abrams
+    - Holliday
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    56%, Shiv 54%, Vindicta 52%, Calico 52%. Worst: Haze 37%, Seven 41%, Lash 41%,
+    Abrams 43%, Holliday 43%.'
   confidence: 0.58
   released_on: null
   provisional: false
@@ -2397,7 +2405,7 @@ Vyper:
   role: gun carry
   archetypes:
   - gun carry
-  tier: D
+  tier: A
   trend: stable
   why: Pure-gun carry who kept the 11-26 per-boon bullet growth but was added to the
     11-29 base-gun exclusion list, so the +4% now goes to the lane opponents she trades
@@ -2470,14 +2478,16 @@ Vyper:
       now that her spirit-amp damage is gone.
   matchups:
     beats:
-    - Wraith
-    - Ivy
-    - Shiv
     - Haze
+    - Abrams
+    - Drifter
+    - Paige
+    - Paradox
     loses_to:
-    - Lady Geist
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    57%, Ivy 53%, Shiv 52%, Haze 52%. Worst: Lady Geist 43%.'
+    - Dynamo
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Haze 58%,
+    Abrams 57%, Drifter 57%, Paige 56%, Paradox 56%. Worst: Dynamo 45%, Warden 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2487,7 +2497,7 @@ Sinclair:
   archetypes:
   - burst caster
   - mobile assassin
-  tier: D
+  tier: C
   trend: falling
   why: Burst caster whose Vexing Bolt does full objective damage and now gets structure
     pressure from post-10m trooper siege, but on a low-HP frame that dies to one rotation
@@ -2558,9 +2568,14 @@ Sinclair:
       and gun-cycle smoothing before pivoting to spirit; ~79% open with HVR/Opening
       Rounds.
   matchups:
-    beats: []
-    loses_to: []
-  matchup_notes: Too few high-rank games to measure matchups right now.
+    beats:
+    - Paradox
+    loses_to:
+    - Lash
+    - Bebop
+    - Drifter
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
+    52%. Worst: Lash 41%, Bebop 47%, Drifter 49%.'
   confidence: 0.42
   released_on: null
   provisional: false
@@ -2649,20 +2664,19 @@ Mina:
       it still loses the tank matchup.
   matchups:
     beats:
+    - Grey Talon
     - Pocket
-    - Infernus
     - Venator
-    - Silver
-    - Paradox
-    loses_to:
-    - Lady Geist
-    - Seven
     - Warden
-    - Holliday
-    - Yamato
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    56%, Infernus 53%, Venator 53%, Silver 52%, Paradox 51%. Worst: Lady Geist 42%,
-    Seven 42%, Warden 43%, Holliday 43%, Yamato 45%.'
+    loses_to:
+    - Lash
+    - Apollo
+    - Violet
+    - Vyper
+    - Haze
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
+    58%, Pocket 55%, Venator 52%, Warden 50%. Worst: Lash 42%, Apollo 43%, Violet
+    43%, Vyper 44%, Haze 45%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -2672,7 +2686,7 @@ Drifter:
   archetypes:
   - mobile assassin
   - tank/frontline
-  tier: B
+  tier: A
   trend: rising
   why: Blind-pickable spirit-melee bruiser whose sustain and heavy-melee crate access
     just got richer (Medium Haunt 71->85, crates 180->165s) and whose two worst lanes,
@@ -2745,20 +2759,20 @@ Drifter:
       into healing comps and tanky fronts.
   matchups:
     beats:
-    - Venator
-    - Apollo
-    - Pocket
     - Graves
-    - Mina
+    - Pocket
+    - Vindicta
+    - Infernus
+    - Paradox
     loses_to:
-    - Warden
-    - Ivy
-    - Kelvin
+    - Vyper
+    - Dynamo
+    - Seven
+    - Viscous
     - Holliday
-    - Billy
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    58%, Apollo 57%, Pocket 56%, Graves 55%, Mina 54%. Worst: Warden 41%, Ivy 42%,
-    Kelvin 43%, Holliday 44%, Billy 45%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Graves
+    59%, Pocket 56%, Vindicta 55%, Infernus 55%, Paradox 54%. Worst: Vyper 43%, Dynamo
+    45%, Seven 45%, Viscous 45%, Holliday 46%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -2846,18 +2860,18 @@ Venator:
       Metal Skin.
   matchups:
     beats:
-    - Calico
-    - Pocket
     - Wraith
+    - Grey Talon
+    - Paradox
     loses_to:
-    - Lady Geist
-    - Abrams
-    - Drifter
+    - Violet
+    - Dynamo
+    - Graves
+    - Calico
     - Lash
-    - Ivy
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Calico
-    53%, Pocket 53%, Wraith 51%. Worst: Lady Geist 39%, Abrams 39%, Drifter 42%, Lash
-    42%, Ivy 43%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
+    60%, Grey Talon 51%, Paradox 51%. Worst: Violet 38%, Dynamo 39%, Graves 39%, Calico
+    42%, Lash 43%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -2866,7 +2880,7 @@ Victor:
   role: tank/frontline
   archetypes:
   - tank/frontline
-  tier: S
+  tier: A
   trend: rising
   why: 'Sustain frontline that now converts its own pit: with the Rejuvenator dropping
     in a flat 6.5s regardless of lead and no trailing-team Rift resists, the grind-down
@@ -2941,11 +2955,16 @@ Victor:
       war before pivoting into the spirit build; 40% share and the best WR of any
       cluster item.
   matchups:
-    beats: []
-    loses_to:
+    beats:
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Haze 41%.'
+    - Drifter
+    - Shiv
+    loses_to:
+    - Lash
+    - Seven
+    - Bebop
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Haze 53%,
+    Drifter 50%, Shiv 50%. Worst: Lash 45%, Seven 48%, Bebop 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3023,20 +3042,20 @@ Paige:
       and Knockdown's 50.8% WR (below her 52.7%) marks it as the weaker path.
   matchups:
     beats:
-    - Venator
-    - Mina
-    - Shiv
-    - Billy
-    - Wraith
-    loses_to:
     - Lady Geist
-    - Seven
-    - Drifter
-    - Ivy
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    56%, Mina 55%, Shiv 53%, Billy 53%, Wraith 53%. Worst: Lady Geist 46%, Seven 46%,
-    Drifter 47%, Ivy 47%, Abrams 48%.'
+    - Mina
+    - Celeste
+    - Bebop
+    - Silver
+    loses_to:
+    - Apollo
+    - Vyper
+    - Dynamo
+    - Vindicta
+    - Lash
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Lady Geist
+    55%, Mina 55%, Celeste 54%, Bebop 53%, Silver 53%. Worst: Apollo 43%, Vyper 44%,
+    Dynamo 44%, Vindicta 46%, Lash 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3046,7 +3065,7 @@ The Doorman:
   archetypes:
   - initiator
   - burst caster
-  tier: D
+  tier: C
   trend: stable
   why: 'Setup initiator whose engage still arrives late for the tempo meta, and whose
     charge economy got thinner: Door Recall no longer grants charges on Spellslinger/Radiant
@@ -3117,9 +3136,15 @@ The Doorman:
       'kidnap build is the noob trap' claim; Shadow Weave is the nominal invis replacement
       but he gains far less from it than a gun carry.
   matchups:
-    beats: []
-    loses_to: []
-  matchup_notes: Too few high-rank games to measure matchups right now.
+    beats:
+    - Paradox
+    - Bebop
+    loses_to:
+    - Haze
+    - Shiv
+    - Lash
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
+    51%, Bebop 50%. Worst: Haze 47%, Shiv 48%, Lash 48%.'
   confidence: 0.55
   released_on: null
   provisional: false
@@ -3129,7 +3154,7 @@ Billy:
   archetypes:
   - tank/frontline
   - lane bully
-  tier: C
+  tier: B
   trend: rising
   why: Lane-bully frontline whose Blasted amp lands on every bullet and against barriers,
     and whose early lead converts without the old leader brake — the Rejuvenator drops
@@ -3209,20 +3234,20 @@ Billy:
       pick it when the enemy frontline, not their backline, is the problem.
   matchups:
     beats:
-    - Infernus
-    - Drifter
-    - Vindicta
-    - Yamato
+    - Venator
     - Silver
-    loses_to:
-    - Kelvin
-    - Warden
-    - Seven
-    - Lady Geist
     - Paige
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Infernus
-    60%, Drifter 55%, Vindicta 54%, Yamato 54%, Silver 54%. Worst: Kelvin 40%, Warden
-    41%, Seven 46%, Lady Geist 47%, Paige 47%.'
+    - Shiv
+    - Drifter
+    loses_to:
+    - Vindicta
+    - Holliday
+    - Dynamo
+    - Seven
+    - Bebop
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    52%, Silver 51%, Paige 51%, Shiv 51%, Drifter 50%. Worst: Vindicta 42%, Holliday
+    43%, Dynamo 43%, Seven 44%, Bebop 45%.'
   confidence: 0.58
   released_on: null
   provisional: false
@@ -3310,20 +3335,16 @@ Graves:
       Bullets vs tanks, but she lacks the scaling to out-carry a real gun carry.
   matchups:
     beats:
-    - Paradox
-    - Mina
-    - Ivy
+    - Venator
     - Shiv
-    - Bebop
+    - Paradox
     loses_to:
     - Drifter
-    - Lady Geist
+    - Bebop
     - Haze
     - Lash
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    57%, Mina 54%, Ivy 53%, Shiv 52%, Bebop 52%. Worst: Drifter 45%, Lady Geist 45%,
-    Haze 47%, Lash 48%, Abrams 48%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    61%, Shiv 55%, Paradox 51%. Worst: Drifter 41%, Bebop 47%, Haze 47%, Lash 50%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3334,7 +3355,7 @@ Apollo:
   - lane bully
   - initiator
   - tank/frontline
-  tier: B
+  tier: A
   trend: rising
   why: Lane-bully initiator whose Riposte procs on melee hits on a 20s cooldown with
     a longer T2 debuff, so bruisers cannot brawl him for free while bullets still
@@ -3427,19 +3448,20 @@ Apollo:
       55.6%) but low share, so it is a win-more when games run long.
   matchups:
     beats:
-    - Wraith
-    - Venator
-    - Abrams
-    - Paradox
+    - Yamato
+    - Calico
+    - Bebop
+    - Mina
+    - Paige
     loses_to:
-    - Lady Geist
-    - Drifter
-    - Holliday
-    - Lash
+    - Silver
+    - Shiv
+    - Seven
     - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    55%, Venator 54%, Abrams 51%, Paradox 50%. Worst: Lady Geist 43%, Drifter 43%,
-    Holliday 43%, Lash 46%, Haze 47%.'
+    - Lash
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Yamato
+    58%, Calico 58%, Bebop 57%, Mina 57%, Paige 57%. Worst: Silver 46%, Shiv 46%,
+    Seven 47%, Haze 47%, Lash 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3448,7 +3470,7 @@ Rem:
   role: support/healer
   archetypes:
   - support/healer
-  tier: D
+  tier: C
   trend: rising
   why: Coin-flip support whose percent-max-HP heal is exactly the stat the richer
     11-29 jungle rewards on a faster Haunt cycle, on a frame that also collected the
@@ -3537,11 +3559,19 @@ Rem:
     notes: Very early (1.6/4.4 min) last-hit and poke tools for lane control, not
       a carry build.
   matchups:
-    beats: []
+    beats:
+    - Vindicta
+    - Venator
+    - Mina
+    - Bebop
+    - Paradox
     loses_to:
-    - Haze
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
-    Haze 46%.'
+    - Lash
+    - Seven
+    - Silver
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Vindicta
+    57%, Venator 54%, Mina 54%, Bebop 53%, Paradox 52%. Worst: Lash 43%, Seven 47%,
+    Silver 50%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3551,7 +3581,7 @@ Silver:
   archetypes:
   - gun carry
   - tank/frontline
-  tier: D
+  tier: B
   trend: rising
   why: Front-line gun tank who wins the level-1 trade with the full +4% base gun while
     four of her five listed losing lanes sit on the exclusion list, and whose objective
@@ -3636,20 +3666,20 @@ Silver:
       Reducer are the highest-WR items on her.
   matchups:
     beats:
-    - Drifter
     - Wraith
-    - Shiv
-    - Paradox
-    - Lash
-    loses_to:
     - Lady Geist
-    - Holliday
-    - Haze
-    - Billy
-    - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Drifter
-    55%, Wraith 55%, Shiv 52%, Paradox 51%, Lash 51%. Worst: Lady Geist 38%, Holliday
-    39%, Haze 45%, Billy 46%, Abrams 46%.'
+    - Ivy
+    - Venator
+    - Apollo
+    loses_to:
+    - Violet
+    - Seven
+    - McGinnis
+    - Yamato
+    - Vyper
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
+    57%, Lady Geist 56%, Ivy 55%, Venator 55%, Apollo 54%. Worst: Violet 41%, Seven
+    43%, McGinnis 43%, Yamato 45%, Vyper 45%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -3742,20 +3772,20 @@ Celeste:
       Shielding 18->15% makes this shell thinner than it was.
   matchups:
     beats:
-    - Wraith
-    - Paradox
-    - Drifter
-    - Holliday
-    - Haze
-    loses_to:
-    - Lady Geist
-    - Lash
-    - Bebop
-    - Billy
+    - Vindicta
+    - Pocket
+    - Venator
+    - Mina
     - Shiv
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    57%, Paradox 54%, Drifter 54%, Holliday 51%, Haze 50%. Worst: Lady Geist 40%,
-    Lash 43%, Bebop 47%, Billy 47%, Shiv 48%.'
+    loses_to:
+    - Bebop
+    - Seven
+    - Paige
+    - Lash
+    - Drifter
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Vindicta
+    56%, Pocket 55%, Venator 54%, Mina 53%, Shiv 52%. Worst: Bebop 45%, Seven 45%,
+    Paige 46%, Lash 47%, Drifter 47%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -3857,8 +3887,10 @@ Rat King:
       shred item shows in usage — under-built and data-thin.
   matchups:
     beats: []
-    loses_to: []
-  matchup_notes: Too few high-rank games to measure matchups right now.
+    loses_to:
+    - Shiv
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
+    Shiv 49%.'
   confidence: 0.55
   released_on: '2026-10-02'
   provisional: false
@@ -3953,11 +3985,10 @@ Baba:
       18->22% melee resist is the only sustain gain, and anti-heal stacking (Decay
       -55%, Healbane) now cuts straight through it.
   matchups:
-    beats:
-    - Paradox
+    beats: []
     loses_to: []
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
-    61%. Worst: .'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
+    .'
   confidence: 0.55
   released_on: '2026-10-06'
   provisional: false
@@ -3968,7 +3999,7 @@ Solomon:
   - support/healer
   - initiator
   - poke/siege
-  tier: C
+  tier: B
   trend: stable
   why: Zone-control support whose rooks set and hold the pit, and a flat 6.5s crystal
     converts that setup faster than the lead-scaled drop did — while the removed Rift
@@ -4060,8 +4091,11 @@ Solomon:
       Booster, Superior Duration) is absent from high-rank usage.
   matchups:
     beats: []
-    loses_to: []
-  matchup_notes: Too few high-rank games to measure matchups right now.
+    loses_to:
+    - Haze
+    - Lash
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: . Worst:
+    Haze 48%, Lash 49%.'
   confidence: 0.4
   released_on: '2026-10-09'
   provisional: false
@@ -4072,7 +4106,7 @@ Deadman Danny:
   - spirit carry
   - mobile assassin
   - burst caster
-  tier: S
+  tier: B
   trend: falling
   why: Spirit mark-burster on the meta's richest income route (Spirit AoE clear on
     a 71->85 Haunt cycle) with the full +4% base gun, but both trailing-side objective
@@ -4177,7 +4211,7 @@ Violet:
   - burst caster
   - initiator
   - late scaler
-  tier: C
+  tier: B
   trend: stable
   why: Zone caster whose ult was cut on every axis at 10-30 and whose regen stack
     (Radiant Regeneration 96%, Mystic Regeneration 93%, Healing Booster 78%) now faces
@@ -4277,10 +4311,20 @@ Violet:
       fallen out of usage entirely.
   matchups:
     beats:
+    - Venator
+    - Vindicta
+    - Silver
+    - Warden
+    - Mina
+    loses_to:
+    - Paradox
+    - Seven
+    - Bebop
+    - Drifter
     - Haze
-    loses_to: []
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Haze 52%.
-    Worst: .'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    62%, Vindicta 60%, Silver 59%, Warden 57%, Mina 57%. Worst: Paradox 48%, Seven
+    49%, Bebop 49%, Drifter 49%, Haze 50%.'
   confidence: 0.6
   released_on: '2026-10-16'
   provisional: false
@@ -4290,7 +4334,7 @@ Nurse Harrow:
   archetypes:
   - gun carry
   - support/healer
-  tier: A
+  tier: B
   trend: stable
   why: Marksman-healer pinned to the Titanic Magazine mag-dump by -30% bullet velocity,
     and that close-range build is exactly where the +4% base gun and +25 HP land;
@@ -4397,19 +4441,20 @@ Nurse Harrow:
       multiplier, not for reach.
   matchups:
     beats:
-    - Abrams
-    - Shiv
-    - Mina
-    - Wraith
-    - Lash
-    loses_to:
+    - Paradox
     - Vindicta
-    - Holliday
-    - Ivy
-    - Lady Geist
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Abrams
-    59%, Shiv 56%, Mina 55%, Wraith 54%, Lash 53%. Worst: Vindicta 45%, Holliday 46%,
-    Ivy 48%, Lady Geist 49%.'
+    - Venator
+    - Drifter
+    - Shiv
+    loses_to:
+    - Seven
+    - Abrams
+    - Lash
+    - Silver
+    - Paige
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Paradox
+    54%, Vindicta 54%, Venator 52%, Drifter 52%, Shiv 52%. Worst: Seven 43%, Abrams
+    46%, Lash 47%, Silver 47%, Paige 49%.'
   confidence: 0.6
   released_on: '2026-10-20'
   provisional: false

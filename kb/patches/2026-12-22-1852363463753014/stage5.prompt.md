@@ -5,97 +5,463 @@ Patch: The Broker Arrives for the Holidays... (2026-12-22)
 ## Synthesis
 
 {
- "patch_size": "hotfix",
- "size_why": "Five changes total, one of them an image, with no main-mode systems, item or hero notes: this is a holiday-timed hotfix stacked on the 12-19 Street Brawl hotfix, not a meta event. Change count alone would not decide it, but there is no economy, objective or item lever here to move ranked.",
- "headline": "Ranked does not move this week — the 11-30 tempo plan still decides games, so play the map, not the patch.",
+ "patch_size": "significant",
+ "size_why": "Sixty-seven free items plus an extra active slot change Standard and Ranked decisions from 7 minutes on, but the event is temporary and offers are random with stat penalties, so no durable tier shift follows.",
+ "headline": "The temporary Broker event adds a free random item at 7/14/21/28 minutes and one extra active slot, so plan around the spike, not a specific item.",
  "meta_thesis": {
-  "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix: early kills and nearby objective bounties reward lane pressure, a lead can press Rift without trailing resists, and teams behind capture faster.",
-  "new": "Nothing in the main mode moved, so the same plan holds: trade for the first kill, convert the lead into a Rift capture, and if you fall 20% behind, capture rather than contest farm. The only new variable is the calendar — a holiday-timed drop with five changes and no ranked notes.",
+  "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix; the 11-30 tempo thesis holds because no main-game lever moved.",
+  "new": "While the Broker event runs, every Standard and Ranked game gains a fixed-clock free item at 7/14/21/28 minutes and one extra active slot, so mid-game power spikes and active-item density matter more; random offers and stat penalties keep it from being a stable build.",
   "relationship": "continuation",
-  "why": "The 11-26 first-kill bonus and shorter orb range, the 11-29 Haunt income and nearby bounty share, and the 11-30 removal of trailing Rift resists are all untouched. With no item or hero notes there is no counterweight pulling against the tempo read."
+  "why": "No base soul income, objective bounty, respawn timer or hero number moved; the event overlays volatility and comeback tools (Charity Kettle, Secret Santa) on the existing tempo thesis.",
+  "plays": [
+   {
+    "title": "Take the 7-minute offer before you commit",
+    "advice": "At 7 min, check the three T1 offers and the random stat penalty before buying; the extra active slot lets you hold an active you'd otherwise skip."
+   },
+   {
+    "title": "Don't rebuild your core around a gift",
+    "advice": "Keep core slots (e.g. Refresher/Unstoppable on Dynamo, Melee Lifesteal on Abrams); Broker items are one-of-three random offers with a stat penalty, so treat them as a bonus."
+   },
+   {
+    "title": "Use Snow Day to create a push window",
+    "advice": "If offered at 7 min, Snow Day freezes every structure except Patrons for 7s (one per team); use it to force or deny a push, not as a guaranteed take."
+   }
+  ]
  },
  "winners": [
   {
-   "hero": "Calico",
-   "why": "No direct change; the tempo meta (175 first-kill souls, faster Rift capture when behind) is untouched, and Calico is the archetype that turns early skirmishes into map pressure.",
+   "hero": "Dynamo",
+   "why": "The extra active slot directly supports his Refresher/Unstoppable active spine, and initiator/support offers (Jack-in-the-Box, Christmas Snare, Jolly Old Elf) fit his setup.",
    "indirect": true
   },
   {
-   "hero": "Holliday",
-   "why": "Lane bully with a measured 30-day Ascendant+ win over Mo & Krill; the 11-26 lower starting HP and shorter orb range still favor her poke.",
+   "hero": "Abrams",
+   "why": "Return To Sender (80% bullet reflect while heavy melee/parry, 1.75s parry hold) and Boxing Day/Snow Shovel reward his heavy-melee brawl.",
    "indirect": true
   },
   {
-   "hero": "Ivy",
-   "why": "Measured winner against Mo & Krill and a strong objective/split-push profile; the 11-29 trooper siege scaling and nearby bounty share still reward her map play.",
+   "hero": "Apollo",
+   "why": "Return To Sender directly upgrades his Riposte parry, and initiator actives (Christmas Snare, Krampusnacht) add engage tools.",
    "indirect": true
   },
   {
-   "hero": "Yamato",
-   "why": "Measured winner against Mo & Krill; her skirmish tempo and Rift-contest tools are unchanged by this patch.",
+   "hero": "Baba",
+   "why": "Already S-tier; Snow Boots' slow/knock-up resist and spirit actives (Jack-in-the-Box, Icicle Drop, Christmas Snare) add to her AoE hex and regen brawl.",
+   "indirect": true
+  },
+  {
+   "hero": "Lash",
+   "why": "Initiator/mobile tools (Jack-in-the-Box, Christmas Snare, Rolling Snowball) plus the extra active slot add to his engage.",
    "indirect": true
   }
  ],
  "losers": [
   {
-   "hero": "Haze",
-   "why": "Rated too high: T4 gun items are still weak and Venator is the better pick in the farm-carry slot, and no item change here closes that gap.",
+   "hero": "Paige",
+   "why": "Snow Boots (60% slow resist, 70% knock-up/pull resist) blunts her Slowing Hex/Knockdown lockdown, and her assassin counters get mobility tools.",
+   "indirect": true
+  },
+  {
+   "hero": "The Doorman",
+   "why": "Snow Boots blunts his Bell/CC setup, and his dive counters (Yamato, Lash, Apollo, Holliday) get the event's mobility tools.",
+   "indirect": true
+  },
+  {
+   "hero": "Mina",
+   "why": "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst, while tank counters get survivability offers.",
    "indirect": true
   },
   {
    "hero": "Vindicta",
-   "why": "Flyer: Silver's Weighted Bola grounding and the air-drag slow interaction are unchanged, so the anti-air pressure that made S tier doubtful still applies.",
-   "indirect": true
-  },
-  {
-   "hero": "Mo & Krill",
-   "why": "Measured 30-day Ascendant+ data has Mo & Krill losing to Holliday, Ivy, Yamato and Vyper; nothing in this patch changes those matchups.",
+   "why": "Snow Boots blunts slow-based poke follow-up, and her random poke offers (Wish You Were Here, Sleigh Bell) are minor.",
    "indirect": true
   }
  ],
  "non_obvious_calls": [
   {
-   "claim": "The patch title reads like a content drop, but five changes with one image and no main-mode notes means ranked is untouched — treat it as a hotfix, not an event.",
-   "why": "A content update would carry map, objective or hero notes; none are present, so the tier list should not move on this patch alone.",
+   "claim": "The extra active slot is the real structural buff, not the random items: it raises active-item density for heroes already on Refresher/Unstoppable/Warp Stone (Dynamo, Paige, Silver) and is guaranteed.",
+   "why": "The slot is always granted during the event, while each gift is one of three random offers with a stat penalty.",
    "confidence": 0.7
   },
   {
-   "claim": "Haze stays overrated relative to Venator in the gun-carry slot.",
-   "why": "The weakness is T4 gun item quality, and this patch touches no items, so the reason she is rated too high persists.",
+   "claim": "Return To Sender is a targeted buff to parry-heavy melee heroes (Abrams, Apollo, Calico, Drifter, Billy), not a general defensive item.",
+   "why": "It reflects 80% bullet damage only while heavy melee or parry and extends parry hold to 1.75s.",
+   "confidence": 0.65
+  },
+  {
+   "claim": "Snow Boots is the sleeper defensive offer: at Tier 1 (7 min) its 60% slow resist and 70% knockback/knock-up/pull resist blunt lockdown heroes more than any damage item.",
+   "why": "It arrives at the first Broker refresh and directly counters the slows and pulls that Paige, The Doorman and Vindicta rely on.",
    "confidence": 0.6
   },
   {
-   "claim": "Vindicta's S-tier case stays doubtful even with no direct nerf.",
-   "why": "Cross-hero anti-air (Weighted Bola grounding) and the air-drag slow interaction are unchanged, so flyers keep paying the same tax.",
-   "confidence": 0.55
-  },
-  {
-   "claim": "Calico is the quiet beneficiary of a patch that changes nothing.",
-   "why": "The tempo systems she exploits — first-kill souls, faster capture when behind, no trailing Rift resists — are all still live.",
-   "confidence": 0.5
+   "claim": "The event's soul items (Charity Kettle, Six Geese A-Laying, Scrooge's Ledger, Secret Santa) add comeback volatility but do not change the 11-30 economy thesis.",
+   "why": "They are random, item-gated offers with stat penalties, not a global income or bounty change.",
+   "confidence": 0.6
   }
  ],
  "uncertainties": [
-  "The five changes are not itemized in the notes I was given, so I cannot fully rule out a main-mode tweak hiding among them; my 'ranked unchanged' read is 0.7, not 1.0.",
-  "Whether the holiday timing brings a limited-time mode that splits the queue and distorts pick and win rates for the first week.",
-  "Whether any of the 12-19 Street Brawl item reworks leak into ranked through shared item code."
+  "Whether the event ends before the next patch; if it ends, all event-driven reads revert.",
+  "How often each of the three offers appears and how large the random stat penalties are in practice (e.g. about 60 health or 6% weapon damage at Tier 1).",
+  "Whether the extra active slot measurably shifts ranked pick rates for active-item-heavy heroes in the first week.",
+  "Whether Snow Day's resistance change makes the structure freeze a net buff or a risk for the team that casts it."
  ],
  "what_to_watch": [
-  "Contested versus uncontested Rift captures by net worth deficit — the 11-30 change is the load-bearing assumption of this thesis.",
-  "Crystal steals by the leading team at the Mid-Boss kill, to confirm the 6.5s drop timer is being guarded.",
-  "Ranked population and pick-rate churn over the holiday week; a queue split would muddy any apparent tier movement.",
-  "Warden after the Last Stand nerfs and Graves across comparable ranks."
+  "Pick and win rate of active-item-heavy heroes (Dynamo, Paige, Silver) during the event window versus before.",
+  "Whether teams contest Rift and other objectives differently when Snow Day is offered.",
+  "Whether the soul-transfer items (Charity Kettle, Secret Santa) show a measurable comeback effect in close games.",
+  "Whether the Broker ends around Christmas and whether the weekend encore happens."
  ],
- "biggest_changes": []
+ "biggest_changes": [
+  {
+   "kind": "system",
+   "subject": "Item acquisition and loadout slots",
+   "title": "Free timed items and an extra active slot",
+   "why": "The Broker opens at 7/14/21/28 minutes with one of three free items per tier and grants one extra active slot.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Snow Boots",
+   "title": "Tier 1 anti-CC boots at 7 minutes",
+   "why": "60% slow resist and 70% resistance to knockbacks, knock-ups and pulls.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Return To Sender",
+   "title": "Parry reflects bullets at 14 minutes",
+   "why": "Reflects 80% bullet damage while heavy melee or parry and holds parry up to 1.75s.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Snow Day",
+   "title": "Freeze all structures for 7 seconds",
+   "why": "Freezes every structure except Patrons for 7s, one per team, and their resistances change too.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Christmas Snare",
+   "title": "Tangle two heroes for 3.5 seconds",
+   "why": "3.5s tangle with a 7m leash and no movement abilities, plus 150 spirit damage.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Spiked Eggnog",
+   "title": "35% bullet and spirit resist for 10s",
+   "why": "10s of +35% bullet and spirit resist and +35 health regen, at the cost of worse aim.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Christmas Miracle",
+   "title": "Cheat death for 2 seconds at 21 minutes",
+   "why": "When you would die, you can't die for 2s, heal 15% max health and reset one random ability, 90s cooldown.",
+   "effect": "up"
+  }
+ ]
 }
 
 ## Hero analysis entries for the pool heroes
 
-(hotfix: stage skipped)
+[
+ {
+  "hero": "Infernus",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.55,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "The Broker holiday event is temporary; its free Tier 1-4 offers and extra active slot add random power to both his gun and spirit-dash lines, with random stat penalties.",
+   "Mobile-assassin archetype gains chase/escape tools (Gingerbread Man at 7 min, Dash Away All at 14 min) but only when offered.",
+   "Late-scaler tag gets little: Tier 4 opens at 28 min and offers are random."
+  ],
+  "build_changes": [
+   "Keep the Dashfernus spirit core and Burn gun core; treat Broker gifts as a bonus slot, not a replacement for Healbane or Spirit Lifesteal."
+  ],
+  "tier_before": "C",
+  "tier_after": "C",
+  "one_liner": "No direct changes; Broker gifts and extra active slot give his spirit-dash and burn builds a small, random lift.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Wraith",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+   "Late-scaler tag is barely helped: Tier 4 opens at 28 min and offers are random.",
+   "No direct changes; her 11-26 kiting gut and gun-scaling exclusion still cap her."
+  ],
+  "build_changes": [
+   "Keep the fire-rate gun core; do not replace Quicksilver Reload or Ricochet with a random Broker gift."
+  ],
+  "tier_before": "C",
+  "tier_after": "C",
+  "one_liner": "No direct changes; Broker gun gifts are minor random upside for a falling fire-rate carry, not a fix.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Paradox",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "moderate",
+  "confidence": 0.55,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Burst-caster and initiator archetypes gain moderate value from Broker active/CC offers (Jack-in-the-Box at 7 min, Christmas Snare at 21 min) and the extra active slot.",
+   "Poke/siege line gets a minor lift from ranged offers, but random stat penalties keep it from replacing her ability-burst core.",
+   "No direct changes; her 11-26 carbine burst cut still caps the sniper line."
+  ],
+  "build_changes": [
+   "Stay on the ability-burst core (Slowing Hex/Mystic Burst/Tankbuster); use the extra active slot for a Broker CC active if offered."
+  ],
+  "tier_before": "C",
+  "tier_after": "C",
+  "one_liner": "No direct changes; Broker burst/initiator gifts and extra active slot are a moderate random lift for her ability-burst line.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Haze",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Gun-carry archetype gets a minor lift from free Broker weapon offers and the extra active slot, but random stat penalties prevent a stable core slot.",
+   "No direct changes; her two-patch gun-scaling exclusion and weak T4 pivot still cap her."
+  ],
+  "build_changes": [
+   "Keep the Fixation single-target core; do not pivot to a random Broker gun gift over Rapid Rounds or Burst Fire."
+  ],
+  "tier_before": "S",
+  "tier_after": "S",
+  "one_liner": "No direct changes; Broker gun gifts and extra active slot are minor random upside for her Fixation carry.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Holliday",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "moderate",
+  "confidence": 0.55,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Mobile-assassin and initiator archetypes both gain moderate value from Broker mobility/CC offers (Gingerbread Man at 7 min, Dash Away All at 14 min, Christmas Snare at 21 min) and the extra active slot.",
+   "Random one-of-three offers and stat penalties keep these from being core.",
+   "No direct changes; her 11-26 ammo and Crackshot cuts still thin her pick burst."
+  ],
+  "build_changes": [
+   "Keep Extra Charge/Rapid Recharge/Spirit core; use the extra active slot for a Broker mobility or CC active if offered."
+  ],
+  "tier_before": "C",
+  "tier_after": "C",
+  "one_liner": "No direct changes; Broker mobile/initiator gifts and extra active slot are a moderate random lift for her picks.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Shiv",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "moderate",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Temporary Broker event adds an extra active slot and random melee/parry and sustain tools (Return To Sender and Boxing Day from 14 min, Christmas Miracle from 21 min), but offers are random and penalized."
+  ],
+  "build_changes": [
+   "Keep Radiant Regeneration/Spirit Lifesteal shell; Return To Sender or Boxing Day are optional random offers, not core."
+  ],
+  "tier_before": "C",
+  "tier_after": "C",
+  "one_liner": "Temporary Broker melee/parry gifts add options to Shiv's brawl, but random penalties and his C-tier standing hold.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Warden",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Temporary Broker event adds an extra active slot and random weapon gifts (Hand Warmers and Stocking Stuffer from 7 min, Sleigh Bell from 14 min), but offers are random and penalized; late-scaler archetype is neutral."
+  ],
+  "build_changes": [
+   "No core change; weapon gifts are optional random offers, not replacements for High-Velocity Rounds or Titanic Magazine."
+  ],
+  "tier_before": "B",
+  "tier_after": "B",
+  "one_liner": "Broker's random weapon gifts and extra active slot slightly help Warden's gun core, but late-game scaling is unchanged.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Yamato",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "moderate",
+  "confidence": 0.55,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Temporary Broker event adds an extra active slot and random mobile-assassin/burst tools (Jack-in-the-Box from 7 min, Icicle Drop from 14 min, Christmas Snare from 21 min), but offers are random and penalized."
+  ],
+  "build_changes": [
+   "No core change; Broker actives are optional random offers, not replacements for Spirit Strike or Spirit Snatch."
+  ],
+  "tier_before": "B",
+  "tier_after": "B",
+  "one_liner": "Broker's random burst and mobility gifts add options to Yamato's dive, but random penalties keep the gain small.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Mirage",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Temporary Broker event adds an extra active slot and random split-push/weapon tools (Snow Day from 7 min freezes structures, Home for Christmas from 21 min teleports to base), but offers are random and penalized; late-scaler archetype is neutral."
+  ],
+  "build_changes": [
+   "No core change; Snow Day or Home for Christmas are optional random offers, not replacements for Mystic Regeneration or Healbane."
+  ],
+  "tier_before": "D",
+  "tier_after": "D",
+  "one_liner": "Broker's random split-push gifts slightly help Mirage's sidelane plan, but his D-tier late-game clock is unchanged.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Mina",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.45,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Broker event (temporary): mobile assassins gain from the extra active slot plus Gingerbread Man, Dash Away All, Gift Exchange, Candy Cane Hook and Ghost of Christmas Past.",
+   "Her tank/lockdown counters (Mo & Krill, Billy, Victor) are tank/frontline heroes the event's survivability offers (Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater, Santa's Suit) favour.",
+   "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst."
+  ],
+  "build_changes": [
+   "No core change; the extra active slot fits her Dispel Magic/stamina backbone."
+  ],
+  "tier_before": "D",
+  "tier_after": "D",
+  "one_liner": "Mobile burst assassin gets free mobility actives from the Broker, but tanks and death-delay items answer her burst.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Drifter",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "moderate",
+  "confidence": 0.55,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Broker event (temporary): tank/frontline and initiator archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+   "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his heavy-melee crate route.",
+   "Return To Sender (bullets reflected 80% while heavy melee/parry, parry hold 1.75s) adds a defensive line to his brawl."
+  ],
+  "build_changes": [
+   "No core change; if offered, Boxing Day and Snow Shovel stack onto his Melee Lifesteal/Stalker heavy-melee core."
+  ],
+  "tier_before": "A",
+  "tier_after": "A",
+  "one_liner": "Melee bruiser gets free heavy-melee rewards (Boxing Day, Snow Shovel) and tank actives from the Broker.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Venator",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.45,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Broker event (temporary): gun carry and tank/frontline archetypes both gain from the extra active slot plus free weapon and vitality offers.",
+   "His mobile-initiator counters (Lash, Yamato) are mobile assassins the event also favours (Gingerbread Man, Dash Away All, Gift Exchange).",
+   "Snow Boots (slow/knock-up resist) and Spiked Eggnog (35% bullet/spirit resist) are defensive offers that suit his stat-check body."
+  ],
+  "build_changes": [
+   "No core change; treat Broker vitality gifts as bonus survivability on the Gun bruiser shell."
+  ],
+  "tier_before": "D",
+  "tier_after": "D",
+  "one_liner": "Gun-bruiser gets free tank and weapon offers from the Broker, but his mobile-initiator counters get tools too.",
+  "verdict": "watch",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ },
+ {
+  "hero": "Billy",
+  "in_notes": false,
+  "direction": "up",
+  "magnitude": "minor",
+  "confidence": 0.5,
+  "direct_reasons": [],
+  "indirect_reasons": [
+   "Broker event (temporary): tank/frontline and lane bully archetypes gain from the extra active slot plus Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater and Santa's Suit.",
+   "Melee/parry system: Boxing Day (heavy melee knocks 100 souls + 5% permanent melee damage) and Snow Shovel (heavy melee throws snow 14m, 70% damage, 30% slow) reward his melee-range brawl.",
+   "Snow Boots on enemies blunts his Slowing Hex slow."
+  ],
+  "build_changes": [
+   "No core change; if offered, Boxing Day/Snow Shovel stack onto his Close Quarters/Stalker melee core."
+  ],
+  "tier_before": "B",
+  "tier_after": "B",
+  "one_liner": "Lane-bully frontline gets free tank actives and heavy-melee rewards from the Broker.",
+  "verdict": "keep",
+  "rows": [],
+  "change_kind": "none",
+  "change_size": "none"
+ }
+]
 
 ## Item analysis entries that mention a pool hero
 
-(hotfix: stage skipped)
+[]
 
 ## Knowledge base entries for the pool heroes
 
@@ -107,7 +473,7 @@ Infernus:
   - spirit carry
   - mobile assassin
   - late scaler
-  tier: B
+  tier: C
   trend: stable
   why: Burn carry whose DoT still pays his one-cycle clear, but the flat 6.5s Mid-Boss
     crystal and removed trailing-team Rift resists delete two buy-time levers his
@@ -197,7 +563,7 @@ Infernus:
     - Pocket
     - Venator
     - Warden
-    - Grey Talon
+    - Mina
     loses_to:
     - Ivy
     - Dynamo
@@ -205,8 +571,8 @@ Infernus:
     - Lash
     - Haze
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Bebop
-    57%, Pocket 56%, Venator 53%, Warden 53%, Grey Talon 53%. Worst: Ivy 41%, Dynamo
-    43%, Drifter 45%, Lash 45%, Haze 46%.'
+    56%, Pocket 56%, Venator 54%, Warden 52%, Mina 52%. Worst: Ivy 40%, Dynamo 41%,
+    Drifter 45%, Lash 45%, Haze 45%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -216,7 +582,7 @@ Wraith:
   archetypes:
   - gun carry
   - late scaler
-  tier: D
+  tier: C
   trend: falling
   why: Fire-rate gun carry still living with the 11-26 kiting gut and excluded from
     the +4% base gun; the flat 6.5s Mid-Boss crystal and removed trailing Rift resists
@@ -285,14 +651,15 @@ Wraith:
   matchups:
     beats:
     - Mina
+    - Drifter
     loses_to:
     - Seven
     - Venator
+    - Silver
     - Bebop
     - Shiv
-    - Warden
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 55%.
-    Worst: Seven 35%, Venator 41%, Bebop 45%, Shiv 45%, Warden 47%.'
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Mina 55%,
+    Drifter 50%. Worst: Seven 35%, Venator 40%, Silver 43%, Bebop 46%, Shiv 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -303,7 +670,7 @@ Paradox:
   - burst caster
   - initiator
   - poke/siege
-  tier: D
+  tier: C
   trend: falling
   why: "Pick/sniper initiator whose carbine burst was trimmed on top of item nerfs,\
     \ leaving the ability-burst line as the only path worth committing to. Baba \u2014\
@@ -390,18 +757,18 @@ Paradox:
     beats:
     - Grey Talon
     - Yamato
+    - Calico
+    - Holliday
     - Infernus
-    - Violet
-    - Mina
     loses_to:
-    - Warden
     - Seven
+    - Warden
     - Apollo
-    - Dynamo
     - Vyper
+    - Dynamo
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    57%, Yamato 54%, Infernus 53%, Violet 53%, Mina 53%. Worst: Warden 44%, Seven
-    44%, Apollo 44%, Dynamo 45%, Vyper 45%.'
+    56%, Yamato 53%, Calico 53%, Holliday 53%, Infernus 52%. Worst: Seven 43%, Warden
+    44%, Apollo 44%, Vyper 44%, Dynamo 45%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -488,10 +855,10 @@ Haze:
     - Dynamo
     - Victor
     - Seven
-    - Warden
+    - Silver
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Pocket
-    65%, Yamato 58%, Shiv 56%, Grey Talon 55%, Mina 54%. Worst: Vyper 43%, Dynamo
-    45%, Victor 46%, Seven 47%, Warden 48%.'
+    63%, Yamato 58%, Shiv 57%, Grey Talon 56%, Mina 55%. Worst: Vyper 42%, Dynamo
+    46%, Victor 47%, Seven 47%, Silver 48%.'
   confidence: 0.68
   released_on: null
   provisional: false
@@ -501,7 +868,7 @@ Holliday:
   archetypes:
   - mobile assassin
   - initiator
-  tier: D
+  tier: C
   trend: stable
   why: "Mobile lasso assassin with a thin magazine (8 rounds) and no carry-scaling\
     \ pass \u2014 excluded from the +4% base gun while the heroes she lanes against\
@@ -584,19 +951,19 @@ Holliday:
   matchups:
     beats:
     - Billy
-    - Calico
     - Pocket
-    - Venator
+    - Calico
     - Grey Talon
+    - Venator
     loses_to:
     - Lash
     - Seven
-    - Apollo
     - Shiv
+    - Apollo
     - Paradox
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Billy
-    56%, Calico 56%, Pocket 55%, Venator 54%, Grey Talon 54%. Worst: Lash 42%, Seven
-    42%, Apollo 43%, Shiv 45%, Paradox 47%.'
+    57%, Pocket 57%, Calico 56%, Grey Talon 55%, Venator 54%. Worst: Lash 41%, Seven
+    43%, Shiv 44%, Apollo 45%, Paradox 47%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -606,7 +973,7 @@ Shiv:
   archetypes:
   - tank/frontline
   - mobile assassin
-  tier: D
+  tier: C
   trend: falling
   why: The knife exchange still wins (Serrated Knives rage 3.5%->4% current HP, +T3
     spirit scaling) and weaker stacked anti-heal buys back some buffer, but Radiant
@@ -678,19 +1045,19 @@ Shiv:
   matchups:
     beats:
     - Holliday
-    - Wraith
-    - Grey Talon
     - Mina
     - Apollo
+    - Grey Talon
+    - Wraith
     loses_to:
     - Dynamo
     - Haze
-    - Baba
-    - Vyper
+    - Graves
     - McGinnis
+    - Vyper
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Holliday
-    55%, Wraith 55%, Grey Talon 55%, Mina 54%, Apollo 54%. Worst: Dynamo 44%, Haze
-    44%, Baba 45%, Vyper 46%, McGinnis 47%.'
+    56%, Mina 55%, Apollo 54%, Grey Talon 54%, Wraith 54%. Worst: Dynamo 42%, Haze
+    43%, Graves 45%, McGinnis 46%, Vyper 46%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -700,7 +1067,7 @@ Warden:
   archetypes:
   - gun carry
   - late scaler
-  tier: A
+  tier: B
   trend: falling
   why: Gun carry whose Last Stand still needs T2 lifesteal to frontline and who pays
     a 5.25s stamina cooldown; the flat 6.5s Mid-Boss crystal and removed trailing
@@ -777,19 +1144,19 @@ Warden:
   matchups:
     beats:
     - Grey Talon
-    - Yamato
     - Paradox
+    - Yamato
     - Calico
-    - Venator
+    - Pocket
     loses_to:
     - Violet
     - Apollo
-    - Lady Geist
-    - Dynamo
     - Ivy
+    - Dynamo
+    - Lady Geist
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    60%, Yamato 57%, Paradox 56%, Calico 55%, Venator 53%. Worst: Violet 41%, Apollo
-    44%, Lady Geist 46%, Dynamo 46%, Ivy 47%.'
+    59%, Paradox 56%, Yamato 55%, Calico 54%, Pocket 53%. Worst: Violet 43%, Apollo
+    44%, Ivy 46%, Dynamo 47%, Lady Geist 48%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -799,7 +1166,7 @@ Yamato:
   archetypes:
   - mobile assassin
   - burst caster
-  tier: C
+  tier: B
   trend: falling
   why: Camp-clear on-hit assassin paid by the richer Haunt cycle, but the flat 6.5s
     Mid-Boss crystal and removed trailing Rift resists shrink the objective steal-and-pick
@@ -882,20 +1249,20 @@ Yamato:
       so treat it as situational, not standard.'
   matchups:
     beats:
-    - Silver
     - Venator
-    - Infernus
+    - Silver
     - Pocket
     - Bebop
+    - Vindicta
     loses_to:
     - Dynamo
-    - Apollo
     - Haze
-    - Warden
+    - Apollo
     - Abrams
-  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Silver
-    57%, Venator 54%, Infernus 54%, Pocket 53%, Bebop 53%. Worst: Dynamo 36%, Apollo
-    42%, Haze 42%, Warden 43%, Abrams 45%.'
+    - Warden
+  matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
+    56%, Silver 55%, Pocket 55%, Bebop 54%, Vindicta 54%. Worst: Dynamo 37%, Haze
+    42%, Apollo 42%, Abrams 45%, Warden 45%.'
   confidence: 0.62
   released_on: null
   provisional: false
@@ -1081,17 +1448,16 @@ Mina:
     - Grey Talon
     - Pocket
     - Venator
-    - Abrams
     - Warden
     loses_to:
-    - Apollo
     - Lash
+    - Apollo
     - Violet
-    - Celeste
     - Vyper
+    - Haze
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Grey Talon
-    57%, Pocket 55%, Venator 52%, Abrams 50%, Warden 50%. Worst: Apollo 42%, Lash
-    42%, Violet 44%, Celeste 44%, Vyper 44%.'
+    58%, Pocket 55%, Venator 52%, Warden 50%. Worst: Lash 42%, Apollo 43%, Violet
+    43%, Vyper 44%, Haze 45%.'
   confidence: 0.7
   released_on: null
   provisional: false
@@ -1172,18 +1538,18 @@ Drifter:
     beats:
     - Graves
     - Pocket
-    - Infernus
     - Vindicta
+    - Infernus
     - Paradox
     loses_to:
     - Vyper
-    - Viscous
     - Dynamo
     - Seven
-    - Lash
+    - Viscous
+    - Holliday
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Graves
-    57%, Pocket 56%, Infernus 55%, Vindicta 54%, Paradox 53%. Worst: Vyper 44%, Viscous
-    44%, Dynamo 45%, Seven 45%, Lash 47%.'
+    59%, Pocket 56%, Vindicta 55%, Infernus 55%, Paradox 54%. Worst: Vyper 43%, Dynamo
+    45%, Seven 45%, Viscous 45%, Holliday 46%.'
   confidence: 0.72
   released_on: null
   provisional: false
@@ -1268,16 +1634,16 @@ Venator:
     beats:
     - Wraith
     - Grey Talon
-    - Drifter
+    - Paradox
     loses_to:
     - Violet
     - Dynamo
+    - Graves
     - Calico
     - Lash
-    - Seven
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Wraith
-    59%, Grey Talon 52%, Drifter 51%. Worst: Violet 39%, Dynamo 39%, Calico 42%, Lash
-    43%, Seven 43%.'
+    60%, Grey Talon 51%, Paradox 51%. Worst: Violet 38%, Dynamo 39%, Graves 39%, Calico
+    42%, Lash 43%.'
   confidence: 0.6
   released_on: null
   provisional: false
@@ -1287,7 +1653,7 @@ Billy:
   archetypes:
   - tank/frontline
   - lane bully
-  tier: C
+  tier: B
   trend: rising
   why: "Lane-bully frontline whose Blasted amp lands on every bullet and against barriers,\
     \ and whose early lead converts without the old leader brake \u2014 the Rejuvenator\
@@ -1362,19 +1728,19 @@ Billy:
   matchups:
     beats:
     - Venator
-    - Apollo
+    - Silver
     - Paige
+    - Shiv
     - Drifter
-    - Abrams
     loses_to:
-    - Dynamo
     - Vindicta
-    - Bebop
-    - Seven
     - Holliday
+    - Dynamo
+    - Seven
+    - Bebop
   matchup_notes: 'Measured win rate over 14 days at Ascendant and up. Best: Venator
-    52%, Apollo 51%, Paige 51%, Drifter 51%, Abrams 51%. Worst: Dynamo 42%, Vindicta
-    42%, Bebop 43%, Seven 43%, Holliday 44%.'
+    52%, Silver 51%, Paige 51%, Shiv 51%, Drifter 50%. Worst: Vindicta 42%, Holliday
+    43%, Dynamo 43%, Seven 44%, Bebop 45%.'
   confidence: 0.58
   released_on: null
   provisional: false

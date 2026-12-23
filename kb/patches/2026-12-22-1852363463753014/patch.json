@@ -6,7 +6,7 @@
  "author": "simonne",
  "changes": [
   {
-   "section": "img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png\"",
+   "section": "General",
    "entity_type": "system",
    "entity_id": null,
    "entity_name": "General",
@@ -20,7 +20,7 @@
    "resolved": true
   },
   {
-   "section": "img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png\"",
+   "section": "General",
    "entity_type": "system",
    "entity_id": null,
    "entity_name": "General",
@@ -34,7 +34,7 @@
    "resolved": true
   },
   {
-   "section": "img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png\"",
+   "section": "General",
    "entity_type": "system",
    "entity_id": null,
    "entity_name": "General",
@@ -48,7 +48,7 @@
    "resolved": true
   },
   {
-   "section": "img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png\"",
+   "section": "General",
    "entity_type": "system",
    "entity_id": null,
    "entity_name": "General",
@@ -62,7 +62,7 @@
    "resolved": true
   },
   {
-   "section": "img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/1cd0d600fc4bf4c138db1c85b4d3a93a7aafd4a1.png\"",
+   "section": "General",
    "entity_type": "system",
    "entity_id": null,
    "entity_name": "General",
@@ -71,7 +71,7 @@
    "field": null,
    "old": null,
    "new": null,
-   "raw": "[img src=\"{STEAM_CLAN_LOC_IMAGE}/45164767/85452583e270497603e7b02fe911a7691772a76c.png\"]DEADLOCK HOLIDAY MUSIC NOW AVAILABLE FOR STREAMING In case you missed it, we wanted to give you all something to listen to while exchanging gifts this year. The Deadlock holiday music is now available on streaming services: https://deadlock.lnk.to/holiday  We hope you enjoy, and continue having a great holiday season!",
+   "raw": "DEADLOCK HOLIDAY MUSIC NOW AVAILABLE FOR STREAMING In case you missed it, we wanted to give you all something to listen to while exchanging gifts this year. The Deadlock holiday music is now available on streaming services: https://deadlock.lnk.to/holiday  We hope you enjoy, and continue having a great holiday season!",
    "direction": "rework",
    "resolved": true
   }

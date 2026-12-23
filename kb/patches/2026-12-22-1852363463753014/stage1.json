@@ -1,0 +1,178 @@
+{
+ "systems_changed": [
+  {
+   "system": "Item acquisition and loadout slots",
+   "change_summary": "The Broker opens at 7/14/21/28 minutes in Standard/Ranked, offering one of three free items per tier into four Broker-only slots; players also get one extra active slot. Every gift carries a random single-stat penalty, so the power is real but not a clean core build.",
+   "driving_changes": [
+    "During Standard and Ranked games, The Broker's booth will open at 7 minutes, offering players a selection of one of three Tier 1 items. As the game progresses he will refresh his stock again, offering Tier 2 items at 14 minutes, Tier 3 at 21 minutes, and finally Tier 4 at 28 minutes.",
+    "These gifts from The Broker will slot into four separate Broker-specific item slots. During this period players will temporarily have one more active item slot available.",
+    "Every item also comes with one random penalty to a single stat, and higher tiers cost more."
+   ],
+   "magnitude": "major",
+   "effect_on_play": "Build planning shifts toward timed power spikes and active-item density; players cannot rely on a specific gift, so the event raises variance more than it creates stable builds."
+  },
+  {
+   "system": "Soul economy and redistribution",
+   "change_summary": "Event items add new soul-transfer and comeback channels: Charity Kettle doubles a share of trooper/Haunt souls and pays a poorer teammate, Six Geese A-Laying banks 100 souls/min per teammate, Scrooge's Ledger taxes enemy souls, Secret Santa forces the richest enemy to buy a T3 item, and Naughty List pays 600 souls on a listed kill. These are item-gated and random, not a global income change.",
+   "driving_changes": [
+    "Charity Kettle (vitality, passive): 15% of your trooper and Haunt souls go into a kettle that doubles them. At 500 souls it pays a poorer teammate and you gain 50 permanent max health. [Not in Street Brawl]",
+    "Six Geese A-Laying (spirit, active): Carry an egg per teammate that fills with 100 souls a minute. Hatch them to pay everyone, plus a permanent buff per 80 souls. Until then you deal 12% less damage and honk loudly. [Not in Street Brawl]",
+    "Scrooge's Ledger (weapon, passive): Bullets slowly build debt. When full, the enemy loses 10% bullet resist and you take 15% of the souls they earn for 240s. [Not in Street Brawl]",
+    "Secret Santa (weapon, passive): The richest enemy must buy a Tier 3 item you choose before anything else, and you get it. Until then you deal +30% weapon damage to them. They get a random Tier 3 item back. [Not in Street Brawl. Losing team only]"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Soul leads can be taxed or redistributed, and losing teams get a targeted catch-up lever; because these are random offers with penalties, they add comeback volatility rather than a reliable economy strategy."
+  },
+  {
+   "system": "Objectives and structures",
+   "change_summary": "Snow Day freezes every structure except Patrons for 7s (one per team), and Home for Christmas adds a base teleport channel; structure timing and base access gain new event-only levers. The freeze changes resistances as well as disabling structures, so it can swing objective races.",
+   "driving_changes": [
+    "Snow Day (spirit, active): Freezes every structure on the map except Patrons for 7s. They can't act, but their resistances change too. [One per team]",
+    "Home for Christmas (vitality, active): Stand still to teleport to base. Damage from enemy heroes restarts the channel. Also +30% zipline speed. [Not in Street Brawl]"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Teams can time a structure freeze to force or deny an objective push, and base teleports shorten defense rotations; one-per-team caps the abuse."
+  },
+  {
+   "system": "Movement, slows and crowd control",
+   "change_summary": "Event items add broad anti-CC and repositioning tools: Snow Boots gives 60% slow resist and 70% resistance to knockbacks/knock-ups/pulls, Dash Away All removes stamina cost for jumps/dashes, Gift Exchange swaps allies, and Christmas Snare/North Wind/Rolling Snowball add new control. Slows and forced movement become less deterministic.",
+   "driving_changes": [
+    "Snow Boots (vitality, passive): 60% slow resist, 15% status resist and 70% resistance to knockbacks, knock-ups and pulls.",
+    "Dash Away All (vitality, active): For 5s you and allies within 15m dash 25% faster, and jumps and dashes cost no stamina.",
+    "Christmas Snare (spirit, active): Tangles the first enemy hero hit, and a second one nearby, for 3.5s: 150 spirit damage, a 7m leash and no movement abilities.",
+    "North Wind (spirit, active): Blow a 30m wind cone for 12s. Moving against it is 60% slower, moving with it 40% faster, for both teams. 50% of enemy bullets in it are blown away. [One per team]"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Fights gain more repositioning and CC counterplay; heroes that rely on slows or knockups face more resistance, while mobile and initiator kits get new engage/disengage tools."
+  },
+  {
+   "system": "Melee and parry",
+   "change_summary": "Return To Sender reflects bullets while heavy melee/parry and extends parry hold to 1.75s; Boxing Day and Snow Shovel add heavy-melee rewards; Warm Mittens turns ally melee into a barrier/fire-rate buff. Parry and heavy melee gain new reward and reflection lines.",
+   "driving_changes": [
+    "Return To Sender (vitality, passive): Bullets are reflected for 80% damage while you heavy melee or parry. You can hold your parry for up to 1.75s.",
+    "Boxing Day (weapon, passive): Heavy melee knocks a present out of an enemy hero worth 100 of their souls and +5% permanent melee damage. If they parry, you drop it instead.",
+    "Snow Shovel (weapon, passive): Heavy melee also throws snow up to 14m for 70% of its damage and a 30% slow. A parried snow hit doesn't stun you.",
+    "Warm Mittens (vitality, passive): Melee an ally to give them a 400 barrier and +20% fire rate for 12s and to free them from slows. Heavy melee gives 50% more."
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Parry and heavy melee become more valuable as both defensive and utility tools; players must re-check melee timings and parry windows when these offers appear."
+  },
+  {
+   "system": "Reload and alt-fire",
+   "change_summary": "Stocking Stuffer banks bonus rounds on kills for the next reload, and Two Turtle Doves replaces zoom/alt-fire with slower seeking shots. Gun users gain event-only ways to alter reload and alt-fire patterns.",
+   "driving_changes": [
+    "Stocking Stuffer (weapon, passive): Kills add bonus rounds to your next reload, and they deal +50% weapon damage. Reloading early loses them.",
+    "Two Turtle Doves (weapon, passive): Replaces your zoom and alt-fire with slower, stronger shots that release two seeking doves. Each deals 40% weapon damage and slows by 25%."
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Kill streaks can bank bonus rounds and alt-fire/zoom can be replaced; gun users must adapt reload and aim patterns when offered."
+  },
+  {
+   "system": "Map, jungle and breakables",
+   "change_summary": "Christmas Morning raises crate/statue drop likelihood and rewards drops with healing/move speed; No Peeking hides a present for permanent buffs; Ghost of Christmas Yet To Come marks map quarters for a delayed kill. Breakable farming and map-area control gain event-only value.",
+   "driving_changes": [
+    "Christmas Morning (vitality, passive): Crates and statues are more likely to drop something. Each drop heals you for 40 and gives +3 m/s move speed. Also +4 m/s sprint. [Not in Street Brawl]",
+    "No Peeking (vitality, passive): Hide a present at a marked spot. If no enemy breaks it within 120s, you get 2 of every permanent buff. [Not in Street Brawl]",
+    "Ghost of Christmas Yet To Come (weapon, active): Marks 3 of the map's 4 quarters for one enemy hero. If they stand in a marked quarter after 120s, they die. In marked quarters they can't heal and have -20% bullet resist. [Not in Street Brawl]"
+   ],
+   "magnitude": "moderate",
+   "effect_on_play": "Crate/statue routes and hidden-objective spots become worth contesting, and quarter-marking creates area denial; the value is tied to random offers, not a permanent map change."
+  },
+  {
+   "system": "Vision and information",
+   "change_summary": "Sleigh Bell reveals a marked hero through walls, Naughty List gives through-wall vision on listed killers, and Jack-in-the-Box reveals its target. Ambush and stealth become less safe when these offers are present.",
+   "driving_changes": [
+    "Sleigh Bell (weapon, passive): 3 headshots within 8s mark an enemy hero: revealed through walls for 8s and taking 5 spirit damage per meter moved.",
+    "Naughty List (weapon, passive): Enemies who kill you or a nearby ally are listed for 180s. You deal +80% weapon damage to them, see them through walls nearby, and get 600 souls when they die. [Not in Street Brawl]",
+    "Jack-in-the-Box (spirit, active): Throw a trap that lasts 80s. It deals 120 spirit damage, knocks up for 1s, then reveals the target with -15% spirit resist for 10s."
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Tracking and reveal tools make flanking and stealth less reliable; the effect is conditional on drawing the item and landing its trigger."
+  },
+  {
+   "system": "Death and respawn",
+   "change_summary": "Snow Angel speeds respawn by 15% and heals nearby allies on death; Christmas Miracle delays death for 2s and resets an ability; Mistletoe can save both linked heroes at 20% health. Death timers and death value become event-modifiable.",
+   "driving_changes": [
+    "Snow Angel (vitality, passive): When you die, allies within 30m of the spot get 100 health regen for 16s. You also respawn 15% faster.",
+    "Christmas Miracle (vitality, passive): When you would die, you can't die for 2s, heal 15% of max health and reset one random ability. 90s cooldown.",
+    "Mistletoe (vitality, active): Link with an ally for 13s: each of you heals when the other does. If one would die while close, you both survive at 20% health instead."
+   ],
+   "magnitude": "minor",
+   "effect_on_play": "Death can be delayed or made less costly, so all-in dives and trades carry more variance; cooldowns and random offers keep it from being a stable respawn strategy."
+  }
+ ],
+ "tempo_shift": {
+  "direction": "neutral",
+  "confidence": 0.55,
+  "why": "No base soul income, objective bounty, respawn timer or map layout changed; the Broker adds fixed-clock free items and an extra active slot, plus item-gated soul transfers and structure freezes. Those add volatility and some comeback/anti-snowball tools, but not a durable tempo or scaling lever."
+ },
+ "archetype_effects": [
+  {
+   "archetype": "gun carry",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Free weapon items at 7/14/21/28 and the extra active slot add power, but random single-stat penalties prevent a guaranteed core slot."
+  },
+  {
+   "archetype": "spirit carry",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Spirit gifts and active-slot expansion (Advent Calendar, Santa's Workshop, Ghost of Christmas Present) add scaling options, but offers are random and penalized."
+  },
+  {
+   "archetype": "burst caster",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Extra active slot plus Jack-in-the-Box, Icicle Drop, Christmas Snare and Krampusnacht add burst/CC tools from 7-21 minutes."
+  },
+  {
+   "archetype": "tank/frontline",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Vitality gifts (Snow Boots, Spiked Eggnog, Christmas Miracle, Ugly Sweater, Santa's Suit) add survivability and anti-CC in the mid/late game."
+  },
+  {
+   "archetype": "lane bully",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Tier 1 gifts open at 7 minutes (Christmas Cracker, Lump of Coal, Icicle Rounds) can extend lane pressure, but only one random offer is available."
+  },
+  {
+   "archetype": "late scaler",
+   "direction": "neutral",
+   "magnitude": "minor",
+   "why": "Tier 4 gifts at 28 minutes and Letter to Santa/Stroke of Midnight help, but random offers and penalties make them unreliable and many games end before 28."
+  },
+  {
+   "archetype": "mobile assassin",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Gingerbread Man, Dash Away All, Gift Exchange, Candy Cane Hook and Ghost of Christmas Past add chase/escape tools; the extra active slot supports them."
+  },
+  {
+   "archetype": "support/healer",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Charity Kettle, Jolly Old Elf, Warm Mittens, Mistletoe, Gift of the Magi and Yule Log add healing/ally buffs and soul redistribution."
+  },
+  {
+   "archetype": "split pusher",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Snow Day can freeze structures for a push window and Home for Christmas/Santa's Sleigh improve rotations, but both are random offers."
+  },
+  {
+   "archetype": "initiator",
+   "direction": "up",
+   "magnitude": "moderate",
+   "why": "Christmas Snare, Krampusnacht, Rolling Snowball, Ugly Sweater and Shake The Globe add engage/CC tools; the extra active slot raises access."
+  },
+  {
+   "archetype": "poke/siege",
+   "direction": "up",
+   "magnitude": "minor",
+   "why": "Wish You Were Here rewards >18m spirit damage and Sleigh Bell/Icicle Drop/Star of Wonder add ranged pressure, but only when offered."
+  }
+ ],
+ "intent_read": "Valve is using a temporary holiday event to inject free, random, penalized items and an extra active slot, creating short-term build variety and active-item experimentation without touching base economy or hero numbers. The catch (random stat penalties, one-of-three offers, one-per-team caps) is the balancing valve."
+}

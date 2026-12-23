@@ -1,84 +1,159 @@
 {
- "patch_size": "hotfix",
- "size_why": "Five changes total, one of them an image, with no main-mode systems, item or hero notes: this is a holiday-timed hotfix stacked on the 12-19 Street Brawl hotfix, not a meta event. Change count alone would not decide it, but there is no economy, objective or item lever here to move ranked.",
- "headline": "Ranked does not move this week — the 11-30 tempo plan still decides games, so play the map, not the patch.",
+ "patch_size": "significant",
+ "size_why": "Sixty-seven free items plus an extra active slot change Standard and Ranked decisions from 7 minutes on, but the event is temporary and offers are random with stat penalties, so no durable tier shift follows.",
+ "headline": "The temporary Broker event adds a free random item at 7/14/21/28 minutes and one extra active slot, so plan around the spike, not a specific item.",
  "meta_thesis": {
-  "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix: early kills and nearby objective bounties reward lane pressure, a lead can press Rift without trailing resists, and teams behind capture faster.",
-  "new": "Nothing in the main mode moved, so the same plan holds: trade for the first kill, convert the lead into a Rift capture, and if you fall 20% behind, capture rather than contest farm. The only new variable is the calendar — a holiday-timed drop with five changes and no ranked notes.",
+  "previous": "Ranked was unchanged by the 12-19 Street Brawl hotfix; the 11-30 tempo thesis holds because no main-game lever moved.",
+  "new": "While the Broker event runs, every Standard and Ranked game gains a fixed-clock free item at 7/14/21/28 minutes and one extra active slot, so mid-game power spikes and active-item density matter more; random offers and stat penalties keep it from being a stable build.",
   "relationship": "continuation",
-  "why": "The 11-26 first-kill bonus and shorter orb range, the 11-29 Haunt income and nearby bounty share, and the 11-30 removal of trailing Rift resists are all untouched. With no item or hero notes there is no counterweight pulling against the tempo read."
+  "why": "No base soul income, objective bounty, respawn timer or hero number moved; the event overlays volatility and comeback tools (Charity Kettle, Secret Santa) on the existing tempo thesis.",
+  "plays": [
+   {
+    "title": "Take the 7-minute offer before you commit",
+    "advice": "At 7 min, check the three T1 offers and the random stat penalty before buying; the extra active slot lets you hold an active you'd otherwise skip."
+   },
+   {
+    "title": "Don't rebuild your core around a gift",
+    "advice": "Keep core slots (e.g. Refresher/Unstoppable on Dynamo, Melee Lifesteal on Abrams); Broker items are one-of-three random offers with a stat penalty, so treat them as a bonus."
+   },
+   {
+    "title": "Use Snow Day to create a push window",
+    "advice": "If offered at 7 min, Snow Day freezes every structure except Patrons for 7s (one per team); use it to force or deny a push, not as a guaranteed take."
+   }
+  ]
  },
  "winners": [
   {
-   "hero": "Calico",
-   "why": "No direct change; the tempo meta (175 first-kill souls, faster Rift capture when behind) is untouched, and Calico is the archetype that turns early skirmishes into map pressure.",
+   "hero": "Dynamo",
+   "why": "The extra active slot directly supports his Refresher/Unstoppable active spine, and initiator/support offers (Jack-in-the-Box, Christmas Snare, Jolly Old Elf) fit his setup.",
    "indirect": true
   },
   {
-   "hero": "Holliday",
-   "why": "Lane bully with a measured 30-day Ascendant+ win over Mo & Krill; the 11-26 lower starting HP and shorter orb range still favor her poke.",
+   "hero": "Abrams",
+   "why": "Return To Sender (80% bullet reflect while heavy melee/parry, 1.75s parry hold) and Boxing Day/Snow Shovel reward his heavy-melee brawl.",
    "indirect": true
   },
   {
-   "hero": "Ivy",
-   "why": "Measured winner against Mo & Krill and a strong objective/split-push profile; the 11-29 trooper siege scaling and nearby bounty share still reward her map play.",
+   "hero": "Apollo",
+   "why": "Return To Sender directly upgrades his Riposte parry, and initiator actives (Christmas Snare, Krampusnacht) add engage tools.",
    "indirect": true
   },
   {
-   "hero": "Yamato",
-   "why": "Measured winner against Mo & Krill; her skirmish tempo and Rift-contest tools are unchanged by this patch.",
+   "hero": "Baba",
+   "why": "Already S-tier; Snow Boots' slow/knock-up resist and spirit actives (Jack-in-the-Box, Icicle Drop, Christmas Snare) add to her AoE hex and regen brawl.",
+   "indirect": true
+  },
+  {
+   "hero": "Lash",
+   "why": "Initiator/mobile tools (Jack-in-the-Box, Christmas Snare, Rolling Snowball) plus the extra active slot add to his engage.",
    "indirect": true
   }
  ],
  "losers": [
   {
-   "hero": "Haze",
-   "why": "Rated too high: T4 gun items are still weak and Venator is the better pick in the farm-carry slot, and no item change here closes that gap.",
+   "hero": "Paige",
+   "why": "Snow Boots (60% slow resist, 70% knock-up/pull resist) blunts her Slowing Hex/Knockdown lockdown, and her assassin counters get mobility tools.",
+   "indirect": true
+  },
+  {
+   "hero": "The Doorman",
+   "why": "Snow Boots blunts his Bell/CC setup, and his dive counters (Yamato, Lash, Apollo, Holliday) get the event's mobility tools.",
+   "indirect": true
+  },
+  {
+   "hero": "Mina",
+   "why": "Christmas Miracle and Mistletoe delay death, blunting her one-rotation burst, while tank counters get survivability offers.",
    "indirect": true
   },
   {
    "hero": "Vindicta",
-   "why": "Flyer: Silver's Weighted Bola grounding and the air-drag slow interaction are unchanged, so the anti-air pressure that made S tier doubtful still applies.",
-   "indirect": true
-  },
-  {
-   "hero": "Mo & Krill",
-   "why": "Measured 30-day Ascendant+ data has Mo & Krill losing to Holliday, Ivy, Yamato and Vyper; nothing in this patch changes those matchups.",
+   "why": "Snow Boots blunts slow-based poke follow-up, and her random poke offers (Wish You Were Here, Sleigh Bell) are minor.",
    "indirect": true
   }
  ],
  "non_obvious_calls": [
   {
-   "claim": "The patch title reads like a content drop, but five changes with one image and no main-mode notes means ranked is untouched — treat it as a hotfix, not an event.",
-   "why": "A content update would carry map, objective or hero notes; none are present, so the tier list should not move on this patch alone.",
+   "claim": "The extra active slot is the real structural buff, not the random items: it raises active-item density for heroes already on Refresher/Unstoppable/Warp Stone (Dynamo, Paige, Silver) and is guaranteed.",
+   "why": "The slot is always granted during the event, while each gift is one of three random offers with a stat penalty.",
    "confidence": 0.7
   },
   {
-   "claim": "Haze stays overrated relative to Venator in the gun-carry slot.",
-   "why": "The weakness is T4 gun item quality, and this patch touches no items, so the reason she is rated too high persists.",
+   "claim": "Return To Sender is a targeted buff to parry-heavy melee heroes (Abrams, Apollo, Calico, Drifter, Billy), not a general defensive item.",
+   "why": "It reflects 80% bullet damage only while heavy melee or parry and extends parry hold to 1.75s.",
+   "confidence": 0.65
+  },
+  {
+   "claim": "Snow Boots is the sleeper defensive offer: at Tier 1 (7 min) its 60% slow resist and 70% knockback/knock-up/pull resist blunt lockdown heroes more than any damage item.",
+   "why": "It arrives at the first Broker refresh and directly counters the slows and pulls that Paige, The Doorman and Vindicta rely on.",
    "confidence": 0.6
   },
   {
-   "claim": "Vindicta's S-tier case stays doubtful even with no direct nerf.",
-   "why": "Cross-hero anti-air (Weighted Bola grounding) and the air-drag slow interaction are unchanged, so flyers keep paying the same tax.",
-   "confidence": 0.55
-  },
-  {
-   "claim": "Calico is the quiet beneficiary of a patch that changes nothing.",
-   "why": "The tempo systems she exploits — first-kill souls, faster capture when behind, no trailing Rift resists — are all still live.",
-   "confidence": 0.5
+   "claim": "The event's soul items (Charity Kettle, Six Geese A-Laying, Scrooge's Ledger, Secret Santa) add comeback volatility but do not change the 11-30 economy thesis.",
+   "why": "They are random, item-gated offers with stat penalties, not a global income or bounty change.",
+   "confidence": 0.6
   }
  ],
  "uncertainties": [
-  "The five changes are not itemized in the notes I was given, so I cannot fully rule out a main-mode tweak hiding among them; my 'ranked unchanged' read is 0.7, not 1.0.",
-  "Whether the holiday timing brings a limited-time mode that splits the queue and distorts pick and win rates for the first week.",
-  "Whether any of the 12-19 Street Brawl item reworks leak into ranked through shared item code."
+  "Whether the event ends before the next patch; if it ends, all event-driven reads revert.",
+  "How often each of the three offers appears and how large the random stat penalties are in practice (e.g. about 60 health or 6% weapon damage at Tier 1).",
+  "Whether the extra active slot measurably shifts ranked pick rates for active-item-heavy heroes in the first week.",
+  "Whether Snow Day's resistance change makes the structure freeze a net buff or a risk for the team that casts it."
  ],
  "what_to_watch": [
-  "Contested versus uncontested Rift captures by net worth deficit — the 11-30 change is the load-bearing assumption of this thesis.",
-  "Crystal steals by the leading team at the Mid-Boss kill, to confirm the 6.5s drop timer is being guarded.",
-  "Ranked population and pick-rate churn over the holiday week; a queue split would muddy any apparent tier movement.",
-  "Warden after the Last Stand nerfs and Graves across comparable ranks."
+  "Pick and win rate of active-item-heavy heroes (Dynamo, Paige, Silver) during the event window versus before.",
+  "Whether teams contest Rift and other objectives differently when Snow Day is offered.",
+  "Whether the soul-transfer items (Charity Kettle, Secret Santa) show a measurable comeback effect in close games.",
+  "Whether the Broker ends around Christmas and whether the weekend encore happens."
  ],
- "biggest_changes": []
+ "biggest_changes": [
+  {
+   "kind": "system",
+   "subject": "Item acquisition and loadout slots",
+   "title": "Free timed items and an extra active slot",
+   "why": "The Broker opens at 7/14/21/28 minutes with one of three free items per tier and grants one extra active slot.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Snow Boots",
+   "title": "Tier 1 anti-CC boots at 7 minutes",
+   "why": "60% slow resist and 70% resistance to knockbacks, knock-ups and pulls.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Return To Sender",
+   "title": "Parry reflects bullets at 14 minutes",
+   "why": "Reflects 80% bullet damage while heavy melee or parry and holds parry up to 1.75s.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Snow Day",
+   "title": "Freeze all structures for 7 seconds",
+   "why": "Freezes every structure except Patrons for 7s, one per team, and their resistances change too.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Christmas Snare",
+   "title": "Tangle two heroes for 3.5 seconds",
+   "why": "3.5s tangle with a 7m leash and no movement abilities, plus 150 spirit damage.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Spiked Eggnog",
+   "title": "35% bullet and spirit resist for 10s",
+   "why": "10s of +35% bullet and spirit resist and +35 health regen, at the cost of worse aim.",
+   "effect": "up"
+  },
+  {
+   "kind": "item",
+   "subject": "Christmas Miracle",
+   "title": "Cheat death for 2 seconds at 21 minutes",
+   "why": "When you would die, you can't die for 2s, heal 15% max health and reset one random ability, 90s cooldown.",
+   "effect": "up"
+  }
+ ]
 }

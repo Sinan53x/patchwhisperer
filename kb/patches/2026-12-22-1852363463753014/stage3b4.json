@@ -1,0 +1,190 @@
+{
+ "heroes": [
+  {
+   "hero": "Silver",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and free random items at 7/14/21/28 min, fitting her active-heavy utility shell (Cold Front, Slowing Hex, Unstoppable).",
+    "Tier 1 Snow Boots (60% slow resist, 70% knockback/knock-up/pull resist) blunts the kiting and CC that counter her frontline.",
+    "Tier 2 Return To Sender reflects bullets while heavy melee/parry and extends parry hold to 1.75s, rewarding her Melee Lifesteal/Stalker heavy-melee route.",
+    "Random single-stat penalties and one-of-three offers keep this from being a reliable core build."
+   ],
+   "build_changes": [
+    "Use the extra active slot for a second defensive active (e.g. Cold Front/Slowing Hex) rather than a new core; treat Broker items as a temporary spike, not a build foundation."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Temporary Broker gifts add an active slot and anti-CC tools to her frontline; still a B-tier stat-check.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Celeste",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add burst/CC options to her spirit shell.",
+    "Tier 1 Snow Boots' 60% slow resist and 70% knock-up/pull resist partly offsets the slows and air drag that tax her flying kit.",
+    "Random penalties and one-of-three offers mean she cannot plan around a specific item."
+   ],
+   "build_changes": [
+    "Use the extra active slot for a spirit active (e.g. Icicle Drop/Christmas Snare) only when offered; keep Spirit Lifesteal/Torment Pulse as the stable sustain core."
+   ],
+   "tier_before": "C",
+   "tier_after": "C",
+   "one_liner": "Broker's extra active slot and spirit actives help her burst, but random offers and her late-scaling problem remain.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Rat King",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and free vitality items (Snow Boots at 7, Spiked Eggnog at 14, Christmas Miracle at 21) that suit his frontline brawling.",
+    "Tier 2 Boxing Day and Snow Shovel reward heavy melee, which his Tough Crate route already uses.",
+    "Random single-stat penalties and one-of-three offers keep the gain volatile."
+   ],
+   "build_changes": [
+    "Keep Monster Rounds/HVR/Opening Rounds as the stable lane core; use the extra active slot for a defensive active only if offered."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Broker's free vitality and heavy-melee gifts reinforce his frontline, but random penalties cap the gain.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Baba",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add to her AoE hex/silence kit.",
+    "Tier 1 Snow Boots' slow/knock-up resistance and Tier 2 Return To Sender's parry reflect support her heavy-melee, regen-wall brawling.",
+    "Random penalties and one-of-three offers mean no guaranteed item."
+   ],
+   "build_changes": [
+    "Keep Extra Charge/Extra Regen/Mystic Regeneration as the stable core; treat Broker spirit actives as temporary fight tools, not replacements."
+   ],
+   "tier_before": "S",
+   "tier_after": "S",
+   "one_liner": "Top-tier Baba gets more active and anti-CC options from the temporary Broker event; still S.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Solomon",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) that fit his cooldown/zone-control shell.",
+    "Tier 2 Santa's Workshop gives spirit and 25% faster active cooldowns, directly supporting his Superior/Compress Cooldown loop.",
+    "Random penalties and one-of-three offers keep the gain unreliable; the KB read is low-confidence."
+   ],
+   "build_changes": [
+    "If Santa's Workshop is offered, lean into active-item cooldown spam; otherwise keep the spirit cooldown core unchanged."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's extra active slot and Santa's Workshop help his cooldown zone control, but offers are random.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Deadman Danny",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.5,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) add dive/burst tools to his mark-burst shell.",
+    "Tier 1 Snow Boots' slow resist helps a flyer against the slows that tax his jetpack, but Silver's grounding is unchanged.",
+    "Random penalties and one-of-three offers keep the gain volatile."
+   ],
+   "build_changes": [
+    "Keep HVR/Extra Spirit/Mystic Burst as the stable core; use the extra active slot for a spirit active only when offered."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's extra active slot and spirit actives help his dive burst, but random offers and Silver's grounding remain.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Violet",
+   "in_notes": false,
+   "direction": "neutral",
+   "magnitude": "minor",
+   "confidence": 0.45,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event's extra active slot and spirit actives (Jack-in-the-Box at 7, Icicle Drop at 14, Christmas Snare at 21) fit her zone-control shell.",
+    "Tier 2 Santa's Workshop's spirit and 25% faster active cooldowns support her cooldown-gated kit.",
+    "The same event gives dive assassins more mobility tools (Gingerbread Man at 7, Dash Away All at 14, Ghost of Christmas Past at 28), worsening her no-escape problem.",
+    "Random penalties and one-of-three offers keep both sides volatile."
+   ],
+   "build_changes": [
+    "Keep Superior Cooldown/Boundless Spirit as the stable core; if offered, Santa's Workshop is the best fit for her active/cooldown loop."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's active-slot and cooldown gifts help Violet's zone, but extra mobility for divers cuts both ways.",
+   "verdict": "watch",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  },
+  {
+   "hero": "Nurse Harrow",
+   "in_notes": false,
+   "direction": "up",
+   "magnitude": "minor",
+   "confidence": 0.55,
+   "direct_reasons": [],
+   "indirect_reasons": [
+    "Temporary Broker event adds an extra active slot and free weapon items (Hand Warmers at 7, Yule Log at 14) that suit her close-range mag-dump.",
+    "Tier 1 Snow Boots' slow/knock-up resistance and Tier 3 Warm Mittens' ally barrier/fire-rate support her support-healer role.",
+    "Random penalties and one-of-three offers keep the gain unreliable."
+   ],
+   "build_changes": [
+    "Keep Titanic Magazine/Extra Regen as the stable core; use the extra active slot for a defensive/support active only when offered."
+   ],
+   "tier_before": "B",
+   "tier_after": "B",
+   "one_liner": "Broker's extra active slot and weapon/support gifts help her mag-dump, but random offers limit the gain.",
+   "verdict": "keep",
+   "rows": [],
+   "change_kind": "none",
+   "change_size": "none"
+  }
+ ]
+}
