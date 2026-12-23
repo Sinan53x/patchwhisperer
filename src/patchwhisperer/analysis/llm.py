@@ -20,6 +20,9 @@ def load_prompt(name: str) -> str:
 
 def render_prompt(name: str, **values: str) -> str:
     text = load_prompt(name)
+    unfilled = set(re.findall(r"\{\{(\w+)\}\}", text)) - values.keys()
+    if unfilled:
+        raise ValueError(f"prompt {name!r} has no value for {sorted(unfilled)}")
     for key, value in values.items():
         text = text.replace("{{" + key + "}}", str(value))
     return text

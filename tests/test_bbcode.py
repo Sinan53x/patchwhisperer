@@ -55,3 +55,9 @@ def test_image_tags_are_not_sections_or_text():
     assert {section for section, _ in lines} == {"General"}
     assert not any("[img" in line for _, line in lines)
     assert any("67 new festive items" in line for _, line in lines)
+
+
+def test_unpadded_bracket_header_is_still_a_section():
+    assert bbcode_to_lines("[p][Street Brawl][/p][p]- Abrams: x[/p]") == [
+        ("Street Brawl", "Abrams: x")
+    ]

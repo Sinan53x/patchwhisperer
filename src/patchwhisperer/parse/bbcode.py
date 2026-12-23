@@ -1,6 +1,6 @@
 import re
 
-_TAG_RE = re.compile(r"\[/?[a-zA-Z][a-zA-Z0-9*]*(?:=[^\]]*)?\]")
+_TAG_RE = re.compile(r"\[/?[a-zA-Z][a-zA-Z0-9*]*(?:=[^\]]*|\s[^\]]*=[^\]]*)?\]")
 _HEADER_RE = re.compile(r"^\[\s*(?P<section>.+?)\s*\]$")
 _LABEL_HEADER_RE = re.compile(r"^(?P<section>[A-Z][A-Za-z &]{2,30}):$")
 
