@@ -1187,6 +1187,7 @@ a.big-card { transition: background-color 150ms ease, box-shadow 150ms ease, tra
 
 /* event items and notes without analysis */
 
+#notes .reasons li { overflow-wrap: anywhere; }
 .notes-warning { margin-bottom: 14px; color: var(--accent); font-size: 14px; }
 .event-rules { max-width: 60em; margin-top: 14px; }
 .event-tier + .event-tier { margin-top: 10px; }
