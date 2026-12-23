@@ -15,6 +15,7 @@ from patchwhisperer.analysis.schemas import (
     SeasonBundle,
 )
 from patchwhisperer.analysis.tiers import load_tiers
+from patchwhisperer.kb.store import load_event
 from patchwhisperer.parse.models import Patch
 from patchwhisperer.site.art import DEFAULT_CACHE_DIR, SiteArt
 from patchwhisperer.site.page import (
@@ -239,7 +240,12 @@ def build_site(
         for patch_dir, analysis, patch in dated:
             reset_on = _reset_on(patch, season_starts, today)
             page = build_page_model(
-                analysis, patch, art, load_tiers(patch_dir), reset_on=reset_on
+                analysis,
+                patch,
+                art,
+                load_tiers(patch_dir),
+                reset_on=reset_on,
+                event=load_event(patch_dir),
             )
             dest = out / "patches" / patch_dir.name
             dest.mkdir(parents=True, exist_ok=True)
@@ -261,6 +267,7 @@ def build_site(
             art,
             load_tiers(latest_dir),
             reset_on=_reset_on(latest_patch, season_starts, today),
+            event=load_event(latest_dir),
         )
         (out / "index.html").write_text(
             patch_tpl.render(

@@ -33,6 +33,7 @@ Produce the post-patch knowledge base state. This KB is read by the analyst on t
 1. **meta.md**: rewrite the whole document in this structure (markdown, <= 550 words):
    - `# Meta state` line with `Last patch: {{patch_title}} ({{patch_date}})`
    - `## Thesis` — 2-4 sentences on when and how games are won. Carry forward a strategic conclusion only while its supporting mechanics or measured results still hold. Keep tactical inferences separate from rule changes. Omit creator opinions and attributions. When a change is partially reverted, update only the affected mechanic.
+   - Keep a time-limited event out of the thesis. Give it one bullet under Economy and systems with its start and expected end, and one under Watchlist to confirm when it ends.
    - `## Economy and systems` — bullets describing the current state of comeback, bounties, objectives, respawn, movement/slows, in present tense with current numbers where known.
    - `## Map` — current map state in present tense: lanes/districts, objectives with timings and values where known, farm sources (Haunt tiers, crates/boxes, Sinner's Sacrifice variants, Buff Containers), pickups (Healing Snacks, Steam Vents), side asymmetry, key routes. Keep it when nothing changed.
    - `## Archetype standing` — one bullet per archetype in play: up/down/stable and why.

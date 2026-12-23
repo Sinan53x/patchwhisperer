@@ -5,6 +5,7 @@ from pathlib import Path
 
 import yaml
 
+from patchwhisperer.kb.schema import PatchEvent
 from patchwhisperer.kb.store import KBStore
 from patchwhisperer.parse.models import Change, EntityType, Patch
 
@@ -21,6 +22,20 @@ def format_changes(changes: list[Change]) -> str:
             ability = f"{c.ability}: " if c.ability else ""
             out.append(f"  - [{c.direction.value}] {ability}{c.raw}")
     return "\n".join(out)
+
+
+def format_event(event: PatchEvent | None) -> str:
+    if event is None:
+        return "(none)"
+    lines = [f"{event.name}. {event.when}", *(f"- {r}" for r in event.rules)]
+    for tier, opens in sorted(event.opens.items()):
+        lines.append(f"Tier {tier} (from {opens}):")
+        for it in event.items:
+            if it.tier == tier:
+                kind = "active" if it.active else "passive"
+                limit = f" [{it.limit}]" if it.limit else ""
+                lines.append(f"  - {it.name} ({it.slot}, {kind}): {it.effect}{limit}")
+    return "\n".join(lines)
 
 
 def system_changes(patch: Patch) -> list[Change]:

@@ -42,6 +42,28 @@ class HeroState(BaseModel):
     provisional: bool = False
 
 
+class EventItem(BaseModel):
+    name: str
+    class_name: str
+    tier: int
+    slot: Literal["weapon", "vitality", "spirit"]
+    active: bool
+    effect: str
+    limit: str = ""
+
+
+class PatchEvent(BaseModel):
+    """A time-limited event, kept beside its patch and out of items.yaml so its
+    items never pass for permanent shop items."""
+
+    name: str
+    when: str
+    rules: list[str]
+    opens: dict[int, str]
+    note: str = ""
+    items: list[EventItem]
+
+
 class ItemState(BaseModel):
     model_config = ConfigDict(validate_assignment=True)
 

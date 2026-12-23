@@ -1,0 +1,569 @@
+{
+ "name": "The Broker's holiday gifts",
+ "when": "Live since December 22. Valve says it ends around Christmas, with a possible weekend encore.",
+ "rules": [
+  "In Standard and Ranked, the Broker offers one of three items at 7, 14, 21 and 28 minutes, one tier higher each time. In Brawl you get an extra pick each round.",
+  "The items cost no souls and go into four separate Broker slots. You also get one extra active item slot during the event.",
+  "Every item also comes with a random stat penalty, such as less health, fire rate or move speed. It grows with the tier: -60 health at Tier 1, -150 at Tier 4."
+ ],
+ "opens": {
+  "1": "7 min",
+  "2": "14 min",
+  "3": "21 min",
+  "4": "28 min"
+ },
+ "note": "Item stats come from game data, not Valve's post, and can change with hotfixes. Checked December 23.",
+ "items": [
+  {
+   "name": "Christmas Cracker",
+   "class_name": "upgrade_christmas_cracker",
+   "tier": 1,
+   "slot": "weapon",
+   "active": false,
+   "effect": "When you and an ally shoot the same enemy hero within 2s, they take 125 spirit damage and you both get +25% fire rate and infinite ammo for 4s. 12s cooldown."
+  },
+  {
+   "name": "Hand Warmers",
+   "class_name": "upgrade_hand_warmers",
+   "tier": 1,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Your fire rate can't be slowed, and it ramps up to +25% after 2s of continuous fire."
+  },
+  {
+   "name": "Icicle Rounds",
+   "class_name": "upgrade_icicle_rounds",
+   "tier": 1,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Every 5s your next bullet pierces enemies for 75 extra spirit damage and a 25% slow. Also +12% weapon damage."
+  },
+  {
+   "name": "Lump of Coal",
+   "class_name": "upgrade_lump_of_coal",
+   "tier": 1,
+   "slot": "weapon",
+   "active": true,
+   "effect": "Throw coal at an enemy hero: weapon damage, -10% bullet resist for 10s, and one random ability and one item get extra cooldown."
+  },
+  {
+   "name": "Stocking Stuffer",
+   "class_name": "upgrade_stocking_stuffer",
+   "tier": 1,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Kills add bonus rounds to your next reload, and they deal +50% weapon damage. Reloading early loses them."
+  },
+  {
+   "name": "Charity Kettle",
+   "class_name": "upgrade_charity_kettle",
+   "tier": 1,
+   "slot": "vitality",
+   "active": false,
+   "effect": "15% of your trooper and Haunt souls go into a kettle that doubles them. At 500 souls it pays a poorer teammate and you gain 50 permanent max health.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Gingerbread Man",
+   "class_name": "upgrade_gingerbread_man",
+   "tier": 1,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Taking damage from an enemy hero gives you +3 m/s move speed and faster stamina recovery for 3s."
+  },
+  {
+   "name": "No Peeking",
+   "class_name": "upgrade_no_peeking",
+   "tier": 1,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Hide a present at a marked spot. If no enemy breaks it within 120s, you get 2 of every permanent buff.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Snow Boots",
+   "class_name": "upgrade_snow_boots",
+   "tier": 1,
+   "slot": "vitality",
+   "active": false,
+   "effect": "60% slow resist, 15% status resist and 70% resistance to knockbacks, knock-ups and pulls."
+  },
+  {
+   "name": "Jack-in-the-Box",
+   "class_name": "upgrade_jack_in_the_box",
+   "tier": 1,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Throw a trap that lasts 80s. It deals 120 spirit damage, knocks up for 1s, then reveals the target with -15% spirit resist for 10s."
+  },
+  {
+   "name": "Peppermint",
+   "class_name": "upgrade_peppermint",
+   "tier": 1,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Ability damage steals 1 stamina from an enemy hero and gives it to you, every 8s."
+  },
+  {
+   "name": "Snow Day",
+   "class_name": "upgrade_snow_day",
+   "tier": 1,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Freezes every structure on the map except Patrons for 7s. They can't act, but their resistances change too.",
+   "limit": "One per team"
+  },
+  {
+   "name": "Sugar Cookie",
+   "class_name": "upgrade_sugar_cookie",
+   "tier": 1,
+   "slot": "spirit",
+   "active": true,
+   "effect": "8s of +30 spirit, +30 health regen and fast stamina recovery, then -30 spirit for 7s."
+  },
+  {
+   "name": "Wind-Up Toy",
+   "class_name": "upgrade_wind_up_toy",
+   "tier": 1,
+   "slot": "spirit",
+   "active": false,
+   "effect": "After 10s without casting, your next ability gets +20 spirit, +25% range and +10% duration."
+  },
+  {
+   "name": "Boxing Day",
+   "class_name": "upgrade_boxing_day",
+   "tier": 2,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Heavy melee knocks a present out of an enemy hero worth 100 of their souls and +5% permanent melee damage. If they parry, you drop it instead."
+  },
+  {
+   "name": "Gift of the Magi",
+   "class_name": "upgrade_gift_of_the_magi",
+   "tier": 2,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Light melee an ally to lend them 40% of your fire rate, weapon damage and ammo for 120s. Each kill they get gives you a permanent +4% of each."
+  },
+  {
+   "name": "Sleigh Bell",
+   "class_name": "upgrade_sleigh_bell",
+   "tier": 2,
+   "slot": "weapon",
+   "active": false,
+   "effect": "3 headshots within 8s mark an enemy hero: revealed through walls for 8s and taking 5 spirit damage per meter moved."
+  },
+  {
+   "name": "Snow Shovel",
+   "class_name": "upgrade_snow_shovel",
+   "tier": 2,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Heavy melee also throws snow up to 14m for 70% of its damage and a 30% slow. A parried snow hit doesn't stun you."
+  },
+  {
+   "name": "Snowblind",
+   "class_name": "upgrade_snowblind",
+   "tier": 2,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Headshots deal 100 extra spirit damage, white out the enemy's screen for 2s and slow them by 30%. Same target only every 14s.",
+   "limit": "One per team"
+  },
+  {
+   "name": "Yule Log",
+   "class_name": "upgrade_yule_log",
+   "tier": 2,
+   "slot": "weapon",
+   "active": true,
+   "effect": "Drop a log for 18s. Allies within 20m get +25% fire rate, 40% bullet lifesteal and 40% slow resist."
+  },
+  {
+   "name": "Christmas Morning",
+   "class_name": "upgrade_christmas_morning",
+   "tier": 2,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Crates and statues are more likely to drop something. Each drop heals you for 40 and gives +3 m/s move speed. Also +4 m/s sprint.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Dash Away All",
+   "class_name": "upgrade_dash_away_all",
+   "tier": 2,
+   "slot": "vitality",
+   "active": true,
+   "effect": "For 5s you and allies within 15m dash 25% faster, and jumps and dashes cost no stamina."
+  },
+  {
+   "name": "Gift Exchange",
+   "class_name": "upgrade_gift_exchange",
+   "tier": 2,
+   "slot": "vitality",
+   "active": true,
+   "effect": "Swap places with an ally up to 25m away. You both get a 400 barrier and +3 m/s move speed."
+  },
+  {
+   "name": "Return To Sender",
+   "class_name": "upgrade_return_to_sender",
+   "tier": 2,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Bullets are reflected for 80% damage while you heavy melee or parry. You can hold your parry for up to 1.75s."
+  },
+  {
+   "name": "Spiked Eggnog",
+   "class_name": "upgrade_spiked_eggnog",
+   "tier": 2,
+   "slot": "vitality",
+   "active": true,
+   "effect": "10s of +35% bullet and spirit resist, +35 health regen and +2 m/s move speed. Your aim gets much worse and you stumble once."
+  },
+  {
+   "name": "Advent Calendar",
+   "class_name": "upgrade_advent_calendar",
+   "tier": 2,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Pick an ability. Hitting heroes with it adds 3 permanent spirit to it, up to 24 times, then it gets 35% cooldown reduction."
+  },
+  {
+   "name": "Icicle Drop",
+   "class_name": "upgrade_icicle_drop",
+   "tier": 2,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Drop an icicle up to 40m away: 175 spirit damage, a 40% slow and a 1.5s immobilize in the center. Leaves slippery ice."
+  },
+  {
+   "name": "Santa's Workshop",
+   "class_name": "upgrade_santas_workshop",
+   "tier": 2,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Using an active item gives you 20 to 50 spirit for 10s, more for higher tiers. Active items also cool down 25% faster."
+  },
+  {
+   "name": "Six Geese A-Laying",
+   "class_name": "upgrade_six_geese_a_laying",
+   "tier": 2,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Carry an egg per teammate that fills with 100 souls a minute. Hatch them to pay everyone, plus a permanent buff per 80 souls. Until then you deal 12% less damage and honk loudly.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Wish You Were Here",
+   "class_name": "upgrade_wish_you_were_here",
+   "tier": 2,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Spirit damage from beyond 18m deals 15% more and slows movement and fire rate by 35% for 3s."
+  },
+  {
+   "name": "Naughty List",
+   "class_name": "upgrade_naughty_list",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Enemies who kill you or a nearby ally are listed for 180s. You deal +80% weapon damage to them, see them through walls nearby, and get 600 souls when they die.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "New Year's Countdown",
+   "class_name": "upgrade_new_years_countdown",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "A headshot starts a countdown from 10. Each hit from your team deals 2% max health. At zero it stuns for 1.5s and deals 10% max health in an area."
+  },
+  {
+   "name": "Nutcracker",
+   "class_name": "upgrade_nutcracker",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Pick an ability. It scales with weapon damage instead of spirit, and each enemy it hits also takes a shot from your gun."
+  },
+  {
+   "name": "Scrooge's Ledger",
+   "class_name": "upgrade_scrooges_ledger",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Bullets slowly build debt. When full, the enemy loses 10% bullet resist and you take 15% of the souls they earn for 240s.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Secret Santa",
+   "class_name": "upgrade_secret_santa",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "The richest enemy must buy a Tier 3 item you choose before anything else, and you get it. Until then you deal +30% weapon damage to them. They get a random Tier 3 item back.",
+   "limit": "Not in Street Brawl. Losing team only"
+  },
+  {
+   "name": "Two Turtle Doves",
+   "class_name": "upgrade_two_turtle_doves",
+   "tier": 3,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Replaces your zoom and alt-fire with slower, stronger shots that release two seeking doves. Each deals 40% weapon damage and slows by 25%."
+  },
+  {
+   "name": "Christmas Miracle",
+   "class_name": "upgrade_christmas_miracle",
+   "tier": 3,
+   "slot": "vitality",
+   "active": false,
+   "effect": "When you would die, you can't die for 2s, heal 15% of max health and reset one random ability. 90s cooldown."
+  },
+  {
+   "name": "Home for Christmas",
+   "class_name": "upgrade_home_for_christmas",
+   "tier": 3,
+   "slot": "vitality",
+   "active": true,
+   "effect": "Stand still to teleport to base. Damage from enemy heroes restarts the channel. Also +30% zipline speed.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Jolly Old Elf",
+   "class_name": "upgrade_jolly_old_elf",
+   "tier": 3,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Every 6s the most injured ally within 25m heals for 6% of your max health. Also +300 health."
+  },
+  {
+   "name": "Santa's Sleigh",
+   "class_name": "upgrade_santas_sleigh",
+   "tier": 3,
+   "slot": "vitality",
+   "active": true,
+   "effect": "A sleigh runs 140m forward, picking up you and any allies it touches and giving each a 500 barrier. Dash to jump off."
+  },
+  {
+   "name": "Snow Angel",
+   "class_name": "upgrade_snow_angel",
+   "tier": 3,
+   "slot": "vitality",
+   "active": false,
+   "effect": "When you die, allies within 30m of the spot get 100 health regen for 16s. You also respawn 15% faster."
+  },
+  {
+   "name": "Static Sweater",
+   "class_name": "upgrade_static_sweater",
+   "tier": 3,
+   "slot": "vitality",
+   "active": false,
+   "effect": "An enemy hero who deals 350 bullet damage to you within 2.5s takes 200 spirit damage and is disarmed for 2.5s."
+  },
+  {
+   "name": "Warm Mittens",
+   "class_name": "upgrade_warm_mittens",
+   "tier": 3,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Melee an ally to give them a 400 barrier and +20% fire rate for 12s and to free them from slows. Heavy melee gives 50% more."
+  },
+  {
+   "name": "Christmas Snare",
+   "class_name": "upgrade_christmas_snare",
+   "tier": 3,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Tangles the first enemy hero hit, and a second one nearby, for 3.5s: 150 spirit damage, a 7m leash and no movement abilities."
+  },
+  {
+   "name": "North Wind",
+   "class_name": "upgrade_north_wind",
+   "tier": 3,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Blow a 30m wind cone for 12s. Moving against it is 60% slower, moving with it 40% faster, for both teams. 50% of enemy bullets in it are blown away.",
+   "limit": "One per team"
+  },
+  {
+   "name": "Not A Snowman",
+   "class_name": "upgrade_not_a_snowman",
+   "tier": 3,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Hide in one of three snowmen for up to 15s, gaining 8 spirit and 3% spirit resist per second. You keep them for 10s after you come out."
+  },
+  {
+   "name": "Rolling Snowball",
+   "class_name": "upgrade_rolling_snowball",
+   "tier": 3,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Roll a growing snowball up to 100m: 100 to 300 spirit damage, a knock-up and a 40% slow."
+  },
+  {
+   "name": "Stroke of Midnight",
+   "class_name": "upgrade_stroke_of_midnight",
+   "tier": 3,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Every 5 minutes on the match clock, all your ability and item cooldowns reset and you heal 25% of max health."
+  },
+  {
+   "name": "White Elephant",
+   "class_name": "upgrade_white_elephant",
+   "tier": 3,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Take an enemy hero's most expensive active item, ready to use, for 35s. Both items go back afterwards or when you die.",
+   "limit": "Not in Street Brawl. One per team"
+  },
+  {
+   "name": "Candy Cane Hook",
+   "class_name": "upgrade_candy_cane_hook",
+   "tier": 4,
+   "slot": "weapon",
+   "active": true,
+   "effect": "Grapple to terrain or an enemy hero up to 45m away, dealing heavy melee damage on the way. A hooked hero can't move until you arrive."
+  },
+  {
+   "name": "Deep Freeze Rounds",
+   "class_name": "upgrade_deep_freeze_rounds",
+   "tier": 4,
+   "slot": "weapon",
+   "active": false,
+   "effect": "Bullets build frost that freezes an enemy hero for 1s, then slows by 30%. Also +25% weapon damage and +15% fire rate."
+  },
+  {
+   "name": "Ghost of Christmas Yet To Come",
+   "class_name": "upgrade_ghost_of_christmas_yet_to_come",
+   "tier": 4,
+   "slot": "weapon",
+   "active": true,
+   "effect": "Marks 3 of the map's 4 quarters for one enemy hero. If they stand in a marked quarter after 120s, they die. In marked quarters they can't heal and have -20% bullet resist.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Popgun",
+   "class_name": "upgrade_popgun",
+   "tier": 4,
+   "slot": "weapon",
+   "active": true,
+   "effect": "A close-range blast for 250% weapon damage that knocks enemies back. Fire at your feet or in the air to launch yourself. 4s cooldown."
+  },
+  {
+   "name": "To All A Good Night",
+   "class_name": "upgrade_to_all_a_good_night",
+   "tier": 4,
+   "slot": "weapon",
+   "active": true,
+   "effect": "Every hero within 30m, friend or foe, gets +60% fire rate and +5 m/s move speed for 7s. Then all of them sleep for 3s."
+  },
+  {
+   "name": "Christmas Truce",
+   "class_name": "upgrade_christmas_truce",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "For 5s nobody on the map can deal or take damage, and every hero is Unstoppable."
+  },
+  {
+   "name": "Eight Maids a-Milking",
+   "class_name": "upgrade_eight_maids_a_milking",
+   "tier": 4,
+   "slot": "vitality",
+   "active": false,
+   "effect": "Healing past full health becomes a barrier of up to 60% of your max health. Also 30% bullet and spirit lifesteal."
+  },
+  {
+   "name": "Ghost of Christmas Past",
+   "class_name": "upgrade_ghost_of_christmas_past",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "Go back to where you were 4s ago, with the health and stamina you had then. Removes debuffs gained since."
+  },
+  {
+   "name": "Long Winter's Nap",
+   "class_name": "upgrade_long_winters_nap",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "Sleep for 3s taking 65% less damage, then wake up healed for 40% of max health with full stamina. Also +450 health."
+  },
+  {
+   "name": "Mistletoe",
+   "class_name": "upgrade_mistletoe",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "Link with an ally for 13s: each of you heals when the other does. If one would die while close, you both survive at 20% health instead."
+  },
+  {
+   "name": "Santa's Suit",
+   "class_name": "upgrade_santas_suit",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "4s of immunity to spirit damage and 80% resistance to knockbacks and pulls, but much heavier gravity. Also +375 health."
+  },
+  {
+   "name": "Ugly Sweater",
+   "class_name": "upgrade_ugly_sweater",
+   "tier": 4,
+   "slot": "vitality",
+   "active": true,
+   "effect": "For 2.4s enemy heroes within 15m are forced to look at you and shoot. You get +65% bullet and spirit resist but can only walk slowly. Also +500 health."
+  },
+  {
+   "name": "Ghost of Christmas Present",
+   "class_name": "upgrade_ghost_of_christmas_present",
+   "tier": 4,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Pick a non-ultimate ability. When you cast it, a ghost casts it again 1.5s later with 40% more range. 22s cooldown."
+  },
+  {
+   "name": "Krampusnacht",
+   "class_name": "upgrade_krampusnacht",
+   "tier": 4,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Enemies within 11m flee for 1.4s and lose 20% bullet and spirit resist for 7s. You steal half the healing they receive meanwhile."
+  },
+  {
+   "name": "Letter to Santa",
+   "class_name": "upgrade_letter_to_santa",
+   "tier": 4,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Choose any Legendary (Tier 4) item. It replaces the letter 6 minutes later.",
+   "limit": "Not in Street Brawl"
+  },
+  {
+   "name": "Second Helpings",
+   "class_name": "upgrade_second_helpings",
+   "tier": 4,
+   "slot": "spirit",
+   "active": false,
+   "effect": "Get two takedowns within 20s to shorten your ultimate's cooldown, heal 40% of max health and gain 15 permanent spirit."
+  },
+  {
+   "name": "Shake The Globe",
+   "class_name": "upgrade_shake_the_globe",
+   "tier": 4,
+   "slot": "spirit",
+   "active": true,
+   "effect": "Tosses every hero on the map into the air. Enemies land for 200 spirit damage and a 40% slow. Allies heal 30% of max health and speed up.",
+   "limit": "One per team"
+  },
+  {
+   "name": "Star of Wonder",
+   "class_name": "upgrade_star_of_wonder",
+   "tier": 4,
+   "slot": "spirit",
+   "active": true,
+   "effect": "A pillar of light follows an enemy hero for 10s, dealing 100 spirit damage per second. If they die, it moves to the next one nearby."
+  }
+ ]
+}

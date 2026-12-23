@@ -7,6 +7,7 @@ from typing import Literal
 
 from pydantic import BaseModel
 
+from patchwhisperer.analysis import context as ctx
 from patchwhisperer.analysis.schemas import (
     AnalysisBundle,
     ChangeRow,
@@ -22,6 +23,7 @@ from patchwhisperer.analysis.tiers import (
     TierSnapshot,
     meta_power_band,
 )
+from patchwhisperer.kb.schema import PatchEvent
 from patchwhisperer.kb.store import slugify
 from patchwhisperer.parse.models import Change, Direction, EntityType, Patch
 
@@ -258,6 +260,29 @@ class BigChangeView(BaseModel):
     initials: str = ""
 
 
+class EventItemView(BaseModel):
+    name: str
+    initials: str
+    icon: str | None = None
+    kind: str
+    effect: str
+    limit: str = ""
+
+
+class EventTierView(BaseModel):
+    tier: int
+    opens: str
+    items: list[EventItemView] = []
+
+
+class EventView(BaseModel):
+    name: str
+    when: str
+    rules: list[str] = []
+    note: str = ""
+    tiers: list[EventTierView] = []
+
+
 class PatchPageModel(BaseModel):
     patch_id: str
     title: str
@@ -275,6 +300,8 @@ class PatchPageModel(BaseModel):
     small_items: list[ItemCardView] = []
     systems: list[SystemView] = []
     small_systems: list[SystemView] = []
+    event: EventView | None = None
+    unanalyzed_notes: list[str] = []
     tempo: TempoView | None = None
     archetypes: list[ArchetypeView] = []
     meta_thesis: MetaThesis
@@ -895,6 +922,51 @@ def _lookup_subject(lookup: dict, subject_slug: str):
     )
 
 
+def _event_view(event: PatchEvent, art) -> EventView:
+    return EventView(
+        name=event.name,
+        when=event.when,
+        rules=event.rules,
+        note=event.note,
+        tiers=[
+            EventTierView(
+                tier=tier,
+                opens=opens,
+                items=[
+                    EventItemView(
+                        name=it.name,
+                        initials=_initials(it.name),
+                        # the assets API lists new items by class name at first
+                        icon=art.item_icon(it.name) or art.item_icon(it.class_name),
+                        kind=f"{it.slot.capitalize()} · {'Active' if it.active else 'Passive'}",
+                        effect=it.effect,
+                        limit=it.limit,
+                    )
+                    for it in event.items
+                    if it.tier == tier
+                ],
+            )
+            for tier, opens in sorted(event.opens.items())
+        ],
+    )
+
+
+def _unanalyzed_notes(analysis: AnalysisBundle, patch: Patch) -> list[str]:
+    """Notes no stage broke down, so the page can print them instead of
+    leaving them out. Mode-only notes have their own section."""
+    analyzed = [
+        c
+        for result, routed in (
+            (analysis.systems, ctx.system_changes),
+            (analysis.items, ctx.item_changes),
+            (analysis.heroes, ctx.hero_changes),
+        )
+        if result is not None
+        for c in routed(patch)
+    ]
+    return [c.raw for c in patch.changes if not c.mode_only and c not in analyzed]
+
+
 def _big_changes(
     analysis: AnalysisBundle,
     heroes: list[HeroCardView],
@@ -902,7 +974,11 @@ def _big_changes(
     small_items: list[ItemCardView],
     systems: list[SystemView],
     small_systems: list[SystemView],
+    event: EventView | None,
 ) -> list[BigChangeView]:
+    event_icons = {
+        it.name: it.icon for t in (event.tiers if event else []) for it in t.items
+    }
     lookups = {
         "hero": {h.slug: h for h in heroes},
         "item": {
@@ -930,7 +1006,7 @@ def _big_changes(
                 effect=change.effect,
                 sheet=f"{_SHEET_PREFIX[kind]}-{hit.slug}" if hit else None,
                 portrait=getattr(hit, "portrait", None),
-                icon=getattr(hit, "icon", None),
+                icon=getattr(hit, "icon", None) or event_icons.get(change.subject),
                 initials=_initials(hit.name if hit else change.subject),
             )
         )
@@ -1017,7 +1093,9 @@ def build_page_model(
     art,
     tiers: TierSnapshot | None = None,
     reset_on: str | None = None,
+    event: PatchEvent | None = None,
 ) -> PatchPageModel:
+    event_view = _event_view(event, art) if event else None
     heroes: list[HeroCardView] = []
     non_hero_systems: list[SystemView] = _mode_only_systems(patch)
     live_changes = [c for c in patch.changes if not c.mode_only]
@@ -1244,7 +1322,13 @@ def build_page_model(
         archetypes=archetypes,
         heroes=heroes,
         biggest_changes=_big_changes(
-            analysis, heroes, item_groups, small_items, systems, small_systems
+            analysis,
+            heroes,
+            item_groups,
+            small_items,
+            systems,
+            small_systems,
+            event_view,
         ),
         tier_boards=_tier_boards(heroes, tiers, reset_on),
         picker=picker,
@@ -1252,6 +1336,8 @@ def build_page_model(
         small_items=small_items,
         systems=systems,
         small_systems=small_systems,
+        event=event_view,
+        unanalyzed_notes=_unanalyzed_notes(analysis, patch),
         meta_thesis=analysis.synthesis.meta_thesis,
         counts_line=_counts_line(counts),
         counts=counts,

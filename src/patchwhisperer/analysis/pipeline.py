@@ -23,7 +23,7 @@ from patchwhisperer.analysis.schemas import (
 )
 from patchwhisperer.analysis.tiers import sync_kb_tiers
 from patchwhisperer.kb.schema import Build, ItemState
-from patchwhisperer.kb.store import KBStore
+from patchwhisperer.kb.store import KBStore, load_event
 from patchwhisperer.parse.models import Change, Patch
 
 log = logging.getLogger(__name__)
@@ -337,6 +337,7 @@ def run_analysis(
         "patch_date": f"{patch.date:%Y-%m-%d}",
         "creator_sources": creator_sources or "(none)",
         "digest_summary": patch.digest_summary or "(n/a)",
+        "event": ctx.format_event(load_event(pdir)),
         "corrections": kb.load_corrections(),
     }
     sys_changes = ctx.system_changes(patch)

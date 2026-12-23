@@ -3,11 +3,16 @@ from pathlib import Path
 import yaml
 from pydantic import BaseModel
 
-from patchwhisperer.kb.schema import HeroState, ItemState
+from patchwhisperer.kb.schema import HeroState, ItemState, PatchEvent
 
 
 def slugify(text: str) -> str:
     return "".join(c.lower() if c.isalnum() else "-" for c in text).strip("-")
+
+
+def load_event(patch_dir: Path) -> PatchEvent | None:
+    p = patch_dir / "event.json"
+    return PatchEvent.model_validate_json(p.read_text()) if p.exists() else None
 
 
 def _dump(models: dict[str, BaseModel]) -> str:

@@ -19,6 +19,12 @@ Change counts: {{change_counts}}
 
 {{notes}}
 
+## Time-limited event in this patch
+
+{{event}}
+
+If there is an event, its rules are live in the modes it names, so weigh them like any other systems change. Its items are random offers that vanish when it ends. Never call them permanent shop items or part of a core build, and say the event is temporary.
+
 ## Systems analysis
 
 {{stage1_json}}

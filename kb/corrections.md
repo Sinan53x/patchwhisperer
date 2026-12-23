@@ -31,9 +31,9 @@ the KB enrichment and the per-hero analysis stage. Keep entries short; date them
 
 ## 2026-11-03
 
-- The Broker is gone from the game. It was a limited-time feature of City Never Sleeps.
-  Never mention it, its 30-minute spawn or its shop as a current mechanic. Corrupted
-  items came from the Broker and no longer exist, so never suggest them.
+- The first Broker, a limited-time feature of City Never Sleeps, is gone. Never mention its
+  30-minute spawn or its shop as a current mechanic. Corrupted items came from it and no
+  longer exist, so never suggest them. See 2026-12-23 for the Broker's holiday return.
 - Apollo (10-30): Riposte's Pommel Hit went from a stun to an immobilize and parry
   disable. That is a rework and a real loss, since it can no longer interrupt channels.
 - General: crowd control changing type is never a plain buff, even when its duration rises.
@@ -56,3 +56,10 @@ the KB enrichment and the per-hero analysis stage. Keep entries short; date them
 - Healbane's 72% is its 4-stack value, not a cap.
 - Sand Blast T2 going to -28% is a small buff on both axes. The parser's direction tag is a guess, not a note from Valve.
 - Celeste's Radiant Daggers range bonus moved to T2, so 30m is still reachable with that upgrade.
+
+## 2026-12-23
+
+- The Broker came back on 2026-12-22 for a holiday event, in Standard, Ranked and Brawl. He
+  offers free holiday items at 7, 14, 21 and 28 minutes. Valve expects it to end around
+  Christmas, with a possible weekend encore. While the event runs, treat it as live. Once a
+  patch or the knowledge base says it ended, treat the Broker as gone again.
