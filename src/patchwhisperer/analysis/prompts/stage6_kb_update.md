@@ -28,7 +28,7 @@ Patch: {{patch_title}} ({{patch_date}})
 
 ## What to do
 
-Produce the post-patch knowledge base state. This KB is read by the analyst on the *next* patch, so write it as durable state, not as a patch summary.
+Produce the post-patch knowledge base state. This KB is read by the analyst on the *next* patch, so write it as durable state, not as a patch summary. Copy the numbers you keep exactly, with their units.
 
 1. **meta.md**: rewrite the whole document in this structure (markdown, <= 550 words):
    - `# Meta state` line with `Last patch: {{patch_title}} ({{patch_date}})`

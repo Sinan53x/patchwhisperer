@@ -27,7 +27,11 @@ Heroes changed: {{hero_names}}
 
 {{event}}
 
-If there is an event, its rules are live in the modes it names, so weigh them like any other systems change. Its items are random offers that vanish when it ends. Never call them permanent shop items or part of a core build, and say the event is temporary.
+If there is an event:
+
+- Judge what players face while it is live, in the modes it names. Being temporary does not make it small.
+- Say once that it is temporary. Its items are random offers, so never call them permanent or part of a core build.
+- Name an item only for what its text says, and only from the time its tier opens. A penalty number applies only to the stat it names.
 
 ## Creator sources published after this patch (optional corroboration; the notes, KB and snapshot remain primary — if a source contradicts them, say so and keep your own read)
 
