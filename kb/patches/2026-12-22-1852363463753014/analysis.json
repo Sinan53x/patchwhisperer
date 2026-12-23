@@ -1295,44 +1295,30 @@
    },
    {
     "kind": "item",
-    "subject": "Snow Boots",
-    "title": "Tier 1 anti-CC boots at 7 minutes",
-    "why": "60% slow resist and 70% resistance to knockbacks, knock-ups and pulls.",
+    "subject": "No Peeking",
+    "title": "Strong Tier 1 gift at 7 minutes",
+    "why": "Hide a present and guard it for 120s to get 2 of every permanent buff. Defend the spot, because an enemy can break it.",
     "effect": "up"
    },
    {
     "kind": "item",
-    "subject": "Return To Sender",
-    "title": "Parry reflects bullets at 14 minutes",
-    "why": "Reflects 80% bullet damage while heavy melee or parry and holds parry up to 1.75s.",
+    "subject": "Six Geese A-Laying",
+    "title": "Strong Tier 2 gift at 14 minutes",
+    "why": "Banks 100 souls a minute per teammate, then pays the whole team and adds permanent buffs. You deal 12% less damage until you hatch the eggs.",
     "effect": "up"
    },
    {
     "kind": "item",
-    "subject": "Snow Day",
-    "title": "Freeze all structures for 7 seconds",
-    "why": "Freezes every structure except Patrons for 7s, one per team, and their resistances change too.",
+    "subject": "Jolly Old Elf",
+    "title": "Strong Tier 3 gift at 21 minutes",
+    "why": "Heals your most injured ally within 25m every 6s and gives you 300 health, with nothing to aim or press.",
     "effect": "up"
    },
    {
     "kind": "item",
-    "subject": "Christmas Snare",
-    "title": "Tangle two heroes for 3.5 seconds",
-    "why": "3.5s tangle with a 7m leash and no movement abilities, plus 150 spirit damage.",
-    "effect": "up"
-   },
-   {
-    "kind": "item",
-    "subject": "Spiked Eggnog",
-    "title": "35% bullet and spirit resist for 10s",
-    "why": "10s of +35% bullet and spirit resist and +35 health regen, at the cost of worse aim.",
-    "effect": "up"
-   },
-   {
-    "kind": "item",
-    "subject": "Christmas Miracle",
-    "title": "Cheat death for 2 seconds at 21 minutes",
-    "why": "When you would die, you can't die for 2s, heal 15% max health and reset one random ability, 90s cooldown.",
+    "subject": "Shake The Globe",
+    "title": "Strong Tier 4 gift at 28 minutes",
+    "why": "Throws every enemy on the map into the air for 200 spirit damage and a slow, while allies heal 30% of max health. One per team.",
     "effect": "up"
    }
   ]

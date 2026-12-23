@@ -20,7 +20,8 @@
    "tier": 1,
    "slot": "weapon",
    "active": false,
-   "effect": "When you and an ally shoot the same enemy hero within 2s, they take 125 spirit damage and you both get +25% fire rate and infinite ammo for 4s. 12s cooldown."
+   "effect": "When you and an ally shoot the same enemy hero within 2s, they take 125 spirit damage and you both get +25% fire rate and infinite ammo for 4s. 12s cooldown.",
+   "short": "Shoot a hero together with an ally for burst damage and fire rate"
   },
   {
    "name": "Hand Warmers",
@@ -28,7 +29,8 @@
    "tier": 1,
    "slot": "weapon",
    "active": false,
-   "effect": "Your fire rate can't be slowed, and it ramps up to +25% after 2s of continuous fire."
+   "effect": "Your fire rate can't be slowed, and it ramps up to +25% after 2s of continuous fire.",
+   "short": "Fire rate that ramps up and can't be slowed"
   },
   {
    "name": "Icicle Rounds",
@@ -36,7 +38,8 @@
    "tier": 1,
    "slot": "weapon",
    "active": false,
-   "effect": "Every 5s your next bullet pierces enemies for 75 extra spirit damage and a 25% slow. Also +12% weapon damage."
+   "effect": "Every 5s your next bullet pierces enemies for 75 extra spirit damage and a 25% slow. Also +12% weapon damage.",
+   "short": "Every 5s a piercing shot with bonus damage and a slow"
   },
   {
    "name": "Lump of Coal",
@@ -44,7 +47,8 @@
    "tier": 1,
    "slot": "weapon",
    "active": true,
-   "effect": "Throw coal at an enemy hero: weapon damage, -10% bullet resist for 10s, and one random ability and one item get extra cooldown."
+   "effect": "Throw coal at an enemy hero: weapon damage, -10% bullet resist for 10s, and one random ability and one item get extra cooldown.",
+   "short": "Cuts a hero's bullet resist and delays an ability and an item"
   },
   {
    "name": "Stocking Stuffer",
@@ -52,7 +56,8 @@
    "tier": 1,
    "slot": "weapon",
    "active": false,
-   "effect": "Kills add bonus rounds to your next reload, and they deal +50% weapon damage. Reloading early loses them."
+   "effect": "Kills add bonus rounds to your next reload, and they deal +50% weapon damage. Reloading early loses them.",
+   "short": "Kills load stronger bonus rounds"
   },
   {
    "name": "Charity Kettle",
@@ -61,7 +66,8 @@
    "slot": "vitality",
    "active": false,
    "effect": "15% of your trooper and Haunt souls go into a kettle that doubles them. At 500 souls it pays a poorer teammate and you gain 50 permanent max health.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Doubles a share of your farm, pays a poorer teammate and adds max health"
   },
   {
    "name": "Gingerbread Man",
@@ -69,7 +75,8 @@
    "tier": 1,
    "slot": "vitality",
    "active": false,
-   "effect": "Taking damage from an enemy hero gives you +3 m/s move speed and faster stamina recovery for 3s."
+   "effect": "Taking damage from an enemy hero gives you +3 m/s move speed and faster stamina recovery for 3s.",
+   "short": "Run faster whenever a hero hurts you"
   },
   {
    "name": "No Peeking",
@@ -78,7 +85,8 @@
    "slot": "vitality",
    "active": false,
    "effect": "Hide a present at a marked spot. If no enemy breaks it within 120s, you get 2 of every permanent buff.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Guard a hidden present for 2 of every permanent buff"
   },
   {
    "name": "Snow Boots",
@@ -86,7 +94,8 @@
    "tier": 1,
    "slot": "vitality",
    "active": false,
-   "effect": "60% slow resist, 15% status resist and 70% resistance to knockbacks, knock-ups and pulls."
+   "effect": "60% slow resist, 15% status resist and 70% resistance to knockbacks, knock-ups and pulls.",
+   "short": "Shrugs off slows, knock-ups and pulls"
   },
   {
    "name": "Jack-in-the-Box",
@@ -94,7 +103,8 @@
    "tier": 1,
    "slot": "spirit",
    "active": true,
-   "effect": "Throw a trap that lasts 80s. It deals 120 spirit damage, knocks up for 1s, then reveals the target with -15% spirit resist for 10s."
+   "effect": "Throw a trap that lasts 80s. It deals 120 spirit damage, knocks up for 1s, then reveals the target with -15% spirit resist for 10s.",
+   "short": "A trap that knocks up and reveals"
   },
   {
    "name": "Peppermint",
@@ -102,7 +112,8 @@
    "tier": 1,
    "slot": "spirit",
    "active": false,
-   "effect": "Ability damage steals 1 stamina from an enemy hero and gives it to you, every 8s."
+   "effect": "Ability damage steals 1 stamina from an enemy hero and gives it to you, every 8s.",
+   "short": "Your abilities steal enemy stamina"
   },
   {
    "name": "Snow Day",
@@ -111,7 +122,8 @@
    "slot": "spirit",
    "active": true,
    "effect": "Freezes every structure on the map except Patrons for 7s. They can't act, but their resistances change too.",
-   "limit": "One per team"
+   "limit": "One per team",
+   "short": "Freezes every structure except Patrons for 7s"
   },
   {
    "name": "Sugar Cookie",
@@ -119,7 +131,8 @@
    "tier": 1,
    "slot": "spirit",
    "active": true,
-   "effect": "8s of +30 spirit, +30 health regen and fast stamina recovery, then -30 spirit for 7s."
+   "effect": "8s of +30 spirit, +30 health regen and fast stamina recovery, then -30 spirit for 7s.",
+   "short": "A short burst of spirit and regen, then a crash"
   },
   {
    "name": "Wind-Up Toy",
@@ -127,7 +140,8 @@
    "tier": 1,
    "slot": "spirit",
    "active": false,
-   "effect": "After 10s without casting, your next ability gets +20 spirit, +25% range and +10% duration."
+   "effect": "After 10s without casting, your next ability gets +20 spirit, +25% range and +10% duration.",
+   "short": "Wait 10s and your next ability hits harder and farther"
   },
   {
    "name": "Boxing Day",
@@ -135,7 +149,8 @@
    "tier": 2,
    "slot": "weapon",
    "active": false,
-   "effect": "Heavy melee knocks a present out of an enemy hero worth 100 of their souls and +5% permanent melee damage. If they parry, you drop it instead."
+   "effect": "Heavy melee knocks a present out of an enemy hero worth 100 of their souls and +5% permanent melee damage. If they parry, you drop it instead.",
+   "short": "Heavy melee knocks souls out of heroes and grows your melee damage"
   },
   {
    "name": "Gift of the Magi",
@@ -143,7 +158,8 @@
    "tier": 2,
    "slot": "weapon",
    "active": false,
-   "effect": "Light melee an ally to lend them 40% of your fire rate, weapon damage and ammo for 120s. Each kill they get gives you a permanent +4% of each."
+   "effect": "Light melee an ally to lend them 40% of your fire rate, weapon damage and ammo for 120s. Each kill they get gives you a permanent +4% of each.",
+   "short": "Lend an ally part of your gun and grow with their kills"
   },
   {
    "name": "Sleigh Bell",
@@ -151,7 +167,8 @@
    "tier": 2,
    "slot": "weapon",
    "active": false,
-   "effect": "3 headshots within 8s mark an enemy hero: revealed through walls for 8s and taking 5 spirit damage per meter moved."
+   "effect": "3 headshots within 8s mark an enemy hero: revealed through walls for 8s and taking 5 spirit damage per meter moved.",
+   "short": "Headshots reveal a hero through walls and punish running"
   },
   {
    "name": "Snow Shovel",
@@ -159,7 +176,8 @@
    "tier": 2,
    "slot": "weapon",
    "active": false,
-   "effect": "Heavy melee also throws snow up to 14m for 70% of its damage and a 30% slow. A parried snow hit doesn't stun you."
+   "effect": "Heavy melee also throws snow up to 14m for 70% of its damage and a 30% slow. A parried snow hit doesn't stun you.",
+   "short": "Heavy melee also hits and slows at range"
   },
   {
    "name": "Snowblind",
@@ -168,7 +186,8 @@
    "slot": "weapon",
    "active": false,
    "effect": "Headshots deal 100 extra spirit damage, white out the enemy's screen for 2s and slow them by 30%. Same target only every 14s.",
-   "limit": "One per team"
+   "limit": "One per team",
+   "short": "Headshots blind, slow and deal bonus damage"
   },
   {
    "name": "Yule Log",
@@ -176,7 +195,8 @@
    "tier": 2,
    "slot": "weapon",
    "active": true,
-   "effect": "Drop a log for 18s. Allies within 20m get +25% fire rate, 40% bullet lifesteal and 40% slow resist."
+   "effect": "Drop a log for 18s. Allies within 20m get +25% fire rate, 40% bullet lifesteal and 40% slow resist.",
+   "short": "A campfire that gives allies fire rate and lifesteal"
   },
   {
    "name": "Christmas Morning",
@@ -185,7 +205,8 @@
    "slot": "vitality",
    "active": false,
    "effect": "Crates and statues are more likely to drop something. Each drop heals you for 40 and gives +3 m/s move speed. Also +4 m/s sprint.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Crates drop more, heal you and speed you up"
   },
   {
    "name": "Dash Away All",
@@ -193,7 +214,8 @@
    "tier": 2,
    "slot": "vitality",
    "active": true,
-   "effect": "For 5s you and allies within 15m dash 25% faster, and jumps and dashes cost no stamina."
+   "effect": "For 5s you and allies within 15m dash 25% faster, and jumps and dashes cost no stamina.",
+   "short": "Free, faster dashes for you and nearby allies"
   },
   {
    "name": "Gift Exchange",
@@ -201,7 +223,8 @@
    "tier": 2,
    "slot": "vitality",
    "active": true,
-   "effect": "Swap places with an ally up to 25m away. You both get a 400 barrier and +3 m/s move speed."
+   "effect": "Swap places with an ally up to 25m away. You both get a 400 barrier and +3 m/s move speed.",
+   "short": "Swap places with an ally and shield you both"
   },
   {
    "name": "Return To Sender",
@@ -209,7 +232,8 @@
    "tier": 2,
    "slot": "vitality",
    "active": false,
-   "effect": "Bullets are reflected for 80% damage while you heavy melee or parry. You can hold your parry for up to 1.75s."
+   "effect": "Bullets are reflected for 80% damage while you heavy melee or parry. You can hold your parry for up to 1.75s.",
+   "short": "Heavy melee and parry throw bullets back"
   },
   {
    "name": "Spiked Eggnog",
@@ -217,7 +241,8 @@
    "tier": 2,
    "slot": "vitality",
    "active": true,
-   "effect": "10s of +35% bullet and spirit resist, +35 health regen and +2 m/s move speed. Your aim gets much worse and you stumble once."
+   "effect": "10s of +35% bullet and spirit resist, +35 health regen and +2 m/s move speed. Your aim gets much worse and you stumble once.",
+   "short": "10s of tankiness in exchange for bad aim"
   },
   {
    "name": "Advent Calendar",
@@ -225,7 +250,8 @@
    "tier": 2,
    "slot": "spirit",
    "active": false,
-   "effect": "Pick an ability. Hitting heroes with it adds 3 permanent spirit to it, up to 24 times, then it gets 35% cooldown reduction."
+   "effect": "Pick an ability. Hitting heroes with it adds 3 permanent spirit to it, up to 24 times, then it gets 35% cooldown reduction.",
+   "short": "One ability gains permanent spirit, then a big cooldown cut"
   },
   {
    "name": "Icicle Drop",
@@ -233,7 +259,8 @@
    "tier": 2,
    "slot": "spirit",
    "active": true,
-   "effect": "Drop an icicle up to 40m away: 175 spirit damage, a 40% slow and a 1.5s immobilize in the center. Leaves slippery ice."
+   "effect": "Drop an icicle up to 40m away: 175 spirit damage, a 40% slow and a 1.5s immobilize in the center. Leaves slippery ice.",
+   "short": "Long-range damage with a slow and immobilize"
   },
   {
    "name": "Santa's Workshop",
@@ -241,7 +268,8 @@
    "tier": 2,
    "slot": "spirit",
    "active": false,
-   "effect": "Using an active item gives you 20 to 50 spirit for 10s, more for higher tiers. Active items also cool down 25% faster."
+   "effect": "Using an active item gives you 20 to 50 spirit for 10s, more for higher tiers. Active items also cool down 25% faster.",
+   "short": "Active items give spirit and come back faster"
   },
   {
    "name": "Six Geese A-Laying",
@@ -250,7 +278,8 @@
    "slot": "spirit",
    "active": true,
    "effect": "Carry an egg per teammate that fills with 100 souls a minute. Hatch them to pay everyone, plus a permanent buff per 80 souls. Until then you deal 12% less damage and honk loudly.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Banks souls for the whole team, plus permanent buffs"
   },
   {
    "name": "Wish You Were Here",
@@ -258,7 +287,8 @@
    "tier": 2,
    "slot": "spirit",
    "active": false,
-   "effect": "Spirit damage from beyond 18m deals 15% more and slows movement and fire rate by 35% for 3s."
+   "effect": "Spirit damage from beyond 18m deals 15% more and slows movement and fire rate by 35% for 3s.",
+   "short": "Spirit damage from range hits harder and slows"
   },
   {
    "name": "Naughty List",
@@ -267,7 +297,8 @@
    "slot": "weapon",
    "active": false,
    "effect": "Enemies who kill you or a nearby ally are listed for 180s. You deal +80% weapon damage to them, see them through walls nearby, and get 600 souls when they die.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Big weapon damage and souls against whoever killed you"
   },
   {
    "name": "New Year's Countdown",
@@ -275,7 +306,8 @@
    "tier": 3,
    "slot": "weapon",
    "active": false,
-   "effect": "A headshot starts a countdown from 10. Each hit from your team deals 2% max health. At zero it stuns for 1.5s and deals 10% max health in an area."
+   "effect": "A headshot starts a countdown from 10. Each hit from your team deals 2% max health. At zero it stuns for 1.5s and deals 10% max health in an area.",
+   "short": "Headshots start a team bomb that stuns"
   },
   {
    "name": "Nutcracker",
@@ -283,7 +315,8 @@
    "tier": 3,
    "slot": "weapon",
    "active": false,
-   "effect": "Pick an ability. It scales with weapon damage instead of spirit, and each enemy it hits also takes a shot from your gun."
+   "effect": "Pick an ability. It scales with weapon damage instead of spirit, and each enemy it hits also takes a shot from your gun.",
+   "short": "One ability scales with your gun instead of spirit"
   },
   {
    "name": "Scrooge's Ledger",
@@ -292,7 +325,8 @@
    "slot": "weapon",
    "active": false,
    "effect": "Bullets slowly build debt. When full, the enemy loses 10% bullet resist and you take 15% of the souls they earn for 240s.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Bullets tax a hero's souls and cut bullet resist"
   },
   {
    "name": "Secret Santa",
@@ -301,7 +335,8 @@
    "slot": "weapon",
    "active": false,
    "effect": "The richest enemy must buy a Tier 3 item you choose before anything else, and you get it. Until then you deal +30% weapon damage to them. They get a random Tier 3 item back.",
-   "limit": "Not in Street Brawl. Losing team only"
+   "limit": "Not in Street Brawl. Losing team only",
+   "short": "Take a Tier 3 item from the richest enemy"
   },
   {
    "name": "Two Turtle Doves",
@@ -309,7 +344,8 @@
    "tier": 3,
    "slot": "weapon",
    "active": false,
-   "effect": "Replaces your zoom and alt-fire with slower, stronger shots that release two seeking doves. Each deals 40% weapon damage and slows by 25%."
+   "effect": "Replaces your zoom and alt-fire with slower, stronger shots that release two seeking doves. Each deals 40% weapon damage and slows by 25%.",
+   "short": "Alt-fire becomes slow shots with seeking doves"
   },
   {
    "name": "Christmas Miracle",
@@ -317,7 +353,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": false,
-   "effect": "When you would die, you can't die for 2s, heal 15% of max health and reset one random ability. 90s cooldown."
+   "effect": "When you would die, you can't die for 2s, heal 15% of max health and reset one random ability. 90s cooldown.",
+   "short": "Survive a killing blow and reset an ability"
   },
   {
    "name": "Home for Christmas",
@@ -326,7 +363,8 @@
    "slot": "vitality",
    "active": true,
    "effect": "Stand still to teleport to base. Damage from enemy heroes restarts the channel. Also +30% zipline speed.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Teleport to base and ride ziplines faster"
   },
   {
    "name": "Jolly Old Elf",
@@ -334,7 +372,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": false,
-   "effect": "Every 6s the most injured ally within 25m heals for 6% of your max health. Also +300 health."
+   "effect": "Every 6s the most injured ally within 25m heals for 6% of your max health. Also +300 health.",
+   "short": "Heals your most injured ally every 6s, plus 300 health"
   },
   {
    "name": "Santa's Sleigh",
@@ -342,7 +381,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": true,
-   "effect": "A sleigh runs 140m forward, picking up you and any allies it touches and giving each a 500 barrier. Dash to jump off."
+   "effect": "A sleigh runs 140m forward, picking up you and any allies it touches and giving each a 500 barrier. Dash to jump off.",
+   "short": "Carry the team forward and shield everyone aboard"
   },
   {
    "name": "Snow Angel",
@@ -350,7 +390,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": false,
-   "effect": "When you die, allies within 30m of the spot get 100 health regen for 16s. You also respawn 15% faster."
+   "effect": "When you die, allies within 30m of the spot get 100 health regen for 16s. You also respawn 15% faster.",
+   "short": "Dying heals nearby allies, and you respawn sooner"
   },
   {
    "name": "Static Sweater",
@@ -358,7 +399,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": false,
-   "effect": "An enemy hero who deals 350 bullet damage to you within 2.5s takes 200 spirit damage and is disarmed for 2.5s."
+   "effect": "An enemy hero who deals 350 bullet damage to you within 2.5s takes 200 spirit damage and is disarmed for 2.5s.",
+   "short": "Disarms heroes who shoot you too much"
   },
   {
    "name": "Warm Mittens",
@@ -366,7 +408,8 @@
    "tier": 3,
    "slot": "vitality",
    "active": false,
-   "effect": "Melee an ally to give them a 400 barrier and +20% fire rate for 12s and to free them from slows. Heavy melee gives 50% more."
+   "effect": "Melee an ally to give them a 400 barrier and +20% fire rate for 12s and to free them from slows. Heavy melee gives 50% more.",
+   "short": "Punch an ally to shield them and speed up their fire"
   },
   {
    "name": "Christmas Snare",
@@ -374,7 +417,8 @@
    "tier": 3,
    "slot": "spirit",
    "active": true,
-   "effect": "Tangles the first enemy hero hit, and a second one nearby, for 3.5s: 150 spirit damage, a 7m leash and no movement abilities."
+   "effect": "Tangles the first enemy hero hit, and a second one nearby, for 3.5s: 150 spirit damage, a 7m leash and no movement abilities.",
+   "short": "Ties two heroes down for 3.5s"
   },
   {
    "name": "North Wind",
@@ -383,7 +427,8 @@
    "slot": "spirit",
    "active": true,
    "effect": "Blow a 30m wind cone for 12s. Moving against it is 60% slower, moving with it 40% faster, for both teams. 50% of enemy bullets in it are blown away.",
-   "limit": "One per team"
+   "limit": "One per team",
+   "short": "A wind cone that slows enemies and blows bullets away"
   },
   {
    "name": "Not A Snowman",
@@ -391,7 +436,8 @@
    "tier": 3,
    "slot": "spirit",
    "active": true,
-   "effect": "Hide in one of three snowmen for up to 15s, gaining 8 spirit and 3% spirit resist per second. You keep them for 10s after you come out."
+   "effect": "Hide in one of three snowmen for up to 15s, gaining 8 spirit and 3% spirit resist per second. You keep them for 10s after you come out.",
+   "short": "Hide to build up spirit and spirit resist"
   },
   {
    "name": "Rolling Snowball",
@@ -399,7 +445,8 @@
    "tier": 3,
    "slot": "spirit",
    "active": true,
-   "effect": "Roll a growing snowball up to 100m: 100 to 300 spirit damage, a knock-up and a 40% slow."
+   "effect": "Roll a growing snowball up to 100m: 100 to 300 spirit damage, a knock-up and a 40% slow.",
+   "short": "A rolling knock-up that grows with distance"
   },
   {
    "name": "Stroke of Midnight",
@@ -407,7 +454,8 @@
    "tier": 3,
    "slot": "spirit",
    "active": false,
-   "effect": "Every 5 minutes on the match clock, all your ability and item cooldowns reset and you heal 25% of max health."
+   "effect": "Every 5 minutes on the match clock, all your ability and item cooldowns reset and you heal 25% of max health.",
+   "short": "Full cooldown reset and a heal every 5 minutes"
   },
   {
    "name": "White Elephant",
@@ -416,7 +464,8 @@
    "slot": "spirit",
    "active": true,
    "effect": "Take an enemy hero's most expensive active item, ready to use, for 35s. Both items go back afterwards or when you die.",
-   "limit": "Not in Street Brawl. One per team"
+   "limit": "Not in Street Brawl. One per team",
+   "short": "Borrow an enemy's most expensive active for 35s"
   },
   {
    "name": "Candy Cane Hook",
@@ -424,7 +473,8 @@
    "tier": 4,
    "slot": "weapon",
    "active": true,
-   "effect": "Grapple to terrain or an enemy hero up to 45m away, dealing heavy melee damage on the way. A hooked hero can't move until you arrive."
+   "effect": "Grapple to terrain or an enemy hero up to 45m away, dealing heavy melee damage on the way. A hooked hero can't move until you arrive.",
+   "short": "Grapple 45m and lock down a hooked hero"
   },
   {
    "name": "Deep Freeze Rounds",
@@ -432,7 +482,8 @@
    "tier": 4,
    "slot": "weapon",
    "active": false,
-   "effect": "Bullets build frost that freezes an enemy hero for 1s, then slows by 30%. Also +25% weapon damage and +15% fire rate."
+   "effect": "Bullets build frost that freezes an enemy hero for 1s, then slows by 30%. Also +25% weapon damage and +15% fire rate.",
+   "short": "Bullets freeze and slow, plus weapon damage"
   },
   {
    "name": "Ghost of Christmas Yet To Come",
@@ -441,7 +492,8 @@
    "slot": "weapon",
    "active": true,
    "effect": "Marks 3 of the map's 4 quarters for one enemy hero. If they stand in a marked quarter after 120s, they die. In marked quarters they can't heal and have -20% bullet resist.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Locks one hero out of most of the map"
   },
   {
    "name": "Popgun",
@@ -449,7 +501,8 @@
    "tier": 4,
    "slot": "weapon",
    "active": true,
-   "effect": "A close-range blast for 250% weapon damage that knocks enemies back. Fire at your feet or in the air to launch yourself. 4s cooldown."
+   "effect": "A close-range blast for 250% weapon damage that knocks enemies back. Fire at your feet or in the air to launch yourself. 4s cooldown.",
+   "short": "A close-range blast that also launches you"
   },
   {
    "name": "To All A Good Night",
@@ -457,7 +510,8 @@
    "tier": 4,
    "slot": "weapon",
    "active": true,
-   "effect": "Every hero within 30m, friend or foe, gets +60% fire rate and +5 m/s move speed for 7s. Then all of them sleep for 3s."
+   "effect": "Every hero within 30m, friend or foe, gets +60% fire rate and +5 m/s move speed for 7s. Then all of them sleep for 3s.",
+   "short": "Speeds up every nearby hero, then puts them all to sleep"
   },
   {
    "name": "Christmas Truce",
@@ -465,7 +519,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "For 5s nobody on the map can deal or take damage, and every hero is Unstoppable."
+   "effect": "For 5s nobody on the map can deal or take damage, and every hero is Unstoppable.",
+   "short": "Nobody on the map can be hurt for 5s"
   },
   {
    "name": "Eight Maids a-Milking",
@@ -473,7 +528,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": false,
-   "effect": "Healing past full health becomes a barrier of up to 60% of your max health. Also 30% bullet and spirit lifesteal."
+   "effect": "Healing past full health becomes a barrier of up to 60% of your max health. Also 30% bullet and spirit lifesteal.",
+   "short": "Lifesteal, and overhealing becomes a barrier"
   },
   {
    "name": "Ghost of Christmas Past",
@@ -481,7 +537,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "Go back to where you were 4s ago, with the health and stamina you had then. Removes debuffs gained since."
+   "effect": "Go back to where you were 4s ago, with the health and stamina you had then. Removes debuffs gained since.",
+   "short": "Rewind 4s to your old spot and health"
   },
   {
    "name": "Long Winter's Nap",
@@ -489,7 +546,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "Sleep for 3s taking 65% less damage, then wake up healed for 40% of max health with full stamina. Also +450 health."
+   "effect": "Sleep for 3s taking 65% less damage, then wake up healed for 40% of max health with full stamina. Also +450 health.",
+   "short": "Nap for 3s and wake up healed, plus 450 health"
   },
   {
    "name": "Mistletoe",
@@ -497,7 +555,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "Link with an ally for 13s: each of you heals when the other does. If one would die while close, you both survive at 20% health instead."
+   "effect": "Link with an ally for 13s: each of you heals when the other does. If one would die while close, you both survive at 20% health instead.",
+   "short": "Link with an ally to share heals and dodge death"
   },
   {
    "name": "Santa's Suit",
@@ -505,7 +564,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "4s of immunity to spirit damage and 80% resistance to knockbacks and pulls, but much heavier gravity. Also +375 health."
+   "effect": "4s of immunity to spirit damage and 80% resistance to knockbacks and pulls, but much heavier gravity. Also +375 health.",
+   "short": "4s of spirit immunity, plus 375 health"
   },
   {
    "name": "Ugly Sweater",
@@ -513,7 +573,8 @@
    "tier": 4,
    "slot": "vitality",
    "active": true,
-   "effect": "For 2.4s enemy heroes within 15m are forced to look at you and shoot. You get +65% bullet and spirit resist but can only walk slowly. Also +500 health."
+   "effect": "For 2.4s enemy heroes within 15m are forced to look at you and shoot. You get +65% bullet and spirit resist but can only walk slowly. Also +500 health.",
+   "short": "Forces nearby enemies to shoot you while you're tanky"
   },
   {
    "name": "Ghost of Christmas Present",
@@ -521,7 +582,8 @@
    "tier": 4,
    "slot": "spirit",
    "active": false,
-   "effect": "Pick a non-ultimate ability. When you cast it, a ghost casts it again 1.5s later with 40% more range. 22s cooldown."
+   "effect": "Pick a non-ultimate ability. When you cast it, a ghost casts it again 1.5s later with 40% more range. 22s cooldown.",
+   "short": "A ghost repeats one of your abilities"
   },
   {
    "name": "Krampusnacht",
@@ -529,7 +591,8 @@
    "tier": 4,
    "slot": "spirit",
    "active": true,
-   "effect": "Enemies within 11m flee for 1.4s and lose 20% bullet and spirit resist for 7s. You steal half the healing they receive meanwhile."
+   "effect": "Enemies within 11m flee for 1.4s and lose 20% bullet and spirit resist for 7s. You steal half the healing they receive meanwhile.",
+   "short": "Scares nearby enemies and cuts their resists"
   },
   {
    "name": "Letter to Santa",
@@ -538,7 +601,8 @@
    "slot": "spirit",
    "active": false,
    "effect": "Choose any Legendary (Tier 4) item. It replaces the letter 6 minutes later.",
-   "limit": "Not in Street Brawl"
+   "limit": "Not in Street Brawl",
+   "short": "Pick any Legendary and get it 6 minutes later"
   },
   {
    "name": "Second Helpings",
@@ -546,7 +610,8 @@
    "tier": 4,
    "slot": "spirit",
    "active": false,
-   "effect": "Get two takedowns within 20s to shorten your ultimate's cooldown, heal 40% of max health and gain 15 permanent spirit."
+   "effect": "Get two takedowns within 20s to shorten your ultimate's cooldown, heal 40% of max health and gain 15 permanent spirit.",
+   "short": "Double takedowns recharge your ultimate and heal you"
   },
   {
    "name": "Shake The Globe",
@@ -555,7 +620,8 @@
    "slot": "spirit",
    "active": true,
    "effect": "Tosses every hero on the map into the air. Enemies land for 200 spirit damage and a 40% slow. Allies heal 30% of max health and speed up.",
-   "limit": "One per team"
+   "limit": "One per team",
+   "short": "Throws every enemy in the air and heals your team"
   },
   {
    "name": "Star of Wonder",
@@ -563,7 +629,8 @@
    "tier": 4,
    "slot": "spirit",
    "active": true,
-   "effect": "A pillar of light follows an enemy hero for 10s, dealing 100 spirit damage per second. If they die, it moves to the next one nearby."
+   "effect": "A pillar of light follows an enemy hero for 10s, dealing 100 spirit damage per second. If they die, it moves to the next one nearby.",
+   "short": "A light beam that chases a hero for heavy damage"
   }
  ]
 }

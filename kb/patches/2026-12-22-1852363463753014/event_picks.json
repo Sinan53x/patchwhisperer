@@ -1,0 +1,4995 @@
+{
+ "since": "2026-12-22T21:54:34Z",
+ "updated": "2026-12-23T15:56:48.293451Z",
+ "picks": 3589792,
+ "overall": {
+  "1": {
+   "best": [
+    {
+     "item": "No Peeking",
+     "edge": 2.3,
+     "suits": false
+    },
+    {
+     "item": "Peppermint",
+     "edge": 1.1,
+     "suits": false
+    },
+    {
+     "item": "Snow Boots",
+     "edge": 0.9,
+     "suits": false
+    }
+   ],
+   "skip": [
+    {
+     "item": "Hand Warmers",
+     "edge": -1.6,
+     "suits": false
+    },
+    {
+     "item": "Lump of Coal",
+     "edge": -1.5,
+     "suits": false
+    }
+   ]
+  },
+  "2": {
+   "best": [
+    {
+     "item": "Six Geese A-Laying",
+     "edge": 1.6,
+     "suits": false
+    },
+    {
+     "item": "Wish You Were Here",
+     "edge": 1.5,
+     "suits": false
+    },
+    {
+     "item": "Advent Calendar",
+     "edge": 0.9,
+     "suits": false
+    }
+   ],
+   "skip": [
+    {
+     "item": "Gift Exchange",
+     "edge": -2.4,
+     "suits": false
+    },
+    {
+     "item": "Gift of the Magi",
+     "edge": -1.2,
+     "suits": false
+    }
+   ]
+  },
+  "3": {
+   "best": [
+    {
+     "item": "Jolly Old Elf",
+     "edge": 3.2,
+     "suits": false
+    },
+    {
+     "item": "Snow Angel",
+     "edge": 2.3,
+     "suits": false
+    },
+    {
+     "item": "Christmas Miracle",
+     "edge": 1.9,
+     "suits": false
+    }
+   ],
+   "skip": [
+    {
+     "item": "White Elephant",
+     "edge": -2.8,
+     "suits": false
+    },
+    {
+     "item": "Two Turtle Doves",
+     "edge": -1.7,
+     "suits": false
+    }
+   ]
+  },
+  "4": {
+   "best": [
+    {
+     "item": "Shake The Globe",
+     "edge": 3.9,
+     "suits": false
+    },
+    {
+     "item": "Letter to Santa",
+     "edge": 2.3,
+     "suits": false
+    },
+    {
+     "item": "Ghost of Christmas Yet To Come",
+     "edge": 1.8,
+     "suits": false
+    }
+   ],
+   "skip": [
+    {
+     "item": "To All A Good Night",
+     "edge": -3.7,
+     "suits": false
+    },
+    {
+     "item": "Popgun",
+     "edge": -2.6,
+     "suits": false
+    }
+   ]
+  }
+ },
+ "heroes": {
+  "Infernus": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Sleigh Bell",
+      "edge": 2.3,
+      "suits": true
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 2.2,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -2.7,
+      "suits": false
+     },
+     {
+      "item": "Snow Shovel",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Nutcracker",
+      "edge": 4.9,
+      "suits": true
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -3.5,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 4.0,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.9,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -5.4,
+      "suits": false
+     },
+     {
+      "item": "Popgun",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Seven": {
+   "1": {
+    "best": [
+     {
+      "item": "Gingerbread Man",
+      "edge": 2.5,
+      "suits": true
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 2.5,
+      "suits": true
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -2.9,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Christmas Morning",
+      "edge": 1.6,
+      "suits": true
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Shovel",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 4.0,
+      "suits": true
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Rolling Snowball",
+      "edge": -2.7,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.9,
+      "suits": true
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -5.0,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -5.0,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Vindicta": {
+   "1": {
+    "best": [
+     {
+      "item": "Christmas Cracker",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 1.3,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -1.9,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Shovel",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "Secret Santa",
+      "edge": 2.3,
+      "suits": true
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Lady Geist": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -4.1,
+      "suits": false
+     },
+     {
+      "item": "Lump of Coal",
+      "edge": -4.0,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Advent Calendar",
+      "edge": 3.8,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 0.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift of the Magi",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 3.5,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Nutcracker",
+      "edge": -4.6,
+      "suits": false
+     },
+     {
+      "item": "Two Turtle Doves",
+      "edge": -3.6,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Deep Freeze Rounds",
+      "edge": -3.3,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Abrams": {
+   "1": {
+    "best": [
+     {
+      "item": "Snow Boots",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 0.8,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Return To Sender",
+      "edge": 1.9,
+      "suits": true
+     },
+     {
+      "item": "Snow Shovel",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 0.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 2.4,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -4.1,
+      "suits": false
+     },
+     {
+      "item": "Christmas Snare",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 4.8,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 4.8,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Mistletoe",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Wraith": {
+   "1": {
+    "best": [
+     {
+      "item": "Charity Kettle",
+      "edge": 3.2,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Christmas Miracle",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 3.2,
+      "suits": true
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Home for Christmas",
+      "edge": -4.5,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -4.0,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 4.3,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "McGinnis": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Jack-in-the-Box",
+      "edge": 1.6,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -3.2,
+      "suits": false
+     },
+     {
+      "item": "Lump of Coal",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Advent Calendar",
+      "edge": 5.2,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 3.5,
+      "suits": true
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift of the Magi",
+      "edge": -4.9,
+      "suits": false
+     },
+     {
+      "item": "Christmas Morning",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Not A Snowman",
+      "edge": 2.5,
+      "suits": true
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Naughty List",
+      "edge": -3.6,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Paradox": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.1,
+      "suits": false
+     },
+     {
+      "item": "Snow Day",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 3.5,
+      "suits": true
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 0.8,
+      "suits": false
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Shovel",
+      "edge": -3.7,
+      "suits": false
+     },
+     {
+      "item": "Icicle Drop",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 2.2,
+      "suits": true
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.9,
+      "suits": true
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Popgun",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Dynamo": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Day",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Snowblind",
+      "edge": 2.3,
+      "suits": true
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -2.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 1.4,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 1.7,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.4,
+      "suits": false
+     },
+     {
+      "item": "Krampusnacht",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Kelvin": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Jack-in-the-Box",
+      "edge": 1.6,
+      "suits": true
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 4.6,
+      "suits": true
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.9,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  },
+  "Haze": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 2.3,
+      "suits": false
+     },
+     {
+      "item": "Christmas Cracker",
+      "edge": 0.8,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Spiked Eggnog",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -2.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "New Year's Countdown",
+      "edge": 3.6,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 1.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -5.0,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": -4.0,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.3,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.7,
+      "suits": false
+     },
+     {
+      "item": "Popgun",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Holliday": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Boxing Day",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Bebop": {
+   "1": {
+    "best": [
+     {
+      "item": "Snow Day",
+      "edge": 3.0,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -2.5,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -2.1,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.4,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Yule Log",
+      "edge": -2.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Shovel",
+      "edge": -2.2,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Nutcracker",
+      "edge": -3.9,
+      "suits": false
+     },
+     {
+      "item": "Two Turtle Doves",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 3.3,
+      "suits": true
+     },
+     {
+      "item": "Santa's Suit",
+      "edge": 1.4,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -5.2,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Calico": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 1.7,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Return To Sender",
+      "edge": 1.9,
+      "suits": true
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.8,
+      "suits": false
+     },
+     {
+      "item": "Gift of the Magi",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Christmas Snare",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.8,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -5.0,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Present",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Grey Talon": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Jack-in-the-Box",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Sugar Cookie",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Return To Sender",
+      "edge": 2.3,
+      "suits": true
+     },
+     {
+      "item": "Yule Log",
+      "edge": 1.1,
+      "suits": true
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Christmas Miracle",
+      "edge": 4.0,
+      "suits": true
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Rolling Snowball",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Mo & Krill": {
+   "1": {
+    "best": [
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.3,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 0.8,
+      "suits": false
+     },
+     {
+      "item": "Jack-in-the-Box",
+      "edge": 0.6,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Santa's Workshop",
+      "edge": 3.8,
+      "suits": true
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Boxing Day",
+      "edge": -4.1,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.2,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  },
+  "Shiv": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -4.2,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -1.9,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.5,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Icicle Drop",
+      "edge": -2.6,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -2.1,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Static Sweater",
+      "edge": 3.7,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Scrooge's Ledger",
+      "edge": -3.0,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.8,
+      "suits": true
+     },
+     {
+      "item": "Long Winter's Nap",
+      "edge": 2.9,
+      "suits": true
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.5,
+      "suits": false
+     },
+     {
+      "item": "Mistletoe",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Ivy": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 3.4,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Sugar Cookie",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Advent Calendar",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Christmas Morning",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.3,
+      "suits": false
+     },
+     {
+      "item": "Stroke of Midnight",
+      "edge": 2.3,
+      "suits": true
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.8,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -5.6,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Warden": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 4.4,
+      "suits": true
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 2.9,
+      "suits": true
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Lump of Coal",
+      "edge": -2.5,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -2.0,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Snowblind",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.2,
+      "suits": false
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Static Sweater",
+      "edge": 3.2,
+      "suits": true
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Yamato": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Day",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.7,
+      "suits": true
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.4,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Home for Christmas",
+      "edge": -3.5,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 1.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Lash": {
+   "1": {
+    "best": [
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.2,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.2,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.3,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Boxing Day",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Gift of the Magi",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 2.6,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Nutcracker",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Viscous": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 4.3,
+      "suits": true
+     },
+     {
+      "item": "Sugar Cookie",
+      "edge": 1.1,
+      "suits": true
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Dash Away All",
+      "edge": 2.1,
+      "suits": true
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Static Sweater",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.8,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Pocket": {
+   "1": {
+    "best": [
+     {
+      "item": "Charity Kettle",
+      "edge": 3.6,
+      "suits": true
+     },
+     {
+      "item": "Peppermint",
+      "edge": 3.3,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Lump of Coal",
+      "edge": -4.0,
+      "suits": false
+     },
+     {
+      "item": "Hand Warmers",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Scrooge's Ledger",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 3.5,
+      "suits": true
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -5.0,
+      "suits": false
+     },
+     {
+      "item": "Candy Cane Hook",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Mirage": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 2.1,
+      "suits": false
+     },
+     {
+      "item": "Christmas Cracker",
+      "edge": 1.5,
+      "suits": true
+     },
+     {
+      "item": "Icicle Rounds",
+      "edge": 1.2,
+      "suits": true
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 2.3,
+      "suits": false
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Icicle Drop",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "Second Helpings",
+      "edge": 1.4,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -6.3,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Vyper": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 3.3,
+      "suits": true
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Jack-in-the-Box",
+      "edge": -3.6,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Snowblind",
+      "edge": 2.9,
+      "suits": true
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 1.3,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Icicle Drop",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 4.2,
+      "suits": true
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 3.2,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "Christmas Snare",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 4.2,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 4.0,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.6,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Sinclair": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.7,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 2.5,
+      "suits": true
+     },
+     {
+      "item": "Christmas Cracker",
+      "edge": 1.4,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -5.9,
+      "suits": false
+     },
+     {
+      "item": "Lump of Coal",
+      "edge": -4.0,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -4.5,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  },
+  "Mina": {
+   "1": {
+    "best": [
+     {
+      "item": "Snow Boots",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 1.1,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Lump of Coal",
+      "edge": -2.5,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.9,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Yule Log",
+      "edge": -2.9,
+      "suits": false
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": -2.0,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.1,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -2.9,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  },
+  "Drifter": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 4.5,
+      "suits": true
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Jack-in-the-Box",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Dash Away All",
+      "edge": 1.9,
+      "suits": true
+     },
+     {
+      "item": "Boxing Day",
+      "edge": 1.7,
+      "suits": true
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Icicle Drop",
+      "edge": -2.5,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Nutcracker",
+      "edge": 3.4,
+      "suits": true
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.6,
+      "suits": false
+     },
+     {
+      "item": "North Wind",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Past",
+      "edge": 2.0,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Popgun",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Venator": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Snow Shovel",
+      "edge": 0.9,
+      "suits": false
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 0.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Return To Sender",
+      "edge": -1.9,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 4.3,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.2,
+      "suits": false
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.1,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -2.7,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Victor": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 2.7,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -4.3,
+      "suits": false
+     },
+     {
+      "item": "Hand Warmers",
+      "edge": -2.5,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Santa's Workshop",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 0.9,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 0.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Shovel",
+      "edge": -3.9,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Static Sweater",
+      "edge": 4.0,
+      "suits": true
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 3.6,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -4.2,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -3.6,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.1,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Long Winter's Nap",
+      "edge": 1.6,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Popgun",
+      "edge": -4.5,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -3.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Paige": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.2,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -4.3,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.9,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Morning",
+      "edge": -2.9,
+      "suits": false
+     },
+     {
+      "item": "Yule Log",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -4.1,
+      "suits": false
+     },
+     {
+      "item": "Two Turtle Doves",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.1,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.0,
+      "suits": false
+     },
+     {
+      "item": "Deep Freeze Rounds",
+      "edge": -3.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "The Doorman": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Snow Day",
+      "edge": 1.7,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Sugar Cookie",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Boxing Day",
+      "edge": -3.5,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -2.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Second Helpings",
+      "edge": -3.7,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Present",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Billy": {
+   "1": {
+    "best": [
+     {
+      "item": "Charity Kettle",
+      "edge": 2.3,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -2.4,
+      "suits": false
+     },
+     {
+      "item": "Lump of Coal",
+      "edge": -1.7,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 3.6,
+      "suits": true
+     },
+     {
+      "item": "Snow Shovel",
+      "edge": 2.1,
+      "suits": true
+     },
+     {
+      "item": "Boxing Day",
+      "edge": 1.7,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Yule Log",
+      "edge": -3.4,
+      "suits": false
+     },
+     {
+      "item": "Gift Exchange",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 4.1,
+      "suits": true
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 4.0,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.2,
+      "suits": false
+     },
+     {
+      "item": "Nutcracker",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 4.3,
+      "suits": true
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 4.0,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.3,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Deep Freeze Rounds",
+      "edge": -2.7,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Graves": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Icicle Rounds",
+      "edge": 1.9,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Lump of Coal",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Morning",
+      "edge": -1.8,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Secret Santa",
+      "edge": 2.5,
+      "suits": true
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.7,
+      "suits": false
+     },
+     {
+      "item": "Christmas Snare",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 1.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Candy Cane Hook",
+      "edge": -2.9,
+      "suits": false
+     },
+     {
+      "item": "To All A Good Night",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Apollo": {
+   "1": {
+    "best": [
+     {
+      "item": "Jack-in-the-Box",
+      "edge": 1.5,
+      "suits": true
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 0.9,
+      "suits": false
+     },
+     {
+      "item": "No Peeking",
+      "edge": 0.8,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.2,
+      "suits": false
+     },
+     {
+      "item": "Dash Away All",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Nutcracker",
+      "edge": -4.5,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.7,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 2.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Ghost of Christmas Present",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Deadman Danny": {
+   "1": {
+    "best": [
+     {
+      "item": "Charity Kettle",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Sugar Cookie",
+      "edge": 1.1,
+      "suits": true
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Cracker",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Dash Away All",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Christmas Morning",
+      "edge": 1.4,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.1,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.8,
+      "suits": false
+     },
+     {
+      "item": "Nutcracker",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.0,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Eight Maids a-Milking",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Second Helpings",
+      "edge": -4.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Rem": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.7,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Lump of Coal",
+      "edge": -2.5,
+      "suits": false
+     },
+     {
+      "item": "Hand Warmers",
+      "edge": -2.1,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Advent Calendar",
+      "edge": 1.4,
+      "suits": false
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.4,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Snow Shovel",
+      "edge": -2.8,
+      "suits": false
+     },
+     {
+      "item": "Icicle Drop",
+      "edge": -1.9,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 2.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -3.0,
+      "suits": false
+     },
+     {
+      "item": "White Elephant",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Letter to Santa",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Shake The Globe",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.4,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.6,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Present",
+      "edge": -2.7,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Silver": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Boots",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Icicle Rounds",
+      "edge": 1.3,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Hand Warmers",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.2,
+      "suits": false
+     },
+     {
+      "item": "Spiked Eggnog",
+      "edge": 2.1,
+      "suits": true
+     },
+     {
+      "item": "Return To Sender",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Snow Angel",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Not A Snowman",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Santa's Sleigh",
+      "edge": -3.0,
+      "suits": false
+     },
+     {
+      "item": "Two Turtle Doves",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.2,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Past",
+      "edge": 2.0,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.9,
+      "suits": false
+     },
+     {
+      "item": "Second Helpings",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Celeste": {
+   "1": {
+    "best": [
+     {
+      "item": "Peppermint",
+      "edge": 3.2,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Stocking Stuffer",
+      "edge": -3.3,
+      "suits": false
+     },
+     {
+      "item": "Lump of Coal",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Santa's Workshop",
+      "edge": 1.7,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Snowblind",
+      "edge": 0.7,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Return To Sender",
+      "edge": -2.4,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -2.8,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 4.9,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 1.5,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -3.8,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Rat King": {
+   "1": {
+    "best": [
+     {
+      "item": "Snow Boots",
+      "edge": 3.0,
+      "suits": true
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 2.0,
+      "suits": true
+     },
+     {
+      "item": "Charity Kettle",
+      "edge": 1.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Jack-in-the-Box",
+      "edge": -3.2,
+      "suits": false
+     },
+     {
+      "item": "Stocking Stuffer",
+      "edge": -1.6,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 3.3,
+      "suits": true
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 1.5,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Morning",
+      "edge": -2.2,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.9,
+      "suits": false
+     },
+     {
+      "item": "Not A Snowman",
+      "edge": 2.6,
+      "suits": true
+     },
+     {
+      "item": "New Year's Countdown",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.3,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.0,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 3.1,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.2,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Solomon": {
+   "1": {
+    "best": [
+     {
+      "item": "Charity Kettle",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.0,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Wish You Were Here",
+      "edge": 2.9,
+      "suits": false
+     },
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.4,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -5.5,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.4,
+      "suits": false
+     },
+     {
+      "item": "Static Sweater",
+      "edge": 2.6,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.0,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 1.7,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  },
+  "Violet": {
+   "1": {
+    "best": [
+     {
+      "item": "Gingerbread Man",
+      "edge": 2.7,
+      "suits": true
+     },
+     {
+      "item": "Peppermint",
+      "edge": 2.6,
+      "suits": true
+     },
+     {
+      "item": "No Peeking",
+      "edge": 1.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Sugar Cookie",
+      "edge": -3.1,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Spiked Eggnog",
+      "edge": 2.8,
+      "suits": true
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 1.0,
+      "suits": false
+     },
+     {
+      "item": "Santa's Workshop",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.4,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Static Sweater",
+      "edge": 4.7,
+      "suits": true
+     },
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.6,
+      "suits": false
+     },
+     {
+      "item": "Snow Angel",
+      "edge": 3.1,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "White Elephant",
+      "edge": -3.2,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.5,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 3.0,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 1.8,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "To All A Good Night",
+      "edge": -4.1,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Nurse Harrow": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.8,
+      "suits": false
+     },
+     {
+      "item": "Wind-Up Toy",
+      "edge": 1.7,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Icicle Rounds",
+      "edge": -2.7,
+      "suits": false
+     },
+     {
+      "item": "Hand Warmers",
+      "edge": -2.3,
+      "suits": false
+     }
+    ]
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Six Geese A-Laying",
+      "edge": 2.8,
+      "suits": false
+     },
+     {
+      "item": "Advent Calendar",
+      "edge": 2.3,
+      "suits": false
+     },
+     {
+      "item": "Wish You Were Here",
+      "edge": 0.9,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Gift Exchange",
+      "edge": -3.8,
+      "suits": false
+     },
+     {
+      "item": "Gift of the Magi",
+      "edge": -2.9,
+      "suits": false
+     }
+    ]
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 3.9,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 2.0,
+      "suits": false
+     },
+     {
+      "item": "Home for Christmas",
+      "edge": 1.5,
+      "suits": true
+     }
+    ],
+    "skip": [
+     {
+      "item": "Christmas Snare",
+      "edge": -2.6,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 3.8,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 2.5,
+      "suits": false
+     },
+     {
+      "item": "Star of Wonder",
+      "edge": 2.2,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Krampusnacht",
+      "edge": -3.5,
+      "suits": false
+     }
+    ]
+   }
+  },
+  "Baba": {
+   "1": {
+    "best": [
+     {
+      "item": "No Peeking",
+      "edge": 1.7,
+      "suits": false
+     },
+     {
+      "item": "Gingerbread Man",
+      "edge": 1.6,
+      "suits": false
+     },
+     {
+      "item": "Peppermint",
+      "edge": 1.0,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "2": {
+    "best": [
+     {
+      "item": "Spiked Eggnog",
+      "edge": 4.8,
+      "suits": true
+     },
+     {
+      "item": "Sleigh Bell",
+      "edge": 1.8,
+      "suits": true
+     },
+     {
+      "item": "Snowblind",
+      "edge": 1.2,
+      "suits": false
+     }
+    ],
+    "skip": []
+   },
+   "3": {
+    "best": [
+     {
+      "item": "Jolly Old Elf",
+      "edge": 4.4,
+      "suits": false
+     },
+     {
+      "item": "Christmas Miracle",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "Warm Mittens",
+      "edge": 1.6,
+      "suits": false
+     }
+    ],
+    "skip": [
+     {
+      "item": "Two Turtle Doves",
+      "edge": -3.8,
+      "suits": false
+     }
+    ]
+   },
+   "4": {
+    "best": [
+     {
+      "item": "Shake The Globe",
+      "edge": 5.3,
+      "suits": false
+     },
+     {
+      "item": "Letter to Santa",
+      "edge": 3.3,
+      "suits": false
+     },
+     {
+      "item": "Ghost of Christmas Yet To Come",
+      "edge": 2.6,
+      "suits": false
+     }
+    ],
+    "skip": []
+   }
+  }
+ }
+}
