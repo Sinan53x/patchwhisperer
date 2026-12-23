@@ -51,6 +51,8 @@ as pips or before/after bars, and a "Who wins, who loses" summary.
 - A launchd agent (`launchd/com.patchwhisperer.watch.plist`, installed by
   `launchd/install.sh`) runs `pw watch` on one Mac. It polls Steam News every
   `POLL_INTERVAL_S` seconds (default 300).
+  Before each job it pulls, and if the pull changed any Python file it exits so
+  launchd restarts it on the new code (`bot/reload.py`).
 - Each post is classified (`sources/steam_news.py`): `balance`, `major`,
   `hero_release`, `ranked_season`, or `other` (ignored).
 - `balance`/`major` posts run the analysis pipeline (`bot/jobs.py`
@@ -100,6 +102,9 @@ from deadlock-api match data (`pw tiers refresh`, `pw matchups`).
 - `sources/`: distilled creator transcripts used to seed the KB
 - `patches/<patch_id>/`: every run's prompts, raw model output, parsed
   `patch.json`/`analysis.json` (or `season.json`), and `tiers.json`
+- `patches/<patch_id>/event.json` (optional, written by hand): the rules and
+  items of a time-limited event. It feeds the prompts and gets a section on the
+  patch page, and stays out of `items.yaml`. Add it, then re-run `pw analyze`.
 
 ## Data sources
 
