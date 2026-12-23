@@ -8,6 +8,7 @@ from typing import Literal
 from pydantic import BaseModel
 
 from patchwhisperer.analysis import context as ctx
+from patchwhisperer.analysis.event_picks import EventPicks, TierPicks
 from patchwhisperer.analysis.schemas import (
     AnalysisBundle,
     ChangeRow,
@@ -102,6 +103,29 @@ class TierStatView(BaseModel):
     uncertain: bool = False
 
 
+class EventItemView(BaseModel):
+    name: str
+    initials: str
+    icon: str | None = None
+    kind: str
+    effect: str
+    short: str = ""
+    limit: str = ""
+
+
+class PickView(BaseModel):
+    item: EventItemView
+    edge: str
+    suits: bool = False
+
+
+class PickTierView(BaseModel):
+    tier: int
+    opens: str
+    best: list[PickView] = []
+    skip: list[str] = []
+
+
 class HeroCardView(BaseModel):
     slug: str
     name: str
@@ -129,6 +153,7 @@ class HeroCardView(BaseModel):
     board_group: str | None = None
     chevrons: int = 0
     kind_word: str = ""
+    picks: list[PickTierView] = []
 
 
 class CastHeroView(BaseModel):
@@ -260,13 +285,9 @@ class BigChangeView(BaseModel):
     initials: str = ""
 
 
-class EventItemView(BaseModel):
-    name: str
-    initials: str
-    icon: str | None = None
-    kind: str
-    effect: str
-    limit: str = ""
+class PicksView(BaseModel):
+    tiers: list[PickTierView]
+    basis: str
 
 
 class EventTierView(BaseModel):
@@ -281,6 +302,7 @@ class EventView(BaseModel):
     rules: list[str] = []
     note: str = ""
     tiers: list[EventTierView] = []
+    picks: PicksView | None = None
 
 
 class PatchPageModel(BaseModel):
@@ -940,6 +962,7 @@ def _event_view(event: PatchEvent, art) -> EventView:
                         icon=art.item_icon(it.name) or art.item_icon(it.class_name),
                         kind=f"{it.slot.capitalize()} · {'Active' if it.active else 'Passive'}",
                         effect=it.effect,
+                        short=it.short or it.effect,
                         limit=it.limit,
                     )
                     for it in event.items
@@ -948,6 +971,42 @@ def _event_view(event: PatchEvent, art) -> EventView:
             )
             for tier, opens in sorted(event.opens.items())
         ],
+    )
+
+
+def _pick_tiers(
+    board: dict[int, TierPicks], event: EventView
+) -> list[PickTierView]:
+    items = {it.name: it for t in event.tiers for it in t.items}
+    return [
+        PickTierView(
+            tier=t.tier,
+            opens=t.opens,
+            best=[
+                PickView(
+                    item=items[p.item],
+                    edge=f"+{p.edge:.1f}",
+                    suits=p.suits,
+                )
+                for p in board[t.tier].best
+            ],
+            skip=[p.item for p in board[t.tier].skip],
+        )
+        for t in event.tiers
+        if t.tier in board
+    ]
+
+
+def _picks_view(picks: EventPicks, event: EventView) -> PicksView:
+    count = (
+        f"{picks.picks / 1e6:.1f} million" if picks.picks >= 1e6 else f"{picks.picks:,}"
+    )
+    return PicksView(
+        tiers=_pick_tiers(picks.overall, event),
+        basis=(
+            f"Measured from {count} picks in Standard and Ranked since "
+            f"{picks.since:%B} {picks.since.day}, updated {picks.updated:%B} {picks.updated.day}."
+        ),
     )
 
 
@@ -1094,8 +1153,11 @@ def build_page_model(
     tiers: TierSnapshot | None = None,
     reset_on: str | None = None,
     event: PatchEvent | None = None,
+    picks: EventPicks | None = None,
 ) -> PatchPageModel:
     event_view = _event_view(event, art) if event else None
+    if event_view and picks:
+        event_view.picks = _picks_view(picks, event_view)
     heroes: list[HeroCardView] = []
     non_hero_systems: list[SystemView] = _mode_only_systems(patch)
     live_changes = [c for c in patch.changes if not c.mode_only]
@@ -1305,6 +1367,11 @@ def build_page_model(
     systems.sort(key=lambda s: _MAGNITUDE_RANK.get(s.magnitude, 4))
     small_systems = [s for s in systems if s.magnitude in ("minor", "none")]
     systems = [s for s in systems if s.magnitude not in ("minor", "none")]
+
+    if event_view and picks:
+        for hero in heroes:
+            if hero.name in picks.heroes:
+                hero.picks = _pick_tiers(picks.heroes[hero.name], event_view)
 
     hero_counts = _hero_note_counts(heroes)
     counts = _change_counts(hero_counts, item_groups, small_items, systems, small_systems)

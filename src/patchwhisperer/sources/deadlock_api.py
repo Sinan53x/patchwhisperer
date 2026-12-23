@@ -107,6 +107,13 @@ class DeadlockAPI:
         data = self._get("/v1/analytics/hero-ban-stats", **params)
         return data if isinstance(data, list) else []
 
+    def item_wpa(self, min_unix: int, bucket: str | None = None) -> list[dict]:
+        """Win probability added per item, in points: how much more often teams
+        won than with the same tier's other items in the same situation.
+        `bucket="hero"` splits by buyer, each row's `bucket` being the hero id."""
+        params = _params(min_unix_timestamp=min_unix, bucket=bucket)
+        return self._get("/v1/analytics/item-wpa-stats", **params)
+
     def snapshot(self, days: int = 14, min_average_badge: int = 100) -> dict[str, dict]:
         return ranked_snapshot(
             self,

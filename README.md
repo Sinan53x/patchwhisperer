@@ -105,6 +105,8 @@ from deadlock-api match data (`pw tiers refresh`, `pw matchups`).
 - `patches/<patch_id>/event.json` (optional, written by hand): the rules and
   items of a time-limited event. It feeds the prompts and gets a section on the
   patch page, and stays out of `items.yaml`. Add it, then re-run `pw analyze`.
+- `patches/<patch_id>/event_picks.json` (written by `pw tiers refresh`): which
+  event items win most per tier, overall and per hero, from public match data
 
 ## Data sources
 

@@ -104,6 +104,32 @@
   {%- endif %}
 </article>
 {%- endmacro -%}
+{%- macro pick_board(tiers) -%}
+<div class="pick-board">
+  {%- for t in tiers %}
+  <div class="pick-tier">
+    <h4 class="pick-head">Tier {{ t.tier }} <span>{{ t.opens }}</span></h4>
+    <ol class="pick-list">
+      {%- for p in t.best %}
+      <li>
+        <span class="item-icon">{%- if p.item.icon %}<img src="{{ rel }}{{ p.item.icon }}" alt="" loading="lazy" width="56" height="56">{% else %}<span class="initials" aria-hidden="true">{{ p.item.initials }}</span>{% endif %}</span>
+        <div>
+          <p class="pick-name">{{ p.item.name }} <b class="pick-edge">{{ p.edge }}</b></p>
+          <p class="pick-short">{{ p.item.short }}</p>
+          {%- if p.suits %}
+          <p class="pick-suits">Suits this hero</p>
+          {%- endif %}
+        </div>
+      </li>
+      {%- endfor %}
+    </ol>
+    {%- if t.skip %}
+    <p class="pick-skip"><b>Weakest</b> {{ t.skip|join(', ') }}</p>
+    {%- endif %}
+  </div>
+  {%- endfor %}
+</div>
+{%- endmacro -%}
 {%- macro big_card(c, rank, compact=False) -%}
 {%- set effect_word = 'Buff' if c.effect == 'up' else ('Nerf' if c.effect == 'down' else 'Neutral') -%}
 {%- if c.sheet %}<a class="big-card{% if compact %} big-brief{% endif %} fx-{{ c.effect }} rise" style="--i: {{ rank - 1 }}" href="#{{ c.sheet }}" data-sheet="{{ c.sheet }}">
@@ -172,6 +198,7 @@
   </span>
   <span class="topnav topnav-sections">
     {%- if meta.new or meta.plays %}<a href="#meta">The meta</a>{% endif %}
+    {%- if page.event and page.event.picks %}<a href="#picks">Best picks</a>{% endif %}
     {%- if page.event %}<a href="#event">Event items</a>{% endif %}
     {%- if page.biggest_changes %}<a href="#biggest">Biggest changes</a>{% endif %}
     <a href="#heroes">Tier list</a>
@@ -236,6 +263,26 @@
     <li>{{ line }}</li>
     {%- endfor %}
   </ul>
+</section>
+{%- endif %}
+
+{%- if page.event and page.event.picks %}
+<section class="board" id="picks" aria-labelledby="picks-heading">
+  <div class="section-head">
+    <h2 id="picks-heading">Best event picks</h2>
+    <label class="pick-hero no-js-hide">Picks for <select id="pick-hero">
+      <option value="">Any hero</option>
+      <optgroup label="Your pool" id="pick-pool" hidden></optgroup>
+      <optgroup label="Heroes">
+        {%- for h in page.heroes|sort(attribute='name') if h.picks %}
+        <option value="{{ h.slug }}">{{ h.name }}</option>
+        {%- endfor %}
+      </optgroup>
+    </select></label>
+  </div>
+  <p class="pick-lead">Offered one of these? Take it. The green number is how many more games out of 100 teams win with that item than with an average one from the same tier.</p>
+  <div id="pick-slot">{{ pick_board(page.event.picks.tiers) }}</div>
+  <p class="tier-note muted">{{ page.event.picks.basis }} Compared in similar game situations. Hero picks rest on fewer games, so small gaps there can be luck.</p>
 </section>
 {%- endif %}
 
@@ -510,6 +557,10 @@
     {%- if h.verdict_from %}<p class="verdict-from muted">Keep, watch or bench reads from the {{ h.verdict_from }} tier.</p>{% endif %}
     {%- endif %}
     {%- if h.in_notes and h.groups %}{{ rows(h.groups) }}{% endif %}
+    {%- if h.picks %}
+    <h4 class="sub">Best event picks</h4>
+    {{ pick_board(h.picks) }}
+    {%- endif %}
     {%- if h.indirect_reasons %}
     <h4 class="sub">Why it matters</h4>
     <ul class="reasons">{% for r in h.indirect_reasons %}<li>{{ r }}</li>{% endfor %}</ul>

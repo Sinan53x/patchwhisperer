@@ -9,6 +9,7 @@ from pathlib import Path
 from jinja2 import Environment, PackageLoader
 from pydantic import ValidationError
 
+from patchwhisperer.analysis.event_picks import load_picks
 from patchwhisperer.analysis.schemas import (
     AnalysisBundle,
     HeroEntry,
@@ -246,6 +247,7 @@ def build_site(
                 load_tiers(patch_dir),
                 reset_on=reset_on,
                 event=load_event(patch_dir),
+                picks=load_picks(patch_dir),
             )
             dest = out / "patches" / patch_dir.name
             dest.mkdir(parents=True, exist_ok=True)
@@ -268,6 +270,7 @@ def build_site(
             load_tiers(latest_dir),
             reset_on=_reset_on(latest_patch, season_starts, today),
             event=load_event(latest_dir),
+            picks=load_picks(latest_dir),
         )
         (out / "index.html").write_text(
             patch_tpl.render(

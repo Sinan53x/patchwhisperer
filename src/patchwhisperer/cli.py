@@ -5,6 +5,7 @@ from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 from typing import Annotated
 
+import httpx
 import typer
 from pydantic import ValidationError
 
@@ -746,10 +747,17 @@ def matchups_refresh(
 def tiers_refresh(
     kb: Annotated[Path, typer.Option("--kb")] = KB_ROOT,
 ) -> None:
-    """Write tiers.json for the latest analyzed patch."""
+    """Write tiers.json for the latest analyzed patch, and its event picks."""
+    from patchwhisperer.analysis.event_picks import refresh_picks
     from patchwhisperer.analysis.tiers import refresh_latest
 
-    path = refresh_latest(KBStore(kb), DeadlockAPI())
+    store, api = KBStore(kb), DeadlockAPI()
+    try:
+        if picks := refresh_picks(store, api):
+            typer.echo(f"wrote {picks}")
+    except httpx.HTTPError as e:
+        typer.echo(f"event picks not refreshed, keeping the last ones: {e}", err=True)
+    path = refresh_latest(store, api)
     typer.echo(f"wrote {path}")
 
 

@@ -5,6 +5,7 @@
   var VIEW_KEY = "patchwhisperer:view";
   var BOARD_KEY = "patchwhisperer:board";
   var RANK_KEY = "patchwhisperer:rank";
+  var PICK_KEY = "patchwhisperer:pick-hero";
   var BASE = window.PW_BASE || "";
   var HEROES = window.PW_POOL || [];
   var bySlug = {};
@@ -85,6 +86,7 @@
     empty.hidden = members.length > 0;
     grid.hidden = members.length === 0;
     editBtn.textContent = members.length ? "Edit" : "Pick heroes";
+    renderPickPool();
   }
 
   /* picker */
@@ -246,6 +248,41 @@
       applyView();
     });
   });
+
+  /* event picks: any hero, or the board from one hero's sheet */
+
+  var pickSelect = document.getElementById("pick-hero");
+  var pickSlot = document.getElementById("pick-slot");
+  var anyHeroPicks = pickSlot && pickSlot.innerHTML;
+
+  function applyPicks() {
+    var own = pickSelect.value &&
+      document.querySelector("#sheet-hero-" + pickSelect.value + " .pick-board");
+    pickSlot.innerHTML = own ? own.outerHTML : anyHeroPicks;
+  }
+
+  function renderPickPool() {
+    if (!pickSelect) return;
+    var chosen = pickSelect.value;
+    var group = document.getElementById("pick-pool");
+    group.innerHTML = "";
+    loadPool().forEach(function (slug) {
+      var known = pickSelect.querySelector('option[value="' + slug + '"]');
+      if (known) group.appendChild(known.cloneNode(true));
+    });
+    group.hidden = !group.children.length;
+    pickSelect.value = chosen;
+  }
+
+  if (pickSelect) {
+    pickSelect.value = read(PICK_KEY) || "";
+    if (!pickSelect.value) pickSelect.value = "";
+    applyPicks();
+    pickSelect.addEventListener("change", function () {
+      write(PICK_KEY, pickSelect.value);
+      applyPicks();
+    });
+  }
 
   /* detail sheet, routed on the hash so a hero's card can be linked */
 

@@ -49,6 +49,7 @@ class EventItem(BaseModel):
     slot: Literal["weapon", "vitality", "spirit"]
     active: bool
     effect: str
+    short: str = ""  # the effect in one line, for the picks
     limit: str = ""
 
 
