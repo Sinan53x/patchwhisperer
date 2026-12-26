@@ -81,9 +81,8 @@ jobs:
             echo "no design changes; skipping"
             exit 0
           fi
-          sleep 20
           uv run --with playwright playwright install --with-deps chromium
-          uv run --with playwright python scripts/readme_screenshots.py https://patch-whisperer.plaid-earth.workers.dev
+          uv run --with playwright python scripts/readme_screenshots.py --site-dir site-dist
           if [ -z "$(git status --porcelain docs/images)" ]; then
             echo "screenshots unchanged"
             exit 0
