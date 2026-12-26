@@ -1,3 +1,4 @@
+from functools import lru_cache
 from pathlib import Path
 
 import yaml
@@ -13,6 +14,13 @@ def slugify(text: str) -> str:
 def load_event(patch_dir: Path) -> PatchEvent | None:
     p = patch_dir / "event.json"
     return PatchEvent.model_validate_json(p.read_text()) if p.exists() else None
+
+
+@lru_cache(maxsize=4)
+def _parse_yaml(text: str) -> dict:
+    # Cache by content so edits (including git pulls) are visible immediately.
+    # Keep the raw data private and construct fresh models on every read.
+    return yaml.load(text, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader)) or {}
 
 
 def _dump(models: dict[str, BaseModel]) -> str:
@@ -40,7 +48,7 @@ class KBStore:
         return self.root / "meta.md"
 
     def load_heroes(self) -> dict[str, HeroState]:
-        data = yaml.safe_load(self.heroes_path.read_text()) or {}
+        data = _parse_yaml(self.heroes_path.read_text())
         return {k: HeroState(**v) for k, v in data.items()}
 
     def save_heroes(self, heroes: dict[str, HeroState]) -> None:
@@ -49,7 +57,7 @@ class KBStore:
     def load_items(self) -> dict[str, ItemState]:
         if not self.items_path.exists():
             return {}
-        data = yaml.safe_load(self.items_path.read_text()) or {}
+        data = _parse_yaml(self.items_path.read_text())
         return {k: ItemState(**v) for k, v in data.items()}
 
     def save_items(self, items: dict[str, ItemState]) -> None:

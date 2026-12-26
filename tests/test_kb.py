@@ -25,3 +25,18 @@ def test_hero_round_trip(tmp_path):
     assert loaded["Wraith"] == hero
     raw = yaml.safe_load((tmp_path / "heroes.yaml").read_text())
     assert list(raw["Wraith"].keys()) == list(HeroState.model_fields)
+
+
+def test_repeated_loads_isolate_mutations_and_follow_file_edits(tmp_path):
+    store = KBStore(tmp_path)
+    store.heroes_path.write_text("Ivy: {name: Ivy, matchups: {beats: [Haze]}}")
+    store.items_path.write_text("Boots: {name: Boots, bought_by: [Ivy]}")
+    store.load_heroes()["Ivy"].matchups.beats.append("Shiv")
+    store.load_items()["Boots"].bought_by.clear()
+    assert store.load_heroes()["Ivy"].matchups.beats == ["Haze"]
+    assert store.load_items()["Boots"].bought_by == ["Ivy"]
+
+    store.heroes_path.write_text("Ivy: {name: Ivy, matchups: {beats: [Shiv]}}")
+    store.items_path.write_text("Boots: {name: Boots, bought_by: [Moe]}")
+    assert store.load_heroes()["Ivy"].matchups.beats == ["Shiv"]
+    assert store.load_items()["Boots"].bought_by == ["Moe"]
