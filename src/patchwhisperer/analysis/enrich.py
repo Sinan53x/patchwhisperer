@@ -12,7 +12,7 @@ from patchwhisperer.kb.schema import Build, HeroState, Matchups
 def enrich_hero(
     name: str,
     *,
-    kb,
+    state: HeroState,
     index,
     api,
     llm,
@@ -24,11 +24,14 @@ def enrich_hero(
     tiers: str,
     latest_title: str,
     days: int,
+    min_unix: int | None = None,
+    match_counts: dict[int, int] | None = None,
 ) -> HeroEnrichment:
     """One data-driven re-evaluation of a hero (item usage, counters, snapshot)."""
-    h = kb.load_heroes()[name]
     hero_id = next(x["id"] for x in index.heroes if x["name"] == name)
-    usage = api.hero_item_usage(hero_id, index, days=days)
+    usage = api.hero_item_usage(
+        hero_id, index, days=days, min_unix=min_unix, match_counts=match_counts
+    )
     usage_txt = "\n".join(
         f"{u.item} | {u.share * 100:.0f}% | {u.win_rate * 100:.1f}% | "
         f"{u.avg_buy_min:.1f} | {u.slot or '?'} T{u.tier or '?'}"
@@ -56,7 +59,7 @@ def enrich_hero(
         hero=name,
         as_of_date=f"{datetime.now(tz=UTC):%Y-%m-%d}",
         latest_patch_title=latest_title,
-        hero_entry=yaml.safe_dump(_non_empty(h.model_dump()), sort_keys=False),
+        hero_entry=yaml.safe_dump(_non_empty(state.model_dump()), sort_keys=False),
         abilities=", ".join(index.abilities.get(hero_id, [])),
         days=str(days),
         item_usage=usage_txt or "(no data)",

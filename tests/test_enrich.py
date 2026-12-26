@@ -180,3 +180,32 @@ def test_enrich_fake_llm_marker():
         "s", "# Task: enrich one hero's knowledge-base entry", HeroEnrichment
     )
     assert out.tier == "A"
+
+
+def test_batch_buyers_preserve_previous_entries_and_write_once(tmp_path, monkeypatch):
+    from unittest.mock import Mock
+
+    kb = KBStore(tmp_path)
+    kb.add_bought_by("Wraith", ["Boots"])
+    save = Mock(wraps=kb.save_items)
+    monkeypatch.setattr(kb, "save_items", save)
+    pairs = [("Ivy", "Boots"), ("Ivy", "Boots"), ("Wraith", "Gloves")]
+    assert kb.add_buyers(iter(pairs))
+    assert not kb.add_buyers(pairs)
+    save.assert_called_once()
+    assert kb.load_items()["Boots"].bought_by == ["Ivy", "Wraith"]
+
+
+def test_item_usage_shares_one_window_across_heroes():
+    from unittest.mock import Mock
+
+    api = _api([{"item_id": 10, "wins": 30, "matches": 50}])
+    api.hero_stats = Mock(return_value=[
+        {"hero_id": 1, "matches": 100}, {"hero_id": 2, "matches": 200}
+    ])
+    counts = api.hero_match_counts(min_unix=123)
+    opts = {"min_unix": 123, "match_counts": counts}
+    assert api.hero_item_usage(1, _Idx(), **opts)[0].share == 0.5
+    assert api.hero_item_usage(2, _Idx(), **opts)[0].share == 0.25
+    assert api.hero_item_usage(3, _Idx(), **opts) == []
+    api.hero_stats.assert_called_once_with(min_unix=123, min_average_badge=100)

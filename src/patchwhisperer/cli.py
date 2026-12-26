@@ -536,12 +536,17 @@ def enrich(
         typer.echo("specify --hero NAME or --all", err=True)
         raise typer.Exit(1)
 
+    # Item shares use the enrichment window, independent of the ranked snapshot.
+    since = int(datetime.now(tz=UTC).timestamp()) - days * 86400
+    counts = api.hero_match_counts(min_unix=since)
     for name in targets:
         h = heroes[name]
         before = h.tier
         result = enrich_hero(
             name,
-            kb=kb,
+            state=h,
+            min_unix=since,
+            match_counts=counts,
             index=index,
             api=api,
             llm=llm,
@@ -565,9 +570,12 @@ def enrich(
         )
 
     # deterministic rebuild of items.bought_by from hero builds
-    for h in heroes.values():
-        for b in h.builds:
-            kb.add_bought_by(h.name, b.core_items)
+    kb.add_buyers(
+        (h.name, item)
+        for h in heroes.values()
+        for build in h.builds
+        for item in build.core_items
+    )
     typer.echo(_usage_line(llm.usage))
 
 
