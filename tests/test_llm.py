@@ -176,3 +176,14 @@ def test_render_prompt_allows_braces_inside_values(tmp_path, monkeypatch):
     (tmp_path / "p.md").write_text("Notes: {{notes}}")
     monkeypatch.setattr(llm_module, "PROMPTS_DIR", tmp_path)
     assert render_prompt("p", notes="use {{this}}") == "Notes: use {{this}}"
+
+
+def test_offline_cli_import_does_not_load_provider():
+    import subprocess
+    import sys
+
+    subprocess.run(
+        [sys.executable, "-c",
+         "import sys, patchwhisperer.cli; assert 'openai' not in sys.modules"],
+        check=True,
+    )
