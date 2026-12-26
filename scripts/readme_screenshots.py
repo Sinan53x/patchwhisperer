@@ -3,10 +3,10 @@
 # requires-python = ">=3.12"
 # dependencies = ["playwright"]
 # ///
-"""Retake the README screenshots in docs/images/ against the live site.
+"""Retake the README screenshots in docs/images/ from the live site or a local build.
 
 Usage:
-    uv run --with playwright python scripts/readme_screenshots.py [BASE_URL] [--out DIR]
+    uv run --with playwright python scripts/readme_screenshots.py [BASE_URL | --site-dir DIR] [--out DIR]
 """
 
 from __future__ import annotations
@@ -14,6 +14,7 @@ from __future__ import annotations
 import argparse
 import sys
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 
 from playwright.sync_api import TimeoutError as PlaywrightTimeoutError
 from playwright.sync_api import sync_playwright
@@ -34,12 +35,14 @@ SHOTS = [
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument(
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument(
         "base",
         nargs="?",
         default=DEFAULT_BASE,
         help=f"site base URL (default: {DEFAULT_BASE})",
     )
+    source.add_argument("--site-dir", type=Path, help="Capture a local build offline")
     parser.add_argument(
         "--out",
         type=Path,
@@ -56,6 +59,23 @@ def main() -> int:
         context = browser.new_context(
             viewport={"width": 1200, "height": 800}, device_scale_factor=2
         )
+        if args.site_dir:
+            # Use a normal web origin for fonts and relative links, with every
+            # request served from the exact directory passed to Wrangler.
+            root = args.site_dir.resolve()
+            base = "https://site.test"
+
+            def serve(route):
+                url = urlsplit(route.request.url)
+                file = (root / unquote(url.path).lstrip("/")).resolve()
+                if url.path.endswith("/"):
+                    file = (file / "index.html").resolve()
+                if url.netloc != "site.test" or not file.is_relative_to(root) or not file.is_file():
+                    route.fulfill(status=404)
+                    return
+                route.fulfill(path=file)
+
+            context.route("**/*", serve)
         page = context.new_page()
         for name, path, selector in SHOTS:
             url = f"{base}/{path}"
