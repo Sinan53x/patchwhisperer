@@ -111,6 +111,18 @@ def all_html(out):
     return "\n".join(p.read_text() for p in out.rglob("*.html"))
 
 
+def test_index_reuses_latest_page_model(tmp_path, monkeypatch):
+    calls = []
+
+    def record(*args, **kwargs):
+        calls.append(args[1].date)
+        return build_page_model(*args, **kwargs)
+
+    monkeypatch.setattr(site_build, "build_page_model", record)
+    build_site(KB, tmp_path / "out", FakeAPI(), tmp_path / "cache", ok_fetch)
+    assert len(calls) == 1
+
+
 def test_build_skips_dirs_missing_either_file(built):
     out, n = built
     assert n == 2
