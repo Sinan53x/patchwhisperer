@@ -74,13 +74,18 @@ class KBStore:
         self.meta_path.write_text(text)
 
     def add_bought_by(self, hero_name: str, item_names: list[str]) -> bool:
+        return self.add_buyers([(hero_name, item) for item in item_names])
+
+    def add_buyers(self, pairs: list[tuple[str, str]]) -> bool:
+        """Merge (hero, item) pairs in encounter order, preserving prior buyers."""
         items = self.load_items()
         changed = False
-        for item_name in item_names:
-            item = items.get(item_name, ItemState(name=item_name))
+        for hero_name, item_name in pairs:
+            if item_name not in items:
+                items[item_name] = ItemState(name=item_name)
+            item = items[item_name]
             if hero_name not in item.bought_by:
                 item.bought_by = sorted(set(item.bought_by) | {hero_name})
-                items[item_name] = item
                 changed = True
         if changed:
             self.save_items(items)

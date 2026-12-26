@@ -257,7 +257,7 @@ def checkin_hero(
         latest_title = "unknown"
     result = enrich_hero(
         name,
-        kb=kb,
+        state=state,
         index=index,
         api=api,
         llm=llm,

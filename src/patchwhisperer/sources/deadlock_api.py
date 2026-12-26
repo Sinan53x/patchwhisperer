@@ -140,6 +140,10 @@ class DeadlockAPI:
         cache_file.write_text(json.dumps(data))
         return data
 
+    def hero_match_counts(self, *, min_unix: int, min_badge: int = 100) -> dict[int, int]:
+        rows = self.hero_stats(min_unix=min_unix, min_average_badge=min_badge)
+        return {row["hero_id"]: row["matches"] for row in rows}
+
     def hero_item_usage(
         self,
         hero_id: int,
@@ -148,20 +152,21 @@ class DeadlockAPI:
         days: int = 30,
         min_badge: int = 100,
         top: int = 15,
+        min_unix: int | None = None,
+        match_counts: dict[int, int] | None = None,
     ) -> list[ItemUsage]:
+        if min_unix is None:
+            min_unix = int(time.time()) - days * 86400
         rows = self._get_cached(
-            f"item-stats-{hero_id}-{days}d",
+            f"item-stats-{hero_id}-{days}d-{min_badge}",
             "/v1/analytics/item-stats",
             hero_id=hero_id,
-            min_unix_timestamp=int(time.time()) - days * 86400,
+            min_unix_timestamp=min_unix,
             min_average_badge=min_badge,
         )
-        hero_rows = self.hero_stats(
-            min_unix=int(time.time()) - days * 86400, min_average_badge=min_badge
-        )
-        hero_matches = next(
-            (s["matches"] for s in hero_rows if s["hero_id"] == hero_id), 0
-        )
+        if match_counts is None:
+            match_counts = self.hero_match_counts(min_unix=min_unix, min_badge=min_badge)
+        hero_matches = match_counts.get(hero_id, 0)
         item_by_id = {it["id"]: it for it in index.items}
         out = []
         for r in rows:
