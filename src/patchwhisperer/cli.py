@@ -749,15 +749,16 @@ def tiers_refresh(
 ) -> None:
     """Write tiers.json for the latest analyzed patch, and its event picks."""
     from patchwhisperer.analysis.event_picks import refresh_picks
-    from patchwhisperer.analysis.tiers import refresh_latest
+    from patchwhisperer.analysis.tiers import latest_patch_window, refresh_latest
 
     store, api = KBStore(kb), DeadlockAPI()
+    window = latest_patch_window(store)
     try:
-        if picks := refresh_picks(store, api):
+        if picks := refresh_picks(store, api, window=window):
             typer.echo(f"wrote {picks}")
     except httpx.HTTPError as e:
         typer.echo(f"event picks not refreshed, keeping the last ones: {e}", err=True)
-    path = refresh_latest(store, api)
+    path = refresh_latest(store, api, window=window)
     typer.echo(f"wrote {path}")
 
 

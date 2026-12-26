@@ -6,7 +6,7 @@ from pathlib import Path
 
 from pydantic import BaseModel
 
-from patchwhisperer.analysis.tiers import latest_patch_window
+from patchwhisperer.analysis.tiers import PatchWindow, latest_patch_window
 from patchwhisperer.kb.schema import PatchEvent
 from patchwhisperer.kb.store import KBStore, load_event
 
@@ -120,9 +120,11 @@ def load_picks(patch_dir: Path) -> EventPicks | None:
     return EventPicks.model_validate_json(path.read_text()) if path.exists() else None
 
 
-def refresh_picks(kb: KBStore, api) -> Path | None:
+def refresh_picks(
+    kb: KBStore, api, *, window: PatchWindow | None = None
+) -> Path | None:
     """Update the latest patch's picks. None when it has no event or no data."""
-    patch_dir, since, _ = latest_patch_window(kb)
+    patch_dir, since, _ = window or latest_patch_window(kb)
     event = load_event(patch_dir)
     picks = build_picks(api, event, since) if event else None
     if picks is None:
