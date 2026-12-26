@@ -584,7 +584,9 @@ def watch() -> None:
 
     def job(gid: str) -> None:
         jobs.analyze_and_post(
-            gid, on_hero_release=lambda post: jobs.run_roster_sync(release_post=post)
+            gid,
+            pool=[],  # The website uses stage 3 verdicts for its local hero picker.
+            on_hero_release=lambda post: jobs.run_roster_sync(release_post=post),
         )
 
     asyncio.run(

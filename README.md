@@ -88,7 +88,9 @@ skipped without it).
 | 6 | `stage6_kb_update` | New `meta.md` + item updates |
 | 6h | `stage6_kb_heroes` | Changed-fields-only hero updates in 10-hero batches |
 
-Hotfixes skip stages 1-3 and 5; only the synthesis runs. Stage 6 no longer
+The website watcher skips stage 5. The browser filters stage 3 verdicts for
+the reader's selected heroes. Use `pw analyze --pool` for personal verdicts.
+Hotfixes skip stages 1-3. Stage 6 no longer
 writes `tier`, `matchups`, or `matchup_notes`: tiers and matchups are measured
 from deadlock-api match data (`pw tiers refresh`, `pw matchups`).
 
