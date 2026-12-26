@@ -8,6 +8,7 @@ from pathlib import Path
 
 from patchwhisperer.analysis import context as ctx
 from patchwhisperer.analysis.enrich import enrich_hero, merge_enrichment
+from patchwhisperer.analysis.llm import LLMClient
 from patchwhisperer.analysis.pipeline import _run_stage
 from patchwhisperer.analysis.render import (
     render_checkin_card,
@@ -41,7 +42,7 @@ _PHASE_LABELS = {
 class RosterResult:
     added: list[str]
     checked_in: list[str]
-    index: EntityIndex
+    index: EntityIndex | None
 
 
 def new_heroes(active: list[dict], kb_heroes: dict[str, HeroState]) -> list[dict]:
@@ -295,7 +296,7 @@ def _day0_done(kb: KBStore, name: str) -> bool:
 def sync_roster(
     *,
     kb: KBStore,
-    index: EntityIndex,
+    index: EntityIndex | None,
     api: DeadlockAPI,
     llm,
     sources_dir: Path,
@@ -310,11 +311,18 @@ def sync_roster(
     today = today or datetime.now(tz=UTC).date()
     added: list[str] = []
     checked_in: list[str] = []
-    sync_fn(repo_root)
+    if sync_fn is not None:
+        sync_fn(repo_root)
 
     kb_heroes = kb.load_heroes()
+    new = new_heroes(api.heroes(), kb_heroes)
+    if not new and not checkins_due(kb_heroes, today):
+        return RosterResult(added=[], checked_in=[], index=index)
+
+    index = index or EntityIndex.load()
+    llm = llm or LLMClient()
     posts: list[SteamPost] | None = None
-    for hero in sorted(new_heroes(api.heroes(), kb_heroes), key=lambda h: h["id"]):
+    for hero in sorted(new, key=lambda h: h["id"]):
         name = hero["name"]
         try:
             if release_post is not None and name.lower() in (

@@ -589,10 +589,14 @@ def watch() -> None:
             on_hero_release=lambda post: jobs.run_roster_sync(release_post=post),
         )
 
+    def roster_job() -> None:
+        # on_current_code already pulled and checked for a required restart.
+        jobs.run_roster_sync(sync_fn=None)
+
     asyncio.run(
         poller.poll_loop(
             on_current_code(job, jobs.REPO_ROOT),
-            roster_job=on_current_code(jobs.run_roster_sync, jobs.REPO_ROOT),
+            roster_job=on_current_code(roster_job, jobs.REPO_ROOT),
             publish_job=lambda: git_publish(jobs.REPO_ROOT),
         )
     )

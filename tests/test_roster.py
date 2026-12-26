@@ -470,3 +470,18 @@ def test_poll_once_calls_roster_on_first_run(tmp_path, monkeypatch):
         poller.poll_once(lambda g: None, db, roster_job=lambda: roster_calls.append(1))
     )
     assert roster_calls == [1]
+
+
+def test_idle_roster_checks_live_heroes_without_loading_assets(kb, entity_index, monkeypatch):
+    from patchwhisperer.bot.jobs import run_roster_sync
+
+    api = _api(entity_index)
+    load = MagicMock(side_effect=AssertionError("unexpected asset load"))
+    client = MagicMock(side_effect=AssertionError("unexpected provider client"))
+    monkeypatch.setattr(EntityIndex, "load", load)
+    monkeypatch.setattr(roster, "LLMClient", client)
+    result = run_roster_sync(kb=kb, api=api, sync_fn=None)
+    api.heroes.assert_called_once()
+    assert result.added == result.checked_in == []
+    load.assert_not_called()
+    client.assert_not_called()
