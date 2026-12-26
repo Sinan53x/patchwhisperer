@@ -3,7 +3,6 @@ import logging
 import re
 from pathlib import Path
 
-import openai
 from pydantic import BaseModel, ValidationError
 
 from patchwhisperer.config import CMDC_API_KEY, LLM_BASE_URL, LLM_MODEL
@@ -46,6 +45,8 @@ class LLMClient:
         api_key: str = CMDC_API_KEY,
         model: str = LLM_MODEL,
     ) -> None:
+        import openai
+
         self.model = model
         self.client = openai.OpenAI(
             base_url=base_url, api_key=api_key, timeout=300, max_retries=3
@@ -53,6 +54,8 @@ class LLMClient:
         self.usage: dict[str, int] = {"prompt_tokens": 0, "completion_tokens": 0}
 
     def _call(self, messages: list[dict], temperature: float, max_tokens: int):
+        import openai
+
         try:
             return self.client.chat.completions.create(
                 model=self.model,
