@@ -1,4 +1,3 @@
-from collections.abc import Iterable
 from pathlib import Path
 
 import yaml
@@ -67,9 +66,9 @@ class KBStore:
         self.meta_path.write_text(text)
 
     def add_bought_by(self, hero_name: str, item_names: list[str]) -> bool:
-        return self.add_buyers((hero_name, item) for item in item_names)
+        return self.add_buyers([(hero_name, item) for item in item_names])
 
-    def add_buyers(self, pairs: Iterable[tuple[str, str]]) -> bool:
+    def add_buyers(self, pairs: list[tuple[str, str]]) -> bool:
         """Merge (hero, item) pairs in encounter order, preserving prior buyers."""
         items = self.load_items()
         changed = False

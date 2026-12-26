@@ -190,7 +190,7 @@ def test_batch_buyers_preserve_previous_entries_and_write_once(tmp_path, monkeyp
     save = Mock(wraps=kb.save_items)
     monkeypatch.setattr(kb, "save_items", save)
     pairs = [("Ivy", "Boots"), ("Ivy", "Boots"), ("Wraith", "Gloves")]
-    assert kb.add_buyers(iter(pairs))
+    assert kb.add_buyers(pairs)
     assert not kb.add_buyers(pairs)
     save.assert_called_once()
     assert kb.load_items()["Boots"].bought_by == ["Ivy", "Wraith"]

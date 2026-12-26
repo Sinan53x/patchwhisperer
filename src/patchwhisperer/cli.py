@@ -570,12 +570,12 @@ def enrich(
         )
 
     # deterministic rebuild of items.bought_by from hero builds
-    kb.add_buyers(
+    kb.add_buyers([
         (h.name, item)
         for h in heroes.values()
         for build in h.builds
         for item in build.core_items
-    )
+    ])
     typer.echo(_usage_line(llm.usage))
 
 
