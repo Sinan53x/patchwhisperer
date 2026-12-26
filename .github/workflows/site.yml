@@ -35,6 +35,18 @@ jobs:
       - name: Refresh measured tiers
         continue-on-error: true
         run: uv run pw tiers refresh
+      # Image filenames include a URL digest. Start cold each week in case
+      # the upstream image changed at the same URL. Leave metadata out.
+      - name: Set image cache week
+        id: art
+        run: echo "week=$(date -u +%G-%V)" >> "$GITHUB_OUTPUT"
+      - name: Reuse downloaded site images
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/patchwhisperer/site-assets/*.*
+          key: site-images-v1-${{ steps.art.outputs.week }}-${{ hashFiles('kb/patches/**/analysis.json', 'kb/patches/**/season.json', 'kb/patches/**/event.json', 'src/patchwhisperer/site/art.py') }}
+          restore-keys: |
+            site-images-v1-${{ steps.art.outputs.week }}-
       - run: uv run pw site build --out site-dist
       - name: Deploy to Cloudflare
         if: env.CLOUDFLARE_API_TOKEN != ''
