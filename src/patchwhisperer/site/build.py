@@ -58,15 +58,15 @@ def load_analysis(path: Path) -> AnalysisBundle:
         kept = []
         for raw in heroes.get("heroes", []):
             try:
-                HeroEntry.model_validate(raw)
+                entry = HeroEntry.model_validate(raw)
             except ValidationError:
                 continue
-            kept.append(raw)
+            kept.append(entry)
         heroes["heroes"] = kept
     return AnalysisBundle.model_validate(data)
 
 
-def _patch_dirs(kb: Path) -> list[tuple[Path, AnalysisBundle, Patch]]:
+def _patch_dirs(kb: Path) -> list[tuple[Path, Patch]]:
     patches_dir = kb / "patches"
     found = []
     if not patches_dir.is_dir():
@@ -81,8 +81,7 @@ def _patch_dirs(kb: Path) -> list[tuple[Path, AnalysisBundle, Patch]]:
         found.append(
             (
                 d,
-                load_analysis(analysis_path),
-                Patch.model_validate_json(patch_path.read_text()),
+                Patch.model_validate_json(patch_path.read_bytes()),
             )
         )
     return found
@@ -236,12 +235,12 @@ def build_site(
 
     if entries:
         dated = sorted(
-            entries, key=lambda e: (e[2].date, e[0].name), reverse=True
+            entries, key=lambda e: (e[1].date, e[0].name), reverse=True
         )
-        for patch_dir, analysis, patch in dated:
+        for i, (patch_dir, patch) in enumerate(dated):
             reset_on = _reset_on(patch, season_starts, today)
             page = build_page_model(
-                analysis,
+                load_analysis(patch_dir / "analysis.json"),
                 patch,
                 art,
                 load_tiers(patch_dir),
@@ -262,24 +261,15 @@ def build_site(
             )
             pages += 1
 
-        latest_dir, latest_analysis, latest_patch = dated[0]
-        latest_page = build_page_model(
-            latest_analysis,
-            latest_patch,
-            art,
-            load_tiers(latest_dir),
-            reset_on=_reset_on(latest_patch, season_starts, today),
-            event=load_event(latest_dir),
-            picks=load_picks(latest_dir),
-        )
-        (out / "index.html").write_text(
-            patch_tpl.render(
-                page=latest_page,
-                rel="",
-                banner=_season_banner(seasons, today),
-                **asset_v,
-            )
-        )
+            if i == 0:
+                (out / "index.html").write_text(
+                    patch_tpl.render(
+                        page=page,
+                        rel="",
+                        banner=_season_banner(seasons, today),
+                        **asset_v,
+                    )
+                )
 
     ranks = art.rank_badges() if seasons else []
     top_badge = ranks[-1].get("icon") if ranks else None

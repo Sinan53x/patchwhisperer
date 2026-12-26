@@ -1474,3 +1474,15 @@ def test_legacy_page_has_no_meta_lens_or_presence(tmp_path):
 def test_estimate_board_has_no_methodology(built):
     out, _ = built
     assert "how-tiers" not in patch_html(out)
+
+
+def test_index_reuses_latest_page_model(tmp_path, monkeypatch):
+    calls = []
+
+    def record(*args, **kwargs):
+        calls.append(args[1].date)
+        return build_page_model(*args, **kwargs)
+
+    monkeypatch.setattr(site_build, "build_page_model", record)
+    build_site(KB, tmp_path / "out", FakeAPI(), tmp_path / "cache", ok_fetch)
+    assert len(calls) == 1
