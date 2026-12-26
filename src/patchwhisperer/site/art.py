@@ -6,8 +6,11 @@ Download failures degrade to None so callers can fall back to initials.
 """
 
 import hashlib
+import json
 import shutil
+import time
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import urlparse
 
 import httpx
@@ -15,6 +18,32 @@ import httpx
 from patchwhisperer.kb.store import slugify
 
 DEFAULT_CACHE_DIR = Path.home() / ".cache" / "patchwhisperer" / "site-assets"
+METADATA_TTL = 3600
+
+
+def _metadata(path: Path, load, *, refresh: bool) -> list[dict]:
+    """Cache successful site asset lookups. Never cache HTTP failures."""
+    if not refresh:
+        try:
+            if 0 <= time.time() - path.stat().st_mtime < METADATA_TTL:
+                rows = json.loads(path.read_bytes())
+                if isinstance(rows, list) and rows and all(isinstance(r, dict) for r in rows):
+                    return rows
+        except (OSError, ValueError):
+            pass
+
+    rows = load()
+    if isinstance(rows, list) and rows:
+        # Parallel builds must never read a partially written response.
+        try:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with TemporaryDirectory(dir=path.parent) as d:
+                tmp = Path(d) / "data"
+                tmp.write_text(json.dumps(rows))
+                tmp.replace(path)
+        except OSError:
+            pass  # A read-only cache must not prevent rendering.
+    return rows
 
 
 def _fetch(url: str) -> bytes:
@@ -32,17 +61,30 @@ class SiteArt:
         assets_dir: Path,
         cache_dir: Path = DEFAULT_CACHE_DIR,
         fetch=_fetch,
+        cache_metadata: bool = False,
+        refresh_metadata: bool = False,
     ) -> None:
         self._api = api
         self._assets_dir = assets_dir
         self._cache_dir = cache_dir
         self._fetch = fetch
-        self._heroes = {h["name"]: h for h in api.heroes()}
-        self._items = {i["name"]: i for i in api.items()}
+        self._cache_metadata = cache_metadata
+        self._refresh_metadata = refresh_metadata
+        self._heroes = {h["name"]: h for h in self._lookup("heroes", api.heroes)}
+        self._items = {i["name"]: i for i in self._lookup("items", api.items)}
         self._ability_cache: dict[int, list[dict]] = {}
         self._portraits: dict[str, str | None] = {}
         self._ability_icons: dict[tuple[str, str], str | None] = {}
         self._item_icons: dict[str, str | None] = {}
+
+    def _lookup(self, name: str, load) -> list[dict]:
+        if not self._cache_metadata:
+            return load()
+        return _metadata(
+            self._cache_dir / "metadata" / f"{name}.json",
+            load,
+            refresh=self._refresh_metadata,
+        )
 
     def _place(self, url: str | None, stem: str) -> str | None:
         """Copy (downloading if needed) url into assets; return relative path."""
@@ -81,7 +123,9 @@ class SiteArt:
         hid = hero["id"]
         if hid not in self._ability_cache:
             try:
-                self._ability_cache[hid] = self._api.hero_abilities(hid)
+                self._ability_cache[hid] = self._lookup(
+                    f"abilities-{hid}", lambda: self._api.hero_abilities(hid)
+                )
             except (httpx.HTTPError, OSError):
                 self._ability_cache[hid] = []
         return self._ability_cache[hid]
@@ -116,7 +160,7 @@ class SiteArt:
     def rank_badges(self) -> list[dict]:
         """[{tier, name, color, icon}] for the ranked tiers, low to high."""
         try:
-            ranks = self._api.ranks()
+            ranks = self._lookup("ranks", self._api.ranks)
         except (httpx.HTTPError, OSError, AttributeError):
             return []
         out = []

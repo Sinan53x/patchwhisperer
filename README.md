@@ -139,6 +139,11 @@ uv run pw site build --out site-dist     # local site preview -> site-dist/index
 uv run pw demo                           # replay a recorded pipeline run, offline
 ```
 
+Local site builds reuse hero, ability, item and rank metadata for one hour
+under `~/.cache/patchwhisperer/site-assets/metadata/`. Run
+`uv run pw site build --refresh-metadata` to pick up art changes immediately.
+This leaves measured tiers and the existing image cache alone.
+
 ```
 src/patchwhisperer/
   analysis/    pipeline stages, prompts/, tiers, matchups, season extract, renderers
