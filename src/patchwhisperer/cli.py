@@ -769,11 +769,14 @@ app.add_typer(site_app, name="site")
 def site_build(
     out: Annotated[Path, typer.Option("--out")] = Path("site-dist"),
     kb: Annotated[Path, typer.Option("--kb")] = KB_ROOT,
+    refresh_metadata: Annotated[
+        bool, typer.Option("--refresh-metadata", help="Refresh cached art lookups now.")
+    ] = False,
 ) -> None:
     """Build the static site from kb/patches containing analysis+patch JSON."""
     from patchwhisperer.site.build import build_site
 
-    n = build_site(kb=kb, out=out)
+    n = build_site(kb=kb, out=out, refresh_metadata=refresh_metadata)
     typer.echo(f"built {n} patch page(s) -> {out}")
 
 

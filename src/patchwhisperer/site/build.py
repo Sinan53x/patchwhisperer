@@ -195,6 +195,7 @@ def build_site(
     cache_dir: Path = DEFAULT_CACHE_DIR,
     fetch=None,
     today: date | None = None,
+    refresh_metadata: bool = False,
 ) -> int:
     """Build all patch + season pages and the archive into `out`."""
     from patchwhisperer.sources.deadlock_api import DeadlockAPI
@@ -231,6 +232,8 @@ def build_site(
         api or DeadlockAPI(),
         assets_dir,
         cache_dir=cache_dir,
+        cache_metadata=api is None,
+        refresh_metadata=refresh_metadata,
         **art_kwargs,
     )
 
