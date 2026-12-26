@@ -187,3 +187,29 @@ def test_offline_cli_import_does_not_load_provider():
          "import sys, patchwhisperer.cli; assert 'openai' not in sys.modules"],
         check=True,
     )
+
+
+def test_session_id_is_stable_across_retries_and_new_per_conversation():
+    import httpx
+    import openai
+
+    sent = []
+
+    def respond(request):
+        sent.append(request.headers["CommandCode-Session-Id"])
+        content = "not json" if len(sent) == 1 else '{"x": 7}'
+        return httpx.Response(200, json={
+            "id": "1", "object": "chat.completion", "created": 0, "model": "m",
+            "choices": [{"index": 0, "finish_reason": "stop",
+                         "message": {"role": "assistant", "content": content}}],
+        })
+
+    llm = LLMClient(base_url="https://provider.test/v1", api_key="k", model="m")
+    llm.client = openai.OpenAI(
+        base_url="https://provider.test/v1", api_key="k",
+        http_client=httpx.Client(transport=httpx.MockTransport(respond)),
+    )
+    llm.complete_json("sys", "user", M)
+    llm.complete_json("sys", "user", M)
+    first, retry, second = sent
+    assert first == retry != second
