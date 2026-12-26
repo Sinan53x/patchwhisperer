@@ -381,3 +381,19 @@ def test_no_creator_sources_fn_prompt_shows_none(env, tmp_path):
     patch_id = f"{env['post'].date:%Y-%m-%d}-{env['post'].gid}"
     prompt = (env["kb"].patch_dir(patch_id) / "stage1.prompt.md").read_text()
     assert "(none)" in prompt
+
+
+def test_site_watcher_skips_personal_pool(monkeypatch):
+    from patchwhisperer import cli
+    from patchwhisperer.bot import poller, reload
+
+    analyze = MagicMock()
+    monkeypatch.setattr(jobs, "analyze_and_post", analyze)
+    monkeypatch.setattr(reload, "on_current_code", lambda fn, root: fn)
+
+    async def once(job, **kwargs):
+        job("123")
+
+    monkeypatch.setattr(poller, "poll_loop", once)
+    cli.watch()
+    assert analyze.call_args.kwargs["pool"] == []
