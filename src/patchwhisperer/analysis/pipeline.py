@@ -272,11 +272,11 @@ def _run_hero_analysis(
     heroes the model omitted, and a raise if any remain uncovered."""
     pdir = kb.patch_dir(patch_id)
     expected = ctx.expected_hero_names(kb, h_changes)
+    roster = kb.load_heroes()
     changed = {c.entity_name for c in h_changes}
     raw_h = _raw_lines(h_changes)
 
     def call(names: list[str], tag: str) -> HeroAnalysis:
-        kb_names = ctx.hero_names_with_matchups(kb, names)
         return _run_stage(
             llm,
             kb,
@@ -291,7 +291,9 @@ def _run_hero_analysis(
             stage1_json=s1,
             stage2_json=s2,
             hero_changes=ctx.format_changes(h_changes),
-            heroes_kb=ctx.heroes_kb_subset(kb, kb_names),
+            heroes_kb=ctx.stage3_hero_context(
+                roster, names, compact=config.COMPACT_MATCHUP_CONTEXT
+            ),
             snapshot=snap_txt,
             batch_heroes=", ".join(names),
         )

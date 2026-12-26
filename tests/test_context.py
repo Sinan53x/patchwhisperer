@@ -111,3 +111,29 @@ def test_mode_only_lines_stay_out_of_main_game_stages():
     assert [c.entity_name for c in ctx.hero_changes(patch)] == ["Abrams"]
     assert ctx.item_changes(patch) == []
     assert ctx.system_changes(patch) == []
+
+
+def test_compact_context_only_trims_out_of_batch_partners(tmp_path):
+    import yaml
+
+    from patchwhisperer.kb.schema import HeroState, Matchups
+    from patchwhisperer.kb.store import KBStore
+
+    kb = KBStore(tmp_path)
+    kb.save_heroes({
+        "Ivy": HeroState(name="Ivy", notes="full", matchups=Matchups(loses_to=["Haze"])),
+        "Haze": HeroState(name="Haze", notes="history", core_items=["Boots"],
+                          matchup_notes="51%", matchups=Matchups(beats=["Ivy"])),
+        "Wraith": HeroState(name="Wraith"),
+    })
+    roster = kb.load_heroes()
+    full = ctx.stage3_hero_context(roster, ["Ivy"], compact=False)
+    assert full == ctx.heroes_kb_subset(kb, ["Ivy", "Haze"])
+    compact = yaml.safe_load(ctx.stage3_hero_context(roster, ["Ivy"], compact=True))
+    assert list(compact) == ["Ivy", "Haze"]
+    assert compact["Ivy"] == roster["Ivy"].model_dump()
+    assert compact["Haze"]["matchup_notes"] == "51%"
+    assert compact["Haze"]["core_items"] == ["Boots"]
+    assert "notes" not in compact["Haze"]
+    assert "builds" not in compact["Haze"]
+    assert ctx.stage3_hero_context(roster, ["New"], compact=True) == "(none)"

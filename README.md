@@ -123,6 +123,7 @@ All via `.env` (see `.env.example`):
 | `CMDC_API_KEY` | - | LLM provider key |
 | `LLM_BASE_URL` | `https://api.commandcode.ai/provider/v1` | OpenAI-compatible endpoint |
 | `LLM_MODEL` | `deepseek/deepseek-v4-flash` | Model for all stages |
+| `COMPACT_MATCHUP_CONTEXT` | off | Set to `1` to omit build details and freeform notes for out-of-batch matchup partners in stage 3. Compare verdicts before using in production. |
 | `DEFAULT_POOL` | empty | Pool for `pw analyze` when `--pool` isn't given |
 | `POLL_INTERVAL_S` | `300` | Steam News poll interval for `pw watch` |
 | `HEALTHCHECK_URL` | - | Pinged after each poll iteration |

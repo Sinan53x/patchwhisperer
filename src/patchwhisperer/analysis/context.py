@@ -5,7 +5,7 @@ from pathlib import Path
 
 import yaml
 
-from patchwhisperer.kb.schema import PatchEvent
+from patchwhisperer.kb.schema import HeroState, PatchEvent
 from patchwhisperer.kb.store import KBStore
 from patchwhisperer.parse.models import Change, EntityType, Patch
 
@@ -88,20 +88,27 @@ def expected_hero_names(kb: KBStore, changes: list[Change]) -> list[str]:
     return names
 
 
-def hero_names_with_matchups(kb: KBStore, names: list[str]) -> list[str]:
-    """`names` plus the heroes they list in their KB matchups, deduped."""
-    heroes = kb.load_heroes()
-    out = list(dict.fromkeys(names))
-    seen = set(out)
-    for n in names:
-        h = heroes.get(n)
-        if h is None:
+def stage3_hero_context(
+    heroes: dict[str, HeroState], names: list[str], *, compact: bool
+) -> str:
+    """Full batch entries plus their matchup partners in KB order."""
+    batch = set(names)
+    included = batch.copy()
+    for name in batch:
+        if hero := heroes.get(name):
+            included.update(hero.matchups.beats)
+            included.update(hero.matchups.loses_to)
+
+    entries = {}
+    for name, hero in heroes.items():
+        if name not in included:
             continue
-        for m in h.matchups.beats + h.matchups.loses_to:
-            if m not in seen:
-                seen.add(m)
-                out.append(m)
-    return out
+        if compact and name not in batch:
+            # Preserve core items, counters and measured matchup evidence.
+            entries[name] = hero.model_dump(exclude={"builds", "build_variants", "notes"})
+        else:
+            entries[name] = hero.model_dump()
+    return yaml.safe_dump(entries, sort_keys=False) if entries else "(none)"
 
 
 def heroes_kb(kb: KBStore) -> str:
