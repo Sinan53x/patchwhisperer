@@ -678,23 +678,26 @@ def load_tiers(patch_dir: Path) -> TierSnapshot | None:
     return TierSnapshot.model_validate_json(path.read_text())
 
 
-def latest_patch_window(kb: KBStore) -> tuple[Path, int, int | None]:
+PatchWindow = tuple[Path, int, int | None]
+
+
+def latest_patch_window(kb: KBStore) -> PatchWindow:
     """The newest analyzed patch's directory, its time, and the previous one's."""
     candidates = []
     for patch_json in (kb.root / "patches").glob("*/patch.json"):
         if (patch_json.parent / "analysis.json").exists():
-            patch = Patch.model_validate_json(patch_json.read_text())
-            candidates.append((patch.date, patch_json.parent, patch))
+            date = Patch.model_validate_json(patch_json.read_bytes()).date
+            candidates.append((date, patch_json.parent))
     if not candidates:
         raise ValueError("no analyzed patch to refresh")
     candidates.sort(key=lambda c: (c[0], c[1].name))
-    _, patch_dir, patch = candidates[-1]
+    latest, patch_dir = candidates[-1]
     prev_unix = int(candidates[-2][0].timestamp()) if len(candidates) > 1 else None
-    return patch_dir, int(patch.date.timestamp()), prev_unix
+    return patch_dir, int(latest.timestamp()), prev_unix
 
 
-def refresh_latest(kb: KBStore, api) -> Path:
-    patch_dir, patch_unix, prev_unix = latest_patch_window(kb)
+def refresh_latest(kb: KBStore, api, *, window: PatchWindow | None = None) -> Path:
+    patch_dir, patch_unix, prev_unix = window or latest_patch_window(kb)
     snapshot = build_snapshot(api, patch_unix, prev_unix)
     path = tiers_path(patch_dir)
     path.write_text(snapshot.model_dump_json(indent=1))

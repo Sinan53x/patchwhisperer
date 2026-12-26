@@ -92,11 +92,11 @@ def test_failed_refresh_keeps_last_picks_and_still_refreshes_tiers(kb, monkeypat
     monkeypatch.setattr(cli, "DeadlockAPI", Down)
     monkeypatch.setattr(
         "patchwhisperer.analysis.tiers.refresh_latest",
-        lambda store, api: refreshed.append(store) or "tiers.json",
+        lambda store, api, *, window: refreshed.append(window[0]) or "tiers.json",
     )
     result = CliRunner().invoke(cli.app, ["tiers", "refresh", "--kb", str(kb.root)])
     assert result.exit_code == 0, result.output
-    assert refreshed
+    assert refreshed == [path.parent]
     assert path.read_text() == before
 
 

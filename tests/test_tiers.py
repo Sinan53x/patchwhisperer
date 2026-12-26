@@ -409,3 +409,20 @@ def test_meta_power_needs_presence_on_every_hero():
     legacy.heroes["H2"].presence = None
     assert meta_power_band(legacy) is None
     assert meta_power_band(_meta_input([0.5], [0.3])) is None
+
+
+def test_patch_window_sorts_by_timestamp_then_directory(tmp_path):
+    from pathlib import Path
+
+    from patchwhisperer.analysis.tiers import latest_patch_window
+    from patchwhisperer.kb.store import KBStore
+
+    kb = KBStore(tmp_path)
+    patch = Path("tests/fixtures/site/kb/patches/2026-01-01-111/patch.json")
+    for name, year in (("b", 2026), ("z", 2025), ("a", 2026), ("partial", 2027)):
+        directory = kb.patch_dir(name)
+        data = dict(json.loads(patch.read_text()), date=f"{year}-01-01T00:00:00Z")
+        (directory / "patch.json").write_text(json.dumps(data))
+        if name != "partial":
+            (directory / "analysis.json").touch()
+    assert latest_patch_window(kb) == (kb.patch_dir("b"), 1767225600, 1767225600)
