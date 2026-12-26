@@ -4,6 +4,7 @@ import hashlib
 import json
 import shutil
 from datetime import UTC, date, datetime
+from functools import cache
 from pathlib import Path
 
 from jinja2 import Environment, PackageLoader
@@ -38,6 +39,7 @@ def _asset_version(name: str) -> str:
     return hashlib.sha256(data).hexdigest()[:8]
 
 
+@cache
 def _env() -> Environment:
     return Environment(
         loader=PackageLoader("patchwhisperer.site", "templates"),

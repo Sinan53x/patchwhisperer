@@ -1474,3 +1474,10 @@ def test_legacy_page_has_no_meta_lens_or_presence(tmp_path):
 def test_estimate_board_has_no_methodology(built):
     out, _ = built
     assert "how-tiers" not in patch_html(out)
+
+
+def test_repeat_builds_reuse_compiled_templates():
+    # Each build still asks Jinja for the template so its reload check runs.
+    first = site_build._env().get_template("patch.html")
+    assert site_build._env().get_template("patch.html") is first
+    assert site_build._env().auto_reload
