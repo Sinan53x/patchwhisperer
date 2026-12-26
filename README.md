@@ -64,8 +64,8 @@ as pips or before/after bars, and a "Who wins, who loses" summary.
 - `hero_release` posts trigger roster sync: a day-0 evaluation writes a
   provisional KB entry, and a check-in seven days later re-evaluates with real
   usage data.
-- `.github/workflows/site.yml` runs on pushes to `master` that touch
-  `kb/patches/` or `src/patchwhisperer/site/`, plus every six hours and on
+- `.github/workflows/site.yml` runs on pushes to `master` that change site inputs
+  in `kb/patches/` or code in `src/patchwhisperer/site/`, plus every six hours and on
   demand. It runs `pw tiers refresh` (best-effort), `pw site build --out
   site-dist`, and deploys `site-dist` to Cloudflare Workers static assets via
   `wrangler`. On push events it then posts one Discord webhook message per newly

@@ -4,7 +4,14 @@ on:
   push:
     branches: [master]
     paths:
-      - "kb/patches/**"
+      # Only files read by site build or tiers refresh. Stage logs and
+      # follow-up KB updates can arrive in a separate push.
+      - "kb/patches/*/analysis.json"
+      - "kb/patches/*/patch.json"
+      - "kb/patches/*/season.json"
+      - "kb/patches/*/tiers.json"
+      - "kb/patches/*/event.json"
+      - "kb/patches/*/event_picks.json"
       - "src/patchwhisperer/site/**"
   schedule:
     - cron: "17 */6 * * *"
@@ -23,12 +30,14 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     env:
+      UV_NO_DEV: "1"
       CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0
+          # Only pushes need the before commit for notifications and screenshots.
+          fetch-depth: ${{ github.event_name == 'push' && '0' || '1' }}
       - uses: astral-sh/setup-uv@v5
         with:
           enable-cache: true
