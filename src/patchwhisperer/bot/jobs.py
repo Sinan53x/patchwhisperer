@@ -259,8 +259,6 @@ def run_roster_sync(
     release_post=None,
 ) -> RosterResult:
     """Sync new heroes into the KB (day-0 read) and run due 7-day check-ins."""
-    llm = llm or LLMClient()
-    index = index or EntityIndex.load()
     api = api or DeadlockAPI()
     kb = kb or KBStore(KB_ROOT)
 
