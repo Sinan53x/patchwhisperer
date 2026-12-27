@@ -1,6 +1,7 @@
 import json
 import logging
 import re
+import uuid
 from pathlib import Path
 
 from pydantic import BaseModel, ValidationError
@@ -53,7 +54,13 @@ class LLMClient:
         )
         self.usage: dict[str, int] = {"prompt_tokens": 0, "completion_tokens": 0}
 
-    def _call(self, messages: list[dict], temperature: float, max_tokens: int):
+    def _call(
+        self,
+        messages: list[dict],
+        temperature: float,
+        max_tokens: int,
+        headers: dict[str, str],
+    ):
         import openai
 
         try:
@@ -62,6 +69,7 @@ class LLMClient:
                 messages=messages,
                 temperature=temperature,
                 max_tokens=max_tokens,
+                extra_headers=headers,
                 response_format={"type": "json_object"},
             )
         except openai.BadRequestError:
@@ -70,6 +78,7 @@ class LLMClient:
                 messages=messages,
                 temperature=temperature,
                 max_tokens=max_tokens,
+                extra_headers=headers,
             )
 
     def complete_json(
@@ -88,10 +97,12 @@ class LLMClient:
             {"role": "system", "content": system},
             {"role": "user", "content": user},
         ]
+        # Command Code rejects requests without one; retries continue the conversation.
+        headers = {"CommandCode-Session-Id": str(uuid.uuid4())}
         last_err: Exception | None = None
         truncated_retried = False
         for attempt in range(retries + 1):
-            resp = self._call(messages, temperature, max_tokens)
+            resp = self._call(messages, temperature, max_tokens, headers)
             if resp.usage:
                 self.usage["prompt_tokens"] += resp.usage.prompt_tokens or 0
                 self.usage["completion_tokens"] += resp.usage.completion_tokens or 0
